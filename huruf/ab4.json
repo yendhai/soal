@@ -3,9 +3,9 @@
   "pertanyaan": { "teks": "日曜日に【洗濯】をします。\n【洗濯】の読み方はどれですか。" },
   "pilihan": [
     { "teks": "せんたく", "benar": true },
-    { "teks": "せんだく", "benar": false },
-    { "teks": "せたく", "benar": false },
-    { "teks": "ぜんたく", "benar": false }
+    { "teks": "そうじ", "benar": false },
+    { "teks": "りょうり", "benar": false },
+    { "teks": "しゅうり", "benar": false }
   ],
-  "penjelasan": "<jp>洗濯</jp> dibaca <jp>せんたく</jp>, artinya mencuci pakaian."
+  "penjelasan": "Jawaban yang benar adalah <jp>せんたく</jp> (<jp>洗濯</jp>), yang artinya \"mencuci pakaian\". Kata ini terdiri dari kanji <jp>洗</jp> (mencuci/membasuh) dan <jp>濯</jp> (membilas). Arti kalimat soal: \"Pada hari Minggu, saya mencuci pakaian.\"\n\nAlasan pilihan lain salah (semuanya adalah kosakata kegiatan rumah tangga dengan pasangan 2 kanji yang berbeda):\n1. <jp>そうじ</jp>: Ditulis dengan kanji <jp>掃除</jp>, artinya \"bersih-bersih\" atau \"membersihkan\".\n2. <jp>りょうり</jp>: Ditulis dengan kanji <jp>料理</jp>, artinya \"memasak\" atau \"masakan\".\n3. <jp>しゅうり</jp>: Ditulis dengan kanji <jp>修理</jp>, artinya \"memperbaiki\" atau \"reparasi\"."
 }
