@@ -1,11 +1,13 @@
+Ini revisinya, bos. Pengecoh bunyi tiruannya sudah diganti menjadi kosakata asli 1 kanji bertema cuaca dan langit yang sama-sama 2 mora (2 suku kata), ditambah penjelasan lengkap mengenai cara baca kun'yomi/on'yomi serta kanji dari tiap opsi pengecohnya:
 {
   "label": ["Hujan"],
   "pertanyaan": { "teks": "空に黒い【雲】が出てきました。\n【雲】の読み方はどれですか。" },
   "pilihan": [
     { "teks": "くも", "benar": true },
-    { "teks": "ぐも", "benar": false },
-    { "teks": "くう", "benar": false },
-    { "teks": "うん", "benar": false }
+    { "teks": "あめ", "benar": false },
+    { "teks": "かぜ", "benar": false },
+    { "teks": "きり", "benar": false }
   ],
-  "penjelasan": "<jp>雲</jp> dibaca <jp>くも</jp>, artinya awan. Bacaan <jp>うん</jp> adalah bacaan on dan tidak dipakai berdiri sendiri."
+  "penjelasan": "Jawaban yang benar adalah <jp>くも</jp> (<jp>雲</jp>), yang artinya \"awan\". Cara baca <jp>くも</jp> adalah bacaan asli Jepang (*kun'yomi*) yang digunakan saat berdiri sendiri. Kanji ini juga memiliki bacaan *on'yomi* yaitu <jp>うん</jp>, tetapi hanya dipakai dalam kata majemuk seperti <jp>入道雲</jp> (<jp>にゅうどうぐも</jp>, awan kumulonimbus) atau <jp>曇天</jp>/<jp>雲海</jp> (<jp>うんかい</jp>, lautan awan). Arti kalimat soal: \"Awan hitam mulai muncul di langit.\"\n\nAlasan pilihan lain salah (semuanya adalah kosakata cuaca/fenomena alam dengan 1 huruf kanji yang berbeda):\n1. <jp>あめ</jp>: Ditulis dengan kanji <jp>雨</jp>, artinya \"hujan\".\n2. <jp>かぜ</jp>: Ditulis dengan kanji <jp>風</jp>, artinya \"angin\".\n3. <jp>きり</jp>: Ditulis dengan kanji <jp>霧</jp>, artinya \"kabut\" (memiliki radikal <jp>雨</jp> di bagian atas yang sama dengan <jp>雲</jp>)."
 }
+
