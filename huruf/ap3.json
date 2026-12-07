@@ -3,9 +3,9 @@
   "pertanyaan": { "teks": "京都には古い【寺】がたくさんあります。\n【寺】の読み方はどれですか。" },
   "pilihan": [
     { "teks": "てら", "benar": true },
-    { "teks": "でら", "benar": false },
-    { "teks": "てい", "benar": false },
-    { "teks": "じ", "benar": false }
+    { "teks": "しろ", "benar": false },
+    { "teks": "はし", "benar": false },
+    { "teks": "にわ", "benar": false }
   ],
-  "penjelasan": "<jp>寺</jp> dibaca <jp>てら</jp>, artinya kuil Buddha. Bacaan <jp>じ</jp> adalah bacaan on yang dipakai pada nama kuil, misalnya <jp>金閣寺</jp>."
+  "penjelasan": "Jawaban yang benar adalah <jp>てら</jp> (<jp>寺</jp>), yang artinya \"kuil Buddha\" (sering juga ditambah awalan sopan menjadi <jp>お寺</jp> / <jp>おてら</jp>). Bacaan <jp>てら</jp> merupakan *kun'yomi* yang dipakai saat berdiri sendiri. Selain itu, kanji ini memiliki bacaan *on'yomi* <jp>じ</jp> (misalnya pada <jp>金閣寺</jp> / <jp>きんかくじ</jp>) serta mengalami *rendaku* menjadi <jp>でら</jp> pada nama kuil tertentu (misalnya <jp>清水寺</jp> / <jp>きよみずでら</jp>). Arti kalimat soal: \"Di Kyoto terdapat banyak kuil Buddha tua.\"\n\nAlasan pilihan lain salah (semuanya adalah kosakata asli dengan 1 huruf kanji dan panjang 2 mora yang berbeda):\n1. <jp>しろ</jp>: Ditulis dengan kanji <jp>城</jp>, artinya \"kastil\" atau \"benteng istana\" (sering juga dibaca <jp>お城</jp> / <jp>おしろ</jp>).\n2. <jp>はし</jp>: Ditulis dengan kanji <jp>橋</jp>, artinya \"jembatan\".\n3. <jp>にわ</jp>: Ditulis dengan kanji <jp>庭</jp>, artinya \"taman\" atau \"halaman\"."
 }
