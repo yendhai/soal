@@ -1,12 +1,12 @@
 {
   "label": ["Mendaki gunung"],
   "situasi": { "gambar": "ad_melukis" },
-  "pertanyaan": { "teks": "この人は山の【絵】をかいています。\n【絵】の読み方はどれですか。" },
+  "pertanyaan": { "teks": "この人は山で美しい景色の【え】をかいています。\n【え】の漢字はどれですか。" },
   "pilihan": [
-    { "teks": "え", "benar": true },
-    { "teks": "えい", "benar": false },
-    { "teks": "ええ", "benar": false },
-    { "teks": "いえ", "benar": false }
+    { "teks": "絵", "benar": true },
+    { "teks": "給", "benar": false },
+    { "teks": "結", "benar": false },
+    { "teks": "続", "benar": false }
   ],
-  "penjelasan": "<jp>絵</jp> dibaca <jp>え</jp>, artinya gambar atau lukisan. <jp>絵をかく</jp> berarti melukis."
+  "penjelasan": "Jawaban yang benar adalah <jp>絵</jp> (<jp>え</jp>), yang artinya \"gambar\" atau \"lukisan\" (<jp>絵をかく</jp> berarti melukis/menggambar). Kanji ini tersusun dari radikal <jp>糸</jp> (benang/sutra) di sebelah kiri dan komponen <jp>会</jp> di sebelah kanan. Arti kalimat soal: \"Orang ini sedang melukis pemandangan yang indah di gunung.\"\n\nAlasan pilihan lain salah (jebakan kemiripan radikal <jp>糸</jp> pada kanji level N4):\n1. <jp>給</jp>: Dibaca <jp>きゅう</jp> (misalnya pada <jp>給料</jp> / <jp>きゅうりょう</jp>, gaji). Bagian kanannya adalah <jp>合</jp>, bukan <jp>会</jp>.\n2. <jp>結</jp>: Dibaca <jp>むす-ぶ</jp> atau <jp>けっ</jp> (misalnya pada <jp>結婚</jp> / <jp>けっこん</jp>, menikah), artinya \"mengikat\" atau \"menghubungkan\". Bagian kanannya adalah <jp>吉</jp>.\n3. <jp>続</jp>: Dibaca <jp>つづ-く</jp> atau <jp>ぞく</jp> (misalnya pada <jp>続ける</jp> / <jp>つづける</jp>, melanjutkan). Bagian kanannya adalah <jp>売</jp>."
 }
