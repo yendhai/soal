@@ -1,12 +1,12 @@
 {
   "label": ["Apartemen 1"],
   "situasi": { "gambar": "aa_tidur" },
-  "pertanyaan": { "teks": "絵の人は【寝て】います。\n【寝て】の読み方はどれですか。" },
+  "pertanyaan": { "teks": "絵を見て、正しい文を選びなさい。" },
   "pilihan": [
-    { "teks": "ねて", "benar": true },
-    { "teks": "ねえて", "benar": false },
-    { "teks": "ねって", "benar": false },
-    { "teks": "ねで", "benar": false }
+    { "teks": "部屋の電気を消して、ベッドでぐっすり寝ています。", "benar": true },
+    { "teks": "本を読みながら、ソファでうたた寝をしています。", "benar": false },
+    { "teks": "目覚まし時計が鳴っていますが、まだ起きません。", "benar": false },
+    { "teks": "窓を開けたまま、毛布もかけずに寝ています。", "benar": false }
   ],
-  "penjelasan": "<jp>寝て</jp> dibaca <jp>ねて</jp>, bentuk te dari <jp>寝る</jp>, artinya tidur."
+  "penjelasan": "Jawaban yang benar adalah <jp>部屋の電気を消して、ベッドでぐっすり寝ています</jp> (<jp>へやのでんきをけして、ベッドでぐっすりねています</jp>), yang artinya \"Mematikan lampu kamar, lalu tidur nyenyak di tempat tidur.\" Kata <jp>ぐっすり</jp> menggambarkan kondisi tidur yang pulas, sesuai dengan suasana ruangan yang gelap dan tanda tidur di gambar.\n\nAlasan pilihan lain salah:\n1. <jp>本を読みながら、ソファでうたた寝をしています</jp> (<jp>ほんをよみながら、ソファでうたたねをしています</jp>): Artinya \"Ketiduran (tidur sebentar) di sofa sambil membaca buku.\" Salah karena buku tertumpuk rapi di meja samping (<jp>本</jp>), dan ia tidur di tempat tidur (<jp>ベッド</jp>), bukan sofa.\n2. <jp>目覚まし時計が鳴っていますが、まだ起きません</jp> (<jp>めざましどけいがなっていますが、まだおきません</jp>): Artinya \"Jam beker sedang berbunyi, tetapi ia belum bangun.\" Salah karena jam beker (<jp>目覚まし時計</jp>) di meja tidak berbunyi (<jp>鳴る</jp>), melainkan menunjukkan waktu malam pukul 01.00 dengan simbol orang tidur.\n3. <jp>窓を開けたまま、毛布もかけずに寝ています</jp> (<jp>まどをあけたまま、もうふもかけずにねています</jp>): Artinya \"Tidur dengan membiarkan jendela terbuka dan tanpa memakai selimut.\" Salah karena jendela (<jp>窓</jp>) tertutup rapat dan ia jelas menggunakan selimut (<jp>毛布</jp>/<jp>布団</jp>)."
 }
