@@ -1,12 +1,12 @@
 {
   "label": ["Kelas"],
   "situasi": { "gambar": "ag_bento" },
-  "pertanyaan": { "teks": "絵の人は教室でおべんとうを【食べて】います。\n【食べて】の読み方はどれですか。" },
+  "pertanyaan": { "teks": "昼休みになりました。絵の人は【食堂】へ行かないで、教室でおべんとうを食べています。\n【食堂】の読み方はどれですか。" },
   "pilihan": [
-    { "teks": "たべて", "benar": true },
-    { "teks": "たべって", "benar": false },
-    { "teks": "だべて", "benar": false },
-    { "teks": "たえて", "benar": false }
+    { "teks": "しょくどう", "benar": true },
+    { "teks": "しょくじ", "benar": false },
+    { "teks": "しょくひん", "benar": false },
+    { "teks": "しょくたく", "benar": false }
   ],
-  "penjelasan": "<jp>食べて</jp> dibaca <jp>たべて</jp>, bentuk te dari <jp>食べる</jp>, artinya makan."
+  "penjelasan": "Jawaban yang benar adalah <jp>しょくどう</jp> (<jp>食堂</jp>), yang artinya \"kantin\" atau \"ruang makan\". Kanji <jp>食</jp> berarti makan/makanan, sedangkan <jp>堂</jp> berarti aula atau ruangan besar. Arti kalimat soal: \"Waktu istirahat siang telah tiba. Orang di gambar tidak pergi ke kantin, melainkan makan bekal di ruang kelas.\"\n\nAlasan pilihan lain salah (semuanya adalah kosakata asli yang diawali kanji <jp>食</jp> dengan kanji kedua yang berbeda):\n1. <jp>しょくじ</jp>: Ditulis dengan kanji <jp>食事</jp>, artinya \"makan\" (kegiatan makan) atau \"santapan\".\n2. <jp>しょくひん</jp>: Ditulis dengan kanji <jp>食品</jp>, artinya \"bahan makanan\" atau \"produk pangan\".\n3. <jp>しょくたく</jp>: Ditulis dengan kanji <jp>食卓</jp>, artinya \"meja makan\"."
 }
