@@ -3,9 +3,9 @@
   "pertanyaan": { "teks": "このアパートは【部屋】が二つあります。\n【部屋】の読み方はどれですか。" },
   "pilihan": [
     { "teks": "へや", "benar": true },
-    { "teks": "へいや", "benar": false },
-    { "teks": "べや", "benar": false },
-    { "teks": "ふや", "benar": false }
+    { "teks": "だいどころ", "benar": false },
+    { "teks": "げんかん", "benar": false },
+    { "teks": "ろうか", "benar": false }
   ],
-  "penjelasan": "<jp>部屋</jp> dibaca <jp>へや</jp>, artinya kamar atau ruangan."
+  "penjelasan": "Jawaban yang benar adalah <jp>へや</jp> (<jp>部屋</jp>), yang artinya \"kamar\" atau \"ruangan\". Kanji <jp>部</jp> berarti bagian, sedangkan <jp>屋</jp> berarti atap atau ruangan. Arti kalimat soal: \"Apartemen ini memiliki dua kamar.\"\n\nAlasan pilihan lain salah (semuanya adalah kosakata bagian rumah dengan penulisan kanji yang berbeda):\n1. <jp>だいどころ</jp>: Ditulis dengan kanji <jp>台所</jp>, artinya \"dapur\".\n2. <jp>げんかん</jp>: Ditulis dengan kanji <jp>玄関</jp>, artinya \"pintu masuk utama\" (area tempat melepas sepatu di rumah/apartemen Jepang).\n3. <jp>ろうか</jp>: Ditulis dengan kanji <jp>廊下</jp>, artinya \"lorong\" atau \"koridor\"."
 }
