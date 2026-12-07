@@ -3,9 +3,9 @@
   "pertanyaan": { "teks": "【台所】で料理をします。\n【台所】の読み方はどれですか。" },
   "pilihan": [
     { "teks": "だいどころ", "benar": true },
-    { "teks": "たいどころ", "benar": false },
-    { "teks": "だいところ", "benar": false },
-    { "teks": "だいしょ", "benar": false }
+    { "teks": "げんかん", "benar": false },
+    { "teks": "ろうか", "benar": false },
+    { "teks": "かいだん", "benar": false }
   ],
-  "penjelasan": "<jp>台所</jp> dibaca <jp>だいどころ</jp>, artinya dapur."
+  "penjelasan": "Jawaban yang benar adalah <jp>だいどころ</jp> (<jp>台所</jp>), yang artinya \"dapur\". Kanji <jp>台</jp> berarti meja/alas, sedangkan <jp>所</jp> berarti tempat (mengalami perubahan bunyi *rendaku* dari <jp>ところ</jp> menjadi <jp>どころ</jp>). Arti kalimat soal: \"Memasak di dapur.\"\n\nAlasan pilihan lain salah (semuanya adalah kosakata bagian bangunan/rumah dengan pasangan 2 kanji yang berbeda):\n1. <jp>げんかん</jp>: Ditulis dengan kanji <jp>玄関</jp>, artinya \"pintu masuk utama\" (area tempat melepas sepatu).\n2. <jp>ろうか</jp>: Ditulis dengan kanji <jp>廊下</jp>, artinya \"lorong\" atau \"koridor\".\n3. <jp>かいだん</jp>: Ditulis dengan kanji <jp>階段</jp>, artinya \"tangga\"."
 }
