@@ -1,12 +1,12 @@
 {
   "label": ["Mendaki gunung"],
   "situasi": { "gambar": "ad_foto" },
-  "pertanyaan": { "teks": "絵の人は山の【写真】をとっています。\n【写真】の読み方はどれですか。" },
+  "pertanyaan": { "teks": "絵の人は山の【しゃしん】をとっています。\n【しゃしん】の漢字はどれですか。" },
   "pilihan": [
-    { "teks": "しゃしん", "benar": true },
-    { "teks": "しゃじん", "benar": false },
-    { "teks": "しゅしん", "benar": false },
-    { "teks": "しゃんしん", "benar": false }
+    { "teks": "写真", "benar": true },
+    { "teks": "写直", "benar": false },
+    { "teks": "与真", "benar": false },
+    { "teks": "写具", "benar": false }
   ],
-  "penjelasan": "<jp>写真</jp> dibaca <jp>しゃしん</jp>, artinya foto. <jp>写真をとる</jp> berarti mengambil foto."
+  "penjelasan": "Jawaban yang benar adalah <jp>写真</jp> (<jp>しゃしん</jp>), yang artinya \"foto\" (<jp>写真をとる</jp> berarti mengambil foto). Kata ini gabungan dari kanji <jp>写</jp> (menyalin/memotret) dan <jp>真</jp> (kenyataan/kebenaran). Arti kalimat soal: \"Orang di gambar sedang mengambil foto gunung.\"\n\nAlasan pilihan lain salah (jebakan kemiripan bentuk kanji level N4):\n1. <jp>写直</jp>: Salah pada huruf kedua. Kanji <jp>直</jp> (dibaca <jp>なお-す</jp> / <jp>ちょく</jp>, artinya lurus atau memperbaiki) bentuk bagian atas dan tengahnya sangat mirip dengan <jp>真</jp>, tetapi bagian bawahnya tidak memiliki garis penutup di atas dua titik kakinya.\n2. <jp>与真</jp>: Salah pada huruf pertama. Kanji <jp>与</jp> (dibaca <jp>あた-える</jp> / <jp>よ</jp>, artinya memberi) memiliki struktur goresan tengah yang mirip dengan <jp>写</jp>, tetapi tidak memakai mahkota <jp>冖</jp> di bagian atasnya.\n3. <jp>写具</jp>: Salah pada huruf kedua. Kanji <jp>具</jp> (dibaca <jp>ぐ</jp>, artinya alat atau perlengkapan, seperti pada <jp>道具</jp> / <jp>どうぐ</jp>) memiliki bagian tengah dan bawah yang mirip dengan <jp>真</jp>, tetapi tanpa tanda plus (<jp>十</jp>) di bagian paling atas."
 }
