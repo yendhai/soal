@@ -1,12 +1,12 @@
 {
   "label": ["Musim panas"],
   "situasi": { "gambar": "ae_kepanasan" },
-  "pertanyaan": { "teks": "絵の人は家の中でも【暑い】と言っています。\n【暑い】の読み方はどれですか。" },
+  "pertanyaan": { "teks": "絵の人は後ろの【せんぷうき】をつけて、うちわであおいでいます。\n【せんぷうき】の漢字はどれですか。" },
   "pilihan": [
-    { "teks": "あつい", "benar": true },
-    { "teks": "あっつい", "benar": false },
-    { "teks": "あづい", "benar": false },
-    { "teks": "あずい", "benar": false }
+    { "teks": "扇風機", "benar": true },
+    { "teks": "扇風器", "benar": false },
+    { "teks": "羽風機", "benar": false },
+    { "teks": "扇風呂", "benar": false }
   ],
-  "penjelasan": "<jp>暑い</jp> dibaca <jp>あつい</jp>, artinya panas (cuaca atau suhu udara)."
+  "penjelasan": "Jawaban yang benar adalah <jp>扇風機</jp> (<jp>せんぷうき</jp>), yang artinya \"kipas angin listrik\". Kata ini gabungan dari kanji <jp>扇</jp> (kipas lipat), <jp>風</jp> (angin), dan <jp>機</jp> (mesin/perangkat mekanik). Arti kalimat soal: \"Orang di gambar menyalakan kipas angin di belakangnya sambil mengipasi diri dengan kipas tangan (<jp>うちわ</jp>).\"\n\nAlasan pilihan lain salah (jebakan kemiripan bentuk dan fungsi kanji):\n1. <jp>扇風器</jp>: Salah pada huruf ketiga. Kanji <jp>器</jp> (dibaca <jp>き</jp>, artinya wadah/peralatan sederhana seperti pada <jp>食器</jp> / <jp>しょっき</jp>) sering tertukar dengan <jp>機</jp> (<jp>き</jp>, mesin bermotor seperti pada <jp>洗濯機</jp> dan <jp>掃除機</jp>).\n2. <jp>羽風機</jp>: Salah pada huruf pertama. Kanji <jp>羽</jp> (dibaca <jp>はね</jp> / <jp>う</jp>, artinya bulu atau baling-baling) adalah komponen bagian bawah dari kanji <jp>扇</jp>, tetapi kehilangan radikal <jp>戸</jp> di bagian atasnya.\n3. <jp>扇風呂</jp>: Salah pada huruf ketiga. Kanji <jp>呂</jp> (dibaca <jp>ろ</jp>, seperti pada kata <jp>お風呂</jp> / <jp>おふろ</jp>, bak mandi) sekilas mirip dengan bagian kanan kanji <jp>機</jp> atau struktur kotak pada <jp>器</jp>, tetapi salah arti dan salah cara baca."
 }
