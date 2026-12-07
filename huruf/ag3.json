@@ -1,12 +1,12 @@
 {
   "label": ["Kelas"],
   "situasi": { "gambar": "ag_mengobrol" },
-  "pertanyaan": { "teks": "絵を見て、正しい説明を選びなさい。" },
+  "pertanyaan": { "teks": "絵を見て、正しい文を選びなさい。" },
   "pilihan": [
-    { "teks": "男子生徒は女子生徒と話して、むねがドキドキしています。", "benar": true },
-    { "teks": "二人はテストの点数が悪くて、とても悲しんでいます。", "benar": false },
-    { "teks": "男子生徒は病気で具合が悪くて、つくえにふせています。", "benar": false },
-    { "teks": "二人はけんかをして、おたがいに怒っています。", "benar": false }
+    { "teks": "二人は教室のいすに座って、楽しそうに話しています。", "benar": true },
+    { "teks": "二人は机の上にノートを広げて、いっしょに勉強しています。", "benar": false },
+    { "teks": "女子生徒は立って、男子生徒にあいさつをしています。", "benar": false },
+    { "teks": "かばんが机の上に置いてあって、二人は帰るじゅんびをしています。", "benar": false }
   ],
-  "penjelasan": "Pada gambar terlihat siswa laki-laki dan perempuan mengobrol dengan ekspresi senang, dan terdapat tulisan <jp>ドキドキ</jp> yang menggambarkan jantung berdebar karena gugup atau senang. Pilihan lain salah karena mereka tidak sedih (<jp>悲しんでいます</jp>), tidak sakit (<jp>具合が悪い</jp>), dan tidak sedang bertengkar (<jp>けんかをして</jp>)."
+  "penjelasan": "Jawaban yang benar adalah <jp>二人は教室のいすに座って、楽しそうに話しています</jp> (<jp>ふたりはきょうしつのいすにすわって、たのしそうにはなしています</jp>), yang artinya \"Keduanya duduk di kursi kelas dan sedang mengobrol dengan tampak senang.\" Pola tata bahasa <jp>〜そうに</jp> (dari kata sifat <jp>楽しい</jp> menjadi <jp>楽しそうに</jp>) digunakan untuk menyatakan kesan visual bahwa mereka terlihat gembira saat berbincang.\n\nAlasan pilihan lain salah (jebakan konteks kelas dan detail gambar):\n1. <jp>二人は机の上にノートを広げて、いっしょに勉強しています</jp> (<jp>ふたりはつくえのうえにノートをひろげて、いっしょにべんきょうしています</jp>): Artinya \"Keduanya membuka buku catatan di atas meja dan belajar bersama.\" Salah karena permukaan meja kosong dan tidak ada buku atau alat tulis yang dibuka.\n2. <jp>女子生徒は立って、男子生徒にあいさつをしています</jp> (<jp>じょしせいと はたって、だんしせいと にあいさつをしています</jp>): Artinya \"Siswi perempuan berdiri dan menyapa siswa laki-laki.\" Meskipun siswi tersebut memang menyapa (<jp>こんにちは〜</jp>), pernyataan ini salah karena ia dalam posisi duduk (<jp>座って</jp>), bukan berdiri (<jp>立って</jp>).\n3. <jp>かばんが机の上に置いてあって、二人は帰るじゅんびをしています</jp> (<jp>かばんがつくえのうえにおいてあって、ふたりはかえるじゅんびをしています</jp>): Artinya \"Tas diletakkan di atas meja, dan keduanya sedang bersiap pulang.\" Salah karena tas sekolah (<jp>かばん</jp>) terlihat digantung di pengait samping meja (<jp>机の横</jp>), bukan diletakkan di atas meja."
 }
