@@ -3,9 +3,9 @@
   "pertanyaan": { "teks": "雨がふってきたので、家に【帰って】テレビを見ました。\n【帰って】の読み方はどれですか。" },
   "pilihan": [
     { "teks": "かえって", "benar": true },
-    { "teks": "かえて", "benar": false },
-    { "teks": "かえんで", "benar": false },
-    { "teks": "きって", "benar": false }
+    { "teks": "はいって", "benar": false },
+    { "teks": "はしって", "benar": false },
+    { "teks": "まって", "benar": false }
   ],
-  "penjelasan": "<jp>帰って</jp> dibaca <jp>かえって</jp>, bentuk te dari <jp>帰る</jp>, artinya pulang."
+  "penjelasan": "Jawaban yang benar adalah <jp>かえって</jp> (<jp>帰って</jp>), bentuk-*te* dari kata kerja <jp>帰る</jp> (<jp>かえる</jp>), yang artinya \"pulang\". Meskipun berakhiran <jp>る</jp>, <jp>帰る</jp> termasuk kata kerja kelompok 1 (*godan*), sehingga perubahan bentuk-*te*-nya menjadi <jp>帰って</jp> (bukan <jp>帰て</jp>). Arti kalimat soal: \"Karena hujan mulai turun, saya pulang ke rumah lalu menonton TV.\"\n\nAlasan pilihan lain salah (semuanya adalah kata kerja bentuk-*te* asli berpola 1 kanji + <jp>って</jp>):\n1. <jp>はいって</jp>: Ditulis dengan kanji <jp>入って</jp> (dari <jp>入る</jp>), artinya \"masuk\".\n2. <jp>はしって</jp>: Ditulis dengan kanji <jp>走って</jp> (dari <jp>走る</jp>), artinya \"berlari\".\n3. <jp>まって</jp>: Ditulis dengan kanji <jp>待って</jp> (dari <jp>待つ</jp>), artinya \"menunggu\"."
 }
