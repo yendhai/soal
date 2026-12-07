@@ -1,12 +1,12 @@
 {
   "label": ["Apartemen 2"],
   "situasi": { "gambar": "ab_bersih" },
-  "pertanyaan": { "teks": "絵の人は部屋の【掃除】をしています。\n【掃除】の読み方はどれですか。" },
+  "pertanyaan": { "teks": "絵の人は本棚や机の【そうじ】をしています。\n【そうじ】の漢字はどれですか。" },
   "pilihan": [
-    { "teks": "そうじ", "benar": true },
-    { "teks": "そうし", "benar": false },
-    { "teks": "そじ", "benar": false },
-    { "teks": "しょうじ", "benar": false }
+    { "teks": "掃除", "benar": true },
+    { "teks": "帰除", "benar": false },
+    { "teks": "掃隊", "benar": false },
+    { "teks": "掃徐", "benar": false }
   ],
-  "penjelasan": "<jp>掃除</jp> dibaca <jp>そうじ</jp>, artinya bersih-bersih atau membersihkan."
+  "penjelasan": "Jawaban yang benar adalah <jp>掃除</jp> (<jp>そうじ</jp>), yang artinya \"bersih-bersih\" atau \"membersihkan\". Kata ini gabungan dari kanji <jp>掃</jp> (menyapu/membersihkan debu, memakai radikal tangan <jp>扌</jp>) dan <jp>除</jp> (menyingkirkan/menghilangkan, memakai radikal <jp>阝</jp>). Arti kalimat soal: \"Orang di gambar sedang membersihkan rak buku dan meja.\"\n\nAlasan pilihan lain salah (jebakan kemiripan bentuk kanji):\n1. <jp>帰除</jp>: Salah pada huruf pertama. Kanji <jp>帰</jp> (dibaca <jp>かえ-る</jp> / <jp>き</jp>) berarti \"pulang\"—bentuk bagian kanannya mirip dengan <jp>掃</jp>, tetapi tidak memakai radikal tangan (<jp>扌</jp>).\n2. <jp>掃隊</jp>: Salah pada huruf kedua. Kanji <jp>隊</jp> (dibaca <jp>たい</jp>) berarti \"pasukan\" atau \"regu\"—sekilas sangat mirip dengan <jp>除</jp> karena sama-sama memakai radikal <jp>阝</jp> di sebelah kiri.\n3. <jp>掃徐</jp>: Salah pada huruf kedua. Kanji <jp>徐</jp> (dibaca <jp>じょ</jp>) berarti \"perlahan\"—bagian kanannya (<jp>余</jp>) persis sama dengan <jp>除</jp>, tetapi radikal kirinya adalah <jp>彳</jp>, bukan <jp>阝</jp>."
 }
