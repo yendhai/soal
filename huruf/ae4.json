@@ -1,11 +1,11 @@
 {
   "label": ["Musim panas"],
-  "pertanyaan": { "teks": "学校は【夏休み】になりました。\n【夏休み】の読み方はどれですか。" },
+  "pertanyaan": { "teks": "学校は【なつやすみ】になりました。\n【なつやすみ】の漢字はどれですか。" },
   "pilihan": [
-    { "teks": "なつやすみ", "benar": true },
-    { "teks": "なつやずみ", "benar": false },
-    { "teks": "なっやすみ", "benar": false },
-    { "teks": "かやすみ", "benar": false }
+    { "teks": "夏休み", "benar": true },
+    { "teks": "春休み", "benar": false },
+    { "teks": "秋休み", "benar": false },
+    { "teks": "冬休み", "benar": false }
   ],
-  "penjelasan": "<jp>夏休み</jp> dibaca <jp>なつやすみ</jp>, artinya libur musim panas."
+  "penjelasan": "Jawaban yang benar adalah <jp>夏休み</jp> (<jp>なつやすみ</jp>), yang artinya \"libur musim panas\". Kata ini gabungan dari kanji <jp>夏</jp> (<jp>なつ</jp>, musim panas) dan <jp>休み</jp> (<jp>やすみ</jp>, libur/istirahat). Arti kalimat soal: \"Sekolah sudah memasuki libur musim panas.\"\n\nAlasan pilihan lain salah (semuanya adalah gabungan kanji musim lain dengan <jp>休み</jp>):\n1. <jp>春休み</jp>: Dibaca <jp>はるやすみ</jp>, artinya \"libur musim semi\" (<jp>春</jp> = musim semi).\n2. <jp>秋休み</jp>: Dibaca <jp>あきやすみ</jp>, artinya \"libur musim gugur\" (<jp>秋</jp> = musim gugur).\n3. <jp>冬休み</jp>: Dibaca <jp>ふゆやすみ</jp>, artinya \"libur musim dingin\" (<jp>冬</jp> = musim dingin)."
 }
