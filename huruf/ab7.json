@@ -1,11 +1,11 @@
 {
   "label": ["Apartemen 2"],
-  "pertanyaan": { "teks": "駅に近くて、買い物にも（　）なアパートです。" },
+  "pertanyaan": { "teks": "このテレビは（　）ので、新しいのを買いました。" },
   "pilihan": [
-    { "teks": "便利", "benar": true },
-    { "teks": "不便", "benar": false },
-    { "teks": "有名", "benar": false },
-    { "teks": "親切", "benar": false }
+    { "teks": "古い", "benar": true },
+    { "teks": "暗い", "benar": false },
+    { "teks": "短い", "benar": false },
+    { "teks": "近い", "benar": false }
   ],
-  "penjelasan": "Kalimat soal berarti \"Apartemen yang dekat dengan stasiun, dan juga ( ) untuk berbelanja\" (<jp>駅</jp> = stasiun, <jp>近い</jp> = dekat, <jp>買い物</jp> = berbelanja).\n\nJawaban yang tepat adalah <jp>便利</jp> (<jp>べんり</jp>), artinya praktis atau nyaman (<jp>便</jp>: kemudahan/layanan, <jp>利</jp>: manfaat/keuntungan).\n\n• <jp>不便</jp> (<jp>ふべん</jp>): tidak praktis (<jp>不</jp>: tidak, <jp>便</jp>: kemudahan).\n• <jp>有名</jp> (<jp>ゆうめい</jp>): terkenal (<jp>有</jp>: ada, <jp>名</jp>: nama).\n• <jp>親切</jp> (<jp>しんせつ</jp>): ramah, baik hati (<jp>親</jp>: akrab/orang tua, <jp>切</jp>: sungguh-sungguh/memotong)."
+  "penjelasan": "Kalimat soal berarti \"Karena TV ini ( ), saya membeli yang baru\" (<jp>新しい</jp> = baru, <jp>買いました</jp> = telah membeli).\n\nJawaban yang tepat adalah <jp>古い</jp> (<jp>ふるい</jp>), artinya tua atau lama (kanji <jp>古</jp> dibaca <jp>ふる</jp> / <jp>コ</jp>).\n\n• <jp>暗い</jp> (<jp>くらい</jp>): gelap (kanji <jp>暗</jp> dibaca <jp>くら</jp> / <jp>アン</jp>).\n• <jp>短い</jp> (<jp>みじかい</jp>): pendek (kanji <jp>短</jp> dibaca <jp>みじか</jp> / <jp>タン</jp>).\n• <jp>近い</jp> (<jp>ちかい</jp>): dekat (kanji <jp>近</jp> dibaca <jp>ちか</jp> / <jp>キン</jp>)."
 }
