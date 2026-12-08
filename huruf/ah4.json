@@ -3,9 +3,9 @@
   "pertanyaan": { "teks": "私は毎朝、【運動】をします。\n【運動】の読み方はどれですか。" },
   "pilihan": [
     { "teks": "うんどう", "benar": true },
-    { "teks": "うんとう", "benar": false },
-    { "teks": "うどう", "benar": false },
-    { "teks": "おんどう", "benar": false }
+    { "teks": "たいそう", "benar": false },
+    { "teks": "すいえい", "benar": false },
+    { "teks": "やきゅう", "benar": false }
   ],
-  "penjelasan": "<jp>運動</jp> dibaca <jp>うんどう</jp>, artinya olahraga atau gerak badan."
+  "penjelasan": "Jawaban yang benar adalah <jp>うんどう</jp> (<jp>運動</jp>), yang artinya \"olahraga\" atau \"gerak badan\". Kata ini gabungan dari kanji <jp>運</jp> (<jp>うん</jp>, menggerakkan/membawa) dan <jp>動</jp> (<jp>どう</jp>, bergerak). Arti kalimat soal: \"Saya berolahraga setiap pagi.\"\n\nAlasan pilihan lain salah (semuanya adalah kosakata asli bertema olahraga dengan 2 huruf kanji dan panjang 4 mora yang berbeda):\n1. <jp>たいそう</jp>: Ditulis dengan kanji <jp>体操</jp>, artinya \"senam\".\n2. <jp>すいえい</jp>: Ditulis dengan kanji <jp>水泳</jp>, artinya \"renang\" atau \"berenang\".\n3. <jp>やきゅう</jp>: Ditulis dengan kanji <jp>野球</jp>, artinya \"bisbol\"."
 }
