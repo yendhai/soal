@@ -1,12 +1,12 @@
 {
   "label": ["Profesi 2"],
   "situasi": { "gambar": "am_guru" },
-  "pertanyaan": { "teks": "絵の人は学校の【先生】です。\n【先生】の読み方はどれですか。" },
+  "pertanyaan": { "teks": "先生は教科書を持って、教室で【授業】をしています。\n【授業】の読み方はどれですか。" },
   "pilihan": [
-    { "teks": "せんせい", "benar": true },
-    { "teks": "せんぜい", "benar": false },
-    { "teks": "せいせん", "benar": false },
-    { "teks": "せんせ", "benar": false }
+    { "teks": "じゅぎょう", "benar": true },
+    { "teks": "しゅくだい", "benar": false },
+    { "teks": "れんしゅう", "benar": false },
+    { "teks": "しつもん", "benar": false }
   ],
-  "penjelasan": "<jp>先生</jp> dibaca <jp>せんせい</jp>, artinya guru."
+  "penjelasan": "Jawaban yang benar adalah <jp>じゅぎょう</jp> (<jp>授業</jp>), yang artinya \"pelajaran\" atau \"kegiatan belajar-mengajar di kelas\" (<jp>授業をする</jp> berarti mengajar/melangsungkan pelajaran). Kata ini gabungan dari kanji <jp>授</jp> (<jp>じゅ</jp>, memberikan/mengajarkan) dan <jp>業</jp> (<jp>ぎょう</jp>, pekerjaan/studi). Arti kalimat soal: \"Guru memegang buku pelajaran dan sedang melangsungkan pelajaran di ruang kelas.\"\n\nAlasan pilihan lain salah (semuanya adalah kosakata asli dunia pendidikan dengan 2 huruf kanji dan panjang 4 mora yang berbeda):\n1. <jp>しゅくだい</jp>: Ditulis dengan kanji <jp>宿題</jp>, artinya \"pekerjaan rumah (PR)\".\n2. <jp>れんしゅう</jp>: Ditulis dengan kanji <jp>練習</jp>, artinya \"latihan\".\n3. <jp>しつもん</jp>: Ditulis dengan kanji <jp>質問</jp>, artinya \"pertanyaan\"."
 }
