@@ -7,5 +7,5 @@
     { "teks": "勉弱", "benar": false },
     { "teks": "勉張", "benar": false }
   ],
-  "penjelasan": "<jp>勉強</jp> dibaca <jp>べんきょう</jp>, artinya belajar."
+  "penjelasan": "Kalimat soal berarti \"Karena ada ujian, saya sedang [belajar]\" (<jp>テスト</jp> = ujian, <jp>あるので</jp> = karena ada).\n\nJawaban yang tepat adalah <jp>勉強</jp> (<jp>べんきょう</jp>), artinya belajar (<jp>勉</jp>: berusaha/giat, <jp>強</jp>: kuat/memaksa).\n\n• <jp>免強</jp>: Kata tidak valid. Kanji <jp>免</jp> dibaca <jp>メン</jp> / <jp>まぬか</jp>れる (artinya bebas/terhindar, contoh: <jp>免許</jp> / surat izin).\n• <jp>勉弱</jp>: Kata tidak valid. Kanji <jp>弱</jp> dibaca <jp>よわ</jp>い / <jp>ジャク</jp> (artinya lemah, lawan kata dari <jp>強</jp>).\n• <jp>勉張</jp>: Kata tidak valid. Kanji <jp>張</jp> dibaca <jp>は</jp>る / <jp>チョウ</jp> (artinya membentangkan/menempel, contoh: <jp>頑張る</jp> / berusaha keras)."
 }
