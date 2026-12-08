@@ -1,12 +1,12 @@
 {
   "label": ["Rumah sakit"],
   "situasi": { "gambar": "af_demam" },
-  "pertanyaan": { "teks": "絵の人は【熱】があります。\n【熱】の読み方はどれですか。" },
+  "pertanyaan": { "teks": "絵の人は【ねつ】があって、病院のベッドで休んでいます。\n【ねつ】の漢字はどれですか。" },
   "pilihan": [
-    { "teks": "ねつ", "benar": true },
-    { "teks": "ねづ", "benar": false },
-    { "teks": "ねっ", "benar": false },
-    { "teks": "わつ", "benar": false }
+    { "teks": "熱", "benar": true },
+    { "teks": "勢", "benar": false },
+    { "teks": "然", "benar": false },
+    { "teks": "暑", "benar": false }
   ],
-  "penjelasan": "<jp>熱</jp> dibaca <jp>ねつ</jp>, artinya demam atau panas badan. <jp>熱がある</jp> berarti sedang demam."
+  "penjelasan": "Jawaban yang benar adalah <jp>熱</jp> (<jp>ねつ</jp>), yang artinya \"demam\" atau \"panas (benda/suhu tubuh)\" (<jp>熱がある</jp> berarti sedang demam). Kanji ini memiliki empat titik radikal api (<jp>灬</jp> / *rekka*) di bagian bawahnya. Arti kalimat soal: \"Orang di gambar sedang demam dan beristirahat di ranjang rumah sakit.\"\n\nAlasan pilihan lain salah (jebakan kemiripan bentuk goresan dan makna):\n1. <jp>勢</jp>: Dibaca <jp>いきお-い</jp> atau <jp>せい</jp> (misalnya pada <jp>大勢</jp> / <jp>おおぜい</jp>, banyak orang), artinya \"kekuatan\" atau \"semangat\". Bentuk bagian atasnya hampir identik dengan <jp>熱</jp>, tetapi bagian bawahnya memakai radikal <jp>力</jp> (tenaga), bukan empat titik api (<jp>灬</jp>).\n2. <jp>然</jp>: Dibaca <jp>ぜん</jp> atau <jp>ねん</jp> (misalnya pada <jp>全然</jp> / <jp>ぜんぜん</jp> atau <jp>自然</jp> / <jp>しぜん</jp>). Kanji ini sama-sama memakai radikal empat titik api (<jp>灬</jp>) di bagian bawah sehingga sering tertukar secara visual.\n3. <jp>暑</jp>: Dibaca <jp>あつ-い</jp> (<jp>暑い</jp>), artinya \"panas\" khusus untuk cuaca atau suhu udara, bukan untuk demam atau suhu tubuh."
 }
