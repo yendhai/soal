@@ -1,12 +1,12 @@
 {
   "label": ["Taman 2"],
   "situasi": { "gambar": "an_musik" },
-  "pertanyaan": { "teks": "絵の人はベンチで【音楽】を聞いています。\n【音楽】の読み方はどれですか。" },
+  "pertanyaan": { "teks": "絵の人はベンチに座って【おんがく】を聞いています。\n【おんがく】の漢字はどれですか。" },
   "pilihan": [
-    { "teks": "おんがく", "benar": true },
-    { "teks": "おんかく", "benar": false },
-    { "teks": "おんらく", "benar": false },
-    { "teks": "おんがい", "benar": false }
+    { "teks": "音楽", "benar": true },
+    { "teks": "音薬", "benar": false },
+    { "teks": "音学", "benar": false },
+    { "teks": "暗楽", "benar": false }
   ],
-  "penjelasan": "<jp>音楽</jp> dibaca <jp>おんがく</jp>, artinya musik. Kanji <jp>楽</jp> di sini dibaca <jp>がく</jp>, bukan <jp>らく</jp>."
+  "penjelasan": "Jawaban yang benar adalah <jp>音楽</jp> (<jp>おんがく</jp>), yang artinya \"musik\". Kata ini gabungan dari kanji <jp>音</jp> (<jp>おん</jp>, suara/bunyi) dan <jp>楽</jp> (<jp>がく</jp>, musik/menyenangkan). Arti kalimat soal: \"Orang di gambar duduk di bangku taman dan sedang mendengarkan musik.\"\n\nAlasan pilihan lain salah (jebakan kemiripan bentuk kanji dan homofon level N5–N4):\n1. <jp>音薬</jp>: Salah pada huruf kedua. Kanji <jp>薬</jp> (dibaca <jp>くすり</jp> / <jp>やく</jp>, artinya obat) bentuknya sangat mirip dengan <jp>楽</jp>, tetapi memiliki radikal rumput (<jp>艹</jp>) di bagian atasnya.\n2. <jp>音学</jp>: Salah pada huruf kedua. Kanji <jp>学</jp> (dibaca <jp>がく</jp>, artinya belajar/ilmu, seperti pada <jp>学校</jp> atau <jp>大学</jp>) merupakan homofon dari <jp>楽</jp> (<jp>がく</jp>), sehingga sering mengecoh jika hanya mengandalkan bunyi bacaannya.\n3. <jp>暗楽</jp>: Salah pada huruf pertama. Kanji <jp>暗</jp> (dibaca <jp>くら-い</jp> / <jp>あん</jp>, artinya gelap) mengandung komponen <jp>音</jp> di sebelah kanannya, tetapi salah arti maupun cara bacanya."
 }
