@@ -1,12 +1,12 @@
 {
   "label": ["Profesi 2"],
   "situasi": { "gambar": "am_penjagatoko" },
-  "pertanyaan": { "teks": "絵の人は店で働く【店員】です。\n【店員】の読み方はどれですか。" },
+  "pertanyaan": { "teks": "【書店】で働いていた店員は、店長に言われて本店へうつりました。\n【書店】の読み方はどれですか。" },
   "pilihan": [
-    { "teks": "てんいん", "benar": true },
-    { "teks": "てんにん", "benar": false },
-    { "teks": "でんいん", "benar": false },
-    { "teks": "てんえん", "benar": false }
+    { "teks": "しょてん", "benar": true },
+    { "teks": "てんいん", "benar": false },
+    { "teks": "ほんてん", "benar": false },
+    { "teks": "てんちょう", "benar": false }
   ],
-  "penjelasan": "<jp>店員</jp> dibaca <jp>てんいん</jp>, artinya pegawai toko atau penjaga toko."
+  "penjelasan": "Jawaban yang benar adalah <jp>しょてん</jp> (<jp>書店</jp>), yang artinya \"toko buku\" (sinonim formal dari <jp>本屋</jp> / <jp>ほんや</jp>). Kata ini gabungan dari kanji <jp>書</jp> (<jp>しょ</jp>, buku/tulisan) dan <jp>店</jp> (<jp>てん</jp>, toko). Arti kalimat soal: \"Pegawai toko yang tadinya bekerja di toko buku, diminta oleh kepala toko lalu pindah ke toko pusat.\"\n\nAlasan pilihan lain salah (semuanya adalah kosakata yang muncul di kalimat soal dan sama-sama mengandung kanji <jp>店</jp> / <jp>てん</jp>):\n1. <jp>てんいん</jp>: Ditulis dengan kanji <jp>店員</jp>, artinya \"pegawai toko\" atau \"pelayan toko\" (<jp>員</jp> = anggota/staf).\n2. <jp>ほんてん</jp>: Ditulis dengan kanji <jp>本店</jp>, artinya \"toko pusat\" atau \"kantor cabang utama\" (<jp>本</jp> = asal/utama).\n3. <jp>てんちょう</jp>: Ditulis dengan kanji <jp>店長</jp>, artinya \"kepala toko\" atau \"manajer toko\" (<jp>長</jp> = pemimpin/kepala)."
 }
