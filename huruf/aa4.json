@@ -8,5 +8,5 @@
     { "teks": "歳", "benar": false },
     { "teks": "菌", "benar": false }
   ],
-  "penjelasan": "<jp>歯</jp> dibaca <jp>は</jp>, artinya gigi. <jp>歯をみがく</jp> berarti menyikat gigi."
+  "penjelasan": "Kalimat soal <jp>絵の人は【は】をみがいています</jp> berarti \"Orang di gambar sedang menyikat gigi\".\n\n• <jp>歯</jp> (Benar): Dibaca <jp>は</jp> (kunyomi) atau <jp>シ</jp> (onyomi), artinya gigi. <jp>歯をみがく</jp> berarti menyikat gigi.\n• <jp>歩</jp> (Salah): Dibaca <jp>あるく</jp> / <jp>ホ</jp>, artinya berjalan (pengecoh bentuk karena sama-sama memiliki elemen <jp>止</jp> di atas).\n• <jp>歳</jp> (Salah): Dibaca <jp>サイ</jp> / <jp>とし</jp>, artinya umur atau tahun.\n• <jp>菌</jp> (Salah): Dibaca <jp>キン</jp>, artinya bakteri atau kuman (seperti pada kata <jp>虫歯菌</jp> / bakteri gigi berlubang)."
 }
