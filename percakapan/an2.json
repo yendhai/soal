@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "タクシー", "gambar": "", "benar": false },
-    { "teks": "ひこうき", "gambar": "", "benar": false },
-    { "teks": "電車", "gambar": "", "benar": false },
-    { "teks": "かいだん", "gambar": "", "benar": true }
+    { "teks": "出口", "gambar": "", "benar": false },
+    { "teks": "廊下", "gambar": "", "benar": false },
+    { "teks": "屋上", "gambar": "", "benar": false },
+    { "teks": "階段", "gambar": "", "benar": true }
   ],
-  "penjelasan": "Saat gempa, jangan memakai lift (<jp>エレベーター</jp>), melainkan turun lewat <jp>かいだん</jp> (tangga), jadi <jp>かいだんで下りてください</jp>. <jp>タクシー</jp> berarti taksi, <jp>ひこうき</jp> berarti pesawat, dan <jp>電車</jp> berarti kereta, sehingga tidak bisa dipakai untuk turun dari dalam gedung."
+  "penjelasan": "Jawaban yang benar adalah <jp>階段</jp> (<jp>かいだん</jp>), yang artinya \"tangga\". Saat terjadi gempa bumi di dalam gedung bertingkat, lift (<jp>エレベーター</jp>) tidak boleh digunakan karena berisiko macet atau mati listrik, sehingga orang harus turun menggunakan tangga (<jp>階段で下りてください</jp>). Partikel <jp>で</jp> di sini menunjukkan sarana atau jalur yang dilalui untuk turun. Arti percakapan soal: \"Terjadi gempa bumi di dalam gedung. Rekan kerja berkata: 'Jangan gunakan lift, silakan turun lewat tangga.'\"\n\nAlasan pilihan lain salah (semuanya adalah kosakata kanji bagian bangunan yang menjebak dalam konteks evakuasi):\n1. <jp>出口</jp>: Dibaca <jp>でぐち</jp>, artinya \"pintu keluar\". Meskipun berkaitan dengan evakuasi, kata ini tidak tepat dipasangkan dengan <jp>〜で下りてください</jp> (turun menggunakan/lewat...), melainkan biasanya memakai <jp>出口から出てください</jp> (keluarlah dari pintu keluar).\n2. <jp>廊下</jp>: Dibaca <jp>ろうか</jp>, artinya \"koridor\" atau \"lorong\". Bagian gedung ini berupa jalur mendatar di tiap lantai, sehingga tidak bisa dipakai untuk turun (<jp>下りる</jp>) ke lantai bawah.\n3. <jp>屋上</jp>: Dibaca <jp>おくじょう</jp>, artinya \"atap gedung\" (*rooftop*). Selain berlawanan arah dengan instruksi turun (<jp>下りてください</jp>), naik ke atap gedung juga bukan prosedur standar saat gempa di dalam gedung."
 }
