@@ -1,11 +1,11 @@
 {
   "label": ["Profesi 2"],
-  "pertanyaan": { "teks": "朝から店に【お客さん】がたくさん来ています。\n【お客さん】の読み方はどれですか。" },
+  "pertanyaan": { "teks": "朝から店に【おきゃくさん】がたくさん来ています。\n【おきゃくさん】の漢字はどれですか。" },
   "pilihan": [
-    { "teks": "おきゃくさん", "benar": true },
-    { "teks": "おきゃくざん", "benar": false },
-    { "teks": "おっきゃくさん", "benar": false },
-    { "teks": "おきゃくせん", "benar": false }
+    { "teks": "お客さん", "benar": true },
+    { "teks": "お子さん", "benar": false },
+    { "teks": "お兄さん", "benar": false },
+    { "teks": "お姉さん", "benar": false }
   ],
-  "penjelasan": "<jp>お客さん</jp> dibaca <jp>おきゃくさん</jp>, artinya pelanggan atau tamu."
+  "penjelasan": "Jawaban yang benar adalah <jp>お客さん</jp> (<jp>おきゃくさん</jp>), yang artinya \"pelanggan\", \"pembeli\", atau \"tamu\". Kanji <jp>客</jp> (<jp>きゃく</jp>) berarti tamu atau pelanggan, dan dalam percakapan sehari-hari biasanya diberi awalan sopan <jp>お</jp> serta akhiran <jp>さん</jp> (atau bentuk lebih hormat <jp>お客様</jp> / <jp>おきゃくさま</jp>). Arti kalimat soal: \"Sejak pagi, banyak pelanggan yang datang ke toko.\"\n\nAlasan pilihan lain salah (semuanya adalah kosakata sebutan orang asli yang memakai pola <jp>お + [1 Kanji] + さん</jp>):\n1. <jp>お子さん</jp>: Dibaca <jp>おこさん</jp>, artinya \"anak\" (sebutan sopan untuk anak orang lain, dari kanji <jp>子</jp> = anak).\n2. <jp>お兄さん</jp>: Dibaca <jp>おにいさん</jp>, artinya \"kakak laki-laki\" atau sapaan untuk pria muda (dari kanji <jp>兄</jp> = kakak laki-laki).\n3. <jp>お姉さん</jp>: Dibaca <jp>おねえさん</jp>, artinya \"kakak perempuan\" atau sapaan untuk wanita muda (dari kanji <jp>姉</jp> = kakak perempuan)."
 }
