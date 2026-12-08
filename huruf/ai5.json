@@ -3,9 +3,9 @@
   "pertanyaan": { "teks": "毎晩、家のまわりを【歩いて】います。\n【歩いて】の読み方はどれですか。" },
   "pilihan": [
     { "teks": "あるいて", "benar": true },
-    { "teks": "あるって", "benar": false },
-    { "teks": "あるいで", "benar": false },
-    { "teks": "ほいて", "benar": false }
+    { "teks": "うごいて", "benar": false },
+    { "teks": "みがいて", "benar": false },
+    { "teks": "ひらいて", "benar": false }
   ],
-  "penjelasan": "<jp>歩いて</jp> dibaca <jp>あるいて</jp>, bentuk te dari <jp>歩く</jp>, artinya berjalan kaki."
+  "penjelasan": "Jawaban yang benar adalah <jp>あるいて</jp> (<jp>歩いて</jp>), bentuk-*te* dari kata kerja <jp>歩く</jp> (<jp>あるく</jp>), yang artinya \"berjalan kaki\". Karena <jp>歩く</jp> adalah kata kerja kelompok 1 (*godan*) yang berakhiran <jp>く</jp>, perubahan bentuk-*te*-nya menjadi <jp>いて</jp> (<jp>歩いて</jp>). Kanji <jp>歩</jp> juga memiliki bacaan *on'yomi* <jp>ほ</jp> yang dipakai dalam kata majemuk seperti <jp>散歩</jp> (<jp>さんぽ</jp>, jalan-jalan). Arti kalimat soal: \"Setiap malam, saya berjalan kaki di sekitar rumah.\"\n\nAlasan pilihan lain salah (semuanya adalah kata kerja bentuk-*te* asli berakhiran <jp>いて</jp> dari kata kerja kelompok 1 berakhiran <jp>く</jp>):\n1. <jp>うごいて</jp>: Ditulis dengan kanji <jp>動いて</jp> (dari <jp>動く</jp>), artinya \"bergerak\".\n2. <jp>みがいて</jp>: Ditulis dengan kanji <jp>磨いて</jp> (dari <jp>磨く</jp>), artinya \"menggosok\" atau \"menyikat\" (misalnya menggosok gigi).\n3. <jp>ひらいて</jp>: Ditulis dengan kanji <jp>開いて</jp> (dari <jp>開く</jp>), artinya \"membuka\"."
 }
