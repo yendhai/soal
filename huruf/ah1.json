@@ -1,12 +1,12 @@
 {
   "label": ["Olahraga 1"],
   "situasi": { "gambar": "ah_sumo" },
-  "pertanyaan": { "teks": "絵の人はすもうを取っています。この人はとても【強い】です。\n【強い】の読み方はどれですか。" },
+  "pertanyaan": { "teks": "絵の人はすもうを取っています。この人はとても【つよい】です。\n【つよい】の漢字はどれですか。" },
   "pilihan": [
-    { "teks": "つよい", "benar": true },
-    { "teks": "つよし", "benar": false },
-    { "teks": "ごうい", "benar": false },
-    { "teks": "きょうい", "benar": false }
+    { "teks": "強い", "benar": true },
+    { "teks": "弱い", "benar": false },
+    { "teks": "重い", "benar": false },
+    { "teks": "太い", "benar": false }
   ],
-  "penjelasan": "<jp>強い</jp> dibaca <jp>つよい</jp>, artinya kuat. Pada pilihan lain, <jp>きょう</jp> dan <jp>ごう</jp> adalah bacaan on dan tidak dipakai untuk kata ini."
+  "penjelasan": "Jawaban yang benar adalah <jp>強い</jp> (<jp>つよい</jp>), yang artinya \"kuat\". Kanji <jp>強</jp> memiliki radikal <jp>弓</jp> (busur panah) di sebelah kiri dan juga memiliki bacaan *on'yomi* <jp>きょう</jp> (misalnya pada <jp>勉強</jp> / <jp>べんきょう</jp>) atau <jp>ごう</jp> (misalnya pada <jp>強引</jp> / <jp>ごういん</jp>). Arti kalimat soal: \"Orang di gambar sedang bertanding sumo. Orang ini sangat kuat.\"\n\nAlasan pilihan lain salah (semuanya adalah kata sifat-<jp>い</jp> asli dengan 1 huruf kanji yang berbeda):\n1. <jp>弱い</jp>: Dibaca <jp>よわい</jp>, artinya \"lemah\" (lawan kata dari <jp>強い</jp>). Kanji ini sering mengecoh karena sama-sama menggunakan radikal <jp>弓</jp> (busur).\n2. <jp>重い</jp>: Dibaca <jp>おもい</jp>, artinya \"berat\" (jebakan konteks karena tubuh pesumo terlihat berat).\n3. <jp>太い</jp>: Dibaca <jp>ふとい</jp>, artinya \"gemuk\", \"tebal\", atau \"besar\" (jebakan konteks karena postur tubuh pesumo yang besar)."
 }
