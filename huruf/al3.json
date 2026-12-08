@@ -1,11 +1,11 @@
 {
   "label": ["Profesi 1"],
-  "pertanyaan": { "teks": "警察の人が車を【運転】しています。\n【運転】の読み方はどれですか。" },
+  "pertanyaan": { "teks": "【運転者】が救急車を駐車場に止めています。\n【運転者】の読み方はどれですか。" },
   "pilihan": [
-    { "teks": "うんてん", "benar": true },
-    { "teks": "うんでん", "benar": false },
-    { "teks": "うんてい", "benar": false },
-    { "teks": "おんてん", "benar": false }
+    { "teks": "うんてんしゃ", "benar": true },
+    { "teks": "きゅうきゅうしゃ", "benar": false },
+    { "teks": "じどうしゃ", "benar": false },
+    { "teks": "じてんしゃ", "benar": false }
   ],
-  "penjelasan": "<jp>運転</jp> dibaca <jp>うんてん</jp>, artinya mengemudi."
+  "penjelasan": "Jawaban yang benar adalah <jp>うんてんしゃ</jp> (<jp>運転者</jp>), yang artinya \"sopir\" atau \"pengemudi\". Kata ini gabungan dari <jp>運転</jp> (<jp>うんてん</jp>, mengemudi) dan akhiran <jp>者</jp> (<jp>しゃ</jp>, orang yang melakukan suatu peran/profesi, sama seperti pada <jp>医者</jp>). Arti kalimat soal: \"Seorang sopir sedang memarkirkan ambulans di tempat parkir.\"\n\nAlasan pilihan lain salah (semuanya berakhiran bunyi <jp>しゃ</jp>, tetapi memakai kanji <jp>車</jp> yang berarti kendaraan):\n1. <jp>きゅうきゅうしゃ</jp>: Ditulis dengan kanji <jp>救急車</jp>, artinya \"ambulans\" (kata ini juga muncul di dalam kalimat soal).\n2. <jp>じどうしゃ</jp>: Ditulis dengan kanji <jp>自動車</jp>, artinya \"mobil\".\n3. <jp>じてんしゃ</jp>: Ditulis dengan kanji <jp>自転車</jp>, artinya \"sepeda\"."
 }
