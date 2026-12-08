@@ -1,12 +1,12 @@
 {
   "label": ["Rumah sakit"],
   "situasi": { "gambar": "af_dijenguk" },
-  "pertanyaan": { "teks": "絵の人の【家族】がお見舞いに来ています。\n【家族】の読み方はどれですか。" },
+  "pertanyaan": { "teks": "絵の説明として正しいものはどれですか。" },
   "pilihan": [
-    { "teks": "かぞく", "benar": true },
-    { "teks": "がぞく", "benar": false },
-    { "teks": "かそく", "benar": false },
-    { "teks": "かぞう", "benar": false }
+    { "teks": "家族が病室へお見舞いに来て、患者と話しています。", "benar": true },
+    { "teks": "患者がベッドから起きて、お見舞いの花を飾っています。", "benar": false },
+    { "teks": "医者と看護師がベッドの横に立って、診察をしています。", "benar": false },
+    { "teks": "女の子がいすに座って、テーブルの果物を食べています。", "benar": false }
   ],
-  "penjelasan": "<jp>家族</jp> dibaca <jp>かぞく</jp>, artinya keluarga. <jp>お見舞い</jp> berarti menjenguk orang sakit."
+  "penjelasan": "Jawaban yang benar adalah <jp>家族が病室へお見舞いに来て、患者と話しています</jp> (<jp>かぞくがびょうしつへおみまいにきて、かんじゃとはなしています</jp>), yang artinya \"Keluarga datang menjenguk ke ruang rawat dan sedang berbincang dengan pasien.\" Hal ini sesuai dengan gambar yang memperlihatkan ayah, ibu, dan adik perempuan berkumpul di sekitar ranjang sambil tersenyum mengobrol dengan pasien.\n\nAlasan pilihan lain salah (jebakan detail visual dan kosakata rumah sakit):\n1. <jp>患者がベッドから起きて、お見舞いの花を飾っています</jp> (<jp>かんじゃがベッドからおきて、おみまいのはなをかざっています</jp>): Artinya \"Pasien bangun dari ranjang dan sedang memajang bunga jengukan.\" Salah karena pasien masih berbaring di ranjang dengan selang infus terpasang, sedangkan bunga dipegang oleh anak perempuan.\n2. <jp>医者と看護師がベッドの横に立って、診察をしています</jp> (<jp>いしゃとかんごしがベッドのよこにたって、しんさつをしています</jp>): Artinya \"Dokter dan perawat berdiri di samping ranjang dan sedang melakukan pemeriksaan.\" Salah karena orang-orang di sekitar ranjang adalah anggota keluarga berpakaian kasual, bukan tenaga medis yang sedang memeriksa.\n3. <jp>女の子がいすに座って、テーブルの果物を食べています</jp> (<jp>おんなのこがいすにすわって、テーブルのくだものをたべています</jp>): Artinya \"Anak perempuan duduk di kursi dan sedang memakan buah di meja.\" Salah karena anak perempuan tersebut dalam posisi berdiri sambil memegang bunga, sementara buah-buahan masih utuh di dalam keranjang di atas meja."
 }
