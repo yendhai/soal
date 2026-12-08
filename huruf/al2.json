@@ -1,12 +1,12 @@
 {
   "label": ["Profesi 1"],
   "situasi": { "gambar": "al_dokter" },
-  "pertanyaan": { "teks": "絵の人は【医者】です。\n【医者】の読み方はどれですか。" },
+  "pertanyaan": { "teks": "絵の人はお医者さんです。毎日【病院】で働いています。\n【病院】の読み方はどれですか。" },
   "pilihan": [
-    { "teks": "いしゃ", "benar": true },
-    { "teks": "いじゃ", "benar": false },
-    { "teks": "いしや", "benar": false },
-    { "teks": "いっしゃ", "benar": false }
+    { "teks": "びょういん", "benar": true },
+    { "teks": "いしゃ", "benar": false },
+    { "teks": "やっきょく", "benar": false },
+    { "teks": "かんじゃ", "benar": false }
   ],
-  "penjelasan": "<jp>医者</jp> dibaca <jp>いしゃ</jp>, artinya dokter."
+  "penjelasan": "Jawaban yang benar adalah <jp>びょういん</jp> (<jp>病院</jp>), yang artinya \"rumah sakit\". Kata ini gabungan dari kanji <jp>病</jp> (<jp>びょう</jp>, sakit/penyakit) dan <jp>院</jp> (<jp>いん</jp>, institusi/lembaga). Arti kalimat soal: \"Orang di gambar adalah dokter. Setiap hari ia bekerja di rumah sakit.\"\n\nAlasan pilihan lain salah (semuanya adalah kosakata asli dunia medis dengan 2 huruf kanji yang berbeda):\n1. <jp>いしゃ</jp>: Ditulis dengan kanji <jp>医者</jp>, artinya \"dokter\" (jebakan bagi yang hanya melihat gambar dokternya tanpa membaca kanji yang ditanyakan).\n2. <jp>やっきょく</jp>: Ditulis dengan kanji <jp>薬局</jp>, artinya \"apotek\".\n3. <jp>かんじゃ</jp>: Ditulis dengan kanji <jp>患者</jp>, artinya \"pasien\"."
 }
