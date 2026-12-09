@@ -1,7 +1,7 @@
 {
   "label": "Jalan-jalan",
   "situasi": {
-    "teks": "知らない町に来ました。駅がどこか分かりません。道にいる人に聞きます。\n「すみません、駅へ行く（　　）を教えてください。」",
+    "teks": "知らない町に来ました。駅がどこか分かりません。近くにいる人に聞きます。\n「すみません、駅へ行く（　　）を教えてください。」",
     "gambar": ""
   },
   "pertanyaan": {
@@ -10,9 +10,9 @@
   },
   "pilihan": [
     { "teks": "道", "gambar": "", "benar": true },
-    { "teks": "色", "gambar": "", "benar": false },
-    { "teks": "歌", "gambar": "", "benar": false },
-    { "teks": "声", "gambar": "", "benar": false }
+    { "teks": "所", "gambar": "", "benar": false },
+    { "teks": "角", "gambar": "", "benar": false },
+    { "teks": "橋", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Untuk menanyakan jalan, pakai <jp>道を教えてください</jp>, yang berarti 'tolong beri tahu jalannya'. <jp>色</jp> berarti warna, <jp>歌</jp> berarti lagu, dan <jp>声</jp> berarti suara, sehingga tidak cocok dengan <jp>駅へ行く</jp>."
+  "penjelasan": "Jawaban yang benar adalah <jp>道</jp> (<jp>みち</jp>), yang artinya \"jalan\" atau \"rute\". Ungkapan <jp>〜へ行く道を教えてください</jp> merupakan pola standar dalam bahasa Jepang untuk menanyakan arah perjalanan menuju suatu tempat (\"Tolong beri tahu jalan menuju stasiun\"). Arti situasi soal: \"Anda datang ke kota yang belum dikenal dan tidak tahu di mana letak stasiun. Anda bertanya kepada orang yang berada di dekat situ: 'Permisi, tolong beri tahu jalan untuk pergi ke stasiun.'\"\n\nAlasan pilihan lain salah (semuanya adalah kosakata 1 kanji yang berkaitan dengan petunjuk arah dan lokasi):\n1. <jp>所</jp>: Dibaca <jp>ところ</jp>, artinya \"tempat\". Meskipun berkaitan dengan lokasi, kata ini tidak tepat dipasangkan dengan <jp>駅へ行く〜</jp> (tempat untuk pergi ke stasiun); jika ingin menanyakan letak stasiun menggunakan kata ini, polanya adalah <jp>駅がある所を教えてください</jp> (tolong beri tahu tempat stasiun berada).\n2. <jp>角</jp>: Dibaca <jp>かど</jp>, artinya \"tikungan\" atau \"sudut jalan\" (biasa dipakai dalam frasa petunjuk arah seperti <jp>次の角を曲がる</jp>, belok di tikungan berikutnya).\n3. <jp>橋</jp>: Dibaca <jp>はし</jp>, artinya \"jembatan\" (penanda jalan di kota, seperti pada <jp>橋を渡る</jp>, menyeberangi jembatan)."
 }
