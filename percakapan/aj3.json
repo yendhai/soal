@@ -1,7 +1,7 @@
 {
   "label": "Kampung halaman",
   "situasi": {
-    "teks": "友だちが聞きました。\n「ふるさとには、いつ帰りますか。」あなたは来月の十日に帰ります。",
+    "teks": "友だちが聞きました。\n「もうすぐ休みですね。ふるさとには、いつ帰りますか。」\nあなたは次の月の10日に帰ることにしました。",
     "gambar": ""
   },
   "pertanyaan": {
@@ -10,9 +10,9 @@
   },
   "pilihan": [
     { "teks": "来月の十日に帰ります。", "gambar": "", "benar": true },
-    { "teks": "来月の十日に帰りました。", "gambar": "", "benar": false },
-    { "teks": "先月の十日に帰ります。", "gambar": "", "benar": false },
-    { "teks": "はい、来月の十日です。", "gambar": "", "benar": false }
+    { "teks": "来月の十日へ帰ります。", "gambar": "", "benar": false },
+    { "teks": "来月の十日間帰ります。", "gambar": "", "benar": false },
+    { "teks": "来月の十日から帰ります。", "gambar": "", "benar": false }
   ],
-  "penjelasan": "<jp>いつ帰りますか</jp> menanyakan waktu pulang di masa depan, jadi jawabannya <jp>来月の十日に帰ります</jp>. <jp>帰りました</jp> adalah bentuk lampau, <jp>先月</jp> berarti bulan lalu dan tidak cocok dengan <jp>帰ります</jp>, dan <jp>はい</jp> tidak dipakai untuk menjawab pertanyaan dengan <jp>いつ</jp>."
+  "penjelasan": "Jawaban yang benar adalah <jp>来月の十日に帰ります</jp> (<jp>らいげつのとおかにかえります</jp>), yang artinya \"Saya akan pulang pada tanggal 10 bulan depan.\" Secara tata bahasa:\n- <jp>十日に</jp> (<jp>とおかに</jp>): Penyebutan tanggal spesifik menggunakan partikel <jp>に</jp> untuk menandai titik waktu terjadinya suatu tindakan.\n- <jp>帰ります</jp>: Bentuk non-lampau (<jp>〜ます</jp>) dipakai untuk menyatakan rencana atau jadwal di masa depan (<jp>来月</jp> = bulan depan).\n\nAlasan pilihan lain salah (jebakan partikel dan penanda durasi waktu):\n1. <jp>来月の十日へ帰ります</jp>: Salah pada partikel <jp>へ</jp>. Partikel <jp>へ</jp> (dibaca <jp>え</jp>) hanya berfungsi menandai arah tujuan tempat (misalnya <jp>ふるさとへ帰ります</jp>, pulang ke kampung halaman), sehingga tidak bisa dipasangkan dengan keterangan waktu seperti tanggal (<jp>十日</jp>).\n2. <jp>来月の十日間帰ります</jp>: Salah karena memakai <jp>十日間</jp> (<jp>とおかかん</jp>), yang artinya \"selama 10 hari\" (menyatakan durasi/lamanya waktu), bukan tanggal 10 (<jp>十日に</jp>).\n3. <jp>来月の十日から帰ります</jp>: Salah pada partikel <jp>から</jp> (mulai/dari). Partikel <jp>から</jp> dipakai untuk menyatakan titik awal suatu rentang waktu atau keadaan yang berlangsung lama (misalnya <jp>来月の十日から休みます</jp>, libur mulai tanggal 10 bulan depan), sedangkan <jp>帰ります</jp> (pulang) adalah tindakan pada satu titik waktu tertentu sehingga menggunakan partikel <jp>に</jp>."
 }
