@@ -10,9 +10,9 @@
   },
   "pilihan": [
     { "teks": "あけます", "gambar": "", "benar": false },
-    { "teks": "のみます", "gambar": "", "benar": false },
+    { "teks": "あげます", "gambar": "", "benar": false },
     { "teks": "かけます", "gambar": "", "benar": true },
-    { "teks": "わたります", "gambar": "", "benar": false }
+    { "teks": "まけます", "gambar": "", "benar": false }
   ],
-  "penjelasan": "<jp>電話をかけます</jp> berarti 'menelepon'. <jp>あけます</jp> berarti membuka, <jp>のみます</jp> berarti minum, dan <jp>わたります</jp> berarti menyeberang, sehingga tidak bisa dipakai dengan <jp>電話を</jp>."
+  "penjelasan": "Jawaban yang benar adalah <jp>かけます</jp> (<jp>電話をかけます</jp>), yang artinya \"menelepon\". Dalam bahasa Jepang, kata kerja yang berpasangan dengan <jp>電話を</jp> untuk menyatakan aktivitas menelepon adalah <jp>かける</jp> (<jp>かけます</jp>), sedangkan partikel <jp>に</jp> pada <jp>家族に</jp> menunjukkan tujuan atau orang yang ditelepon. Arti kalimat soal: \"Saya bekerja di Jepang. Saya bercerita tentang keluarga di kampung halaman: 'Saya menelepon keluarga di kampung halaman setiap minggu.'\"\n\nAlasan pilihan lain salah (semuanya adalah kata kerja kelompok 2 yang mirip secara bunyi dan akhiran):\n1. <jp>あけます</jp>: Ditulis dengan kanji <jp>開けます</jp>, artinya \"membuka\" (misalnya membuka pintu atau jendela), sehingga tidak bisa dipasangkan dengan <jp>電話を</jp>.\n2. <jp>あげます</jp>: Ditulis dengan kanji <jp>上げます</jp> (atau ditulis hiragana untuk arti \"memberi\"), artinya \"memberi\" atau \"menaikkan\". Kata ini merupakan jebakan kuat karena juga memakai pola <jp>[Orang]に [Benda]を あげます</jp>, tetapi untuk menelepon tidak memakai <jp>電話をあげる</jp>.\n3. <jp>まけます</jp>: Ditulis dengan kanji <jp>負けます</jp>, artinya \"kalah\" (atau \"menurunkan harga\"), sehingga tidak sesuai dengan konteks percakapan."
 }
