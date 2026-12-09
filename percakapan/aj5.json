@@ -1,7 +1,7 @@
 {
   "label": "Kampung halaman",
   "situasi": {
-    "teks": "日本で働いて三年になりました。ふるさとの家族に会いたくなりました。友だちに話します。",
+    "teks": "日本で働き始めて三年になります。最近、国にいる家族のことをよく思い出します。友だちに今の気持ちを話します。",
     "gambar": ""
   },
   "pertanyaan": {
@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "ふるさとの家族に会いました。", "gambar": "", "benar": false },
-    { "teks": "ふるさとの家族に会いたいです。", "gambar": "", "benar": true },
-    { "teks": "ふるさとの家族にあげたいです。", "gambar": "", "benar": false },
-    { "teks": "ふるさとの家族に会いません。", "gambar": "", "benar": false }
+    { "teks": "そろそろ国へ帰って、家族を会いたいです。", "gambar": "", "benar": false },
+    { "teks": "そろそろ国へ帰って、家族に会いたいです。", "gambar": "", "benar": true },
+    { "teks": "そろそろ国へ帰って、家族に会いたがっています。", "gambar": "", "benar": false },
+    { "teks": "そろそろ国へ帰って、家族に会いたかったです。", "gambar": "", "benar": false }
   ],
-  "penjelasan": "<jp>〜たいです</jp> menyatakan keinginan, jadi <jp>家族に会いたいです</jp> berarti 'saya ingin bertemu keluarga'. <jp>会いました</jp> berarti 'sudah bertemu' (lampau), <jp>会いません</jp> berarti 'tidak bertemu' (negatif), dan <jp>あげたいです</jp> berarti 'ingin memberi', sehingga tidak menyatakan keinginan untuk bertemu."
+  "penjelasan": "Jawaban yang benar adalah <jp>そろそろ国へ帰って、家族に会いたいです</jp> (<jp>そろそろくにへかえって、かぞくにあいたいです</jp>), yang artinya \"Sudah waktunya saya pulang ke negara asal dan ingin bertemu dengan keluarga.\" Secara tata bahasa:\n- <jp>家族に会う</jp>: Kata kerja <jp>会う</jp> (<jp>あう</jp>, bertemu) wajib menggunakan partikel <jp>に</jp> (atau <jp>と</jp>) untuk menandai orang yang ditemui.\n- <jp>会いたいです</jp>: Pola <jp>〜たいです</jp> digunakan untuk menyatakan keinginan pembicara sendiri (orang pertama) pada saat ini.\n\nAlasan pilihan lain salah (semuanya memakai kosakata yang sama, tetapi menjebak pada partikel dan konjugasi tata bahasa level N4):\n1. <jp>そろそろ国へ帰って、家族を会いたいです</jp>: Salah pada partikel <jp>を</jp>. Kata kerja <jp>会う</jp> bukan kata kerja transitif yang memakai objek <jp>を</jp>, melainkan harus memakai <jp>家族に会う</jp>.\n2. <jp>そろそろ国へ帰って、家族に会いたがっています</jp>: Salah pada pola <jp>〜たがっています</jp>. Akhiran <jp>〜たがる</jp> hanya dipakai untuk menggambarkan keinginan orang ketiga (dia/mereka), bukan untuk mengungkapkan perasaan atau keinginan diri sendiri.\n3. <jp>そろそろ国へ帰って、家族に会いたかったです</jp>: Salah pada bentuk lampau <jp>〜たかったです</jp> (dulu ingin bertemu), karena konteks soal menanyakan perasaan pembicara saat ini (<jp>今の気持ちを話します</jp>)."
 }
