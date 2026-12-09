@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "私のふるさとは、海から遠い小さい町です。", "gambar": "", "benar": false },
-    { "teks": "私のふるさとは、海の近くの小さい町です。", "gambar": "", "benar": true },
-    { "teks": "私のふるさとは、海の中の小さい町です。", "gambar": "", "benar": false },
-    { "teks": "私のふるさとは、海がきらいな小さい町です。", "gambar": "", "benar": false }
+    { "teks": "私の出身は、海のそばにある小さな町です。", "gambar": "", "benar": true },
+    { "teks": "私の出身は、海のそばである小さな町です。", "gambar": "", "benar": false },
+    { "teks": "私の出身は、海のそばのにある小さな町です。", "gambar": "", "benar": false },
+    { "teks": "私の出身は、海のそばにある小さく町です。", "gambar": "", "benar": false }
   ],
-  "penjelasan": "<jp>〜の近く</jp> berarti 'dekat ...', jadi <jp>海の近くの小さい町です</jp> berarti 'kota kecil dekat laut'. <jp>海から遠い</jp> berarti jauh dari laut sehingga berlawanan, <jp>海の中</jp> berarti di dalam laut, dan <jp>海がきらいな</jp> berarti 'tidak suka laut' yang bukan keadaan sebuah kota."
+  "penjelasan": "Jawaban yang benar adalah <jp>私の出身は、海のそばにある小さな町です</jp> (<jp>わたしのしゅっしんは、うみのそばにあるちいさなまちです</jp>), yang artinya \"Daerah asal saya adalah kota kecil yang berada di dekat laut.\" Secara tata bahasa:\n- <jp>海のそばにある</jp>: Kata kerja keberadaan <jp>ある</jp> (untuk benda mati/tempat) wajib berpasangan dengan partikel penunjuk lokasi <jp>に</jp> (<jp>〜にある</jp>).\n- <jp>小さな町</jp>: Untuk menerangkan kata benda (<jp>町</jp>) secara langsung, kata sifat <jp>小さい</jp> memiliki bentuk khusus <jp>小さな</jp> (sama maknanya dengan <jp>小さい町</jp>).\n\nAlasan pilihan lain salah (semuanya memakai kosakata yang sama, tetapi melanggar aturan partikel atau pola tata bahasa):\n1. <jp>私の出身は、海のそばである小さな町です</jp>: Salah pada partikel <jp>で</jp>. Kata kerja keberadaan <jp>ある</jp> menggunakan partikel <jp>に</jp> (<jp>〜にある</jp>) untuk menyatakan letak suatu tempat, bukan partikel <jp>で</jp> (yang dipakai untuk lokasi terjadinya aksi/kegiatan).\n2. <jp>私の出身は、海のそばのにある小さな町です</jp>: Salah karena terjadi penumpukan partikel <jp>の</jp> dan <jp>に</jp> (<jp>〜のにある</jp>). Jika memakai kata kerja <jp>ある</jp>, cukup <jp>海のそばにある</jp>; jika memakai partikel <jp>の</jp> untuk menghubungkan dua kata benda, bentuknya menjadi <jp>海のそばの小さな町</jp> tanpa <jp>にある</jp>.\n3. <jp>私の出身は、海のそばにある小さく町です</jp>: Salah pada bentuk kata sifat <jp>小さく</jp>. Bentuk berakhiran <jp>〜く</jp> adalah bentuk adverbia yang menerangkan kata kerja (misalnya <jp>小さく書く</jp>, menulis dengan kecil), sehingga tidak bisa diletakkan langsung sebelum kata benda <jp>町</jp>."
 }
