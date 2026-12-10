@@ -11,8 +11,8 @@
   "pilihan": [
     { "teks": "ぬぎます", "gambar": "", "benar": false },
     { "teks": "あらいます", "gambar": "", "benar": true },
-    { "teks": "かきます", "gambar": "", "benar": false },
-    { "teks": "よみます", "gambar": "", "benar": false }
+    { "teks": "ふきます", "gambar": "", "benar": false },
+    { "teks": "たたきます", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Sebelum berdoa, orang membersihkan tangan di tempat air, jadi <jp>手をあらいます</jp> berarti 'mencuci tangan'. <jp>ぬぎます</jp> berarti melepas, <jp>かきます</jp> berarti menulis, dan <jp>よみます</jp> berarti membaca, sehingga tidak cocok dengan <jp>手を</jp> dalam kalimat ini."
+  "penjelasan": "Jawaban yang benar adalah <jp>あらいます</jp> (<jp>洗います</jp>), yang artinya \"mencuci\". Sebelum beribadah atau berdoa (<jp>お参りの前に</jp>) di kuil Buddha maupun kuil Shinto, pengunjung menyucikan diri terlebih dahulu di tempat air (<jp>水がある所</jp> / <jp>手水舎</jp>) dengan mencuci tangan (<jp>手を洗います</jp>). Arti situasi soal: \"Anda tiba di kuil. Di dekat pintu masuk ada tempat yang terdapat air. Anda berkata kepada teman: 'Sebelum berdoa, ayo cuci tangan.'\"\n\nAlasan pilihan lain salah (jebakan kosakata etika kuil dan kata kerja yang juga biasa berpasangan dengan <jp>手を</jp>):\n1. <jp>ぬぎます</jp>: Ditulis dengan kanji <jp>脱ぎます</jp>, artinya \"melepas\" (pakaian, topi, atau alas kaki). Meskipun melepas sepatu (<jp>靴を脱ぎます</jp>) juga dilakukan saat masuk ke aula dalam kuil, kata kerja ini tidak dipasangkan dengan <jp>手を</jp> maupun tempat air.\n2. <jp>ふきます</jp>: Ditulis dengan kanji <jp>拭きます</jp>, artinya \"mengelap\" atau \"menyeka\". Frasa <jp>手を拭きます</jp> (mengelap tangan) memang alami, tetapi dilakukan *setelah* mencuci tangan memakai saputangan, bukan tindakan utama saat melihat tempat air sebelum berdoa.\n3. <jp>たたきます</jp>: Ditulis dengan kanji <jp>叩きます</jp>, artinya \"menepuk\" atau \"memukul\". Frasa <jp>手を叩きます</jp> (bertepuk tangan) sangat mengecoh karena identik dengan tata cara berdoa di kuil Shinto, padahal konteks soal menunjukkan tempat air (<jp>水がある所</jp>) sebelum berdoa (dan di kuil Buddha / <jp>お寺</jp> juga tidak bertepuk tangan saat berdoa)."
 }
