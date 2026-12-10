@@ -1,7 +1,7 @@
 {
   "label": "Membeli baju",
   "situasi": {
-    "teks": "青いシャツを見ています。デザインは好きですが、赤い色も見たいです。店員さんに話します。",
+    "teks": "青いシャツを見ています。デザインは気に入りましたが、赤い色も見てみたいです。店員さんに話します。",
     "gambar": ""
   },
   "pertanyaan": {
@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "すみません、これはどこで作りましたか。", "gambar": "", "benar": false },
-    { "teks": "すみません、これを着て帰ります。", "gambar": "", "benar": false },
+    { "teks": "すみません、これの赤いのシャツはありますか。", "gambar": "", "benar": false },
+    { "teks": "すみません、これの赤くのはありますか。", "gambar": "", "benar": false },
     { "teks": "すみません、これの赤いのはありますか。", "gambar": "", "benar": true },
-    { "teks": "すみません、これはいくらでしたか。", "gambar": "", "benar": false }
+    { "teks": "すみません、これの赤いなのはありますか。", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Untuk menanyakan warna lain dari barang yang sama, pakai <jp>これの赤いのはありますか</jp>, yang berarti 'apakah ada yang merah dari ini'. <jp>どこで作りましたか</jp> menanyakan tempat pembuatan, <jp>着て帰ります</jp> berarti 'saya pakai pulang', dan <jp>いくらでしたか</jp> menanyakan harga dalam bentuk lampau, jadi tidak sesuai dengan keinginan melihat warna merah."
+  "penjelasan": "Jawaban yang benar adalah <jp>すみません、これの赤いのはありますか</jp> (<jp>すみません、これのあかいのはありますか</jp>), yang artinya \"Permisi, apakah ada yang warna merah untuk model ini?\" Secara tata bahasa:\n- <jp>これの〜</jp>: Partikel <jp>の</jp> menunjukkan variasi atau bagian dari barang yang sedang ditunjuk (<jp>これ</jp> = kemeja ini).\n- <jp>赤いの</jp>: Kata sifat-<jp>い</jp> (<jp>赤い</jp> = merah) dapat langsung diikuti partikel <jp>の</jp> yang berfungsi menggantikan kata benda (<jp>シャツ</jp> / kemeja) agar tidak diulang.\n\nAlasan pilihan lain salah (semuanya memakai kata dasar <jp>赤い</jp>, tetapi melanggar aturan tata bahasa kata sifat-<jp>い</jp>):\n1. <jp>すみません、これの赤いのシャツはありますか</jp>: Salah karena menyisipkan partikel <jp>の</jp> di antara kata sifat-<jp>い</jp> dan kata benda. Kata sifat-<jp>い</jp> langsung menerangkan kata benda tanpa <jp>の</jp> (<jp>赤いシャツ</jp>); partikel <jp>の</jp> hanya dipakai jika kata benda <jp>シャツ</jp>-nya dihilangkan (<jp>赤いの</jp>).\n2. <jp>すみません、これの赤くのはありますか</jp>: Salah karena memakai bentuk adverbia <jp>〜く</jp> (<jp>赤く</jp>). Bentuk berakhiran <jp>〜く</jp> hanya digunakan untuk menerangkan kata kerja (misalnya <jp>赤くなります</jp>, menjadi merah), sehingga tidak bisa dipasangkan dengan partikel pengganti kata benda <jp>の</jp>.\n3. <jp>すみません、これの赤いなのはありますか</jp>: Salah karena menambahkan <jp>な</jp> setelah <jp>赤い</jp>. Pola <jp>〜なの</jp> hanya berlaku untuk kata sifat-<jp>な</jp> (misalnya <jp>きれいなのはありますか</jp>, apakah ada yang cantik/bagus?), sedangkan <jp>赤い</jp> adalah kata sifat-<jp>い</jp>."
 }
