@@ -1,7 +1,7 @@
 {
   "label": "Membeli di konbini",
   "situasi": {
-    "teks": "おにぎりが二個とお茶が一本ほしいです。店員さんに言います。\n「おにぎりを（　　）と、お茶を一本ください。」",
+    "teks": "昼ごはんに、自分の分と友だちの分のおにぎりを一個ずつ買います。それと、自分用のお茶も一本買います。店員さんに言います。\n「おにぎりを（　　）と、お茶を一本ください。」",
     "gambar": ""
   },
   "pertanyaan": {
@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "二つ", "gambar": "", "benar": true },
-    { "teks": "二人", "gambar": "", "benar": false },
-    { "teks": "二枚", "gambar": "", "benar": false },
-    { "teks": "二冊", "gambar": "", "benar": false }
+    { "teks": "ふたつ", "gambar": "", "benar": true },
+    { "teks": "につ", "gambar": "", "benar": false },
+    { "teks": "ひとつ", "gambar": "", "benar": false },
+    { "teks": "みっつ", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Untuk menghitung barang secara umum, termasuk onigiri, pakai <jp>〜つ</jp>, jadi <jp>おにぎりを二つ</jp> berarti 'dua onigiri'. <jp>二人</jp> dipakai untuk orang, <jp>二枚</jp> untuk benda tipis seperti kertas, dan <jp>二冊</jp> untuk buku."
+  "penjelasan": "Jawaban yang benar adalah <jp>ふたつ</jp> (<jp>二つ</jp>), yang artinya \"dua buah\". Pada situasi soal, pembeli membeli masing-masing satu (<jp>一個ずつ</jp>) untuk bagian sendiri (<jp>自分の分</jp>) dan bagian teman (<jp>友だちの分</jp>), sehingga total onigiri yang dibeli adalah **dua buah**. Untuk menghitung benda umum seperti onigiri, digunakan satuan <jp>〜つ</jp> dengan bacaan asli Jepang (<jp>ひとつ、ふたつ、みっつ...</jp>). Arti situasi soal: \"Untuk makan siang, Anda membeli masing-masing satu onigiri untuk bagian Anda dan bagian teman. Selain itu, Anda juga membeli satu botol teh untuk Anda sendiri. Anda berkata kepada pegawai toko: 'Tolong dua onigiri dan satu botol teh.'\"\n\nAlasan pilihan lain salah (jebakan bacaan angka tidak beraturan dan perhitungan jumlah dari konteks):\n1. <jp>につ</jp>: Salah cara baca. Meskipun angka 2 umumnya dibaca <jp>に</jp>, ketika digabungkan dengan kata bantu bilangan <jp>〜つ</jp> (<jp>二つ</jp>), bacaannya berubah menjadi <jp>ふたつ</jp>, bukan <jp>につ</jp>.\n2. <jp>ひとつ</jp>: Ditulis dengan kanji <jp>一つ</jp>, artinya \"satu buah\". Ini adalah jebakan bagi peserta yang kurang teliti membaca frasa <jp>自分の分と友だちの分〜一個ずつ</jp> (masing-masing satu untuk diri sendiri dan teman, sehingga totalnya 2, bukan 1).\n3. <jp>みっつ</jp>: Ditulis dengan kanji <jp>三つ</jp>, artinya \"tiga buah\". Ini merupakan jebakan jumlah bagi peserta yang keliru menjumlahkan seluruh barang yang dibeli (2 onigiri + 1 botol teh = 3 barang), padahal bagian yang ditanyakan hanya jumlah onigirinya saja (<jp>おにぎりを〜</jp>)."
 }
