@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "高い", "gambar": "", "benar": false },
+    { "teks": "安い", "gambar": "", "benar": false },
     { "teks": "新しい", "gambar": "", "benar": false },
     { "teks": "小さい", "gambar": "", "benar": true },
-    { "teks": "重い", "gambar": "", "benar": false }
+    { "teks": "大きい", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Karena ukurannya terlalu besar (<jp>大きすぎます</jp>), orang itu meminta yang lebih kecil dengan <jp>もう少し小さいのはありますか</jp>. <jp>高いの</jp> berarti yang lebih mahal, <jp>新しいの</jp> berarti yang lebih baru, dan <jp>重いの</jp> berarti yang lebih berat, jadi semuanya tidak menyelesaikan masalah ukuran."
+  "penjelasan": "Jawaban yang benar adalah <jp>小さい</jp> (<jp>ちいさい</jp>), sehingga kalimatnya menjadi <jp>もう少し小さいのはありますか</jp> (\"Permisi, apakah ada yang ukurannya sedikit lebih kecil?\"). Karena ukuran kemeja yang dicoba terlalu besar (<jp>サイズが大きすぎます</jp>), pembeli meminta ukuran yang lebih kecil kepada pegawai toko. Partikel <jp>の</jp> setelah kata sifat-<jp>い</jp> berfungsi menggantikan kata benda (<jp>シャツ</jp> / kemeja) agar tidak diulang.\n\nAlasan pilihan lain salah (semuanya adalah kata sifat-<jp>い</jp> yang gramatikal secara pola kalimat, tetapi keliru secara konteks masalah ukuran):\n1. <jp>安い</jp>: Dibaca <jp>やすい</jp>, artinya \"murah\" (<jp>安いの</jp> = yang lebih murah). Salah karena masalah pada situasi adalah ukuran yang kebesaran, bukan harganya.\n2. <jp>新しい</jp>: Dibaca <jp>あたらしい</jp>, artinya \"baru\" (<jp>新しいの</jp> = yang lebih baru/stok baru). Tidak menyelesaikan masalah ukuran baju yang kebesaran.\n3. <jp>大きい</jp>: Dibaca <jp>おおきい</jp>, artinya \"besar\" (<jp>大きいの</jp> = yang lebih besar). Merupakan jebakan lawan kata karena kemeja yang dicoba sudah terlalu besar (<jp>大きすぎます</jp>), sehingga meminta yang lebih besar justru bertentangan dengan situasi."
 }
