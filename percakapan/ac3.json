@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "いいえ、白いTシャツはきらいです。", "gambar": "", "benar": false },
-    { "teks": "ありがとうございました。また来ます。", "gambar": "", "benar": false },
-    { "teks": "いってきます。白いTシャツを買います。", "gambar": "", "benar": false },
-    { "teks": "白いTシャツをさがしています。", "gambar": "", "benar": true }
+    { "teks": "白いTシャツを探しました。", "gambar": "", "benar": false },
+    { "teks": "白いTシャツを探してあげます。", "gambar": "", "benar": false },
+    { "teks": "白いTシャツが見つかりました。", "gambar": "", "benar": false },
+    { "teks": "白いTシャツを探しています。", "gambar": "", "benar": true }
   ],
-  "penjelasan": "Pelayan bertanya <jp>何かお探しですか</jp>, artinya 'Anda mencari sesuatu?'. Jawaban yang tepat adalah <jp>白いTシャツをさがしています</jp>. <jp>白いTシャツはきらいです</jp> bertentangan dengan keinginan membeli kaus putih, <jp>ありがとうございました</jp> dipakai untuk menutup percakapan saat pergi, dan <jp>いってきます</jp> diucapkan saat berangkat dari rumah."
+  "penjelasan": "Jawaban yang benar adalah <jp>白いTシャツを探しています</jp> (<jp>しろいTシャツをさがしています</jp>), yang artinya \"Saya sedang mencari kaus putih.\" Saat pelayan toko bertanya <jp>何かお探しですか</jp> (Apakah ada sesuatu yang sedang Anda cari?), pembeli menjawab tujuannya menggunakan bentuk sedang berlangsung <jp>〜ています</jp> (<jp>探しています</jp>) karena proses mencari barang tersebut sedang terjadi saat itu.\n\nAlasan pilihan lain salah (semuanya memakai kosakata serupa tetapi menjebak pada tata bahasa dan konteks situasi):\n1. <jp>白いTシャツを探しました</jp>: Salah pada bentuk lampau <jp>〜ました</jp> (\"Saya sudah mencari kaus putih\"). Tidak sesuai dengan situasi karena pembeli baru saja masuk ke toko (<jp>店に入ると</jp>) dan baru mulai mencari barang yang diinginkan.\n2. <jp>白いTシャツを探してあげます</jp>: Salah pada pola <jp>〜てあげます</jp> (\"Saya akan mencarikan kaus putih untuk Anda\"). Pola ini menyatakan pemberian bantuan dari pembicara kepada lawan bicara, sehingga terbalik peran (kalimat seperti ini justru diucapkan oleh pelayan kepada pelanggan, bukan sebaliknya).\n3. <jp>白いTシャツが見つかりました</jp>: Salah pada kata kerja <jp>見つかりました</jp> (<jp>みつかりました</jp>, \"Kaus putihnya sudah ketemu\"). Selain bermakna sudah ditemukan, kata kerja intransitif <jp>見つかる</jp> (ketemu/ditemukan) dipakai ketika barang yang dicari akhirnya berhasil ditemukan, bukan untuk menyatakan barang yang sedang dicari saat ditanya pelayan."
 }
