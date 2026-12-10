@@ -1,18 +1,18 @@
 {
   "label": "Membeli baju",
   "situasi": {
-    "teks": "服の店に来ました。気に入った服があります。着てみたいので、店員さんに話します。",
+    "teks": "服屋でお客さんが店員さんに聞きました。\nお客さん：「すみません、このジャケット、ちょっと着てみてもいいですか。」\n店員さん：「はい、どうぞ。（　　　　　　　　）」",
     "gambar": ""
   },
   "pertanyaan": {
-    "teks": "何と言いますか。",
+    "teks": "（　　）に入る店員さんの言葉として、一番いいものはどれですか。",
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "この服を、洗ってもいいですか。", "gambar": "", "benar": false },
-    { "teks": "この服を、着てみてもいいですか。", "gambar": "", "benar": true },
-    { "teks": "この服を、借りてもいいですか。", "gambar": "", "benar": false },
-    { "teks": "この服を、切ってもいいですか。", "gambar": "", "benar": false }
+    { "teks": "あちらの試着室をご利用ください。", "gambar": "", "benar": true },
+    { "teks": "あちらのレジでお支払いください。", "gambar": "", "benar": false },
+    { "teks": "あいにく、ただいま売り切れでございます。", "gambar": "", "benar": false },
+    { "teks": "それでは、袋にお入れいたします。", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Untuk meminta izin mencoba pakaian di toko, pakai <jp>着てみてもいいですか</jp>, yang berarti 'bolehkah saya mencobanya'. <jp>洗ってもいいですか</jp> meminta izin mencuci, <jp>借りてもいいですか</jp> meminta izin meminjam, dan <jp>切ってもいいですか</jp> meminta izin memotong, sehingga tidak cocok untuk situasi ini."
+  "penjelasan": "Jawaban yang benar adalah <jp>あちらの試着室をご利用ください</jp> (<jp>あちらのしちゃくしつをごりようください</jp>), yang artinya \"Silakan gunakan ruang pas (kamar ganti) di sebelah sana.\" Ketika pelanggan meminta izin untuk mencoba pakaian (<jp>着てみてもいいですか</jp>) dan pelayan menyetujuinya (<jp>はい、どうぞ</jp>), tindak lanjut paling alami di toko pakaian adalah mengarahkan pelanggan ke <jp>試着室</jp> (ruang pas / *fitting room*).\n\nAlasan pilihan lain salah (semuanya adalah ungkapan asli pelayan toko di Jepang, tetapi salah tahap transaksi):\n1. <jp>あちらのレジでお支払いください</jp> (<jp>おしはらいください</jp>): Artinya \"Silakan membayar di kasir sebelah sana.\" Ungkapan ini dipakai saat pelanggan sudah selesai memilih dan hendak membayar (<jp>お会計</jp>), bukan saat baru ingin mencoba baju.\n2. <jp>あいにく、ただいま売り切れでございます</jp> (<jp>うりきれ</jp>): Artinya \"Mohon maaf, saat ini stoknya sedang habis terjual.\" Bertentangan dengan kalimat sebelumnya (<jp>はい、どうぞ</jp>, ya silakan) dan fakta bahwa pelanggan sudah memegang baju yang ingin dicoba.\n3. <jp>それでは、袋にお入れいたします</jp> (<jp>ふくろにおいれいたします</jp>): Artinya \"Kalau begitu, akan saya masukkan ke dalam kantong belanja.\" Ungkapan ini dipakai di meja kasir setelah pelanggan memutuskan untuk membeli barang tersebut."
 }
