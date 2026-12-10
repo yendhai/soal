@@ -1,7 +1,7 @@
 {
   "label": "Membeli baju",
   "situasi": {
-    "teks": "この服は三千円です。少し高いので、安くしてほしいです。\n「すみません、もう少し（　　）なりませんか。」",
+    "teks": "服屋で素敵なシャツを見つけました。値段を見ると千円です。一緒に来た友だちに言います。\n「このシャツ、（　　）デザインもいいですね。」",
     "gambar": ""
   },
   "pertanyaan": {
@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "安く", "gambar": "", "benar": true },
-    { "teks": "高く", "gambar": "", "benar": false },
-    { "teks": "長く", "gambar": "", "benar": false },
-    { "teks": "遅く", "gambar": "", "benar": false }
+    { "teks": "安くて", "gambar": "", "benar": true },
+    { "teks": "安い", "gambar": "", "benar": false },
+    { "teks": "安く", "gambar": "", "benar": false },
+    { "teks": "安いで", "gambar": "", "benar": false }
   ],
-  "penjelasan": "<jp>もう少し安くなりませんか</jp> dipakai untuk meminta harga yang lebih murah. Bentuk <jp>〜くなりませんか</jp> berarti 'tidak bisakah menjadi lebih ...'. <jp>高く</jp> berarti lebih mahal, <jp>長く</jp> berarti lebih panjang, dan <jp>遅く</jp> berarti lebih lambat, sehingga tidak sesuai dengan tujuan menawar."
+  "penjelasan": "Jawaban yang benar adalah <jp>安くて</jp> (<jp>やすくて</jp>), sehingga kalimatnya menjadi <jp>このシャツ、安くてデザインもいいですね</jp> (\"Kemeja ini murah dan desainnya juga bagus, ya.\"). Secara tata bahasa, ketika ingin menggabungkan dua kata sifat atau menyebutkan dua keunggulan secara berurutan, kata sifat-<jp>い</jp> (<jp>安い</jp> = murah) wajib diubah akhiran <jp>〜い</jp>-nya menjadi <jp>〜くて</jp> (<jp>安くて</jp>). Arti situasi soal: \"Anda menemukan kemeja yang bagus di toko pakaian. Saat melihat harganya, ternyata seribu yen. Anda berkata kepada teman yang datang bersama Anda: 'Kemeja ini murah dan desainnya juga bagus, ya.'\"\n\nAlasan pilihan lain salah (semuanya memakai kata dasar <jp>安い</jp>, tetapi melanggar aturan penyambungan klausa):\n1. <jp>安い</jp>: Salah karena masih dalam bentuk kamus. Bentuk dasar kata sifat-<jp>い</jp> hanya diletakkan di akhir kalimat atau langsung sebelum kata benda (misalnya <jp>安いシャツ</jp>), tidak bisa dipakai untuk menyambung dua klausa sifat secara sejajar.\n2. <jp>安く</jp>: Salah karena memakai bentuk adverbia <jp>〜く</jp>. Bentuk <jp>安く</jp> berfungsi menerangkan kata kerja atau perubahan keadaan (seperti <jp>安くなります</jp> = menjadi murah, atau <jp>安く買います</jp> = membeli dengan murah), bukan untuk menghubungkan dua sifat benda.\n3. <jp>安いで</jp>: Salah secara tata bahasa karena mencampurkan kata sifat-<jp>い</jp> dengan partikel <jp>で</jp>. Akhiran <jp>〜で</jp> untuk menyambung sifat hanya dipakai pada kata sifat-<jp>な</jp> dan kata benda (misalnya <jp>きれいで安いです</jp> = bagus/cantik dan murah)."
 }
