@@ -1,18 +1,18 @@
 {
   "label": "Membeli di konbini",
   "situasi": {
-    "teks": "お金をはらうとき、店員さんが言いました。\n「ポイントカードはありますか。」あなたはポイントカードを持っていません。",
+    "teks": "レジでお金を払うとき、店員さんが「ポイントカードはお持ちですか。」と聞きました。でも、あなたはその店のカードを作っていません。\n「いいえ、（　　　　　　）。」",
     "gambar": ""
   },
   "pertanyaan": {
-    "teks": "あなたは何と言いますか。",
+    "teks": "（　　）に入る言葉はどれですか。",
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "はい、いただきます。", "gambar": "", "benar": false },
-    { "teks": "いいえ、おいしいです。", "gambar": "", "benar": false },
-    { "teks": "はい、行きました。", "gambar": "", "benar": false },
-    { "teks": "いいえ、持っていません。", "gambar": "", "benar": true }
+    { "teks": "持ちません", "gambar": "", "benar": false },
+    { "teks": "持てません", "gambar": "", "benar": false },
+    { "teks": "持っていませんでした", "gambar": "", "benar": false },
+    { "teks": "持っていません", "gambar": "", "benar": true }
   ],
-  "penjelasan": "Pelayan menanyakan apakah kamu punya kartu poin. Karena tidak punya, jawab <jp>いいえ、持っていません</jp>. <jp>いただきます</jp> diucapkan sebelum makan, <jp>おいしいです</jp> berarti 'enak', dan <jp>行きました</jp> berarti 'sudah pergi', jadi ketiganya tidak menjawab pertanyaan itu."
+  "penjelasan": "Jawaban yang benar adalah <jp>持っていません</jp> (<jp>もっていません</jp>), yang artinya \"tidak punya / tidak memiliki\". Dalam bahasa Jepang, kata kerja <jp>持つ</jp> (<jp>もつ</jp>, memiliki/membawa) wajib menggunakan bentuk <jp>〜ている</jp> (<jp>持っている</jp>) untuk menyatakan keadaan kepemilikan saat ini. Karena tidak memiliki kartu poin tersebut saat ditanya di kasir, bentuk negatif yang tepat adalah <jp>持っていません</jp>.\n\nAlasan pilihan lain salah (semuanya memakai bentuk negatif dari <jp>持つ</jp>, tetapi menjebak pada aspek keadaan, bentuk potensial, dan kala waktu):\n1. <jp>持ちません</jp>: Bentuk negatif biasa dari <jp>持ちます</jp>. Tanpa akhiran <jp>〜ている</jp>, kata kerja <jp>持つ</jp> merujuk pada tindakan fisik memegang atau membawakan sesuatu (misalnya <jp>重い荷物を持ちません</jp> = tidak membawakan barang berat), bukan menyatakan keadaan memiliki suatu benda.\n2. <jp>持てません</jp>: Bentuk negatif dari kata kerja potensial (<jp>可能形</jp> / *kanou-kei*) <jp>持てる</jp> (<jp>もてる</jp>), yang artinya \"tidak bisa memegang / tidak sanggup membawa\". Bentuk ini menyatakan ketidakmampuan fisik (misalnya karena barangnya terlalu berat atau tangan sedang penuh), bukan karena tidak punya kartu.\n3. <jp>持っていませんでした</jp>: Bentuk lampau negatif (<jp>〜ていませんでした</jp>), yang artinya \"dulu/tadi tidak punya\". Salah secara kala waktu (*tense*) karena petugas kasir menanyakan kepemilikan kartu pada saat ini (<jp>お持ちですか</jp>)."
 }
