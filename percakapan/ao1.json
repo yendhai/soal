@@ -1,18 +1,18 @@
 {
   "label": "Pantai",
   "situasi": {
-    "teks": "海に来ました。ここで泳ぎたいです。近くにいる係の人に聞きます。",
+    "teks": "夏に友だちと海に来ました。波が少し高いですが、水に入りたいです。友だちに言います。\n「ちょっと浅いところで（　　　　　　）。」",
     "gambar": ""
   },
   "pertanyaan": {
-    "teks": "何と言いますか。",
+    "teks": "（　　）に入る言葉はどれですか。",
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "すみません、ここで泳いだことがありますか。", "gambar": "", "benar": false },
-    { "teks": "すみません、ここで泳がなくてもいいですか。", "gambar": "", "benar": false },
-    { "teks": "すみません、ここで泳いでもいいですか。", "gambar": "", "benar": true },
-    { "teks": "すみません、ここで泳ぐ人は何人ですか。", "gambar": "", "benar": false }
+    { "teks": "泳ぐところです", "gambar": "", "benar": false },
+    { "teks": "泳いだばかりです", "gambar": "", "benar": false },
+    { "teks": "泳ぐはずです", "gambar": "", "benar": false },
+    { "teks": "泳いでみます", "gambar": "", "benar": true }
   ],
-  "penjelasan": "<jp>〜てもいいですか</jp> dipakai untuk meminta izin, jadi <jp>ここで泳いでもいいですか</jp> berarti 'bolehkah saya berenang di sini'. <jp>泳いだことがありますか</jp> menanyakan pengalaman berenang, <jp>泳がなくてもいいですか</jp> menanyakan apakah tidak perlu berenang, dan <jp>泳ぐ人は何人ですか</jp> menanyakan jumlah orang yang berenang."
+  "penjelasan": "Jawaban yang benar adalah <jp>泳いでみます</jp> (<jp>およいでみます</jp>), yang artinya \"(Saya) akan mencoba berenang (sebentar di tempat yang dangkal).\" Secara tata bahasa level N4:\n- <jp>［Kata Kerja Bentuk-て］＋みます</jp>: Pola yang digunakan ketika pembicara ingin **mencoba melakukan suatu tindakan** untuk merasakan atau melihat bagaimana keadaan/hasilnya. Karena ombak agak tinggi (<jp>波が少し高い</jp>), pembicara memutuskan untuk mencoba berenang terlebih dahulu di bagian pantai yang dangkal (<jp>浅いところ</jp>).\n\nArti situasi soal: \"Di musim panas, Anda datang ke pantai bersama teman. Ombaknya agak tinggi, tetapi Anda ingin masuk ke air. Anda berkata kepada teman: 'Saya akan coba berenang sebentar di bagian yang dangkal.'\"\n\nAlasan pilihan lain salah (semuanya merupakan pola tata bahasa penting level N4 yang melekat pada kata kerja <jp>泳ぐ</jp>, tetapi berbeda makna dan konteks waktunya):\n1. <jp>泳ぐところです</jp>: Pola <jp>［Kata Kerja Bentuk Kamus］＋ところです</jp> menyatakan bahwa suatu tindakan **tepat akan dimulai detik ini juga** (misalnya saat ditanya di telepon sedang apa, lalu dijawab \"baru mau mulai berenang\"). Pola ini hanya menekankan titik waktu dimulainya kegiatan, bukan maksud mencoba menguji ombak.\n2. <jp>泳いだばかりです</jp>: Pola <jp>［Kata Kerja Bentuk-た］＋ばかりです</jp> berarti \"**baru saja** (selesai) berenang\" (menunjukkan kejadian yang sudah berlalu belum lama ini). Kalimat ini bertentangan dengan cerita soal karena pembicara belum masuk ke air.\n3. <jp>泳ぐはずです</jp>: Pola <jp>［Kata Kerja Bentuk Biasa］＋はずです</jp> berarti \"**seharusnya** berenang\" (menyatakan dugaan kuat pembicara berdasarkan alasan atau jadwal tertentu), sehingga tidak sesuai untuk menyatakan niat diri sendiri mencoba berenang."
 }
