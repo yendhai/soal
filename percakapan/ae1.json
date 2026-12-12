@@ -1,18 +1,18 @@
 {
   "label": "Membeli di konbini",
   "situasi": {
-    "teks": "コンビニでお弁当を買いました。食べる前に、店員さんにあたためてほしいです。",
+    "teks": "コンビニでお弁当を買いました。冷たいままではなく、温かい状態で食べたいので、レジの店員さんに頼みます。\n「すみません、このお弁当を（　　　　　　）。」",
     "gambar": ""
   },
   "pertanyaan": {
-    "teks": "何と言いますか。",
+    "teks": "（　　）に入る言葉はどれですか。",
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "お弁当を、冷やしてください。", "gambar": "", "benar": false },
-    { "teks": "お弁当を、あたためてください。", "gambar": "", "benar": true },
-    { "teks": "お弁当を、作ってください。", "gambar": "", "benar": false },
-    { "teks": "お弁当を、食べてください。", "gambar": "", "benar": false }
+    { "teks": "あたためてあげましょうか", "gambar": "", "benar": false },
+    { "teks": "あたたまってもらえますか", "gambar": "", "benar": false },
+    { "teks": "あたためてもらえますか", "gambar": "", "benar": true },
+    { "teks": "あたためてみてもいいですか", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Untuk meminta makanan dihangatkan di mikrowave konbini, pakai <jp>あたためてください</jp>. <jp>冷やしてください</jp> berarti 'tolong dinginkan', <jp>作ってください</jp> berarti 'tolong buatkan', dan <jp>食べてください</jp> berarti 'tolong makan', sehingga tidak sesuai dengan keinginan menghangatkan bekal."
+  "penjelasan": "Jawaban yang benar adalah <jp>あたためてもらえますか</jp> (<jp>温めてもらえますか</jp>), yang artinya \"Bisakah Anda menghangatkannya (untuk saya)?\" Secara tata bahasa level N4:\n- <jp>あたためる</jp> (<jp>温める</jp>): Kata kerja transitif (membutuhkan objek dengan partikel <jp>を</jp>) yang berarti \"menghangatkan\" sesuatu.\n- <jp>〜てもらえますか</jp>: Pola permintaan halus dan sopan untuk meminta lawan bicara (pegawai kasir) melakukan suatu tindakan demi pembicara.\n\nArti situasi soal: \"Anda membeli bento di minimarket. Karena ingin memakannya dalam keadaan hangat dan bukan dalam keadaan dingin, Anda meminta tolong kepada pegawai kasir: 'Permisi, bisakah Anda menghangatkan bento ini?'\"\n\nAlasan pilihan lain salah (semuanya berasal dari kata dasar yang mirip, tetapi menjebak pada jenis kata kerja dan arah tindakan):\n1. <jp>あたためてあげましょうか</jp>: Salah pada pola <jp>〜てあげましょうか</jp> (\"Mau saya hangatkan?\"). Pola ini digunakan untuk menawarkan bantuan kepada lawan bicara, sehingga terbalik perannya (kalimat seperti ini justru diucapkan oleh pegawai kasir kepada pembeli).\n2. <jp>あたたまってもらえますか</jp>: Salah pada pemilihan kata kerja <jp>あたたまる</jp> (<jp>温まる</jp>). Kata <jp>あたたまる</jp> adalah kata kerja intransitif (\"menjadi hangat\" dengan sendirinya, memakai partikel <jp>が</jp>), sehingga tidak bisa dipasangkan dengan objek <jp>お弁当を</jp> maupun pola meminta tolong kepada orang lain.\n3. <jp>あたためてみてもいいですか</jp>: Salah pada pola <jp>〜てみてもいいですか</jp> (\"Bolehkah saya mencoba menghangatkannya?\"). Pola ini digunakan untuk meminta izin agar pembicara sendiri yang mencoba melakukan tindakan tersebut, bukan meminta tolong kepada petugas kasir."
 }
