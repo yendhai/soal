@@ -1,7 +1,7 @@
 {
   "label": "Olahraga 2",
   "situasi": {
-    "teks": "友だちとスポーツの話をしています。\n「私は、マラソンを走った（　　）があります。」",
+    "teks": "公園でジョギングをしていました。友だちから電話がかかってきました。\n「あ、もしもし。今、ちょうど5キロ走った（　　）です。」",
     "gambar": ""
   },
   "pertanyaan": {
@@ -11,8 +11,8 @@
   "pilihan": [
     { "teks": "ほう", "gambar": "", "benar": false },
     { "teks": "もの", "gambar": "", "benar": false },
-    { "teks": "こと", "gambar": "", "benar": true },
-    { "teks": "ところ", "gambar": "", "benar": false }
+    { "teks": "こと", "gambar": "", "benar": false },
+    { "teks": "ところ", "gambar": "", "benar": true }
   ],
-  "penjelasan": "<jp>〜たことがあります</jp> berarti 'pernah ...', jadi <jp>マラソンを走ったことがあります</jp> berarti 'saya pernah lari maraton'. <jp>ほう</jp> berarti sisi atau pihak, <jp>もの</jp> berarti benda, dan <jp>ところ</jp> berarti tempat, sehingga tidak membentuk pola pengalaman."
+  "penjelasan": "Jawaban yang benar adalah <jp>ところ</jp>, sehingga kalimatnya menjadi <jp>今、ちょうど5キロ走ったところです</jp> (\"Halo. Sekarang saya baru saja selesai berlari 5 kilometer\"). Secara tata bahasa level N4, pola <jp>［Kata Kerja Bentuk-た］＋ところです</jp> digunakan untuk menyatakan bahwa suatu tindakan **baru saja selesai** dilakukan pada saat itu juga (sering disertai kata keterangan waktu seperti <jp>今</jp> atau <jp>ちょうど</jp>).\n\nAlasan pilihan lain salah (semuanya adalah kata benda formal/nominalizer dalam tata bahasa Jepang, tetapi tidak menyatakan titik waktu tindakan yang baru saja selesai):\n1. <jp>ほう</jp>: Digunakan untuk menunjukkan sisi, arah, atau perbandingan dua hal (misalnya <jp>走ったほうがいいです</jp> = sebaiknya berlari). Jika disambung dengan <jp>です</jp> langsung setelah bentuk lampau (<jp>走ったほうです</jp>), maknanya menjadi membandingkan kelompok/pihak yang berlari, bukan menyatakan waktu baru saja selesai.\n2. <jp>もの</jp>: Kata benda abstrak yang merujuk pada barang atau objek nyata (misalnya <jp>買ったもの</jp> = barang yang dibeli), sehingga tidak bisa dipakai untuk menyatakan waktu selesainya aktivitas berlari.\n3. <jp>こと</jp>: Ketika digabungkan dengan kata kerja bentuk lampau (<jp>走ったこと</jp>), kata ini digunakan untuk menyatakan pengalaman masa lalu dalam pola <jp>〜たことがあります</jp> (\"pernah berlari\"), bukan untuk menyatakan kejadian yang baru saja berakhir detik ini."
 }
