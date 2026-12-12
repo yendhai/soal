@@ -1,18 +1,18 @@
 {
   "label": "Memesan di restoran",
   "situasi": {
-    "teks": "あなたはカレーとお茶がほしいです。店員さんが来て言いました。\n「ご注文は何にしますか。」",
+    "teks": "レストランでメニューを見て、食べるものを決めました。店員さんが来て聞きました。\n店員さん：「ご注文は何にしますか。」\nあなた：「カレーとお茶（　　　　）。」",
     "gambar": ""
   },
   "pertanyaan": {
-    "teks": "あなたは何と言いますか。",
+    "teks": "（　　）に入る言葉はどれですか。",
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "カレーとお茶をお願いします。", "gambar": "", "benar": true },
-    { "teks": "カレーとお茶は、おいしかったです。", "gambar": "", "benar": false },
-    { "teks": "カレーとお茶に行きます。", "gambar": "", "benar": false },
-    { "teks": "カレーとお茶をごちそうさまでした。", "gambar": "", "benar": false }
+    { "teks": "にします", "gambar": "", "benar": true },
+    { "teks": "がします", "gambar": "", "benar": false },
+    { "teks": "をします", "gambar": "", "benar": false },
+    { "teks": "にしました", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Saat pelayan menanyakan pesanan, sebutkan makanannya lalu tambahkan <jp>をお願いします</jp>, jadi <jp>カレーとお茶をお願いします</jp> berarti 'tolong kari dan teh'. <jp>おいしかったです</jp> berarti 'tadi enak' dan dipakai setelah makan, <jp>に行きます</jp> berarti 'pergi ke' sehingga tidak cocok dengan makanan, dan <jp>ごちそうさまでした</jp> diucapkan setelah selesai makan."
+  "penjelasan": "Jawaban yang benar adalah <jp>にします</jp> (<jp>カレーとお茶にします</jp>), yang artinya \"Saya pilih / pesan kari dan teh.\" Secara tata bahasa, pola <jp>［Kata Benda］＋にします</jp> digunakan untuk menyatakan pilihan atau keputusan di antara beberapa opsi (seperti memilih menu di restoran). Pola ini juga merupakan pasangan jawaban alami untuk pertanyaan pelayan <jp>何にしますか</jp> (\"Mau pesan apa?\").\n\nAlasan pilihan lain salah (semuanya memakai kata kerja <jp>します</jp>, tetapi menjebak pada fungsi partikel dan kala waktu):\n1. <jp>がします</jp>: Pola <jp>［Kata Benda］＋がします</jp> digunakan untuk menyatakan sesuatu yang dirasakan oleh pancaindra, seperti bau, suara, atau rasa (misalnya <jp>カレーのにおいがします</jp> = tercium bau kari), bukan untuk memesan menu.\n2. <jp>をします</jp>: Partikel <jp>を</jp> sebelum <jp>します</jp> menandai objek dari suatu aktivitas atau kegiatan (misalnya <jp>勉強をします</jp> = belajar, <jp>食事をします</jp> = makan), sehingga tidak bisa dipakai langsung setelah nama makanan untuk menyatakan pilihan.\n3. <jp>にしました</jp>: Bentuk lampau dari <jp>にします</jp>, yang artinya \"saya sudah memutuskan/memilih (tadi)\". Bentuk lampau dipakai saat menceritakan kembali pilihan yang sudah dibuat kepada orang lain (misalnya kepada teman), bukan saat menyampaikan pesanan secara langsung kepada pelayan di restoran."
 }
