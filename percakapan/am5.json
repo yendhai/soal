@@ -1,18 +1,18 @@
 {
   "label": "Membuang sampah",
   "situasi": {
-    "teks": "新しいアパートに住み始めました。燃えるごみを出す曜日が分かりません。となりの人に聞きます。",
+    "teks": "新しいアパートに引っ越したばかりで、この地域のルールがまだよく分かりません。生ごみや紙くずなどをいつ捨てればいいか、となりの人に聞きます。\n「すみません、燃えるごみは（　　　　　　　）。」",
     "gambar": ""
   },
   "pertanyaan": {
-    "teks": "何と言いますか。",
+    "teks": "（　　）に入る言葉はどれですか。",
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "すみません、ごみ袋は、何枚ありますか。", "gambar": "", "benar": false },
-    { "teks": "すみません、燃えるごみは、何曜日に出しますか。", "gambar": "", "benar": true },
-    { "teks": "すみません、燃えるごみの日は、きのうでしたか。", "gambar": "", "benar": false },
-    { "teks": "すみません、燃えるごみは、だれが出しましたか。", "gambar": "", "benar": false }
+    { "teks": "何曜日を出しますか", "gambar": "", "benar": false },
+    { "teks": "何曜日に出しますか", "gambar": "", "benar": true },
+    { "teks": "何曜日に出ますか", "gambar": "", "benar": false },
+    { "teks": "何曜日に出しましたか", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Untuk menanyakan hari pembuangan sampah, pakai <jp>何曜日に出しますか</jp>, yang berarti 'dikeluarkan pada hari apa'. <jp>ごみ袋は、何枚ありますか</jp> menanyakan jumlah kantong sampah, <jp>きのうでしたか</jp> menanyakan apakah jadwalnya kemarin, dan <jp>だれが出しましたか</jp> menanyakan siapa yang mengeluarkan, jadi tidak sesuai dengan keinginan mengetahui hari pembuangan."
+  "penjelasan": "Jawaban yang benar adalah <jp>何曜日に出しますか</jp> (<jp>なんようびにだしますか</jp>), yang artinya \"(Sampah yang bisa dibakar) dikeluarkan pada hari apa?\" Secara tata bahasa:\n- <jp>何曜日に</jp>: Kata tanya hari (<jp>何曜日</jp>) wajib diikuti partikel <jp>に</jp> untuk menandai titik waktu terjadinya suatu jadwal.\n- <jp>出します</jp> (<jp>だします</jp>): Kata kerja transitif yang berarti \"mengeluarkan / membuang (sampah keluar rumah)\", dalam bentuk non-lampau (<jp>〜ます</jp>) untuk menanyakan kebiasaan atau jadwal rutin mingguan.\n\nArti situasi soal: \"Anda baru saja pindah ke apartemen baru dan belum begitu paham aturan di daerah ini. Anda bertanya kepada tetangga sebelah kapan harus membuang sampah dapur, potongan kertas, dan sebagainya: 'Permisi, sampah yang bisa dibakar dibuang pada hari apa?'\"\n\nAlasan pilihan lain salah (semuanya memakai kata tanya <jp>何曜日</jp>, tetapi menjebak pada partikel, jenis kata kerja, dan kala waktu):\n1. <jp>何曜日を出しますか</jp>: Salah pada partikel <jp>を</jp>. Keterangan waktu spesifik seperti hari (<jp>何曜日</jp>) harus memakai partikel <jp>に</jp>, bukan partikel objek <jp>を</jp> (objeknya adalah <jp>燃えるごみ</jp>).\n2. <jp>何曜日に出ますか</jp> (<jp>でますか</jp>): Salah pada pemilihan kata kerja intransitif <jp>出る</jp> (<jp>でる</jp>, keluar dengan sendirinya). Karena membuang sampah ke tempat pengumpulan adalah tindakan yang dilakukan oleh manusia, wajib memakai bentuk transitif <jp>出す</jp> (<jp>ごみを出す</jp>), bukan <jp>ごみが出る</jp>.\n3. <jp>何曜日に出しましたか</jp>: Salah pada bentuk lampau <jp>〜ましたか</jp> (\"dikeluarkan pada hari apa?\"), karena pembicara sedang menanyakan aturan jadwal rutin mingguan yang berlaku terus-menerus, bukan menanyakan kejadian di masa lalu."
 }
