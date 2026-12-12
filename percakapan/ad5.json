@@ -1,18 +1,18 @@
 {
   "label": "Memilih barang",
   "situasi": {
-    "teks": "店でパソコンを二つ見ています。どちらがいいか分かりません。店員さんに聞きます。",
+    "teks": "電気屋でパソコンを二つ見ています。一つだけ選びたいですが、決めることができません。店員さんに聞きます。\n「すみません、（　　　　　　　　）。」",
     "gambar": ""
   },
   "pertanyaan": {
-    "teks": "何と言いますか。",
+    "teks": "（　　）に入る言葉はどれですか。",
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "すみません、どちらがおいしかったですか。", "gambar": "", "benar": false },
-    { "teks": "すみません、どちらに住んでいますか。", "gambar": "", "benar": false },
-    { "teks": "すみません、どちらがおすすめですか。", "gambar": "", "benar": true },
-    { "teks": "すみません、どちらから来ましたか。", "gambar": "", "benar": false }
+    { "teks": "どちらがおすすめですか", "gambar": "", "benar": true },
+    { "teks": "どれがおすすめですか", "gambar": "", "benar": false },
+    { "teks": "どちらをおすすめですか", "gambar": "", "benar": false },
+    { "teks": "どちらをおすすめしましょうか", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Saat bingung memilih, tanyakan rekomendasi pelayan dengan <jp>どちらがおすすめですか</jp>, yang berarti 'mana yang Anda rekomendasikan'. <jp>おいしかったですか</jp> menanyakan rasa makanan, <jp>どちらに住んでいますか</jp> menanyakan tempat tinggal, dan <jp>どちらから来ましたか</jp> menanyakan asal seseorang, jadi tidak sesuai dengan situasi memilih komputer."
+  "penjelasan": "Jawaban yang benar adalah <jp>どちらがおすすめですか</jp> (<jp>どちらがおすすめですか</jp>), yang artinya \"Yang mana (dari keduanya) yang direkomendasikan?\" Secara tata bahasa:\n- <jp>どちら</jp>: Kata tanya \"yang mana\" yang khusus digunakan ketika memilih di antara **dua benda** (<jp>パソコンを二つ</jp>).\n- <jp>〜がおすすめですか</jp>: Kata <jp>おすすめ</jp> (rekomendasi) berfungsi sebagai kata benda/kata sifat-<jp>な</jp> di sini, sehingga subjek yang ditanyakan ditandai dengan partikel <jp>が</jp>.\n\nArti situasi soal: \"Di toko elektronik, Anda sedang melihat dua buah komputer. Anda ingin memilih satu saja, tetapi tidak bisa memutuskan. Anda bertanya kepada pegawai toko: 'Permisi, yang mana yang Anda rekomendasikan?'\"\n\nAlasan pilihan lain salah (semuanya memakai kata <jp>おすすめ</jp> yang sesuai konteks toko, tetapi menjebak pada aturan kata tanya, partikel, dan arah kalimat):\n1. <jp>どれがおすすめですか</jp>: Salah pada kata tanya <jp>どれ</jp>. Dalam tata bahasa Jepang, <jp>どれ</jp> digunakan untuk memilih di antara **tiga benda atau lebih**, sedangkan pada situasi soal pembeli hanya membandingkan **dua** komputer (<jp>二つ</jp>), sehingga wajib memakai <jp>どちら</jp>.\n2. <jp>どちらをおすすめですか</jp>: Salah pada partikel <jp>を</jp>. Partikel objek <jp>を</jp> hanya bisa dipakai jika diikuti kata kerja aktif (seperti <jp>おすすめしますか</jp>), bukan langsung diikuti bentuk kata benda <jp>おすすめですか</jp>.\n3. <jp>どちらをおすすめしましょうか</jp>: Salah pada pola <jp>〜ましょうか</jp> (\"Mau saya rekomendasikan yang mana?\"). Pola ini digunakan untuk menawarkan bantuan atau saran kepada lawan bicara, sehingga kalimat ini seharusnya diucapkan oleh pegawai toko kepada pembeli, bukan sebaliknya."
 }
