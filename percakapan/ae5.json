@@ -1,18 +1,18 @@
 {
   "label": "Membeli di konbini",
   "situasi": {
-    "teks": "買い物のあと、お金をはらいました。会社で使うので、レシートがほしいです。店員さんに言います。",
+    "teks": "コンビニでお金を払いました。会社にいくら払ったか見せるので、証明する紙が必要です。店員さんに聞きます。\n「すみません、レシートを（　　　　　）。」",
     "gambar": ""
   },
   "pertanyaan": {
-    "teks": "何と言いますか。",
+    "teks": "（　　）に入る言葉はどれですか。",
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "すみません、トイレを借りてもいいですか。", "gambar": "", "benar": false },
-    { "teks": "すみません、ゴミ箱はどこですか。", "gambar": "", "benar": false },
-    { "teks": "すみません、レシートをください。", "gambar": "", "benar": true },
-    { "teks": "すみません、袋はいりません。", "gambar": "", "benar": false }
+    { "teks": "もらえますか", "gambar": "", "benar": true },
+    { "teks": "あげられますか", "gambar": "", "benar": false },
+    { "teks": "もらいましたか", "gambar": "", "benar": false },
+    { "teks": "あげましょうか", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Untuk meminta struk, pakai <jp>レシートをください</jp>. <jp>トイレを借りてもいいですか</jp> meminta izin memakai toilet, <jp>ゴミ箱はどこですか</jp> menanyakan letak tempat sampah, dan <jp>袋はいりません</jp> berarti 'saya tidak perlu kantong', sehingga tidak sesuai dengan keinginan mendapatkan struk."
+  "penjelasan": "Jawaban yang benar adalah <jp>もらえますか</jp> (<jp>すみません、レシートをもらえますか</jp>), yang artinya \"Permisi, bisakah saya mendapatkan struknya?\" Secara tata bahasa level N4, bentuk potensial (bentuk bisa) dari kata kerja menerima <jp>もらう</jp> adalah <jp>もらえる</jp> (<jp>もらえます</jp>). Ketika diubah menjadi kalimat tanya (<jp>〜をもらえますか</jp>), ungkapan ini berfungsi sebagai cara meminta sesuatu dengan halus dan alami tanpa harus selalu memakai <jp>〜をください</jp>. Arti situasi soal: \"Anda sudah membayar di minimarket. Karena harus menunjukkan berapa uang yang dibayarkan kepada perusahaan, Anda memerlukan kertas bukti pembayaran. Anda bertanya kepada pegawai toko: 'Permisi, bisakah saya mendapatkan struknya?'\"\n\nAlasan pilihan lain salah (semuanya memakai kata kerja memberi dan menerima <jp>もらう・あげる</jp>, tetapi menjebak pada arah tindakan dan kala waktu):\n1. <jp>あげられますか</jp>: Bentuk potensial dari <jp>あげる</jp> (memberi), sehingga artinya \"bisakah saya memberikan...?\". Salah karena arah tindakannya terbalik (pembeli ingin menerima struk dari kasir, bukan memberikannya).\n2. <jp>もらいましたか</jp>: Bentuk lampau dari <jp>もらいます</jp>, yang artinya \"apakah Anda sudah menerima...?\". Tidak sesuai dengan situasi karena pembeli sedang meminta struk saat itu juga, bukan menanyakan masa lalu kepada pegawai toko.\n3. <jp>あげましょうか</jp>: Pola tawaran bantuan dari pembicara kepada lawan bicara (\"mau saya berikan struknya?\"), sehingga terbalik perannya dengan pegawai kasir."
 }
