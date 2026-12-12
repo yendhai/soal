@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "まで", "gambar": "", "benar": false },
+    { "teks": "のほうが", "gambar": "", "benar": false },
     { "teks": "より", "gambar": "", "benar": true },
-    { "teks": "を", "gambar": "", "benar": false },
-    { "teks": "へ", "gambar": "", "benar": false }
+    { "teks": "ほど", "gambar": "", "benar": false },
+    { "teks": "と", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Pola <jp>AはBより〜です</jp> berarti 'A lebih ... daripada B', jadi <jp>この時計は、あの時計より安いです</jp> artinya 'jam ini lebih murah daripada jam itu'. <jp>まで</jp> berarti 'sampai', <jp>を</jp> menandai objek, dan <jp>へ</jp> menunjukkan arah tujuan, sehingga tidak membentuk perbandingan."
+  "penjelasan": "Jawaban yang benar adalah <jp>より</jp>, sehingga kalimatnya menjadi <jp>この時計は、あの時計より安いです</jp> (\"Jam tangan ini lebih murah daripada jam tangan itu\"). Secara tata bahasa, pola <jp>AはBより〜です</jp> digunakan untuk menyatakan bahwa A memiliki sifat lebih dibandingkan B. Hal ini sesuai dengan kalimat berikutnya, yaitu <jp>だから、これを買います</jp> (\"Oleh karena itu, saya membeli yang ini\").\n\nAlasan pilihan lain salah (semuanya sering muncul dalam bab perbandingan dua benda, tetapi menjebak pada arah makna dan aturan kalimat):\n1. <jp>のほうが</jp>: Merupakan jebakan makna terbalik. Jika diisi menjadi <jp>この時計は、あの時計のほうが安いです</jp>, artinya berubah menjadi \"Untuk jam tangan ini, jam tangan *yang itu* lebih murah\"—yang justru bertentangan dengan keputusan pembeli untuk membeli jam yang ini (<jp>これを買います</jp>).\n2. <jp>ほど</jp>: Partikel perbandingan yang menyatakan tingkat kesetaraan dalam bentuk negatif (<jp>AはBほど〜ない</jp> = \"A tidak se-... B\"). Secara tata bahasa, <jp>ほど</jp> wajib diikuti bentuk negatif (seperti <jp>安くありません</jp>), sehingga tidak bisa dipasangkan dengan bentuk positif <jp>安いです</jp>.\n3. <jp>と</jp>: Partikel penghubung \"dan\" atau \"dengan\" yang sering muncul dalam pertanyaan perbandingan (<jp>AとBと、どちらが〜ですか</jp>), tetapi tidak dapat dipakai dalam pola <jp>AはBと安いです</jp> untuk menyatakan perbandingan \"lebih murah daripada\"."
 }
