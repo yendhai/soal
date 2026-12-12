@@ -10,9 +10,9 @@
   },
   "pilihan": [
     { "teks": "準備", "gambar": "", "benar": true },
-    { "teks": "勉強", "gambar": "", "benar": false },
-    { "teks": "仕事", "gambar": "", "benar": false },
-    { "teks": "買い物", "gambar": "", "benar": false }
+    { "teks": "相談", "gambar": "", "benar": false },
+    { "teks": "練習", "gambar": "", "benar": false },
+    { "teks": "洗濯", "gambar": "", "benar": false }
   ],
-  "penjelasan": "<jp>準備運動</jp> berarti 'pemanasan', yaitu gerakan sebelum olahraga agar tidak cedera (<jp>けが</jp>). <jp>勉強運動</jp>, <jp>仕事運動</jp>, dan <jp>買い物運動</jp> bukan kata yang dipakai dalam bahasa Jepang."
+  "penjelasan": "Jawaban yang benar adalah <jp>準備</jp> (<jp>じゅんび</jp>, persiapan), sehingga membentuk kata majemuk <jp>準備運動</jp> (<jp>じゅんびうんどう</jp>), yang artinya \"pemanasan (sebelum berolahraga)\". Arti kalimat soal: \"Sebelum mulai berolahraga, guru berkata: 'Supaya tidak cedera (<jp>けが</jp>), mari kita lakukan pemanasan.'\"\n\nAlasan pilihan lain salah (semuanya merupakan kata benda dua kanji / kata kerja <jp>〜する</jp> level N5–N4, tetapi tidak membentuk istilah yang tepat jika digabungkan dengan <jp>運動</jp>):\n1. <jp>相談</jp>: Dibaca <jp>そうだん</jp>, artinya \"konsultasi\" atau \"berdiskusi\". Kata ini tidak berkaitan dengan gerakan fisik sebelum berolahraga dan tidak membentuk istilah <jp>相談運動</jp>.\n2. <jp>練習</jp>: Dibaca <jp>れんしゅう</jp>, artinya \"latihan\". Meskipun kata ini sangat sering dipakai dalam konteks olahraga (seperti <jp>サッカーの練習</jp> = latihan sepak bola), dalam bahasa Jepang tidak ada gabungan kata <jp>練習運動</jp> untuk menyebut gerakan peregangan atau pemanasan.\n3. <jp>洗濯</jp>: Dibaca <jp>せんたく</jp>, artinya \"mencuci pakaian\" (kegiatan rumah tangga, seperti <jp>洗濯機</jp> = mesin cuci), sehingga tidak berhubungan dengan kegiatan olahraga maupun pencegahan cedera."
 }
