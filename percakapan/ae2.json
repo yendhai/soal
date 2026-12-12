@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "元気", "gambar": "", "benar": false },
-    { "teks": "ひま", "gambar": "", "benar": false },
+    { "teks": "必要", "gambar": "", "benar": false },
+    { "teks": "無料", "gambar": "", "benar": false },
     { "teks": "大丈夫", "gambar": "", "benar": true },
-    { "teks": "上手", "gambar": "", "benar": false }
+    { "teks": "便利", "gambar": "", "benar": false }
   ],
-  "penjelasan": "<jp>大丈夫です</jp> bisa dipakai untuk menolak dengan sopan, jadi <jp>袋は大丈夫です</jp> berarti 'tidak perlu kantong, terima kasih'. <jp>元気</jp> berarti sehat, <jp>ひま</jp> berarti senggang, dan <jp>上手</jp> berarti pandai, sehingga tidak cocok untuk menolak kantong."
+  "penjelasan": "Jawaban yang benar adalah <jp>大丈夫</jp> (<jp>だいじょうぶ</jp>), sehingga kalimatnya menjadi <jp>いいえ、袋は大丈夫です</jp> (\"Tidak, kantongnya tidak usah / saya tidak perlu kantong\"). Dalam percakapan sehari-hari di Jepang (terutama di kasir minimarket atau restoran), kata <jp>大丈夫です</jp> sering digunakan sebagai ungkapan halus dan sopan untuk menolak tawaran (bermakna sama dengan <jp>いりません</jp> atau <jp>結構です</jp>).\n\nAlasan pilihan lain salah (semuanya adalah kata sifat-<jp>な</jp> yang secara tata bahasa bisa diikuti <jp>です</jp> dan berkaitan dengan konteks belanja, tetapi keliru secara makna):\n1. <jp>必要</jp>: Dibaca <jp>ひつよう</jp>, artinya \"perlu\" atau \"dibutuhkan\" (padanan makna dari <jp>いります</jp>). Jika dipakai di sini (<jp>いいえ、袋は必要です</jp>), artinya menjadi \"Tidak, saya perlu kantong\", sehingga bertentangan dengan kata <jp>いいえ</jp> dan situasi soal yang tidak membutuhkan kantong.\n2. <jp>無料</jp>: Dibaca <jp>むりょう</jp>, artinya \"gratis\". Kosakata ini sangat sering muncul di kasir minimarket Jepang (misalnya menanyakan apakah kantong plastik gratis atau berbayar), tetapi tidak masuk akal untuk menjawab pertanyaan tawaran kantong (<jp>いいえ、袋は無料です</jp> = \"Tidak, kantongnya gratis\").\n3. <jp>便利</jp>: Dibaca <jp>べんり</jp>, artinya \"praktis\". Meskipun kantong belanja memang praktis, kalimat <jp>いいえ、袋は便利です</jp> (\"Tidak, kantongnya praktis\") tidak nyambung untuk menolak tawaran pegawai kasir."
 }
