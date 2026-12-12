@@ -1,7 +1,7 @@
 {
   "label": "Memesan di restoran",
   "situasi": {
-    "teks": "食事が終わりました。店員さんを呼びます。\n「すみません、お会計を（　　）。」",
+    "teks": "レストランで食事が終わったので、これからお金を払います。店員さんを呼んで言います。\n「すみません、お会計を（　　　　　）。」",
     "gambar": ""
   },
   "pertanyaan": {
@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "いってきます", "gambar": "", "benar": false },
-    { "teks": "おやすみなさい", "gambar": "", "benar": false },
-    { "teks": "ごちそうさまでした", "gambar": "", "benar": false },
+    { "teks": "お預かりします", "gambar": "", "benar": false },
+    { "teks": "お持ちします", "gambar": "", "benar": false },
+    { "teks": "お返しします", "gambar": "", "benar": false },
     { "teks": "お願いします", "gambar": "", "benar": true }
   ],
-  "penjelasan": "Untuk meminta bon atau membayar, pakai <jp>お会計をお願いします</jp>. <jp>いってきます</jp> diucapkan saat berangkat dari rumah, <jp>おやすみなさい</jp> diucapkan sebelum tidur, dan <jp>ごちそうさまでした</jp> diucapkan setelah makan, tetapi tidak bisa dipakai untuk meminta sesuatu setelah <jp>お会計を</jp>."
+  "penjelasan": "Jawaban yang benar adalah <jp>お願いします</jp> (<jp>おねがいします</jp>), sehingga kalimatnya menjadi <jp>すみません、お会計をお願いします</jp> (\"Permisi, minta tagihannya / saya mau bayar\"). Setelah selesai makan di restoran (<jp>食事が終わった</jp>), pembeli memanggil pelayan dan menggunakan pola <jp>お会計をお願いします</jp> untuk meminta proses pembayaran.\n\nAlasan pilihan lain salah (semuanya adalah ungkapan sopan <jp>謙譲語</jp> / *kenjougo* asli yang dipakai saat transaksi pembayaran di restoran, tetapi terbalik peran pembicaranya):\n1. <jp>お預かりします</jp> (<jp>おあずかりします</jp>): Artinya \"Saya terima / saya simpan sementara (uang atau kartu pembayaran Anda).\" Ungkapan ini diucapkan oleh petugas kasir saat menerima lembar tagihan, uang tunai, atau kartu dari pelanggan, bukan diucapkan oleh pembeli.\n2. <jp>お持ちします</jp> (<jp>おもちします</jp>): Artinya \"Akan saya bawakan (tagihannya).\" Ungkapan ini adalah jawaban pelayan restoran saat membawakan lembar tagihan (<jp>伝票</jp>) ke meja pelanggan.\n3. <jp>お返しします</jp> (<jp>おかえしします</jp>): Artinya \"Saya kembalikan (uang kembalian atau kartu Anda).\" Ungkapan ini juga diucapkan oleh petugas kasir di akhir transaksi setelah pembayaran selesai diproses."
 }
