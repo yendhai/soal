@@ -1,18 +1,18 @@
 {
   "label": "Memilih barang",
   "situasi": {
-    "teks": "あなたは二本のペンを使ってみました。あのペンのほうが書きやすかったです。友だちが言いました。\n「このペンとあのペンと、どちらが書きやすいですか。」",
+    "teks": "文房具屋で黒いペンと青いペンを使ってみました。青いペンはとてもよく書けましたが、黒いペンは少し書きにくかったです。友だちが聞きました。\n友だち：「黒いペンと青いペンと、どちらが書きやすいですか。」\nあなた：「（　　　　　　　　　　）。」",
     "gambar": ""
   },
   "pertanyaan": {
-    "teks": "あなたは何と言いますか。",
+    "teks": "（　　）に入る言葉はどれですか。",
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "あのペンのほうが書きやすいです。", "gambar": "", "benar": true },
-    { "teks": "はい、書きました。", "gambar": "", "benar": false },
-    { "teks": "ペンは二本あります。", "gambar": "", "benar": false },
-    { "teks": "どういたしまして。", "gambar": "", "benar": false }
+    { "teks": "青いペンのほうが書きやすいです", "gambar": "", "benar": true },
+    { "teks": "青いペンより書きやすいです", "gambar": "", "benar": false },
+    { "teks": "青いペンのほうに書きやすいです", "gambar": "", "benar": false },
+    { "teks": "青いペンが一番書きやすいです", "gambar": "", "benar": false }
   ],
-  "penjelasan": "<jp>どちらが書きやすいですか</jp> menanyakan mana yang lebih mudah dipakai menulis. Jawab dengan pola <jp>〜のほうが〜です</jp>, yaitu <jp>あのペンのほうが書きやすいです</jp>. <jp>はい、書きました</jp> berarti 'ya, sudah menulis', <jp>ペンは二本あります</jp> berarti 'ada dua pena', dan keduanya tidak menjawab pilihan. <jp>どういたしまして</jp> adalah jawaban atas ucapan terima kasih."
+  "penjelasan": "Jawaban yang benar adalah <jp>青いペンのほうが書きやすいです</jp> (<jp>あおいペンのほうがかきやすいです</jp>), yang artinya \"Pena yang biru lebih mudah dipakai menulis.\" Secara tata bahasa, ketika membandingkan **dua benda** dan menjawab pertanyaan <jp>どちらが〜ですか</jp> (\"Yang mana yang lebih...?\"), benda yang lebih unggul disebutkan dengan pola <jp>［Kata Benda］＋のほうが〜です</jp>.\n\nAlasan pilihan lain salah (semuanya membahas <jp>青いペン</jp> dan <jp>書きやすい</jp>, tetapi menjebak pada aturan tata bahasa perbandingan):\n1. <jp>青いペンより書きやすいです</jp>: Salah karena partikel <jp>より</jp> bermakna \"daripada\", sehingga kalimat ini justru berarti \"(Pena hitam) lebih mudah dipakai menulis *daripada* pena biru\"—maknanya terbalik dari cerita soal.\n2. <jp>青いペンのほうに書きやすいです</jp>: Salah pada partikel <jp>に</jp>. Bentuk <jp>〜のほうに</jp> dipakai untuk menunjukkan arah pergerakan (misalnya <jp>駅のほうに行きます</jp> = pergi ke arah stasiun), sedangkan untuk membandingkan sifat dua benda wajib memakai partikel <jp>が</jp> (<jp>〜のほうが</jp>).\n3. <jp>青いペンが一番書きやすいです</jp> (<jp>いちばん</jp>): Salah pada penggunaan <jp>一番</jp> (\"paling\"). Dalam tata bahasa Jepang, <jp>一番</jp> digunakan untuk membandingkan **tiga benda atau lebih** (pertanyaannya memakai <jp>どれが</jp>), sedangkan untuk membandingkan **dua benda** (<jp>どちらが</jp>) digunakan <jp>〜のほうが</jp>."
 }
