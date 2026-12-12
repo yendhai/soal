@@ -1,18 +1,18 @@
 {
   "label": "Memesan di restoran",
   "situasi": {
-    "teks": "料理を全部食べられませんでした。残った料理を持って帰りたいです。店員さんに話します。",
+    "teks": "レストランで料理を全部食べられませんでした。残った料理を家で食べたいので、店員さんに相談します。\n「すみません、この料理を（　　　　　　）。」",
     "gambar": ""
   },
   "pertanyaan": {
-    "teks": "何と言いますか。",
+    "teks": "（　　）に入る言葉はどれですか。",
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "すみません、これはいくらですか。", "gambar": "", "benar": false },
-    { "teks": "すみません、これを食べてもいいですか。", "gambar": "", "benar": false },
-    { "teks": "すみません、これを持って帰りたいんですが。", "gambar": "", "benar": true },
-    { "teks": "すみません、これは何ですか。", "gambar": "", "benar": false }
+    { "teks": "持って来たいんですが", "gambar": "", "benar": false },
+    { "teks": "持って帰ってあげましょうか", "gambar": "", "benar": false },
+    { "teks": "持って帰りたいんですが", "gambar": "", "benar": true },
+    { "teks": "持って帰りましたが", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Untuk membawa pulang makanan sisa, pakai <jp>持って帰りたいんですが</jp>, yang berarti 'saya ingin membawa ini pulang'. <jp>いくらですか</jp> menanyakan harga, <jp>食べてもいいですか</jp> meminta izin untuk makan, dan <jp>これは何ですか</jp> menanyakan nama atau isi makanan."
+  "penjelasan": "Jawaban yang benar adalah <jp>持って帰りたいんですが</jp> (<jp>もってかえりたいんですが</jp>), yang artinya \"Saya ingin membawanya pulang, (bolehkah / bagaimana ya?)\". Secara tata bahasa level N4:\n- <jp>持って帰る</jp> (<jp>もってかえる</jp>): Gabungan kata kerja <jp>持つ</jp> (membawa) + <jp>帰る</jp> (pulang ke rumah/tempat asal), yang berarti \"membawa pulang\".\n- <jp>〜たいんですが</jp>: Bentuk keinginan <jp>〜たい</jp> yang diakhiri dengan <jp>〜んですが</jp> berfungsi memperhalus maksud pembicara agar lawan bicara (pelayan restoran) merespons atau memberi tahu apakah hal tersebut diperbolehkan.\n\nAlasan pilihan lain salah (semuanya memakai kata dasar <jp>持って〜</jp> yang mirip, tetapi menjebak pada arah gerak, arah bantuan, dan kala waktu):\n1. <jp>持って来たいんですが</jp> (<jp>もってきたいんですが</jp>): Salah pada pemilihan kata kerja gerak <jp>来る</jp> (<jp>くる</jp>, datang ke tempat pembicara berada sekarang). Karena makanan tersebut akan dibawa pulang ke rumah (<jp>家で食べたい</jp>), kata kerja yang tepat adalah <jp>帰る</jp>, bukan <jp>来る</jp>.\n2. <jp>持って帰ってあげましょうか</jp>: Salah pada pola <jp>〜てあげましょうか</jp> (\"Mau saya bawakan pulang untuk Anda?\"). Pola ini adalah tawaran bantuan dari pembicara kepada lawan bicara, sehingga terbalik konteksnya saat tamu ingin meminta izin membungkus makanannya sendiri.\n3. <jp>持って帰りましたが</jp>: Salah pada bentuk lampau <jp>〜ました</jp> (\"Saya sudah membawanya pulang, tetapi...\"). Bertentangan dengan situasi soal karena pembicara masih berada di restoran dan belum membawa pulang makanan tersebut."
 }
