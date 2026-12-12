@@ -1,18 +1,18 @@
 {
   "label": "Memesan di restoran",
   "situasi": {
-    "teks": "友だち二人とレストランに来ました。店員さんが言いました。\n「何名様ですか。」",
+    "teks": "友だち二人とレストランに来ました。入口で店員さんが聞きました。\n店員さん：「いらっしゃいませ。何名様ですか。」\nあなた：「（　　　　　）。」",
     "gambar": ""
   },
   "pertanyaan": {
-    "teks": "あなたは何と言いますか。",
+    "teks": "（　　）に入る言葉はどれですか。",
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "三つです。", "gambar": "", "benar": false },
-    { "teks": "三時です。", "gambar": "", "benar": false },
-    { "teks": "三人です。", "gambar": "", "benar": true },
-    { "teks": "三本です。", "gambar": "", "benar": false }
+    { "teks": "ふたりです", "gambar": "", "benar": false },
+    { "teks": "みったりです", "gambar": "", "benar": false },
+    { "teks": "さんにんです", "gambar": "", "benar": true },
+    { "teks": "みっつです", "gambar": "", "benar": false }
   ],
-  "penjelasan": "<jp>何名様ですか</jp> adalah pertanyaan pelayan tentang jumlah orang. Bersama dua teman berarti tiga orang, jadi jawabannya <jp>三人です</jp>. <jp>三つ</jp> dipakai untuk menghitung benda secara umum, <jp>三時</jp> berarti pukul tiga, dan <jp>三本</jp> dipakai untuk benda panjang seperti pensil atau botol."
+  "penjelasan": "Jawaban yang benar adalah <jp>さんにんです</jp> (<jp>三人です</jp>), yang artinya \"Tiga orang.\" Pertanyaan sopan pelayan restoran <jp>何名様ですか</jp> (<jp>なんめいさまですか</jp>) menanyakan jumlah tamu yang datang. Karena Anda datang bersama dua orang teman (<jp>友だち二人</jp>), total pengunjung termasuk diri Anda sendiri adalah **3 orang**. Dalam bahasa Jepang, hanya 1 orang (<jp>ひとり</jp>) dan 2 orang (<jp>ふたり</jp>) yang memakai bacaan khusus, sedangkan mulai 3 orang kembali memakai bacaan angka biasa + <jp>にん</jp> (<jp>さんにん</jp>).\n\nAlasan pilihan lain salah (jebakan perhitungan jumlah diri sendiri, bacaan tidak beraturan, dan satuan benda di restoran):\n1. <jp>ふたりです</jp>: Ditulis dengan kanji <jp>二人です</jp>, artinya \"Dua orang.\" Ini merupakan jebakan hitung bagi peserta yang terpaku pada angka <jp>二人</jp> di teks soal dan lupa menghitung pembicara sendiri.\n2. <jp>みったりです</jp>: Salah cara baca. Karena 1 orang dibaca <jp>ひとり</jp> dan 2 orang dibaca <jp>ふたり</jp>, pelajar sering keliru mengira 3 orang dibaca <jp>みったり</jp>, padahal bacaan yang benar untuk <jp>三人</jp> adalah <jp>さんにん</jp>.\n3. <jp>みっつです</jp>: Ditulis dengan kanji <jp>三つです</jp>, artinya \"Tiga buah/porsi.\" Satuan <jp>〜つ</jp> digunakan untuk menghitung benda umum atau porsi makanan saat memesan menu, bukan untuk menjawab pertanyaan jumlah orang (<jp>何名様</jp>)."
 }
