@@ -10,9 +10,9 @@
   },
   "pilihan": [
     { "teks": "ぬった", "gambar": "", "benar": true },
-    { "teks": "のんだ", "gambar": "", "benar": false },
-    { "teks": "たべた", "gambar": "", "benar": false },
-    { "teks": "きた", "gambar": "", "benar": false }
+    { "teks": "つけた", "gambar": "", "benar": false },
+    { "teks": "はった", "gambar": "", "benar": false },
+    { "teks": "かぶった", "gambar": "", "benar": false }
   ],
-  "penjelasan": "<jp>日やけ止めをぬる</jp> berarti 'mengoleskan tabir surya', dan <jp>〜たほうがいいです</jp> berarti 'sebaiknya ...', jadi <jp>ぬったほうがいいです</jp> berarti 'sebaiknya dioleskan'. <jp>のんだ</jp> berarti minum, <jp>たべた</jp> berarti makan, dan <jp>きた</jp> berarti memakai baju, sehingga tidak cocok dengan <jp>日やけ止め</jp>."
+  "penjelasan": "Jawaban yang benar adalah <jp>ぬった</jp> (dari kata kerja <jp>塗る</jp> / <jp>ぬる</jp>, mengoleskan), sehingga kalimatnya menjadi <jp>日やけ止めをぬったほうがいいですよ</jp> (\"Sebaiknya mengoleskan tabir surya, lho\"). Dalam bahasa Jepang, kata kerja <jp>ぬる</jp> digunakan khusus untuk mengoleskan atau melapisi permukaan dengan krim, salep, losion, mentega, atau cat, dan dipasangkan dengan pola saran <jp>〜たほうがいいです</jp>.\n\nAlasan pilihan lain salah (semuanya adalah kata kerja bentuk-<jp>た</jp> yang berkaitan dengan pemakaian pada tubuh/kulit atau perlindungan di pantai, tetapi tidak tepat dipasangkan dengan krim tabir surya <jp>日やけ止め</jp>):\n1. <jp>つけた</jp>: Dari kata kerja <jp>付ける</jp> (<jp>つける</jp>, menempelkan / membubuhkan). Ini merupakan pengecoh paling mirip karena <jp>つける</jp> sering dipakai untuk kosmetik cair atau parfum (<jp>香水をつける</jp>), tetapi untuk krim yang diratakan ke seluruh kulit seperti tabir surya atau salep (<jp>薬をぬる</jp>), bahasa Jepang membedakannya dengan memakai <jp>ぬる</jp>.\n2. <jp>はった</jp>: Dari kata kerja <jp>貼る</jp> (<jp>はる</jp>, menempelkan). Kata kerja ini juga digunakan pada kulit, tetapi khusus untuk benda berbentuk lembaran berperekat seperti koyo (<jp>シップをはる</jp>) atau plester luka (<jp>ばんそうこうをはる</jp>), bukan krim oles.\n3. <jp>かぶった</jp>: Dari kata kerja <jp>被る</jp> (<jp>かぶる</jp>, memakai di kepala). Kata ini sering muncul dalam konteks melindungi diri dari terik matahari di pantai seperti memakai topi (<jp>帽子をかぶる</jp>), tetapi tidak bisa digunakan untuk tabir surya."
 }
