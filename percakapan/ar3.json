@@ -1,18 +1,19 @@
 {
   "label": "Olahraga 2",
   "situasi": {
-    "teks": "友だちが聞きました。\n「きのうの試合に勝ちましたか。」あなたのチームは負けましたが、楽しかったです。",
+    "teks": "きのう、サッカーの試合がありました。残念ながら相手チームのほうが強かったですが、みんなで力いっぱいプレーできて、とてもいい時間でした。今日、友だちが聞きました。\n友だち：「きのうの試合に勝ちましたか。」\nあなた：「いいえ、（　　　　　　　　　　）。」",
     "gambar": ""
   },
   "pertanyaan": {
-    "teks": "あなたは何と言いますか。",
+    "teks": "（　　）に入る言葉はどれですか。",
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "いいえ、負けました。でも、楽しかったです。", "gambar": "", "benar": true },
-    { "teks": "はい、負けました。でも、楽しかったです。", "gambar": "", "benar": false },
-    { "teks": "いいえ、勝ちました。でも、楽しくなかったです。", "gambar": "", "benar": false },
-    { "teks": "どういたしまして。", "gambar": "", "benar": false }
+    { "teks": "負けました。でも、楽しかったです", "gambar": "", "benar": true },
+    { "teks": "負けました。だから、楽しかったです", "gambar": "", "benar": false },
+    { "teks": "勝ちました。でも、楽しかったです", "gambar": "", "benar": false },
+    { "teks": "負けました。でも、楽しくなかったです", "gambar": "", "benar": false }
   ],
-  "penjelasan": "<jp>勝ちましたか</jp> menanyakan apakah timmu menang. Karena kalah, jawab <jp>いいえ、負けました</jp> lalu tambahkan <jp>でも、楽しかったです</jp>, 'tetapi menyenangkan'. <jp>はい、負けました</jp> salah karena <jp>はい</jp> berarti 'ya, menang', <jp>いいえ、勝ちました</jp> bertentangan dengan kenyataan, dan <jp>どういたしまして</jp> adalah jawaban atas ucapan terima kasih."
+  "penjelasan": "Jawaban yang benar adalah <jp>負けました。でも、楽しかったです</jp> (<jp>まけました。でも、たのしかったです</jp>), yang artinya \"(Tidak,) saya kalah. Tetapi, itu menyenangkan.\" Dari cerita soal, disebutkan bahwa tim lawan lebih kuat (<jp>相手チームのほうが強かった</jp>), sehingga tim pembicara mengalami kekalahan (<jp>負けました</jp>) dan menjawab pertanyaan dengan <jp>いいえ</jp>. Selanjutnya, kata sambung <jp>でも</jp> (\"tetapi / namun\") digunakan dengan tepat untuk menghubungkan dua hal yang bertolak belakang antara hasil pertandingan yang kalah dan perasaan senang selama bermain (<jp>とてもいい時間でした</jp> → <jp>楽しかったです</jp>).\n\nAlasan pilihan lain salah (semuanya memakai struktur dua kalimat yang mirip, tetapi menjebak pada logika kata sambung, pemahaman isi cerita, dan konjugasi kata sifat-<jp>い</jp>):\n1. <jp>負けました。だから、楽しかったです</jp>: Salah pada kata sambung <jp>だから</jp> (\"oleh karena itu / jadi\"). Penggunaan <jp>だから</jp> membuat hubungan sebab-akibat menjadi tidak masuk akal (\"Saya kalah. Oleh karena itu, menyenangkan\").\n2. <jp>勝ちました。でも、楽しかったです</jp>: Salah pada kata kerja <jp>勝ちました</jp> (<jp>かちました</jp>, menang). Selain bertentangan dengan kata <jp>いいえ</jp> di awal jawaban dan cerita soal bahwa tim lawan lebih kuat, kata sambung pertentangan <jp>でも</jp> tidak cocok dipakai untuk menghubungkan dua hal yang sama-sama positif.\n3. <jp>負けました。でも、楽しくなかったです</jp>: Salah pada bentuk lampau negatif <jp>楽しくなかったです</jp> (\"tidak menyenangkan\"). Pilihan ini bertentangan dengan isi cerita yang menyatakan bahwa pertandingan tersebut merupakan pengalaman yang sangat berkesan (<jp>とてもいい時間でした</jp>), sekaligus membuat pemakaian <jp>でも</jp> menjadi tidak logis."
 }
+
