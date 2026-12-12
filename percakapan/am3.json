@@ -10,9 +10,9 @@
   },
   "pilihan": [
     { "teks": "あ、そうですか。教えてくれて、ありがとうございます。", "gambar": "", "benar": true },
-    { "teks": "あ、そうですか。いってきます。", "gambar": "", "benar": false },
-    { "teks": "あ、そうですか。ごめんください。", "gambar": "", "benar": false },
-    { "teks": "あ、そうですか。いただきます。", "gambar": "", "benar": false }
+    { "teks": "あ、そうですか。教えてあげて、ありがとうございます。", "gambar": "", "benar": false },
+    { "teks": "あ、そうですか。覚えてくれて、ありがとうございます。", "gambar": "", "benar": false },
+    { "teks": "あ、そうですか。知ってくれて、ありがとうございます。", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Setelah tetangga memberi tahu bahwa hari ini jadwal sampah yang bisa dibakar (<jp>燃えるごみ</jp>), ucapkan terima kasih dengan <jp>教えてくれて、ありがとうございます</jp>, 'terima kasih sudah memberi tahu'. <jp>いってきます</jp> diucapkan saat berangkat dari rumah, <jp>ごめんください</jp> diucapkan saat bertamu, dan <jp>いただきます</jp> diucapkan sebelum makan."
+  "penjelasan": "Jawaban yang benar adalah <jp>あ、そうですか。教えてくれて、ありがとうございます。</jp> (<jp>あ、そうですか。おしえてくれて、ありがとうございます。</jp>), yang artinya \"Oh, begitu ya. Terima kasih sudah memberi tahu.\" Secara tata bahasa level N4:\n- <jp>教える</jp> (<jp>おしえる</jp>): Selain berarti \"mengajar\", kata kerja ini juga berarti \"memberi tahu / menginformasikan\" sesuatu yang belum diketahui lawan bicara.\n- <jp>〜てくれて、ありがとうございます</jp>: Pola untuk berterima kasih atas kebaikan atau tindakan yang dilakukan orang lain (<jp>となりの人</jp>) demi pembicara.\n\nAlasan pilihan lain salah (semuanya memakai struktur kalimat yang identik, tetapi menjebak pada arah tindakan dan pilihan kata kerja):\n1. <jp>あ、そうですか。教えてあげて、ありがとうございます。</jp>: Salah pada pola <jp>〜てあげる</jp>. Akhiran <jp>〜てあげる</jp> menyatakan tindakan melakukan sesuatu *untuk orang lain* (pembicara yang memberi bantuan), sehingga tidak bisa dipakai untuk berterima kasih atas kebaikan tetangga kepada kita.\n2. <jp>あ、そうですか。覚えてくれて、ありがとうございます。</jp> (<jp>おぼえてくれて</jp>): Artinya \"Oh, begitu ya. Terima kasih sudah mengingatnya.\" Secara tata bahasa kalimat ini benar, tetapi keliru secara konteks karena tetangga tersebut baru saja *memberi tahu* jadwal sampah hari ini, bukan sekadar mengingat janji atau hal tentang pembicara.\n3. <jp>あ、そうですか。知ってくれて、ありがとうございます。</jp> (<jp>しってくれて</jp>): Artinya \"Oh, begitu ya. Terima kasih sudah mengetahui.\" Kata kerja <jp>知る</jp> (<jp>しる</jp>, tahu/mengetahui) tidak bermakna menyampaikan informasi kepada orang lain, sehingga tidak sesuai dengan situasi ketika tetangga mengabari jadwal sampah."
 }
