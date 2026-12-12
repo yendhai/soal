@@ -1,18 +1,19 @@
 {
   "label": "Olahraga 1",
   "situasi": {
-    "teks": "友だちと公園で走りました。つかれたので、休みたいです。友だちに話します。",
+    "teks": "友だちと公園を30分くらいジョギングしました。足が痛くなって、息も苦しいです。あそこのベンチに座りたいので、友だちに言います。\n「すみません、ちょっと（　　　　　　）。」",
     "gambar": ""
   },
   "pertanyaan": {
-    "teks": "何と言いますか。",
+    "teks": "（　　）に入る言葉はどれですか。",
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "すみません、もっと速く走りましょう。", "gambar": "", "benar": false },
-    { "teks": "すみません、今から泳ぎに行きましょう。", "gambar": "", "benar": false },
-    { "teks": "すみません、つかれたので、ちょっと休んでもいいですか。", "gambar": "", "benar": true },
-    { "teks": "すみません、つかれたので、もう一回走ってください。", "gambar": "", "benar": false }
+    { "teks": "休まなくてもいいですか", "gambar": "", "benar": false },
+    { "teks": "休んでもいいですか", "gambar": "", "benar": true },
+    { "teks": "休まなければなりませんか", "gambar": "", "benar": false },
+    { "teks": "休んであげましょうか", "gambar": "", "benar": false }
   ],
-  "penjelasan": "<jp>つかれたので、ちょっと休んでもいいですか</jp> berarti 'karena lelah, bolehkah saya istirahat sebentar'. <jp>もっと速く走りましょう</jp> mengajak berlari lebih cepat, <jp>泳ぎに行きましょう</jp> mengajak pergi berenang, dan <jp>もう一回走ってください</jp> meminta berlari lagi, sehingga semuanya bertentangan dengan keadaan yang sedang lelah."
+  "penjelasan": "Jawaban yang benar adalah <jp>休んでもいいですか</jp> (<jp>やすんでもいいですか</jp>), yang artinya \"Bolehkah saya beristirahat sebentar?\" Secara tata bahasa, pola <jp>［Kata Kerja Bentuk-て］＋もいいですか</jp> digunakan untuk meminta izin melakukan sesuatu kepada lawan bicara. Karena kaki pembicara mulai sakit dan napasnya sesak setelah joging 30 menit, ia meminta izin kepada temannya untuk berhenti dan duduk beristirahat sejenak di bangku taman.\n\nAlasan pilihan lain salah (semuanya memakai kata dasar <jp>休む</jp> yang sangat mirip bentuknya, tetapi menjebak pada perubahan tata bahasa level N4):\n1. <jp>休まなくてもいいですか</jp>: Bentuk negatif dari izin (<jp>〜なくてもいいですか</jp>), yang artinya \"Bolehkah saya *tidak* beristirahat?\". Pola ini menyatakan bahwa suatu tindakan tidak perlu dilakukan, sehingga bertentangan dengan situasi soal di mana pembicara justru ingin beristirahat.\n2. <jp>休まなければなりませんか</jp>: Pola keharusan (<jp>〜なければなりません</jp>), yang artinya \"Apakah saya *harus* beristirahat?\". Ungkapan ini dipakai untuk menanyakan kewajiban atau aturan yang memaksa, bukan untuk meminta izin saat kelelahan.\n3. <jp>休んであげましょうか</jp>: Pola tawaran bantuan (<jp>〜てあげましょうか</jp>), yang artinya \"Mau saya istirahatkan?\". Selain kata kerja <jp>休む</jp> (beristirahat) bersifat intransitif (dilakukan sendiri, bukan untuk orang lain), akhiran <jp>〜てあげましょうか</jp> menyatakan tawaran membantu lawan bicara, bukan meminta izin untuk diri sendiri."
 }
+
