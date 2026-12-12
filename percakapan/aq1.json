@@ -1,18 +1,18 @@
 {
   "label": "Olahraga 1",
   "situasi": {
-    "teks": "友だちが聞きました。\n「何かスポーツをしていますか。」あなたは毎週日曜日にテニスをしています。",
+    "teks": "あなたは毎週日曜日の朝、公園のコートでテニスの練習をします。友だちとスポーツの話をしています。\n友だち：「何かスポーツをしていますか。」\nあなた：「はい、毎週日曜日にテニス（　　　　　）。」",
     "gambar": ""
   },
   "pertanyaan": {
-    "teks": "あなたは何と言いますか。",
+    "teks": "（　　）に入る言葉はどれですか。",
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "はい、きのうテニスを買いました。", "gambar": "", "benar": false },
-    { "teks": "いいえ、毎週日曜日にテニスをしています。", "gambar": "", "benar": false },
-    { "teks": "はい、毎週日曜日にテニスを見ています。", "gambar": "", "benar": false },
-    { "teks": "はい、毎週日曜日にテニスをしています。", "gambar": "", "benar": true }
+    { "teks": "を見ています", "gambar": "", "benar": false },
+    { "teks": "をしていました", "gambar": "", "benar": false },
+    { "teks": "をしています", "gambar": "", "benar": true },
+    { "teks": "にしています", "gambar": "", "benar": false }
   ],
-  "penjelasan": "<jp>何かスポーツをしていますか</jp> menanyakan apakah kamu berolahraga. Karena kamu bermain tenis tiap Minggu, jawab <jp>はい、毎週日曜日にテニスをしています</jp>. <jp>きのうテニスを買いました</jp> tidak menjawab pertanyaan, <jp>いいえ</jp> bertentangan dengan isi kalimatnya, dan <jp>テニスを見ています</jp> berarti 'sedang menonton tenis', bukan bermain."
+  "penjelasan": "Jawaban yang benar adalah <jp>をしています</jp> (<jp>毎週日曜日にテニスをしています</jp>), yang artinya \"Ya, saya bermain tenis setiap hari Minggu.\" Secara tata bahasa, selain untuk menyatakan kegiatan yang sedang berlangsung, bentuk <jp>〜ています</jp> juga digunakan untuk menyatakan **kebiasaan atau aktivitas rutin yang dilakukan berulang kali** hingga sekarang (ditandai dengan keterangan waktu <jp>毎週日曜日に</jp> / setiap hari Minggu).\n\nAlasan pilihan lain salah (semuanya berakhiran bentuk sopan yang sekilas tampak wajar, tetapi menjebak pada makna kata kerja, kala waktu, dan partikel):\n1. <jp>を見ています</jp> (<jp>みています</jp>): Artinya \"menonton (pertandingan) tenis\". Secara tata bahasa kalimat ini benar untuk kebiasaan menonton televisi/pertandingan setiap Minggu, tetapi keliru secara konteks karena pembicara berlatih langsung di lapangan (<jp>コートでテニスの練習をします</jp>), bukan sekadar menonton.\n2. <jp>をしていました</jp>: Bentuk lampau <jp>〜ていました</jp>, yang artinya \"dulu bermain tenis (sekarang sudah tidak lagi)\". Salah secara kala waktu (*tense*) karena pertanyaan teman (<jp>していますか</jp>) maupun cerita soal menyatakan kebiasaan yang masih berlangsung hingga saat ini.\n3. <jp>にしています</jp>: Pola <jp>［Kata Benda］＋にします</jp> digunakan untuk menyatakan keputusan atau pilihan di antara beberapa opsi (seperti memilih menu makanan), sehingga tidak tepat dipakai untuk menyatakan aktivitas olahraga rutin yang dilakukan."
 }
