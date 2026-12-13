@@ -1,0 +1,18 @@
+{
+  "label": "Perayaan 1",
+  "situasi": {
+    "teks": "3月3日のひな祭りが終わりました。お母さんが娘に言いました。\n「ひな人形は、3月3日が過ぎたら早く（　　　　　）、お嫁に行くのが遅くなるって言われているのよ。」",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "片づけなくても", "gambar": "", "benar": false },
+    { "teks": "片づけないと", "gambar": "", "benar": true },
+    { "teks": "片づけたのに", "gambar": "", "benar": false },
+    { "teks": "片づけながら", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Jawaban yang benar adalah <jp>片づけないと</jp> (<jp>かたづけないと</jp>), yang artinya \"kalau tidak segera membereskan/menyimpannya\". Dalam tradisi <jp>ひな祭り</jp> (Festival Boneka anak perempuan pada 3 Maret), ada kepercayaan bahwa jika boneka <jp>ひな人形</jp> tidak segera disimpan setelah acara selesai, anak perempuan akan terlambat menikah (<jp>お嫁に行くのが遅くなる</jp>). Secara tata bahasa, pola <jp>［Kata Kerja Bentuk-ない］＋と</jp> menyatakan syarat negatif (\"kalau tidak..., maka akan terjadi akibat buruk\").\n\nAlasan pilihan lain salah (semuanya memakai kata kerja <jp>片づける</jp> = membereskan/merapikan, tetapi berbeda fungsi penghubung kalimatnya):\n1. <jp>片づけなくても</jp>: Pola <jp>〜なくても</jp> berarti \"meskipun tidak membereskan\", yang justru bertentangan dengan peringatan ibu agar boneka segera disimpan.\n2. <jp>片づけたのに</jp>: Pola <jp>〜たのに</jp> berarti \"padahal sudah membereskan\" (menyatakan rasa kecewa atas kenyataan yang berlawanan), tidak sesuai dengan nasihat untuk tindakan yang belum dilakukan.\n3. <jp>片づけながら</jp>: Pola <jp>〜ながら</jp> berarti \"sambil membereskan\" (dua tindakan dilakukan bersamaan oleh satu orang), tidak masuk akal jika disambung dengan terlambat menikah."
+}
