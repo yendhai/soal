@@ -1,0 +1,18 @@
+{
+  "label": "Perayaan 1",
+  "situasi": {
+    "teks": "8月のお盆休みは、どこへ行ってもとても混みます。私は両親に会いに田舎へ帰るので、先月もう新幹線の指定席を（　　　　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "予約しておきます", "gambar": "", "benar": false },
+    { "teks": "予約してあります", "gambar": "", "benar": true },
+    { "teks": "予約してしまいます", "gambar": "", "benar": false },
+    { "teks": "予約し始めます", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Jawaban yang benar adalah <jp>予約してあります</jp> (<jp>よやくしてあります</jp>), yang artinya \"sudah dipesan sebelumnya (dan sekarang sudah beres)\". Pada libur <jp>お盆</jp> di pertengahan Agustus, banyak orang pulang kampung (<jp>田舎へ帰る</jp>) sehingga kereta Shinkansen sangat penuh. Karena pembicara sudah memesan kursi reservasi sejak bulan lalu (<jp>先月もう</jp>), digunakan pola <jp>〜てあります</jp> untuk menyatakan keadaan persiapan yang *sudah selesai dilakukan* dan hasilnya berlaku hingga saat ini.\n\nAlasan pilihan lain salah (menjebak pada perbedaan fungsi tata bahasa N4 yang melekat pada kata kerja <jp>予約する</jp>):\n1. <jp>予約しておきます</jp>: Jebakan paling dekat dengan jawaban benar. Pola <jp>〜ておきます</jp> menyatakan rencana persiapan yang *akan* dilakukan (\"akan saya pesan lebih dulu\"), sehingga bertentangan dengan keterangan waktu lampau <jp>先月もう</jp> (bulan lalu sudah).\n2. <jp>予約してしまいます</jp>: Bentuk non-lampau dari <jp>〜てしまう</jp> (\"akan telanjur memesan / menyelesaikan pesanan\"), tidak cocok dengan keterangan waktu <jp>先月もう</jp> dan tidak menunjukkan kondisi kursi yang sudah siap dipakai.\n3. <jp>予約し始めます</jp>: Pola <jp>〜始めます</jp> berarti \"mulai memesan\", keliru secara kala waktu maupun makna."
+}
