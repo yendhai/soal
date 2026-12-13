@@ -1,7 +1,7 @@
 {
   "label": "Perayaan 1",
   "situasi": {
-    "teks": "7月7日の七夕の日、駅の前を通りました。大きな笹の葉に、みんなの願い事が書かれたカラフルな短冊がたくさん（　　　　　）。",
+    "teks": "昼休みに会社の先輩と話しています。先輩がうれしそうに言いました。\n先輩：「実は、来月結婚することになったんです。」\nあなた：「えっ、本当ですか。（　　　　　　　　　　　　）！」",
     "gambar": ""
   },
   "pertanyaan": {
@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "飾っておきます", "gambar": "", "benar": false },
-    { "teks": "飾っています", "gambar": "", "benar": false },
-    { "teks": "飾ってあります", "gambar": "", "benar": true },
-    { "teks": "飾ってみます", "gambar": "", "benar": false }
+    { "teks": "おめでとうございます！全然知っていませんでした", "gambar": "", "benar": false },
+    { "teks": "おめでとうございます！全然知りませんでした", "gambar": "", "benar": true },
+    { "teks": "おめでとうございます！全然分かりませんでした", "gambar": "", "benar": false },
+    { "teks": "おめでとうございます！全然知りません", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Jawaban yang benar adalah <jp>飾ってあります</jp> (<jp>かざってあります</jp>), yang artinya \"terpajang / sudah dihias (di sana)\". Pada perayaan <jp>七夕</jp> (<jp>たなばた</jp>, 7 Juli), orang-orang menuliskan harapan di kertas warna-warni (<jp>短冊</jp> / <jp>たんざく</jp>) lalu menggantungkannya di ranting bambu (<jp>笹の葉</jp>). Secara tata bahasa level N4, <jp>［Kata Kerja Transitif Bentuk-て］＋あります</jp> digunakan dengan partikel <jp>が</jp> (<jp>短冊が〜飾ってあります</jp>) untuk menggambarkan keadaan suatu benda yang telah sengaja ditata atau dipasang oleh seseorang dan masih terlihat hingga sekarang.\n\nAlasan pilihan lain salah (semuanya memakai kata kerja transitif <jp>飾る</jp> = menghias/memajang, tetapi keliru pada aspek waktu dan subjek kalimat):\n1. <jp>飾っておきます</jp>: Menyatakan tindakan persiapan untuk masa depan (\"akan memajang terlebih dahulu\"), tidak sesuai dengan situasi pembicara yang sedang melihat hiasan bambu yang sudah terpasang di depan stasiun.\n2. <jp>飾っています</jp>: Bentuk <jp>〜ています</jp> pada kata kerja transitif <jp>飾る</jp> membutuhkan subjek manusia dan partikel <jp>を</jp> (<jp>人が短冊を飾っています</jp> = orang sedang memasang tanzaku), sehingga tidak tepat jika subjeknya adalah benda mati dengan partikel <jp>が</jp> (<jp>短冊が</jp>).\n3. <jp>飾ってみます</jp>: Berarti \"akan mencoba menghias\", bertentangan dengan konteks narasi yang mengamati hasil hiasan orang-orang di depan stasiun."
+  "penjelasan": "Jawaban yang benar adalah <jp>おめでとうございます！全然知りませんでした</jp> (<jp>おめでとうございます！ぜんぜんしりませんでした</jp>), yang artinya \"Selamat! Saya sama sekali tidak tahu (sebelumnya).\" Secara tata bahasa level N4:\n- Untuk menyatakan \"tahu / mengetahui suatu informasi\", bentuk positifnya memakai <jp>知っています</jp>. Namun, pengecualian penting dalam bahasa Jepang adalah bentuk negatifnya **tidak** memakai <jp>〜ていません</jp>, melainkan kembali ke bentuk dasar menjadi <jp>知りません</jp> (dan bentuk lampau negatifnya <jp>知りませんでした</jp>).\n- Karena pembicara baru saja mendengar kabar pernikahan tersebut dari seniornya, digunakan bentuk lampau <jp>知りませんでした</jp> untuk menyatakan bahwa *hingga sebelum diberitahu barusan*, pembicara sama sekali tidak mengetahuinya.\n\nAlasan pilihan lain salah (semuanya diawali ucapan selamat yang sopan kepada senior, tetapi menjebak pada aturan konjugasi <jp>知る</jp>, pilihan kosakata, dan kala waktu):\n1. <jp>おめでとうございます！全然知っていませんでした</jp>: Merupakan jebakan tata bahasa paling klasik di level N4. Pembelajar sering menyamakan perubahan positif <jp>知っています</jp> menjadi negatif <jp>知っていません</jp>, padahal dalam bahasa Jepang bentuk <jp>知っていません</jp> tidak alami untuk menyatakan ketidaktahuan akan suatu fakta (wajib memakai <jp>知りません / 知りませんでした</jp>).\n2. <jp>おめでとうございます！全然分かりませんでした</jp>: Salah pada pemilihan kata kerja <jp>分かる</jp> (<jp>わかる</jp>, mengerti / paham). Kata <jp>分かる</jp> digunakan untuk hal yang dipahami melalui penalaran, penjelasan, atau kemampuan (seperti mengerti arti kata atau jalan), sedangkan untuk mengetahui suatu fakta/berita dari luar wajib memakai <jp>知る</jp> (<jp>しる</jp>).\n3. <jp>おめでとうございます！全然知りません</jp>: Salah pada kala waktu non-lampau (<jp>知りません</jp> = \"sekarang saya tidak tahu\"). Kalimat ini tidak masuk akal karena senior tersebut baru saja memberi tahu kabar pernikahannya di kalimat sebelumnya, sehingga pada saat berbicara pembicara sudah tahu."
 }
