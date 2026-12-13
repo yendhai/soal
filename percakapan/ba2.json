@@ -1,0 +1,18 @@
+{
+  "label": "Perayaan 3",
+  "situasi": {
+    "teks": "7月7日の七夕の日、駅の前を通りました。大きな笹の葉に、みんなの願い事が書かれたカラフルな短冊がたくさん（　　　　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "飾っておきます", "gambar": "", "benar": false },
+    { "teks": "飾っています", "gambar": "", "benar": false },
+    { "teks": "飾ってあります", "gambar": "", "benar": true },
+    { "teks": "飾ってみます", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Jawaban yang benar adalah <jp>飾ってあります</jp> (<jp>かざってあります</jp>), yang artinya \"terpajang / sudah dihias (di sana)\". Pada perayaan <jp>七夕</jp> (<jp>たなばた</jp>, 7 Juli), orang-orang menuliskan harapan di kertas warna-warni (<jp>短冊</jp> / <jp>たんざく</jp>) lalu menggantungkannya di ranting bambu (<jp>笹の葉</jp>). Secara tata bahasa level N4, <jp>［Kata Kerja Transitif Bentuk-て］＋あります</jp> digunakan dengan partikel <jp>が</jp> (<jp>短冊が〜飾ってあります</jp>) untuk menggambarkan keadaan suatu benda yang telah sengaja ditata atau dipasang oleh seseorang dan masih terlihat hingga sekarang.\n\nAlasan pilihan lain salah (semuanya memakai kata kerja transitif <jp>飾る</jp> = menghias/memajang, tetapi keliru pada aspek waktu dan subjek kalimat):\n1. <jp>飾っておきます</jp>: Menyatakan tindakan persiapan untuk masa depan (\"akan memajang terlebih dahulu\"), tidak sesuai dengan situasi pembicara yang sedang melihat hiasan bambu yang sudah terpasang di depan stasiun.\n2. <jp>飾っています</jp>: Bentuk <jp>〜ています</jp> pada kata kerja transitif <jp>飾る</jp> membutuhkan subjek manusia dan partikel <jp>を</jp> (<jp>人が短冊を飾っています</jp> = orang sedang memasang tanzaku), sehingga tidak tepat jika subjeknya adalah benda mati dengan partikel <jp>が</jp> (<jp>短冊が</jp>).\n3. <jp>飾ってみます</jp>: Berarti \"akan mencoba menghias\", bertentangan dengan konteks narasi yang mengamati hasil hiasan orang-orang di depan stasiun."
+}
