@@ -1,18 +1,18 @@
 {
-  "label": "Perayaan 1",
+  "label": "Ulang tahun 1",
   "situasi": {
-    "teks": "友だちが言いました。\n「あした、私の誕生日パーティーに来てくれませんか。」あなたは行けます。",
+    "teks": "友だちからメッセージが届きました。あしたは特に予定がなく、あなたも参加したいと思っています。\n友だち：「あしたの夜、うちで誕生日パーティーをするんだけど、よかったら来ない？」\nあなた：「わあ、うれしい！（　　　　　　　　　　）！」",
     "gambar": ""
   },
   "pertanyaan": {
-    "teks": "あなたは何と言いますか。",
+    "teks": "（　　）に入る言葉はどれですか。",
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "はい、ぜひ行きます。ありがとうございます。", "gambar": "", "benar": true },
-    { "teks": "いいえ、ぜひ行きます。ごめんなさい。", "gambar": "", "benar": false },
-    { "teks": "はい、ぜひ行きました。いただきます。", "gambar": "", "benar": false },
-    { "teks": "いいえ、どういたしまして。", "gambar": "", "benar": false }
+    { "teks": "ぜひ来るよ。誘ってくれてありがとう", "gambar": "", "benar": false },
+    { "teks": "ぜひ行くよ。誘ってくれてありがとう", "gambar": "", "benar": true },
+    { "teks": "ぜひ行ってあげるよ。誘ってくれてありがとう", "gambar": "", "benar": false },
+    { "teks": "ぜひ行くよ。誘ってあげてありがとう", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Undangan yang diterima dijawab dengan <jp>はい、ぜひ行きます</jp>, 'ya, saya pasti datang', lalu ucapkan <jp>ありがとうございます</jp>. <jp>いいえ、ぜひ行きます</jp> saling bertentangan, <jp>ぜひ行きました</jp> memakai bentuk lampau padahal acaranya besok dan <jp>いただきます</jp> diucapkan sebelum makan, serta <jp>どういたしまして</jp> adalah jawaban atas ucapan terima kasih."
+  "penjelasan": "Jawaban yang benar adalah <jp>ぜひ行くよ。誘ってくれてありがとう</jp> (<jp>ぜひいくよ。さそってくれてありがとう</jp>), yang artinya \"Aku pasti datang (pergi ke sana)! Terima kasih sudah mengajak.\" Secara tata bahasa:\n- <jp>ぜひ行くよ</jp>: Kata keterangan <jp>ぜひ</jp> (\"pasti / tentu saja / sangat ingin\") mempertegas antusiasme pembicara saat menerima undangan. Karena posisi pembicara saat ini berada di luar rumah teman dan akan bergerak menuju ke sana, kata kerja yang wajib dipakai adalah <jp>行く</jp> (pergi), bukan <jp>来る</jp> (datang).\n- <jp>誘ってくれてありがとう</jp>: Dari kata kerja <jp>誘う</jp> (<jp>さそう</jp>, mengajak) + <jp>〜てくれてありがとう</jp>, digunakan untuk berterima kasih atas kebaikan lawan bicara yang telah mengajak pembicara.\n\nAlasan pilihan lain salah (semuanya memakai struktur dialog akrab yang mirip, tetapi menjebak pada perspektif arah gerak dan tata bahasa <jp>〜てあげる / 〜てくれる</jp>):\n1. <jp>ぜひ来るよ。誘ってくれてありがとう</jp>: Merupakan jebakan interferensi bahasa Indonesia (\"Aku pasti *datang*\"). Dalam bahasa Jepang, <jp>来る</jp> (<jp>くる</jp>) hanya digunakan untuk pergerakan menuju ke tempat pembicara berada sekarang. Ketika pembicara bergerak menuju tempat lawan bicara (rumah teman), wajib menggunakan <jp>行く</jp>.\n2. <jp>ぜひ行ってあげるよ。誘ってくれてありがとう</jp>: Salah pada nuansa pola <jp>〜てあげる</jp> (\"Aku akan pergi *untukmu*\"). Penggunaan <jp>〜てあげる</jp> saat menerima undangan terdengar merendahkan atau merasa berjasa karena mau datang ke pesta teman.\n3. <jp>ぜひ行くよ。誘ってあげてありがとう</jp>: Salah pada pola <jp>〜てあげてありがとう</jp>. Pola <jp>〜てあげる</jp> menyatakan tindakan yang dilakukan *pembicara untuk orang lain*, sehingga tidak bisa dipakai untuk berterima kasih atas ajakan teman kepada pembicara (wajib memakai <jp>〜てくれて</jp>)."
 }
