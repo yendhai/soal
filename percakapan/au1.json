@@ -1,18 +1,18 @@
 {
-  "label": "Perayaan 1",
+  "label": "Ukang tahun 1",
   "situasi": {
-    "teks": "今日は友だちの誕生日です。友だちに会いました。お祝いの言葉を言います。",
+    "teks": "今日は大切な友だちの誕生日です。先月、友だちが「この店のケーキが食べたい」と言っていたのを覚えていたので、そのケーキを買って持っていきました。友だちに箱を渡しながら言います。\n「お誕生日おめでとう！これ、お祝いに買ってきたんだ。（　　　　　　　）。」",
     "gambar": ""
   },
   "pertanyaan": {
-    "teks": "何と言いますか。",
+    "teks": "（　　）に入る言葉はどれですか。",
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "お誕生日、いってきます。", "gambar": "", "benar": false },
-    { "teks": "お誕生日、おめでとう。", "gambar": "", "benar": true },
-    { "teks": "お誕生日、ごちそうさま。", "gambar": "", "benar": false },
-    { "teks": "お誕生日、おつかれさま。", "gambar": "", "benar": false }
+    { "teks": "喜んであげるといいな", "gambar": "", "benar": false },
+    { "teks": "喜んでもらうといいな", "gambar": "", "benar": false },
+    { "teks": "喜んでくれるといいな", "gambar": "", "benar": true },
+    { "teks": "喜んでほしいといいな", "gambar": "", "benar": false }
   ],
-  "penjelasan": "<jp>おめでとう</jp> adalah ucapan selamat, jadi <jp>お誕生日おめでとう</jp> berarti 'selamat ulang tahun'. <jp>いってきます</jp> diucapkan saat berangkat dari rumah, <jp>ごちそうさま</jp> diucapkan setelah makan, dan <jp>おつかれさま</jp> diucapkan kepada orang yang sudah selesai bekerja."
+  "penjelasan": "Jawaban yang benar adalah <jp>喜んでくれるといいな</jp> (<jp>よろこんでくれるといいな</jp>), yang artinya \"Semoga kamu senang (menerimanya).\" Secara tata bahasa level N4:\n- <jp>喜ぶ</jp> (<jp>よろこぶ</jp>): Kata kerja yang berarti \"merasa senang / gembira\".\n- <jp>〜てくれる</jp>: Digunakan ketika subjek lain (<jp>友だち</jp>) melakukan suatu tindakan atau menunjukkan reaksi positif yang membahagiakan hati pembicara.\n- <jp>〜といいな</jp>: Bentuk kasual dari <jp>〜といいですね</jp> yang menyatakan harapan pembicara (\"semoga...\").\n\nAlasan pilihan lain salah (semuanya memakai bentuk sambung kata kerja <jp>喜んで〜</jp> dan akhiran <jp>といいな</jp>, tetapi menjebak pada arah tindakan dan penggabungan tata bahasa):\n1. <jp>喜んであげるといいな</jp>: Salah pada pola <jp>〜てあげる</jp>. Akhiran <jp>〜てあげる</jp> menyatakan bahwa pembicara melakukan sesuatu *untuk orang lain*, sedangkan pada situasi ini yang merasakan senang adalah si teman (<jp>友だちが喜ぶ</jp>), bukan pembicara yang berbuat jasa untuknya.\n2. <jp>喜んでもらうといいな</jp>: Salah pada pola <jp>〜てもらう</jp>. Pola <jp>〜てもらう</jp> bernuansa pembicara meminta atau mengusahakan agar lawan bicara melakukan sesuatu untuknya, sehingga tidak alami jika dipakai untuk berharap lawan bicara merasa senang secara tulus atas sebuah hadiah (wajib memakai <jp>〜てくれる</jp>).\n3. <jp>喜んでほしいといいな</jp>: Salah secara tata bahasa karena menumpuk dua bentuk harapan/keinginan sekaligus. Pola <jp>〜てほしい</jp> sudah bermakna \"saya ingin kamu (merasa senang)\", sehingga tidak boleh digabungkan lagi dengan <jp>〜といいな</jp> (\"semoga saya ingin...\")."
 }
