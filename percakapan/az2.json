@@ -1,0 +1,18 @@
+{
+  "label": "Perayaan 2",
+  "situasi": {
+    "teks": "3月3日は女の子の健やかな成長と幸せを（　　　　　）、ひな人形や桃の花を飾ってちらし寿司を食べます。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "祝うように", "gambar": "", "benar": false },
+    { "teks": "祝うために", "gambar": "", "benar": true },
+    { "teks": "祝うらしく", "gambar": "", "benar": false },
+    { "teks": "祝うほど", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Jawaban yang benar adalah <jp>祝うために</jp> (<jp>いわうために</jp>), yang artinya \"untuk merayakan (pertumbuhan dan kebahagiaan anak perempuan)\". Pada perayaan <jp>ひな祭り</jp> (3 Maret), keluarga memajang boneka hina serta bunga persik (<jp>桃の花</jp>) dan menyantap <jp>ちらし寿司</jp>. Secara tata bahasa level N4, karena kata kerja <jp>祝う</jp> (<jp>いわう</jp>, merayakan) merupakan tindakan sadar yang dilakukan oleh kehendak pelaku (kata kerja volisional), pola tujuan yang wajib dipakai adalah <jp>［Kata Kerja Bentuk Kamus］＋ために</jp>.\n\nAlasan pilihan lain salah (menjebak pada aturan pemakaian <jp>ために</jp> vs <jp>ように</jp> serta penghubung kalimat N4 lainnya):\n1. <jp>祝うように</jp>: Salah karena <jp>〜ように</jp> digunakan untuk tujuan berupa kemampuan (bentuk potensial) atau keadaan non-volisional yang tidak bisa dikendalikan langsung, bukan dipasangkan dengan kata kerja aksi sadar seperti <jp>祝う</jp>.\n2. <jp>祝うらしく</jp>: Pola <jp>〜らしい</jp> menyatakan dugaan berdasarkan kabar atau ciri tertentu (\"kabarnya / tampaknya merayakan\"), tidak membentuk hubungan tujuan untuk memajang boneka.\n3. <jp>祝うほど</jp>: Pola <jp>〜ほど</jp> menyatakan tingkat atau perbandingan (\"sampai-sampai / sebanding dengan\"), keliru secara makna kalimat."
+}
