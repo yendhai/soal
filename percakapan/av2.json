@@ -1,7 +1,7 @@
 {
-  "label": "Perayaan 2",
+  "label": "Ulang tahun 2",
   "situasi": {
-    "teks": "結婚のお祝いのパーティーです。みんなが飲み物を持ちました。友だちが言いました。\n「みなさん、おめでとうございます。（　　）しましょう。」",
+    "teks": "あしたはルームメイトの誕生日です。サプライズで渡したいので、買ってきたプレゼントが（　　　　　）、押し入れの奥に隠しました。",
     "gambar": ""
   },
   "pertanyaan": {
@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "乾杯", "gambar": "", "benar": true },
-    { "teks": "洗濯", "gambar": "", "benar": false },
-    { "teks": "質問", "gambar": "", "benar": false },
-    { "teks": "掃除", "gambar": "", "benar": false }
+    { "teks": "見つからないように", "gambar": "", "benar": true },
+    { "teks": "見つからないために", "gambar": "", "benar": false },
+    { "teks": "見つけないように", "gambar": "", "benar": false },
+    { "teks": "見つけないために", "gambar": "", "benar": false }
   ],
-  "penjelasan": "<jp>乾杯しましょう</jp> berarti 'mari bersulang', diucapkan saat semua orang memegang minuman di pesta. <jp>洗濯</jp> berarti mencuci pakaian, <jp>質問</jp> berarti pertanyaan, dan <jp>掃除</jp> berarti membersihkan, sehingga tidak cocok untuk situasi perayaan ini."
+  "penjelasan": "Jawaban yang benar adalah <jp>見つからないように</jp> (<jp>みつからないように</jp>), yang artinya \"agar tidak ketahuan / ditemukan\". Secara tata bahasa level N4:\n- Kata kerja intransitif <jp>見つかる</jp> (<jp>みつかる</jp>, ditemukan/ketahuan) menyatakan keadaan yang terjadi di luar kendali langsung pembicara (non-volisional) dengan partikel subjek <jp>が</jp> (<jp>プレゼントが見つからない</jp>).\n- Untuk menyatakan tujuan berupa keadaan yang tidak bisa dikendalikan langsung oleh kehendak pelaku (termasuk bentuk negatif <jp>〜ない</jp>), wajib menggunakan pola <jp>〜ように</jp>.\n\nAlasan pilihan lain salah (menjebak pada perbedaan pola tujuan <jp>ように</jp> vs <jp>ために</jp> dan pasangan kata kerja transitif/intransitif):\n1. <jp>見つからないために</jp>: Salah karena <jp>〜ために</jp> hanya digunakan untuk tujuan yang bisa dikendalikan langsung oleh kehendak pelaku (kata kerja volisional), sehingga tidak bisa dipasangkan dengan kata kerja non-volisional <jp>見つかる</jp> maupun bentuk negatif <jp>〜ない</jp>.\n2. <jp>見つけないように</jp>: Salah pada pemilihan kata kerja transitif <jp>見つける</jp> (<jp>みつける</jp>, menemukan). Karena memakai partikel <jp>が</jp> (<jp>プレゼントが</jp>), predikatnya harus kata kerja intransitif <jp>見つかる</jp>. Jika memakai <jp>見つける</jp>, kalimatnya harus berbentuk pasif atau memiliki subjek pelaku yang menandai objek dengan <jp>を</jp> (<jp>ルームメイトがプレゼントを見つけないように</jp>).\n3. <jp>見つけないために</jp>: Salah ganda, baik karena penggunaan kata kerja transitif <jp>見つける</jp> setelah partikel <jp>が</jp> maupun penyambungan bentuk <jp>〜ない</jp> dengan <jp>ために</jp>."
 }
