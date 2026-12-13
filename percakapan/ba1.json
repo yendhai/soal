@@ -1,0 +1,18 @@
+{
+  "label": "Perayaan 3",
+  "situasi": {
+    "teks": "日本人の友だちとお盆の習慣について話しています。\n「祖母の話（　　　　　）、お盆の時期にはご先祖様の霊が家族のいる家に帰ってくるそうです。」",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "について", "gambar": "", "benar": false },
+    { "teks": "によって", "gambar": "", "benar": false },
+    { "teks": "によると", "gambar": "", "benar": true },
+    { "teks": "にとって", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Jawaban yang benar adalah <jp>によると</jp>, sehingga kalimatnya menjadi <jp>祖母の話によると、〜帰ってくるそうです</jp> (\"Menurut cerita nenek saya, pada masa Obon arwah leluhur pulang ke rumah keluarga\"). Secara tata bahasa level N4, pola <jp>［Sumber Informasi］＋によると</jp> digunakan untuk menyebutkan sumber kabar atau cerita, dan selalu berpasangan dengan bentuk kutipan tidak langsung/kabar angin <jp>〜そうです</jp> atau <jp>〜ということです</jp> di akhir kalimat.\n\nAlasan pilihan lain salah (semuanya merupakan pola tata bahasa majemuk berawalan <jp>に〜</jp> di level N4 yang bentuknya sangat mirip, tetapi berbeda fungsi):\n1. <jp>について</jp>: Berarti \"tentang / mengenai\" (menunjukkan topik pembicaraan atau penelitian, misalnya <jp>お盆について話す</jp>), bukan untuk menyebutkan sumber informasi dari pola kabar angin <jp>〜そうです</jp>.\n2. <jp>によって</jp>: Berarti \"tergantung pada\" atau \"oleh / dengan cara\" (misalnya <jp>地域によって違う</jp> = berbeda tergantung daerahnya), tidak tepat dipakai setelah <jp>祖母の話</jp> untuk mengutip perkataan.\n3. <jp>にとって</jp>: Berarti \"bagi / menurut sudut pandang (seseorang)\" (menunjukkan penilaian atau dampak bagi subjek tertentu, misalnya <jp>私にとって大切な日</jp> = hari yang penting bagi saya), bukan sumber informasi."
+}
