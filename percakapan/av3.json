@@ -1,7 +1,7 @@
 {
-  "label": "Perayaan 2",
+  "label": "Ulang tahun 2",
   "situasi": {
-    "teks": "昼休みに会社の先輩と話しています。先輩がうれしそうに言いました。\n先輩：「実は、来月結婚することになったんです。」\nあなた：「えっ、本当ですか。（　　　　　　　　　　　　）！」",
+    "teks": "お姉さんが誕生日ケーキを切り分けようとしていますが、クリームがくっついて難しそうです。それを見てアドバイスします。\n「ケーキをきれいに（　　　　　）、少しお湯で温めたナイフを使うといいですよ。」",
     "gambar": ""
   },
   "pertanyaan": {
@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "おめでとうございます！全然知っていませんでした", "gambar": "", "benar": false },
-    { "teks": "おめでとうございます！全然知りませんでした", "gambar": "", "benar": true },
-    { "teks": "おめでとうございます！全然分かりませんでした", "gambar": "", "benar": false },
-    { "teks": "おめでとうございます！全然知りません", "gambar": "", "benar": false }
+    { "teks": "切るのに", "gambar": "", "benar": true },
+    { "teks": "切るように", "gambar": "", "benar": false },
+    { "teks": "切ることに", "gambar": "", "benar": false },
+    { "teks": "切るもので", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Jawaban yang benar adalah <jp>おめでとうございます！全然知りませんでした</jp> (<jp>おめでとうございます！ぜんぜんしりませんでした</jp>), yang artinya \"Selamat! Saya sama sekali tidak tahu (sebelumnya).\" Secara tata bahasa level N4:\n- Untuk menyatakan \"tahu / mengetahui suatu informasi\", bentuk positifnya memakai <jp>知っています</jp>. Namun, pengecualian penting dalam bahasa Jepang adalah bentuk negatifnya **tidak** memakai <jp>〜ていません</jp>, melainkan kembali ke bentuk dasar menjadi <jp>知りません</jp> (dan bentuk lampau negatifnya <jp>知りませんでした</jp>).\n- Karena pembicara baru saja mendengar kabar pernikahan tersebut dari seniornya, digunakan bentuk lampau <jp>知りませんでした</jp> untuk menyatakan bahwa *hingga sebelum diberitahu barusan*, pembicara sama sekali tidak mengetahuinya.\n\nAlasan pilihan lain salah (semuanya diawali ucapan selamat yang sopan kepada senior, tetapi menjebak pada aturan konjugasi <jp>知る</jp>, pilihan kosakata, dan kala waktu):\n1. <jp>おめでとうございます！全然知っていませんでした</jp>: Merupakan jebakan tata bahasa paling klasik di level N4. Pembelajar sering menyamakan perubahan positif <jp>知っています</jp> menjadi negatif <jp>知っていません</jp>, padahal dalam bahasa Jepang bentuk <jp>知っていません</jp> tidak alami untuk menyatakan ketidaktahuan akan suatu fakta (wajib memakai <jp>知りません / 知りませんでした</jp>).\n2. <jp>おめでとうございます！全然分かりませんでした</jp>: Salah pada pemilihan kata kerja <jp>分かる</jp> (<jp>わかる</jp>, mengerti / paham). Kata <jp>分かる</jp> digunakan untuk hal yang dipahami melalui penalaran, penjelasan, atau kemampuan (seperti mengerti arti kata atau jalan), sedangkan untuk mengetahui suatu fakta/berita dari luar wajib memakai <jp>知る</jp> (<jp>しる</jp>).\n3. <jp>おめでとうございます！全然知りません</jp>: Salah pada kala waktu non-lampau (<jp>知りません</jp> = \"sekarang saya tidak tahu\"). Kalimat ini tidak masuk akal karena senior tersebut baru saja memberi tahu kabar pernikahannya di kalimat sebelumnya, sehingga pada saat berbicara pembicara sudah tahu."
+  "penjelasan": "Jawaban yang benar adalah <jp>切るのに</jp> (<jp>きるのに</jp>), yang artinya \"untuk memotong (kue dengan rapi)\". Secara tata bahasa level N4, pola <jp>［Kata Kerja Bentuk Kamus］＋のに</jp> digunakan untuk menyatakan tujuan penggunaan suatu alat, syarat, atau evaluasi yang dibutuhkan dalam melakukan tindakan tersebut (sering diikuti ungkapan seperti <jp>〜を使うといいです</jp>, <jp>便利です</jp>, atau <jp>時間がかかります</jp>).\n\nAlasan pilihan lain salah (menjebak pada kemiripan akhiran <jp>〜に</jp> dan fungsi partikel):\n1. <jp>切るように</jp>: Pola <jp>〜ように</jp> dipakai ketika tujuan berupa kemampuan (bentuk potensial seperti <jp>切れるように</jp> = agar bisa terpotong) atau keadaan non-volisional, bukan langsung disambung dengan kata kerja aksi aktif <jp>切る</jp> untuk menjelaskan fungsi alat.\n2. <jp>切ることに</jp>: Bagian dari pola keputusan (<jp>〜ことにします</jp> / <jp>〜ことになります</jp>), tidak dapat dipakai untuk menghubungkan tujuan dengan saran penggunaan pisau.\n3. <jp>切るもので</jp>: Mengubah kata kerja menjadi kata benda (\"benda yang memotong\"), sehingga tidak masuk akal secara struktur kalimat maupun makna."
 }
