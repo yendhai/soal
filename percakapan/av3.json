@@ -1,18 +1,18 @@
 {
   "label": "Perayaan 2",
   "situasi": {
-    "teks": "会社の人が言いました。\n「来月、結婚します。」",
+    "teks": "昼休みに会社の先輩と話しています。先輩がうれしそうに言いました。\n先輩：「実は、来月結婚することになったんです。」\nあなた：「えっ、本当ですか。（　　　　　　　　　　　　）！」",
     "gambar": ""
   },
   "pertanyaan": {
-    "teks": "あなたは何と言いますか。",
+    "teks": "（　　）に入る言葉はどれですか。",
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "それは、残念ですね。", "gambar": "", "benar": false },
-    { "teks": "それは、大変ですね。", "gambar": "", "benar": false },
-    { "teks": "それは、おめでとうございます。", "gambar": "", "benar": true },
-    { "teks": "それは、お大事に。", "gambar": "", "benar": false }
+    { "teks": "おめでとうございます！全然知っていませんでした", "gambar": "", "benar": false },
+    { "teks": "おめでとうございます！全然知りませんでした", "gambar": "", "benar": true },
+    { "teks": "おめでとうございます！全然分かりませんでした", "gambar": "", "benar": false },
+    { "teks": "おめでとうございます！全然知りません", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Untuk kabar baik seperti pernikahan, ucapkan <jp>それは、おめでとうございます</jp>, 'wah, selamat'. <jp>残念ですね</jp> berarti 'sayang sekali', <jp>大変ですね</jp> berarti 'repot ya', dan <jp>お大事に</jp> diucapkan kepada orang yang sakit, jadi tidak cocok untuk kabar bahagia."
+  "penjelasan": "Jawaban yang benar adalah <jp>おめでとうございます！全然知りませんでした</jp> (<jp>おめでとうございます！ぜんぜんしりませんでした</jp>), yang artinya \"Selamat! Saya sama sekali tidak tahu (sebelumnya).\" Secara tata bahasa level N4:\n- Untuk menyatakan \"tahu / mengetahui suatu informasi\", bentuk positifnya memakai <jp>知っています</jp>. Namun, pengecualian penting dalam bahasa Jepang adalah bentuk negatifnya **tidak** memakai <jp>〜ていません</jp>, melainkan kembali ke bentuk dasar menjadi <jp>知りません</jp> (dan bentuk lampau negatifnya <jp>知りませんでした</jp>).\n- Karena pembicara baru saja mendengar kabar pernikahan tersebut dari seniornya, digunakan bentuk lampau <jp>知りませんでした</jp> untuk menyatakan bahwa *hingga sebelum diberitahu barusan*, pembicara sama sekali tidak mengetahuinya.\n\nAlasan pilihan lain salah (semuanya diawali ucapan selamat yang sopan kepada senior, tetapi menjebak pada aturan konjugasi <jp>知る</jp>, pilihan kosakata, dan kala waktu):\n1. <jp>おめでとうございます！全然知っていませんでした</jp>: Merupakan jebakan tata bahasa paling klasik di level N4. Pembelajar sering menyamakan perubahan positif <jp>知っています</jp> menjadi negatif <jp>知っていません</jp>, padahal dalam bahasa Jepang bentuk <jp>知っていません</jp> tidak alami untuk menyatakan ketidaktahuan akan suatu fakta (wajib memakai <jp>知りません / 知りませんでした</jp>).\n2. <jp>おめでとうございます！全然分かりませんでした</jp>: Salah pada pemilihan kata kerja <jp>分かる</jp> (<jp>わかる</jp>, mengerti / paham). Kata <jp>分かる</jp> digunakan untuk hal yang dipahami melalui penalaran, penjelasan, atau kemampuan (seperti mengerti arti kata atau jalan), sedangkan untuk mengetahui suatu fakta/berita dari luar wajib memakai <jp>知る</jp> (<jp>しる</jp>).\n3. <jp>おめでとうございます！全然知りません</jp>: Salah pada kala waktu non-lampau (<jp>知りません</jp> = \"sekarang saya tidak tahu\"). Kalimat ini tidak masuk akal karena senior tersebut baru saja memberi tahu kabar pernikahannya di kalimat sebelumnya, sehingga pada saat berbicara pembicara sudah tahu."
 }
