@@ -1,0 +1,18 @@
+{
+  "label": "Perayaan 2",
+  "situasi": {
+    "teks": "桜を見ながらお弁当を食べたり飲んだりするのは楽しいですが、この公園にはごみ箱がありません。ですから、ごみは自分で持って（　　　　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "帰ることにしています", "gambar": "", "benar": false },
+    { "teks": "帰ることになっています", "gambar": "", "benar": true },
+    { "teks": "帰るところです", "gambar": "", "benar": false },
+    { "teks": "帰ったばかりです", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Jawaban yang benar adalah <jp>帰ることになっています</jp> (<jp>かえることになっています</jp>), yang artinya \"(sudah menjadi aturan bahwa) harus dibawa pulang\". Saat menikmati <jp>花見</jp> di taman Jepang yang tidak menyediakan tempat sampah, berlaku aturan umum bahwa pengunjung wajib membawa pulang sampahnya sendiri. Secara tata bahasa level N4, pola <jp>［Kata Kerja Bentuk Kamus］＋ことになっています</jp> digunakan untuk menyatakan aturan, ketentuan, atau tata tertib yang ditetapkan oleh pihak luar/masyarakat.\n\nAlasan pilihan lain salah (menjebak pada perbedaan tipis tata bahasa level N4 yang sangat mirip bentuknya):\n1. <jp>帰ることにしています</jp>: Jebakan paling mirip karena hanya berbeda satu huruf (<jp>に</jp> vs <jp>な</jp>). Pola <jp>〜ことにしています</jp> menyatakan kebiasaan atau keputusan *pribadi* pembicara sendiri (\"saya membiasakan diri untuk...\"), bukan aturan umum yang berlaku untuk semua pengunjung di taman tersebut (<jp>この公園には〜ですから</jp>).\n2. <jp>帰るところです</jp>: Pola <jp>〜ところです</jp> berarti \"baru saja akan pulang detik ini\", tidak sesuai untuk menjelaskan aturan taman.\n3. <jp>帰ったばかりです</jp>: Pola <jp>〜たばかりです</jp> berarti \"baru saja pulang (tadi)\", keliru secara konteks kalimat."
+}
