@@ -1,0 +1,28 @@
+name: Cek Duplikat Soal
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "huruf/**"
+      - "percakapan/**"
+      - "membaca/**"
+      - "mendengar/**"
+  workflow_dispatch:
+    inputs:
+      ambang:
+        description: "Persentase minimal kemiripan yang dilaporkan (0-100)"
+        required: true
+        default: "80"
+
+jobs:
+  pindai:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil isi repositori
+        uses: actions/checkout@v4
+
+      - name: Jalankan pemindai duplikat
+        env:
+          AMBANG_MIRIP: ${{ inputs.ambang || '80' }}
+        run: python3 scripts/cek_duplikat.py
