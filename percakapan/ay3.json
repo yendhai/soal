@@ -1,0 +1,18 @@
+{
+  "label": "Perayaan 1",
+  "situasi": {
+    "teks": "5月5日はこどもの日です。男の子がいる家では、かぶとやこいのぼりを飾って、子どもが病気にならないで元気に（　　　　　）お祈りします。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "育つために", "gambar": "", "benar": false },
+    { "teks": "育つように", "gambar": "", "benar": true },
+    { "teks": "育ちそうに", "gambar": "", "benar": false },
+    { "teks": "育つことに", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Jawaban yang benar adalah <jp>育つように</jp> (<jp>そだつように</jp>), yang artinya \"agar/supaya tumbuh (dengan sehat)\". Pada <jp>こどもの日</jp> (Hari Anak, 5 Mei), keluarga memajang helm perang tradisional (<jp>かぶと</jp>) dan bendera ikan koi (<jp>こいのぼり</jp>) sambil berdoa untuk kesehatan anak. Secara tata bahasa level N4, untuk menyatakan harapan atau doa yang berada di luar kendali langsung pembicara (memakai kata kerja non-volisional seperti <jp>育つ</jp> = tumbuh), wajib memakai pola <jp>〜ように</jp>.\n\nAlasan pilihan lain salah (menjebak pada perbedaan tata bahasa tujuan/harapan N4 dan konjugasi kata kerja <jp>育つ</jp>):\n1. <jp>育つために</jp>: Jebakan paling klasik di level N4. Pola <jp>〜ために</jp> hanya digunakan untuk tujuan yang bisa dikendalikan langsung oleh kehendak pelaku (kata kerja volisional), sehingga tidak boleh dipasangkan dengan kata kerja proses alami seperti <jp>育つ</jp> (wajib memakai <jp>〜ように</jp>).\n2. <jp>育ちそうに</jp>: Dari bentuk <jp>〜そう</jp> yang menyatakan dugaan berdasarkan penglihatan (\"kelihatannya akan tumbuh\"), tidak cocok disambung dengan kata kerja <jp>お祈りします</jp> (berdoa).\n3. <jp>育つことに</jp>: Bagian dari pola keputusan (<jp>〜ことにします</jp>), tidak dapat dipakai untuk menyatakan isi doa atau harapan."
+}
