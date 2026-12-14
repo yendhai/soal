@@ -1,0 +1,18 @@
+{
+  "label": "PKL",
+  "situasi": {
+    "teks": "屋台では現金しか使えないお店も少なくありません。今日は財布の中にあまりお金がないので、焼き鳥を追加で注文する前にカードが（　　　　　）お店の人に聞いてみます。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "使うかどうか", "gambar": "", "benar": false },
+    { "teks": "使えるかどうか", "gambar": "", "benar": true },
+    { "teks": "使えるのに", "gambar": "", "benar": false },
+    { "teks": "使えるように", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Jawaban yang benar adalah <jp>使えるかどうか</jp> (<jp>つかえるかどうか</jp>), yang artinya \"apakah kartu bisa digunakan atau tidak\". Banyak kedai <jp>屋台</jp> tradisional di Jepang yang hanya menerima uang tunai (<jp>現金しか使えない</jp>), sehingga pembicara ingin memastikan terlebih dahulu kepada pemilik kedai sebelum menambah pesanan sate ayam (<jp>焼き鳥</jp>). Secara tata bahasa level N4:\n- Menggunakan bentuk potensial (<jp>可能形</jp>) <jp>使える</jp> (bisa digunakan) yang dipasangkan dengan partikel subjek <jp>が</jp> (<jp>カードが使える</jp>).\n- Pola <jp>［Bentuk Biasa］＋かどうか</jp> digunakan untuk menyisipkan pertanyaan \"ya atau tidak\" sebelum kata kerja bertanya atau mengecek (<jp>聞いてみます</jp>).\n\nAlasan pilihan lain salah (menjebak pada bentuk potensial vs bentuk kamus serta penghubung kalimat N4 lainnya):\n1. <jp>使うかどうか</jp>: Jebakan bentuk kata kerja. <jp>使う</jp> adalah bentuk kamus aktif (\"menggunakan\"), sehingga jika digabung dengan <jp>カードが使うかどうか</jp> tidak tepat secara tata bahasa (karena kartu adalah benda mati yang *bisa dipakai*, bukan pelaku yang menggunakan; jika memakai <jp>使う</jp> partikelnya adalah <jp>を</jp> dan subjeknya manusia, yaitu \"apakah saya akan memakai kartu atau tidak\").\n2. <jp>使えるのに</jp>: Pola <jp>〜のに</jp> berarti \"padahal bisa digunakan\", tidak masuk akal jika disambung dengan <jp>聞いてみます</jp> (mencoba bertanya).\n3. <jp>使えるように</jp>: Pola <jp>〜ように</jp> berarti \"agar bisa digunakan\", tidak membentuk kalimat tanya tidak langsung untuk menanyakan kebijakan pembayaran kedai."
+}
