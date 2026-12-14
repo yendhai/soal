@@ -1,0 +1,12 @@
+{
+  "label": ["Tanabata"],
+  "gambar": "as_bambu",
+  "pertanyaan": { "teks": "【竹】の葉に願い事を書いた紙を飾ります。\n【竹】の読み方はどれですか。" },
+  "pilihan": [
+    { "teks": "たけ", "benar": true },
+    { "teks": "くさ", "benar": false },
+    { "teks": "えだ", "benar": false },
+    { "teks": "ささ", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal ini berarti 'Menghias daun bambu dengan kertas yang ditulisi harapan'. Cara baca yang benar untuk <jp>竹</jp> adalah <jp>たけ</jp> (bambu). Pilihan lain adalah cara baca untuk kosakata nyata yang berkaitan dengan tumbuhan: <jp>くさ</jp> ditulis <jp>草</jp> (rumput), <jp>えだ</jp> ditulis <jp>枝</jp> (ranting/dahan), dan <jp>ささ</jp> ditulis <jp>笹</jp> (rumput bambu kecil)."
+}
