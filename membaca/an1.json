@@ -1,0 +1,19 @@
+{
+  "label": ["Tanabata"],
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "7月1日",
+    "kepada": "アグスさんへ",
+    "judul": "七夕祭りのお誘い",
+    "isi": "お元気ですか。もうすぐ7月7日の七夕ですね。\n今週の日曜日、駅の近くの公園で大きな七夕祭りがあります。\nいっしょに行きませんか。\n浴衣を着て行くと、飲み物が1本無料になるそうです。\n私は5時に駅の南口で待っています。",
+    "dari": "けんたより"
+  },
+  "pertanyaan": { "teks": "このメールを書いた人は、何のためにメールを送りましたか。" },
+  "pilihan": [
+    { "teks": "七夕祭りにいっしょに行くため", "benar": true },
+    { "teks": "浴衣を貸してもらうため", "benar": false },
+    { "teks": "無料の飲み物を買うため", "benar": false },
+    { "teks": "駅の北口で待つことを伝えるため", "benar": false }
+  ],
+  "penjelasan": "Di dalam surat tertulis <jp>今週の日曜日、駅の近くの公園で大きな七夕祭りがあります。いっしょに行きませんか</jp>. Kenta mengirim pesan untuk mengajak Agus pergi bersama ke festival Tanabata."
+}
