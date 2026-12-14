@@ -1,0 +1,12 @@
+{
+  "label": ["Tanabata"],
+  "gambar": "as_kanojo",
+  "pertanyaan": { "teks": "【かのじょ】は浴衣を着てお祭りに行きます。\n【かのじょ】を漢字で書くと、どれですか。" },
+  "pilihan": [
+    { "teks": "彼女", "benar": true },
+    { "teks": "彼氏", "benar": false },
+    { "teks": "友人", "benar": false },
+    { "teks": "少女", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal ini berarti 'Dia (perempuan) mengenakan yukata dan pergi ke festival'. Penulisan kanji yang tepat untuk <jp>かのじょ</jp> adalah <jp>彼女</jp>, gabungan kanji <jp>彼</jp> (dia/itu) dan <jp>女</jp> (perempuan) yang merujuk pada dia (perempuan) atau pacar perempuan. Pilihan lain adalah kosakata nyata yang berbeda: <jp>彼氏</jp> (<jp>かれし</jp>, pacar laki-laki), <jp>友人</jp> (<jp>ゆうじん</jp>, teman), dan <jp>少女</jp> (<jp>しょうじょ</jp>, gadis remaja)."
+}
