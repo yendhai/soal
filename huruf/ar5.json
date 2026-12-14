@@ -1,5 +1,5 @@
 {
-  "label": ["Kodomo no Hi"],
+  "label": ["Hari anak"],
   "pertanyaan": { "teks": "こいのぼりが青空を【およいで】います。\n【およいで】を漢字で書くと、どれですか。" },
   "pilihan": [
     { "teks": "泳いで", "benar": true },
