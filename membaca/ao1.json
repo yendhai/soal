@@ -1,0 +1,19 @@
+{
+  "label": ["Obon"],
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "8月1日",
+    "kepada": "木村さんへ",
+    "judul": "お盆の予定について",
+    "isi": "毎日暑い日が続いていますが、お元気ですか。\n来週のお盆休みは、どう過ごしますか。\n私は8月13日から16日まで、家族といっしょに田舎の両親の家へ帰ります。\n15日の夜は、近くの公園で盆踊り大会があるので、とても楽しみです。\n東京に戻ったら、また食事に行きましょう。",
+    "dari": "佐藤より"
+  },
+  "pertanyaan": { "teks": "佐藤さんは、お盆休みに何をしますか。" },
+  "pilihan": [
+    { "teks": "両親の家へ帰る", "benar": true },
+    { "teks": "木村さんと食事に行く", "benar": false },
+    { "teks": "東京で盆踊りを見る", "benar": false },
+    { "teks": "仕事をする", "benar": false }
+  ],
+  "penjelasan": "Di surat tertulis <jp>家族といっしょに田舎の両親の家へ帰ります</jp>. Sato pulang ke rumah orang tuanya di kampung halaman bersama keluarga saat libur Obon."
+}
