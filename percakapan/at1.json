@@ -1,0 +1,18 @@
+{
+  "label": "PKL",
+  "situasi": {
+    "teks": "夕方、駅前の通りを歩いていると、赤い布ののれんがかかった屋台からいい匂いがしてきました。一人で屋台に行くのは初めてですが、勇気を出してのれんをくぐって（　　　　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "入っておきます", "gambar": "", "benar": false },
+    { "teks": "入ってしまいます", "gambar": "", "benar": false },
+    { "teks": "入ってみます", "gambar": "", "benar": true },
+    { "teks": "入ってあります", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Jawaban yang benar adalah <jp>入ってみます</jp> (<jp>はいってみます</jp>), yang artinya \"(saya) akan mencoba masuk\". Di pintu masuk <jp>屋台</jp> (<jp>やたい</jp>, warung gerobak kaki lima Jepang) biasanya tergantung tirai kain pendek bernama <jp>のれん</jp>. Karena baru pertama kali pergi sendirian (<jp>初めてですが</jp>), pembicara memberanikan diri menyibak tirai dan mencoba masuk. Secara tata bahasa level N4, pola <jp>［Kata Kerja Bentuk-て］＋みます</jp> digunakan untuk menyatakan niat mencoba melakukan sesuatu yang belum pernah dialami atau untuk mengetahui bagaimana suasananya.\n\nAlasan pilihan lain salah (semuanya memakai kata kerja <jp>入る</jp> dengan akhiran tata bahasa N4 yang mirip):\n1. <jp>入っておきます</jp>: Pola <jp>〜ておきます</jp> menyatakan tindakan persiapan yang sengaja dilakukan sebelumnya demi keperluan berikutnya (\"masuk lebih dulu untuk persiapan\"), tidak sesuai dengan konteks mencoba hal baru.\n2. <jp>入ってしまいます</jp>: Pola <jp>〜てしまいます</jp> menyatakan tindakan yang selesai sepenuhnya atau mengandung nuansa penyesalan/ketidaksengajaan (\"telanjur masuk\"), bertentangan dengan kalimat yang menunjukkan keputusan sadar (<jp>勇気を出して</jp> = memberanikan diri).\n3. <jp>入ってあります</jp>: Pola <jp>〜てあります</jp> hanya dapat digabungkan dengan kata kerja transitif untuk menyatakan kondisi benda yang sudah ditata, sehingga tidak bisa dipakai pada kata kerja intransitif <jp>入る</jp>."
+}
