@@ -1,0 +1,11 @@
+{
+  "label": ["Tsukimi"],
+  "pertanyaan": { "teks": "お月見のために月（　）だんごを用意します。" },
+  "pilihan": [
+    { "teks": "見", "benar": true },
+    { "teks": "観", "benar": false },
+    { "teks": "視", "benar": false },
+    { "teks": "看", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal ini berarti 'Menyiapkan kue dango pemandang bulan untuk acara Tsukimi'. Jawaban yang tepat adalah <jp>見</jp> karena membentuk kata majemuk baku <jp>月見だんご</jp> (<jp>つきみだんご</jp>, kue dango khas festival melihat bulan). Pilihan lain adalah kanji nyata yang sama-sama berkaitan dengan aktivitas melihat atau mengawasi tetapi tidak digunakan untuk menulis istilah <jp>月見</jp>: <jp>観</jp> (menonton/mengamati), <jp>視</jp> (memandang/inspeksi), dan <jp>看</jp> (merawat/menjaga)."
+}
