@@ -1,0 +1,16 @@
+{
+  "label": ["Tanabata"],
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "日本の七夕",
+    "isi": "日本では、毎年7月7日に「七夕」という行事があります。\nこの日、人々は細長い色のついた紙に「家族が元気でいますように」などの願い事を書きます。\nそして、その紙を竹や「ささ」という木の枝につけます。\n昔から、7月7日の夜には、天の川という星の川をはさんで、2つの星が1年に1回だけ会うことができるという話があります。\nしかし、日本の7月は雨の日が多いので、夜に星が見えないこともよくあります。"
+  },
+  "pertanyaan": { "teks": "日本の7月7日の夜について、正しいものはどれですか。" },
+  "pilihan": [
+    { "teks": "雨が多くて星が見えないことがある", "benar": true },
+    { "teks": "いつもきれいな星を見ることができる", "benar": false },
+    { "teks": "星の川で泳ぐことができる", "benar": false },
+    { "teks": "木の枝を川に流す習慣がある", "benar": false }
+  ],
+  "penjelasan": "Di dalam teks tertulis <jp>日本の7月は雨の日が多いので、夜に星が見えないこともよくあります</jp>. Karena bulan Juli di Jepang sering turun hujan, bintang sering kali tidak terlihat pada malam Tanabata."
+}
