@@ -1,0 +1,11 @@
+{
+  "label": ["Hanami"],
+  "pertanyaan": { "teks": "お花見の【場所】を早く取りに行きます。\n【場所】の読み方はどれですか。" },
+  "pilihan": [
+    { "teks": "ばしょ", "benar": true },
+    { "teks": "ばしょう", "benar": false },
+    { "teks": "じょうしょ", "benar": false },
+    { "teks": "ばところ", "benar": false }
+  ],
+  "penjelasan": "Soal ini berarti 'Pergi lebih awal untuk mengamankan tempat hanami. Manakah cara baca yang tepat untuk <jp>場所</jp>?'. Jawaban yang benar adalah <jp>ばしょ</jp> yang menggabungkan bacaan kun-yomi <jp>場</jp> (<jp>ば</jp>, lokasi) dan on-yomi <jp>所</jp> (<jp>しょ</jp>, tempat) untuk menyatakan suatu tempat atau area. Pilihan lain adalah jebakan pelafalan: <jp>ばしょう</jp> keliru memanjangkan vokal akhir (dalam bahasa Jepang <jp>芭蕉</jp> berarti pohon pisang), sedangkan <jp>じょうしょ</jp> dan <jp>ばところ</jp> adalah cara baca keliru akibat mencampur bacaan on dan kun yang tidak baku."
+}
