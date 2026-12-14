@@ -1,5 +1,5 @@
 {
-  "label": ["Kodomo no Hi"],
+  "label": ["Hari anak"],
   "pertanyaan": { "teks": "男の子が（　）のように元気に育つように祈ります。" },
   "pilihan": [
     { "teks": "武士", "benar": true },
