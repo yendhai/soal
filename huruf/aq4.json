@@ -1,0 +1,11 @@
+{
+  "label": ["Hanami"],
+  "pertanyaan": { "teks": "公園の桜がきれいに【咲きました】。\n【咲きました】の読み方はどれですか。" },
+  "pilihan": [
+    { "teks": "さきました", "benar": true },
+    { "teks": "わらいました", "benar": false },
+    { "teks": "ひらきました", "benar": false },
+    { "teks": "おきました", "benar": false }
+  ],
+  "penjelasan": "Soal ini berarti 'Bunga sakura di taman telah mekar dengan indah. Manakah cara baca yang tepat untuk <jp>咲きました</jp>?'. Jawaban yang benar adalah <jp>さきました</jp> yang berasal dari kata kerja <jp>咲く</jp> (<jp>さく</jp>, mekar) yang digunakan khusus untuk bunga. Pilihan lain adalah cara baca untuk kanji yang berbeda: <jp>わらいました</jp> dari <jp>笑いました</jp> (tertawa, bentuk kanjinya sangat mirip dengan <jp>咲</jp>), <jp>ひらきました</jp> dari <jp>開きました</jp> (terbuka), dan <jp>おきました</jp> dari <jp>起きました</jp> (bangun tidur)."
+}
