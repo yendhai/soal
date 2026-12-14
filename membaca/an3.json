@@ -1,0 +1,26 @@
+{
+  "label": ["Tanabata"],
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "七夕まつりのスケジュール",
+    "isi": "7月7日に行われる七夕まつりの予定表です。",
+    "tabel": {
+      "kepala": ["時間", "イベント", "場所"],
+      "baris": [
+        ["15:00", "願い事の紙を配る", "入り口"],
+        ["16:30", "子どものダンス", "ステージ"],
+        ["18:00", "浴衣コンテスト", "ステージ"],
+        ["20:00", "花火", "広場"]
+      ]
+    },
+    "catatan": "※雨の日は、花火と子どものダンスは中止になります。\n※浴衣コンテストに出たい人は、17時までにステージの横で申し込んでください。"
+  },
+  "pertanyaan": { "teks": "浴衣コンテストに出たい人は、どうしなければなりませんか。" },
+  "pilihan": [
+    { "teks": "17時までにステージの横で申し込む", "benar": true },
+    { "teks": "18時までに入り口で申し込む", "benar": false },
+    { "teks": "15時に願い事の紙をもらう", "benar": false },
+    { "teks": "雨の日は広場に行く", "benar": false }
+  ],
+  "penjelasan": "Pada bagian catatan tertulis <jp>浴衣コンテストに出たい人は、17時までにステージの横で申し込んでください</jp>. Peserta harus mendaftar di samping panggung sebelum pukul 17.00."
+}
