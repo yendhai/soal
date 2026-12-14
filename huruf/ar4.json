@@ -1,5 +1,5 @@
 {
-  "label": ["Kodomo no Hi"],
+  "label": ["Hari anak"],
   "pertanyaan": { "teks": "子どもの【健康】と成長を願います。\n【健康】の読み方はどれですか。" },
   "pilihan": [
     { "teks": "けんこう", "benar": true },
