@@ -1,0 +1,12 @@
+{
+  "label": ["Tsukimi"],
+  "gambar": "at_teh",
+  "pertanyaan": { "teks": "だんごを食べながら、【あつい】お茶を飲みます。\n【あつい】を漢字で書くと、どれですか。" },
+  "pilihan": [
+    { "teks": "熱い", "benar": true },
+    { "teks": "暑い", "benar": false },
+    { "teks": "厚い", "benar": false },
+    { "teks": "温かい", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal ini berarti 'Minum teh panas sambil makan dango'. Penulisan kanji yang tepat untuk <jp>あつい</jp> pada benda atau minuman bersuhu tinggi adalah <jp>熱い</jp> (panas). Pilihan lain adalah kata homofon yang juga dibaca <jp>あつい</jp> tetapi berbeda makna, yaitu <jp>暑い</jp> (cuaca panas) dan <jp>厚い</jp> (tebal), serta <jp>温かい</jp> (<jp>あたたかい</jp>) yang berarti hangat."
+}
