@@ -1,0 +1,12 @@
+{
+  "label": ["Kodomo no Hi"],
+  "gambar": "ar_ikan",
+  "pertanyaan": { "teks": "庭に【さかな】の形をしたのぼりがあります。\n【さかな】を漢字で書くと、どれですか。" },
+  "pilihan": [
+    { "teks": "魚", "benar": true },
+    { "teks": "鳥", "benar": false },
+    { "teks": "馬", "benar": false },
+    { "teks": "貝", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal ini berarti 'Di halaman ada panji-panji berbentuk ikan'. Penulisan kanji yang tepat untuk <jp>さかな</jp> adalah <jp>魚</jp> (ikan), yang merujuk pada <jp>鯉のぼり</jp> (panji ikan koi) saat Hari Anak. Pilihan lain adalah kanji hewan yang bentuk bagian bawahnya mirip, yaitu <jp>鳥</jp> (<jp>とり</jp>, burung), <jp>馬</jp> (<jp>うま</jp>, kuda), dan <jp>貝</jp> (<jp>かい</jp>, kerang)."
+}
