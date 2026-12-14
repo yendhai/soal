@@ -1,0 +1,12 @@
+{
+  "label": ["Tanabata"],
+  "gambar": "as_bintang",
+  "pertanyaan": { "teks": "二人は夜空のきれいな【ほし】を見ています。\n【ほし】を漢字で書くと、どれですか。" },
+  "pilihan": [
+    { "teks": "星", "benar": true },
+    { "teks": "晴", "benar": false },
+    { "teks": "早", "benar": false },
+    { "teks": "里", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal ini berarti 'Mereka berdua sedang melihat bintang yang indah di langit malam'. Penulisan kanji yang tepat untuk <jp>ほし</jp> adalah <jp>星</jp> (bintang) yang tersusun dari radikal matahari (<jp>日</jp>) di atas dan kanji <jp>生</jp> di bawah. Pilihan lain adalah kanji nyata yang bentuknya mirip: <jp>晴</jp> (<jp>はれ</jp>, cerah), <jp>早</jp> (<jp>はやい</jp>, cepat/awal), dan <jp>里</jp> (<jp>さと</jp>, kampung/desa)."
+}
