@@ -1,0 +1,26 @@
+{
+  "label": ["Obon"],
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "お盆期間のゴミ収集スケジュール",
+    "isi": "お盆の期間中、ゴミを出す日がいつもと変わりますのでご注意ください。",
+    "tabel": {
+      "kepala": ["ゴミの種類", "いつもの日", "お盆期間（8/13〜8/16）"],
+      "baris": [
+        ["燃えるゴミ", "月・木", "8月13日（木）は休み"],
+        ["燃えないゴミ", "第2金曜日", "8月14日（金）は通常通り"],
+        ["プラスチック", "水曜日", "変更なし"],
+        ["びん・かん", "土曜日", "8月15日（土）は休み"]
+      ]
+    },
+    "catatan": "※休みの日に出たゴミは、次の収集日まで家の中に置いてください。\n※8月17日（月）からは、いつものスケジュールに戻ります。"
+  },
+  "pertanyaan": { "teks": "8月14日（金）に出せるゴミはどれですか。" },
+  "pilihan": [
+    { "teks": "燃えないゴミ", "benar": true },
+    { "teks": "燃えるゴミ", "benar": false },
+    { "teks": "びん・かん", "benar": false },
+    { "teks": "プラスチック", "benar": false }
+  ],
+  "penjelasan": "Pada tabel baris <jp>燃えないゴミ</jp> tertulis <jp>8月14日（金）は通常通り</jp>. Pengambilan sampah tidak terbakar pada Jumat 14 Agustus tetap berjalan seperti biasa."
+}
