@@ -1,0 +1,11 @@
+{
+  "label": ["Tanabata"],
+  "pertanyaan": { "teks": "織姫と彦星は一年に一度だけ【あう】ことができます。\n【あう】を漢字で書くと、どれですか。" },
+  "pilihan": [
+    { "teks": "会う", "benar": true },
+    { "teks": "合う", "benar": false },
+    { "teks": "言う", "benar": false },
+    { "teks": "買う", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal ini berarti 'Orihime dan Hikoboshi hanya bisa bertemu sekali dalam setahun'. Penulisan kanji yang tepat untuk <jp>あう</jp> dalam konteks bertemu orang adalah <jp>会う</jp> (bertemu). Pilihan <jp>合う</jp> juga dibaca <jp>あう</jp>, tetapi berarti cocok atau sesuai, sedangkan <jp>言う</jp> (<jp>いう</jp>) berarti berkata dan <jp>買う</jp> (<jp>かう</jp>) berarti membeli."
+}
