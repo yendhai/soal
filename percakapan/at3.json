@@ -1,0 +1,18 @@
+{
+  "label": "PKL",
+  "situasi": {
+    "teks": "冬の夜はとても寒くて体が冷え切っていましたが、帰りに屋台へ寄って温かいおでんとラーメンを食べた（　　　　　）、体の中からぽかぽかになりました。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "せいで", "gambar": "", "benar": false },
+    { "teks": "おかげで", "gambar": "", "benar": true },
+    { "teks": "ように", "gambar": "", "benar": false },
+    { "teks": "ことに", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Jawaban yang benar adalah <jp>おかげで</jp>, sehingga kalimatnya bermakna \"berkat mampir ke yatai dan makan oden serta ramen hangat dalam perjalanan pulang, tubuh saya menjadi hangat dari dalam\". Secara tata bahasa level N4, pola <jp>［Kata Kerja Bentuk-た］＋おかげで</jp> digunakan untuk menyatakan penyebab atau alasan yang menghasilkan **akibat baik, positif, atau rasa syukur**.\n\nAlasan pilihan lain salah (semuanya adalah pola penghubung level N4 yang dapat diletakkan setelah kata kerja lampau, tetapi berbeda fungsi dan nuansanya):\n1. <jp>せいで</jp>: Kebalikan dari <jp>おかげで</jp>. Pola <jp>〜せいで</jp> digunakan khusus untuk menyatakan penyebab dari **hasil yang buruk atau merugikan** (\"gara-gara...\"), sehingga tidak sesuai dengan hasil menyenangkan berupa tubuh yang kembali hangat (<jp>ぽかぽかになりました</jp>).\n2. <jp>ように</jp>: Tidak dapat disambungkan dengan kata kerja bentuk lampau (<jp>食べたように</jp> berarti \"seperti sudah makan\"), bukan hubungan sebab-akibat.\n3. <jp>ことに</jp>: Jika digabungkan menjadi <jp>食べたことに</jp>, tidak membentuk pola sebab-akibat maupun ungkapan baku yang sesuai untuk menyambung dua klausa tersebut."
+}
