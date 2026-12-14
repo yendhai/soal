@@ -1,0 +1,11 @@
+{
+  "label": ["Kodomo no Hi"],
+  "pertanyaan": { "teks": "男の子が（　）のように元気に育つように祈ります。" },
+  "pilihan": [
+    { "teks": "武士", "benar": true },
+    { "teks": "博士", "benar": false },
+    { "teks": "弁護士", "benar": false },
+    { "teks": "運転手", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal ini berarti 'Berdoa agar anak laki-laki tumbuh sehat dan kuat seperti ( ... )'. Jawaban yang benar adalah <jp>武士</jp> (<jp>ぶし</jp>, samurai/prajurit) karena dalam tradisi Hari Anak, keluarga memajang helm perang (<jp>かぶと</jp>) sebagai simbol harapan agar anak tumbuh tangguh layaknya seorang samurai. Pilihan lain adalah profesi modern yang tidak terkait tradisi ini: <jp>博士</jp> (<jp>はかせ</jp>, doktor/ilmuwan), <jp>弁護士</jp> (<jp>べんごし</jp>, pengacara), dan <jp>運転手</jp> (<jp>うんてんしゅ</jp>, pengemudi)."
+}
