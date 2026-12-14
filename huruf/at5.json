@@ -1,0 +1,11 @@
+{
+  "label": ["Tsukimi"],
+  "pertanyaan": { "teks": "夜空の月がとても【あかるい】です。\n【あかるい】を漢字で書くと、どれですか。" },
+  "pilihan": [
+    { "teks": "明るい", "benar": true },
+    { "teks": "暗い", "benar": false },
+    { "teks": "晴れる", "benar": false },
+    { "teks": "早い", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal ini berarti 'Bulan di langit malam sangat terang'. Penulisan kanji yang tepat untuk <jp>あかるい</jp> adalah <jp>明るい</jp> (terang/cerah) yang menggabungkan radikal matahari (<jp>日</jp>) dan bulan (<jp>月</jp>). Pilihan lain adalah kata nyata yang memiliki radikal atau makna terkait: <jp>暗い</jp> (<jp>くらい</jp>, gelap), <jp>晴れる</jp> (<jp>はれる</jp>, cerah/tidak berawan), dan <jp>早い</jp> (<jp>はやい</jp>, cepat/awal)."
+}
