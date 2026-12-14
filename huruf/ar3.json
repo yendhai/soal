@@ -1,0 +1,11 @@
+{
+  "label": ["Kodomo no Hi"],
+  "pertanyaan": { "teks": "お祝いに甘い【和菓子】を食べます。\n【和菓子】の読み方はどれですか。" },
+  "pilihan": [
+    { "teks": "わがし", "benar": true },
+    { "teks": "ようがし", "benar": false },
+    { "teks": "おかし", "benar": false },
+    { "teks": "かしわ", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal ini berarti 'Makan kue tradisional Jepang yang manis untuk merayakan'. Cara baca yang benar untuk <jp>和菓子</jp> adalah <jp>わがし</jp>, yang berasal dari <jp>和</jp> (<jp>わ</jp>, gaya Jepang) dan <jp>菓子</jp> (<jp>がし</jp>, kue/penganan). Pilihan lain merupakan kosakata nyata yang berbeda: <jp>ようがし</jp> ditulis <jp>洋菓子</jp> (kue gaya Barat), <jp>おかし</jp> ditulis <jp>お菓子</jp> (camilan/kue secara umum), dan <jp>かしわ</jp> ditulis <jp>柏</jp> (pohon ek, daunnya dipakai untuk membungkus kue <jp>柏餅</jp>)."
+}
