@@ -1,0 +1,17 @@
+{
+  "label": ["Obon"],
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "お盆休みのお知らせ",
+    "isi": "いつも当店をご利用いただき、ありがとうございます。\n誠に勝手ながら、8月13日（木）から8月16日（日）まで、お盆休みとさせていただきます。\n8月17日（月）からは、通常通り朝10時から営業いたします。\nお休みの間は、お電話での予約もできません。\nご不便をおかけしますが、よろしくお願いいたします。",
+    "dari": "レストラン・さくら"
+  },
+  "pertanyaan": { "teks": "このレストランで食事ができるのは、いつからですか。" },
+  "pilihan": [
+    { "teks": "8月17日の朝10時から", "benar": true },
+    { "teks": "8月13日の朝10時から", "benar": false },
+    { "teks": "8月16日の朝10時から", "benar": false },
+    { "teks": "8月15日の朝から", "benar": false }
+  ],
+  "penjelasan": "Di pengumuman tertulis <jp>8月17日（月）からは、通常通り朝10時から営業いたします</jp>. Restoran mulai buka kembali seperti biasa pada tanggal 17 Agustus pukul 10 pagi."
+}
