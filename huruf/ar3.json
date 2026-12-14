@@ -1,5 +1,5 @@
 {
-  "label": ["Kodomo no Hi"],
+  "label": ["Hari anak"],
   "pertanyaan": { "teks": "お祝いに甘い【和菓子】を食べます。\n【和菓子】の読み方はどれですか。" },
   "pilihan": [
     { "teks": "わがし", "benar": true },
