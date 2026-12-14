@@ -1,0 +1,18 @@
+{
+  "label": "Perayaan 3",
+  "situasi": {
+    "teks": "今日は十五夜（お月見）の日です。昼間はあんなにいい天気（　　　　　）、夜になったら急に雲が広がって、満月が見えなくなってしまいました。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "だったのに", "gambar": "", "benar": true },
+    { "teks": "だのに", "gambar": "", "benar": false },
+    { "teks": "だったので", "gambar": "", "benar": false },
+    { "teks": "だったら", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Jawaban yang benar adalah <jp>だったのに</jp>, yang artinya \"padahal (tadi siang) cuacanya sangat cerah\". Pada perayaan <jp>お月見</jp> (<jp>おつきみ</jp>, tradisi memandang bulan purnama di musim gugur), pembicara kecewa karena bulan tertutup awan. Secara tata bahasa level N4:\n- Pola <jp>〜のに</jp> digunakan untuk menghubungkan dua hal yang bertolak belakang disertai rasa kecewa atau terkejut (\"padahal / meskipun...\").\n- Untuk kata benda (<jp>天気</jp>) dalam bentuk lampau (karena merujuk pada siang tadi / <jp>昼間は</jp>), bentuk biasa lampaunya adalah <jp>だった</jp>, sehingga langsung disambung menjadi <jp>だったのに</jp>.\n\nAlasan pilihan lain salah (menjebak pada aturan penyambungan <jp>のに</jp> dan hubungan logika antarklausa):\n1. <jp>だのに</jp>: Jebakan konjugasi paling sering muncul di JLPT N4. Kata benda maupun kata sifat-<jp>な</jp> bentuk non-lampau **tidak boleh** memakai <jp>だ</jp> sebelum <jp>のに</jp> (harus berubah menjadi <jp>なのに</jp> untuk non-lampau, atau <jp>だったのに</jp> untuk lampau).\n2. <jp>だったので</jp>: Pola <jp>〜ので</jp> menyatakan hubungan sebab-akibat yang wajar (\"karena tadi siang cuacanya cerah...\"), sehingga bertentangan secara logika dengan kalimat berikutnya yang menyatakan awan tiba-tiba menutupi bulan.\n3. <jp>だったら</jp>: Bentuk pengandaian <jp>〜たら</jp> (\"seandainya / kalau saja cuacanya cerah\"), tidak sesuai dengan fakta cerita bahwa pada siang hari cuaca memang benar-benar cerah."
+}
