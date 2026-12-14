@@ -1,0 +1,11 @@
+{
+  "label": ["Kodomo no Hi"],
+  "pertanyaan": { "teks": "子どもの【健康】と成長を願います。\n【健康】の読み方はどれですか。" },
+  "pilihan": [
+    { "teks": "けんこう", "benar": true },
+    { "teks": "げんこう", "benar": false },
+    { "teks": "けんぽう", "benar": false },
+    { "teks": "けんとう", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal ini berarti 'Mendoakan kesehatan dan pertumbuhan anak-anak'. Cara baca yang benar untuk <jp>健康</jp> adalah <jp>けんこう</jp>, yaitu gabungan on-yomi <jp>健</jp> (<jp>けん</jp>, sehat/kuat) dan <jp>康</jp> (<jp>こう</jp>, damai/sehat). Pilihan lain adalah cara baca untuk kosakata berbeda yang bunyinya mirip: <jp>げんこう</jp> ditulis <jp>原稿</jp> (naskah), <jp>けんぽう</jp> ditulis <jp>憲法</jp> (konstitusi), dan <jp>けんとう</jp> ditulis <jp>検討</jp> (pertimbangan/peninjauan)."
+}
