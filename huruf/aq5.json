@@ -3,9 +3,9 @@
   "pertanyaan": { "teks": "お花見の【場所】を早く取りに行きます。\n【場所】の読み方はどれですか。" },
   "pilihan": [
     { "teks": "ばしょ", "benar": true },
-    { "teks": "ばしょう", "benar": false },
-    { "teks": "じょうしょ", "benar": false },
-    { "teks": "ばところ", "benar": false }
+    { "teks": "じゅうしょ", "benar": false },
+    { "teks": "きんじょ", "benar": false },
+    { "teks": "だいどころ", "benar": false }
   ],
-  "penjelasan": "Soal ini berarti 'Pergi lebih awal untuk mengamankan tempat hanami. Manakah cara baca yang tepat untuk <jp>場所</jp>?'. Jawaban yang benar adalah <jp>ばしょ</jp> yang menggabungkan bacaan kun-yomi <jp>場</jp> (<jp>ば</jp>, lokasi) dan on-yomi <jp>所</jp> (<jp>しょ</jp>, tempat) untuk menyatakan suatu tempat atau area. Pilihan lain adalah jebakan pelafalan: <jp>ばしょう</jp> keliru memanjangkan vokal akhir (dalam bahasa Jepang <jp>芭蕉</jp> berarti pohon pisang), sedangkan <jp>じょうしょ</jp> dan <jp>ばところ</jp> adalah cara baca keliru akibat mencampur bacaan on dan kun yang tidak baku."
+  "penjelasan": "Kalimat soal ini berarti 'Pergi lebih awal untuk mengamankan tempat hanami'. Cara baca yang benar untuk <jp>場所</jp> adalah <jp>ばしょ</jp>, gabungan kun-yomi <jp>場</jp> (<jp>ば</jp>, lokasi) dan on-yomi <jp>所</jp> (<jp>しょ</jp>, tempat). Pilihan lain adalah cara baca untuk kosakata nyata yang juga memakai kanji <jp>所</jp>: <jp>じゅうしょ</jp> ditulis <jp>住所</jp> (alamat), <jp>きんじょ</jp> ditulis <jp>近所</jp> (lingkungan sekitar), dan <jp>だいどころ</jp> ditulis <jp>台所</jp> (dapur)."
 }
