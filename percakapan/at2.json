@@ -1,0 +1,18 @@
+{
+  "label": "PKL",
+  "situasi": {
+    "teks": "屋台はカウンター席が狭くて、お客さん同士の距離がとても近いです。最初は少し緊張していましたが、隣に座った人や店主と楽しく話している（　　　　　）、すっかり仲良くなりました。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "間に", "gambar": "", "benar": false },
+    { "teks": "うちに", "gambar": "", "benar": true },
+    { "teks": "ところで", "gambar": "", "benar": false },
+    { "teks": "ばかりに", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Jawaban yang benar adalah <jp>うちに</jp>, sehingga kalimatnya bermakna \"selagi/di tengah-tengah asyik mengobrol dengan pelanggan di sebelah dan pemilik kedai, tanpa terasa kami menjadi sangat akrab\". Secara tata bahasa level N4, pola <jp>［Kata Kerja Bentuk-ている］＋うちに</jp> digunakan ketika di tengah berlangsungnya suatu aktivitas, terjadi perubahan keadaan secara alami tanpa disadari (ditandai dengan kata <jp>すっかり仲良くなりました</jp> = menjadi akrab sepenuhnya).\n\nAlasan pilihan lain salah (menjebak pada perbedaan nuansa penghubung waktu level N4):\n1. <jp>間に</jp> (<jp>あいだに</jp>): Jebakan paling sering muncul di JLPT N4. Pola <jp>〜間に</jp> digunakan ketika suatu kejadian titik waktu terjadi di dalam rentang waktu kegiatan lain (misalnya <jp>寝ている間に雨が降った</jp> = saat tidur, turun hujan), bukan untuk menggambarkan perubahan perasaan atau hubungan yang berkembang secara bertahap seiring berjalannya obrolan (wajib memakai <jp>うちに</jp>).\n2. <jp>ところで</jp>: Jika disambung dengan bentuk <jp>〜ている</jp> (<jp>話しているところで</jp>), maknanya adalah \"pada saat sedang berbicara sekarang\" (menekankan titik waktu kejadian berlangsung), bukan proses perubahan menuju akrab.\n3. <jp>ばかりに</jp>: Pola tata bahasa level lebih tinggi yang berarti \"hanya gara-gara...\" (menyatakan penyebab satu-satunya dari suatu hasil buruk atau penyesalan), sehingga bertentangan dengan hasil positif menjadi akrab."
+}
