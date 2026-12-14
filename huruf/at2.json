@@ -1,0 +1,12 @@
+{
+  "label": ["Tsukimi"],
+  "gambar": "at_bulan",
+  "pertanyaan": { "teks": "二人は縁側に座って【こんや】の満月を見ています。\n【こんや】を漢字で書くと、どれですか。" },
+  "pilihan": [
+    { "teks": "今夜", "benar": true },
+    { "teks": "今晩", "benar": false },
+    { "teks": "昨夜", "benar": false },
+    { "teks": "毎日", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal ini berarti 'Mereka berdua duduk di beranda engawa dan melihat bulan purnama malam ini'. Penulisan kanji yang tepat untuk <jp>こんや</jp> adalah <jp>今夜</jp>, gabungan <jp>今</jp> (<jp>こん</jp>, sekarang/ini) dan <jp>夜</jp> (<jp>や</jp>, malam). Pilihan lain adalah kosakata waktu nyata yang mirip: <jp>今晩</jp> (<jp>こんばん</jp>, malam ini), <jp>昨夜</jp> (<jp>さくや</jp>/<jp>ゆうべ</jp>, tadi malam), dan <jp>毎日</jp> (<jp>まいにち</jp>, setiap hari)."
+}
