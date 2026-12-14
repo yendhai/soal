@@ -1,12 +1,12 @@
 {
   "label": ["Hanami"],
-  "gambar": "aq_yatai",
-  "pertanyaan": { "teks": "お祭りの【やたい】でたこ焼きを買います。\n【やたい】を漢字で書くと、どれですか。" },
+  "gambar": "aq_shokuji",
+  "pertanyaan": { "teks": "桜の下でみんなで【食事】をします。\n【食事】の読み方はどれですか。" },
   "pilihan": [
-    { "teks": "屋台", "benar": true },
-    { "teks": "部屋", "benar": false },
-    { "teks": "屋上", "benar": false },
-    { "teks": "舞台", "benar": false }
+    { "teks": "しょくじ", "benar": true },
+    { "teks": "しょくひん", "benar": false },
+    { "teks": "しょくどく", "benar": false },
+    { "teks": "しょくご", "benar": false }
   ],
-  "penjelasan": "Kalimat soal ini berarti 'Membeli takoyaki di kedai kaki lima festival'. Penulisan kanji yang tepat untuk <jp>やたい</jp> adalah <jp>屋台</jp>, gabungan kanji <jp>屋</jp> (<jp>や</jp>, toko/atap) dan <jp>台</jp> (<jp>たい</jp>, meja/stan) yang berarti kedai kaki lima. Pilihan lain merupakan kosakata nyata yang berbagi salah satu kanjinya: <jp>部屋</jp> (<jp>へや</jp>, kamar), <jp>屋上</jp> (<jp>おくじょう</jp>, atap gedung), dan <jp>舞台</jp> (<jp>ぶたい</jp>, panggung)."
+  "penjelasan": "Kalimat soal ini berarti 'Semuanya makan bersama di bawah pohon sakura'. Cara baca yang benar untuk <jp>食事</jp> adalah <jp>しょくじ</jp>, gabungan on-yomi <jp>食</jp> (<jp>しょく</jp>, makan) dan <jp>事</jp> (<jp>じ</jp>, hal/kegiatan) yang berarti makan bersama atau hidangan. Pilihan lain merupakan cara baca dari kosakata nyata yang berbeda: <jp>しょくひん</jp> ditulis <jp>食品</jp> (produk makanan), <jp>しょくどく</jp> ditulis <jp>食毒</jp> (racun makanan), dan <jp>しょくご</jp> ditulis <jp>食後</jp> (setelah makan)."
 }
