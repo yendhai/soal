@@ -1,0 +1,18 @@
+{
+  "label": "PKL",
+  "situasi": {
+    "teks": "屋台は席が8つくらいしかなくて、後ろで待っているお客さんも多いです。ですから、食べ終わったらあまり長居を（　　　　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "しなくてもいいですよ", "gambar": "", "benar": false },
+    { "teks": "しないほうがいいですよ", "gambar": "", "benar": true },
+    { "teks": "してしまいましたよ", "gambar": "", "benar": false },
+    { "teks": "しないところですよ", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Jawaban yang benar adalah <jp>しないほうがいいですよ</jp> (<jp>しないほうがいいですよ</jp>), yang artinya \"sebaiknya tidak berlama-lama (nongkrong setelah selesai makan), lho\". Karena kapasitas kursi <jp>屋台</jp> sangat terbatas (sekitar 8 kursi) dan sering ada antrean di luar, salah satu etika tidak tertulis di yatai adalah segera memberi tempat kepada pelanggan berikutnya setelah selesai makan (<jp>長居をする</jp> / <jp>ながいをする</jp> = berlama-lama di suatu tempat). Secara tata bahasa level N4, pola <jp>［Kata Kerja Bentuk-ない］＋ほうがいいです</jp> digunakan untuk memberikan saran agar tidak melakukan sesuatu.\n\nAlasan pilihan lain salah (semuanya memakai kata kerja <jp>長居をする</jp> dengan perubahan bentuk level N4):\n1. <jp>しなくてもいいですよ</jp>: Pola <jp>〜なくてもいいです</jp> menyatakan ketidakharusan atau izin untuk tidak melakukan sesuatu (\"tidak perlu berlama-lama juga tidak apa-apa\"), yang bernuansa memperbolehkan seolah-olah berlama-lama itu wajar, bukan menyarankan untuk menghindarinya demi antrean.\n2. <jp>してしまいましたよ</jp>: Bentuk lampau yang berarti \"sudah telanjur berlama-lama\", bertentangan dengan kalimat pengandaian masa depan <jp>食べ終わったら</jp> (kalau/setelah selesai makan).\n3. <jp>しないところですよ</jp>: Bentuk negatif kata kerja tidak dipasangkan dengan <jp>〜ところです</jp> untuk menyatakan saran."
+}
