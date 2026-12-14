@@ -16,5 +16,12 @@
     "catatan": "※ゆかたの着つけは、予約が必要です。\n※雨の日は、花火は中止です。",
     "isi": "七夕まつりの日のスケジュールです。"
   },
-  "pertanyaン": { "teks": "" }
+  "pertanyaan": { "teks": "男の大人が、自分で作ったり踊ったりして参加できるのは、どれですか。" },
+  "pilihan": [
+    { "teks": "短冊づくり", "benar": true },
+    { "teks": "ゆかたの着つけ", "benar": false },
+    { "teks": "子どもの踊り", "benar": false },
+    { "teks": "パレード", "benar": false }
+  ],
+  "penjelasan": "Hanya <jp>短冊づくり</jp> yang tertulis <jp>だれでも</jp> bisa ikut. Acara berdandan yukata hanya untuk perempuan, dan tarian hanya untuk anak SD ke bawah."
 }
