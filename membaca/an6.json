@@ -1,0 +1,17 @@
+{
+  "label": ["Tanabata"],
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "七夕飾りコンクール",
+    "isi": "みなみ商店街では、7月5日から7日まで七夕飾りのコンクールを行います。\n一番きれいだとおもった飾りに投票してください。\n投票箱は、商店街の真ん中にある案内所の前にあります。\n投票した人の中から、抽選で30名に商店街で使える1000円分の商品券をプレゼントします。\n結果は、7月10日にホームページで発表します。",
+    "dari": "みなみ商店街"
+  },
+  "pertanyaan": { "teks": "商品券をもらうことができるのは、どんな人ですか。" },
+  "pilihan": [
+    { "teks": "投票した人の中から選ばれた30人", "benar": true },
+    { "teks": "投票した人全員", "benar": false },
+    { "teks": "一番きれいな飾りを作った人", "benar": false },
+    { "teks": "7月10日に案内所へ行った人", "benar": false }
+  ],
+  "penjelasan": "Di pengumuman tertulis <jp>投票した人の中から、抽選で30名に商店街で使える1000円分の商品券をプレゼントします</jp>. Voucher belanja diberikan kepada 30 orang yang terpilih lewat undian dari peserta yang memberikan suara."
+}
