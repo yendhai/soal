@@ -1,5 +1,5 @@
 {
-  "label": ["Kodomo no Hi"],
+  "label": ["Hari anak"],
   "pertanyaan": { "teks": "五月五日は日本の【国民】の祝日です。\n【国民】の読み方はどれですか。" },
   "pilihan": [
     { "teks": "こくみん", "benar": true },
