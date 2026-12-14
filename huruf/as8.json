@@ -1,0 +1,11 @@
+{
+  "label": ["Tanabata"],
+  "pertanyaan": { "teks": "短冊に（　）を書いて笹に結びます。" },
+  "pilihan": [
+    { "teks": "願い事", "benar": true },
+    { "teks": "食事", "benar": false },
+    { "teks": "仕事", "benar": false },
+    { "teks": "返事", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal ini berarti 'Menulis permohonan di kertas tanzaku lalu mengikatkannya pada bambu'. Jawaban yang tepat adalah <jp>願い事</jp> (<jp>ねがいごと</jp>, permohonan atau harapan) sesuai tradisi Tanabata. Pilihan lain adalah kosakata nyata berakhiran <jp>事</jp> yang tidak cocok dengan konteks tradisi kertas tanzaku: <jp>食事</jp> (<jp>しょくじ</jp>, makan/hidangan), <jp>仕事</jp> (<jp>しごと</jp>, pekerjaan), dan <jp>返事</jp> (<jp>へんじ</jp>, balasan)."
+}
