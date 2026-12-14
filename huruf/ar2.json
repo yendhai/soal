@@ -1,0 +1,12 @@
+{
+  "label": ["Kodomo no Hi"],
+  "gambar": "ar_kertas",
+  "pertanyaan": { "teks": "子どもたちは【かみ】でかぶとや鶴を折っています。\n【かみ】を漢字で書くと、どれですか。" },
+  "pilihan": [
+    { "teks": "紙", "benar": true },
+    { "teks": "神", "benar": false },
+    { "teks": "髪", "benar": false },
+    { "teks": "糸", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal ini berarti 'Anak-anak sedang melipat helm kabuto dan bangau dari kertas'. Penulisan kanji yang tepat untuk <jp>かみ</jp> adalah <jp>紙</jp> (kertas) yang memiliki radikal benang (<jp>糸</jp>) di sebelah kiri. Pilihan <jp>神</jp> (dewa/Tuhan) dan <jp>髪</jp> (rambut) sama-sama dibaca <jp>かみ</jp> tetapi berbeda arti, sedangkan <jp>糸</jp> (<jp>いと</jp>, benang) hanya mirip bentuknya."
+}
