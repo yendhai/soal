@@ -1,0 +1,11 @@
+{
+  "label": ["Tsukimi"],
+  "pertanyaan": { "teks": "お月見の日は丸い【月】をゆっくりながめます。\n【月】の読み方はどれですか。" },
+  "pilihan": [
+    { "teks": "つき", "benar": true },
+    { "teks": "ほし", "benar": false },
+    { "teks": "そら", "benar": false },
+    { "teks": "くも", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal ini berarti 'Pada hari Tsukimi, memandangi bulan yang bulat dengan santai'. Cara baca yang benar untuk <jp>月</jp> pada kalimat ini adalah bacaan kun-yomi <jp>つき</jp> (bulan). Pilihan lain adalah cara baca untuk kosakata langit malam nyata yang berbeda: <jp>ほし</jp> ditulis <jp>星</jp> (bintang), <jp>そら</jp> ditulis <jp>空</jp> (langit), dan <jp>くも</jp> ditulis <jp>雲</jp> (awan)."
+}
