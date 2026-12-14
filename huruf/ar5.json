@@ -1,0 +1,11 @@
+{
+  "label": ["Kodomo no Hi"],
+  "pertanyaan": { "teks": "こいのぼりが青空を【およいで】います。\n【およいで】を漢字で書くと、どれですか。" },
+  "pilihan": [
+    { "teks": "泳いで", "benar": true },
+    { "teks": "急いで", "benar": false },
+    { "teks": "注いで", "benar": false },
+    { "teks": "騒いで", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal ini berarti 'Panji ikan koi sedang berenang di langit biru'. Penulisan kanji yang tepat untuk <jp>およいで</jp> adalah <jp>泳いで</jp> dari kata kerja <jp>泳ぐ</jp> (<jp>およぐ</jp>, berenang) yang memiliki radikal air di sebelah kiri. Pilihan lain adalah bentuk <jp>-te</jp> dari kata kerja nyata yang berbeda: <jp>急いで</jp> (<jp>いそいで</jp>, bergegas), <jp>注いで</jp> (<jp>そそいで</jp>, menuangkan), dan <jp>騒いで</jp> (<jp>さわいで</jp>, membuat gaduh)."
+}
