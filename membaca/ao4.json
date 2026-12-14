@@ -1,0 +1,16 @@
+{
+  "label": ["Obon"],
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "日本のお盆",
+    "isi": "日本では、毎年8月の半ばに「お盆」という大切な行事があります。\nこの期間には、亡くなった家族の魂が家に戻ってくると考えられています。\nそのため、多くの人が実家に帰って、家族といっしょにお墓参りをします。\nまた、お盆の時期には、会社や学校が休みになることが多いです。\nそのため、新幹線や高速道路は、帰省する人たちでとても混雑します。"
+  },
+  "pertanyaan": { "teks": "お盆の時期に、新幹線や道路が混雑するのはどうしてですか。" },
+  "pilihan": [
+    { "teks": "実家に帰る人が多いから", "benar": true },
+    { "teks": "お墓参りをしてはいけないから", "benar": false },
+    { "teks": "会社や学校が始まるから", "benar": false },
+    { "teks": "外国へ旅行に行く人が多いから", "benar": false }
+  ],
+  "penjelasan": "Di dalam teks tertulis <jp>多くの人が実家に帰って</jp> dan <jp>帰省する人たちでとても混雑します</jp>. Kepadatan terjadi karena banyak orang yang mudik pulang ke kampung halaman."
+}
