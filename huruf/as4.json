@@ -1,0 +1,11 @@
+{
+  "label": ["Tanabata"],
+  "pertanyaan": { "teks": "七月七日の【夜】に天の川を見ます。\n【夜】の読み方はどれですか。" },
+  "pilihan": [
+    { "teks": "よる", "benar": true },
+    { "teks": "ひる", "benar": false },
+    { "teks": "あさ", "benar": false },
+    { "teks": "ゆうがた", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal ini berarti 'Melihat Bima Sakti pada malam tanggal 7 Juli'. Cara baca yang benar untuk <jp>夜</jp> adalah <jp>よる</jp> (malam). Pilihan lain adalah cara baca untuk kosakata waktu nyata yang berbeda: <jp>ひる</jp> ditulis <jp>昼</jp> (siang), <jp>あさ</jp> ditulis <jp>朝</jp> (pagi), dan <jp>ゆうがた</jp> ditulis <jp>夕方</jp> (sore)."
+}
