@@ -5,8 +5,8 @@
   "pilihan": [
     { "teks": "屋台", "benar": true },
     { "teks": "部屋", "benar": false },
-    { "teks": "家台", "benar": false },
-    { "teks": "屋代", "benar": false }
+    { "teks": "屋上", "benar": false },
+    { "teks": "舞台", "benar": false }
   ],
-  "penjelasan": "Soal ini berarti 'Membeli takoyaki di kedai kaki lima festival. Jika <jp>やたい</jp> ditulis dengan kanji, manakah yang tepat?'. Jawaban yang benar adalah <jp>屋台</jp> (<jp>やたい</jp>) karena gabungan kanji <jp>屋</jp> (<jp>や</jp>, toko/atap) dan <jp>台</jp> (<jp>たい</jp>, meja/stan) berarti gerobak atau stan makanan keliling. Pilihan <jp>部屋</jp> dibaca <jp>へや</jp> (kamar), sedangkan <jp>家台</jp> dan <jp>屋代</jp> bukan kosakata untuk stan makanan (<jp>家</jp> berarti rumah, dan <jp>代</jp> berarti pengganti/biaya)."
+  "penjelasan": "Kalimat soal ini berarti 'Membeli takoyaki di kedai kaki lima festival'. Penulisan kanji yang tepat untuk <jp>やたい</jp> adalah <jp>屋台</jp>, gabungan kanji <jp>屋</jp> (<jp>や</jp>, toko/atap) dan <jp>台</jp> (<jp>たい</jp>, meja/stan) yang berarti kedai kaki lima. Pilihan lain merupakan kosakata nyata yang berbagi salah satu kanjinya: <jp>部屋</jp> (<jp>へや</jp>, kamar), <jp>屋上</jp> (<jp>おくじょう</jp>, atap gedung), dan <jp>舞台</jp> (<jp>ぶたい</jp>, panggung)."
 }
