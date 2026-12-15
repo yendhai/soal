@@ -1,6 +1,6 @@
 {
   "label": ["Hanami"],
-  "gambar": "aq_kimono",
+  "situasi": { "gambar": "aq_kimono" },
   "pertanyaan": { "teks": "女の人は【きもの】を着ています。\n【きもの】を漢字で書くと、どれですか。" },
   "pilihan": [
     { "teks": "着物", "benar": true },
