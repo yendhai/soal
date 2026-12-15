@@ -1,0 +1,20 @@
+{
+  "label": "Sepayung berdua",
+  "situasi": {
+    "teks": "同じ会社の男の人と女の人が、仕事のあとで話しています。",
+    "gambar": ""
+  },
+  "audio": "ba",
+  "pertanyaan": {
+    "teks": "男の人は、傘を貸したあと、どうやって駅へ行くと言いましたか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "タクシーで行く", "gambar": "", "benar": false },
+    { "teks": "走って行く", "gambar": "", "benar": true },
+    { "teks": "バスで行く", "gambar": "", "benar": false },
+    { "teks": "歩いて行く", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Pria itu menyuruh rekannya memakai payungnya dan berkata akan berlari ke stasiun (<jp>僕は、走って駅まで行きますから</jp>). Pilihan <jp>歩いて行く</jp> adalah jebakan karena wanita itu belakangan menyebut jarak ke stasiun 10 menit berjalan kaki (<jp>歩いて10分</jp>).",
+  "transkrip": "女：あ、雨…。天気予報では、降らないと言っていたのに。\n男：山本さん、まだいたんですか。\n女：あ、田中さん。お疲れさまです。傘を持っていなくて、帰れないんです。\n男：それなら、僕の傘を貸しますよ。今日は、傘を2本持ってきたんです。\n女：えっ、いいんですか。ありがとうございます。\n男：えっと…あれ？1本しかない。朝、1本は家に忘れたみたいです。\n女：あらあら。\n男：でも、大丈夫です。山本さんが使ってください。僕は、走って駅まで行きますから。\n女：だめですよ。悪いです。それに、もう6時半で、暗くなってきましたし、雨も強いです。\n男：いや、でも…。\n女：そうだ。駅までは、歩いて10分ですよね。いっしょに入りませんか。\n男：えっ！？いっしょに、ですか。\n女：あらあら、顔が赤いですよ。\n男：い、いえ、そんなこと…。じゃあ、えっと、傘は僕が持ちます。\n女：ありがとうございます。じゃあ、行きましょう。"
+}
