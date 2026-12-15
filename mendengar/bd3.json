@@ -1,0 +1,20 @@
+{
+  "label": "Periksa ke dokter",
+  "situasi": {
+    "teks": "病院で、男の医者と女の人が話しています。",
+    "gambar": ""
+  },
+  "audio": "bd",
+  "pertanyaan": {
+    "teks": "女の人は、このあと、何をしますか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "会社に行く", "gambar": "", "benar": false },
+    { "teks": "会社に連絡する", "gambar": "", "benar": true },
+    { "teks": "お風呂に入る", "gambar": "", "benar": false },
+    { "teks": "友だちに連絡する", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Setelah dokter menyarankan untuk beristirahat 2 sampai 3 hari, wanita itu menjawab akan menghubungi kantornya (<jp>わかりました。会社に連絡します</jp>). Pilihan <jp>お風呂に入る</jp> salah karena dokter justru melarangnya mandi hari ini (<jp>今日は、お風呂に入らないで</jp>), sedangkan <jp>会社に行く</jp> dan <jp>友だちに連絡する</jp> adalah jebakan dari kata <jp>会社</jp> dan <jp>連絡します</jp>.",
+  "transkrip": "男：山本さん、どうぞ。今日は、どうしましたか。\n女：3日前から、のどが痛くて、せきも出ます。\n男：熱はありますか。\n女：はい。昨日の夜は、38度ありました。\n男：そうですか。ちょっとのどを見ますね。口を大きく開けてください。\n女：はい。\n男：のどが赤いですね。風邪だと思います。薬を出しますから、毎食後に飲んでください。\n女：何日分ですか。\n男：5日分です。それから、今日は、お風呂に入らないで、早く寝てください。\n女：明日は、会社を休んだほうがいいですか。\n男：そうですね。熱が下がるまで、2、3日休んでください。\n女：わかりました。会社に連絡します。\n男：お大事に。\n女：ありがとうございました。"
+}
