@@ -1,6 +1,6 @@
 {
   "label": ["Tanabata"],
-  "gambar": "as_bintang",
+  "situasi": { "gambar": "as_bintang" },
   "pertanyaan": { "teks": "二人は夜空のきれいな【ほし】を見ています。\n【ほし】を漢字で書くと、どれですか。" },
   "pilihan": [
     { "teks": "星", "benar": true },
