@@ -1,6 +1,6 @@
 {
   "label": ["Tanabata"],
-  "gambar": "as_bambu",
+  "situasi": { "gambar": "as_bambu" },
   "pertanyaan": { "teks": "【竹】の葉に願い事を書いた紙を飾ります。\n【竹】の読み方はどれですか。" },
   "pilihan": [
     { "teks": "たけ", "benar": true },
