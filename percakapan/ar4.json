@@ -1,0 +1,18 @@
+{
+  "label": "Apartement",
+  "situasi": {
+    "teks": "夏になって急に暑くなったのに、部屋のエアコンが（　　　　　）、冷たい風が出なくなりました。すぐに管理会社に電話して修理をお願いしました。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "壊してしまって", "gambar": "", "benar": false },
+    { "teks": "壊れてしまって", "gambar": "", "benar": true },
+    { "teks": "壊されてしまって", "gambar": "", "benar": false },
+    { "teks": "壊せてしまって", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Jawaban yang benar adalah <jp>壊れてしまって</jp> (<jp>こわれてしまって</jp>), yang artinya \"(AC-nya) telanjur rusak\". Secara tata bahasa level N4:\n- Karena kalimat memakai partikel subjek <jp>が</jp> (<jp>部屋のエアコンが</jp>) untuk menyatakan kondisi alat yang rusak dengan sendirinya tanpa tindakan perusakan sengaja oleh pelaku, kata kerja yang wajib dipakai adalah **kata kerja intransitif** <jp>壊れる</jp> (<jp>こわれる</jp>, rusak).\n- Akhiran <jp>〜てしまう</jp> menambahkan nuansa penyesalan atau ketidaknyamanan akibat kerusakan tersebut.\n\nAlasan pilihan lain salah (semuanya berasal dari kanji <jp>壊</jp>, tetapi menjebak pada jenis kata kerja dan perubahan bentuknya):\n1. <jp>壊してしまって</jp>: Dari kata kerja **transitif** <jp>壊す</jp> (<jp>こわす</jp>, merusak). Kata kerja transitif membutuhkan subjek pelaku manusia dan partikel objek <jp>を</jp> (<jp>私がエアコンを壊してしまいました</jp> = saya tidak sengaja merusak AC), bukan partikel <jp>が</jp>.\n2. <jp>壊されてしまって</jp>: Bentuk **pasif** (<jp>受身形</jp>) dari <jp>壊す</jp> (\"dirusak oleh seseorang\"). Tidak sesuai dengan konteks alat elektronik apartemen yang tiba-tiba macet/rusak sendiri saat cuaca panas.\n3. <jp>壊せてしまって</jp>: Bentuk **potensial** (<jp>可能形</jp>) dari <jp>壊す</jp> (\"bisa merusak\"), tidak masuk akal secara makna maupun tata bahasa."
+}
