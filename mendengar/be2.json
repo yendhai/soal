@@ -1,0 +1,20 @@
+{
+  "label": "Potong rambut di salon",
+  "situasi": {
+    "teks": "美容院で、男の人と店の女の人が話しています。",
+    "gambar": ""
+  },
+  "audio": "be",
+  "pertanyaan": {
+    "teks": "男の人は、いくら払いますか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "2,500円", "gambar": "", "benar": false },
+    { "teks": "3,000円", "gambar": "", "benar": false },
+    { "teks": "3,500円", "gambar": "", "benar": true },
+    { "teks": "4,500円", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Staf salon menyebutkan bahwa hari ini hanya potong rambut sehingga biayanya 3.500 yen (<jp>今日は、カットだけで、3,500円です</jp>). Pilihan <jp>2,500円</jp>, <jp>3,000円</jp>, dan <jp>4,500円</jp> adalah jebakan nominal harga yang mirip bunyinya dengan <jp>3,500円</jp>.",
+  "transkrip": "女：いらっしゃいませ。今日は、どうなさいますか。\n男：髪を切りたいんです。\n女：はい。どのくらい切りますか。\n男：全体的に短くしてください。でも、横と後ろは、あまり短くしないでください。\n女：かしこまりました。前髪は、どうしますか。\n男：前髪は、目にかからないぐらいでお願いします。\n女：はい、わかりました。それでは、シャンプーをしますね。\n男：お願いします。\n女：お疲れさまでした。こんな感じで、いかがですか。\n男：いいですね。ありがとうございます。\n女：今日は、カットだけで、3,500円です。\n男：はい。カードで払えますか。\n女：はい、大丈夫です。"
+}
