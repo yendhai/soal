@@ -1,0 +1,26 @@
+{
+  "label": ["Pabrik"],
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "社員食堂 ランチメニューのご案内",
+    "tabel": {
+      "kepala": ["メニュー", "値段", "食べられる曜日"],
+      "baris": [
+        ["日替わり定食", "500円", "毎日"],
+        ["カレーライス", "420円", "毎日"],
+        ["しょうゆラーメン", "480円", "月・水・金"],
+        ["うどんセット", "450円", "火・木"]
+      ]
+    },
+    "catatan": "※社員証を見せると、どのメニューも1つにつき50円安くなります。\n※毎月20日は「食堂の日」なので、カレーライスだけ半額になります。ただし、社員証の割引とは一緒に使えません。",
+    "isi": "工場の2階にある社員食堂のメニューと値段です。利用時間は11時30分から13時30分までです。"
+  },
+  "pertanyaan": { "teks": "田中さんとサントスさんは、6月20日に社員証を見せて、カレーライスを1つと、日替わり定食を1つ買いました。2人で全部でいくらですか。" },
+  "pilihan": [
+    { "teks": "610円", "benar": false },
+    { "teks": "660円", "benar": true },
+    { "teks": "710円", "benar": false },
+    { "teks": "820円", "benar": false }
+  ],
+  "penjelasan": "Pada tanggal 20, kari menjadi setengah harga (<jp>カレーライスだけ半額になります</jp>) yaitu 210 yen tanpa diskon kartu karyawan. Paket harian mendapat potongan 50 yen dari <jp>社員証を見せると、どのメニューも1つにつき50円安くなります</jp> menjadi 450 yen, sehingga totalnya 660 yen."
+}
