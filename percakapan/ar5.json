@@ -1,0 +1,18 @@
+{
+  "label": "Apartement",
+  "situasi": {
+    "teks": "今住んでいるアパートは壁が薄くて、夜になると隣の部屋のテレビの音がすごく聞こえます。引っ越す前に、もっとよく（　　　　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "調べるといいです", "gambar": "", "benar": false },
+    { "teks": "調べておきました", "gambar": "", "benar": false },
+    { "teks": "調べておけばよかったです", "gambar": "", "benar": true },
+    { "teks": "調べたほうがいいです", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Jawaban yang benar adalah <jp>調べておけばよかったです</jp> (<jp>しらべておけばよかったです</jp>), yang artinya \"seandainya saja dulu saya mengeceknya lebih teliti (menyesal sekarang)\". Dinding apartemen kayu di Jepang (<jp>アパート</jp>) sering kali tipis (<jp>壁が薄い</jp>) sehingga suara dari kamar sebelah mudah terdengar. Secara tata bahasa level N4, pola <jp>［Kata Kerja Bentuk-ば］＋よかったです</jp> (digabungkan dengan <jp>〜ておく</jp> untuk persiapan sebelum pindah) digunakan untuk mengungkapkan **penyesalan** atas hal yang tidak dilakukan di masa lalu.\n\nAlasan pilihan lain salah (semuanya memakai kata kerja <jp>調べる</jp> = mengecek/memeriksa, tetapi berbeda kala waktu dan fungsinya):\n1. <jp>調べるといいです</jp>: Pola <jp>〜といいです</jp> digunakan untuk memberikan saran kepada orang lain tentang hal yang akan dilakukan (\"sebaiknya mengecek\"), tidak cocok dengan keterangan waktu lampau <jp>引っ越す前に</jp> (sebelum pindah dulu).\n2. <jp>調べておきました</jp>: Berarti \"saya sudah mengeceknya lebih dulu sebagai persiapan\". Bertentangan dengan kenyataan bahwa pembicara baru menyadari dindingnya tipis setelah tinggal di sana.\n3. <jp>調べたほうがいいです</jp>: Pola saran <jp>〜たほうがいいです</jp> digunakan untuk menasihati tindakan saat ini atau masa depan (\"sebaiknya dicek\"), bukan untuk mengungkapkan penyesalan atas kejadian yang sudah terlewat."
+}
