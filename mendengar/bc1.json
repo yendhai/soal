@@ -1,0 +1,20 @@
+{
+  "label": "Sepayung berdua",
+  "situasi": {
+    "teks": "同じ会社の男の人と女の人が、仕事のあとで話しています。",
+    "gambar": ""
+  },
+  "audio": "ba",
+  "pertanyaan": {
+    "teks": "天気予報では、何と言っていましたか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "強い雨が降る", "gambar": "", "benar": false },
+    { "teks": "雨が降らない", "gambar": "", "benar": true },
+    { "teks": "夕方から雨が降る", "gambar": "", "benar": false },
+    { "teks": "少しだけ雨が降る", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Di awal percakapan, wanita itu mengeluh karena ramalan cuaca mengatakan tidak akan turun hujan (<jp>天気予報では、降らないと言っていたのに</jp>). Pilihan <jp>強い雨が降る</jp> dan <jp>夕方から雨が降る</jp> adalah jebakan dari kondisi cuaca sebenarnya saat itu, yaitu hari sudah mulai gelap dan hujan deras (<jp>もう6時半で、暗くなってきましたし、雨も強いです</jp>).",
+  "transkrip": "女：あ、雨…。天気予報では、降らないと言っていたのに。\n男：山本さん、まだいたんですか。\n女：あ、田中さん。お疲れさまです。傘を持っていなくて、帰れないんです。\n男：それなら、僕の傘を貸しますよ。今日は、傘を2本持ってきたんです。\n女：えっ、いいんですか。ありがとうございます。\n男：えっと…あれ？1本しかない。朝、1本は家に忘れたみたいです。\n女：あらあら。\n男：でも、大丈夫です。山本さんが使ってください。僕は、走って駅まで行きますから。\n女：だめですよ。悪いです。それに、もう6時半で、暗くなってきましたし、雨も強いです。\n男：いや、でも…。\n女：そうだ。駅までは、歩いて10分ですよね。いっしょに入りませんか。\n男：えっ！？いっしょに、ですか。\n女：あらあら、顔が赤いですよ。\n男：い、いえ、そんなこと…。じゃあ、えっと、傘は僕が持ちます。\n女：ありがとうございます。じゃあ、行きましょう。"
+}
