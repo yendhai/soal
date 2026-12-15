@@ -1,6 +1,6 @@
 {
   "label": ["Tsukimi"],
-  "gambar": "at_bulan",
+  "situasi": { "gambar": "at_bulan" },
   "pertanyaan": { "teks": "二人は縁側に座って【こんや】の満月を見ています。\n【こんや】を漢字で書くと、どれですか。" },
   "pilihan": [
     { "teks": "今夜", "benar": true },
