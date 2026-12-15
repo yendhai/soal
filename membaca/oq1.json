@@ -1,0 +1,26 @@
+{
+  "label": ["Halte"],
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "さくら病院前 バス停 時刻表（中央駅行き）",
+    "tabel": {
+      "kepala": ["時間", "平日（月〜金）", "土曜日", "日曜日・祝日"],
+      "baris": [
+        ["7時", "10　30　50", "15　45", "30"],
+        ["8時", "10　30　50", "15　45", "00　30"],
+        ["9時", "15　45", "20　50", "15　45"],
+        ["10時", "15　45", "20　50", "15　45"]
+      ]
+    },
+    "catatan": "※平日の7時50分と8時10分のバスは急行なので、中央駅まで15分で着きます。\n※雨の日は、道がこむため、どのバスもいつもより10分多くかかります。",
+    "isi": "さくら病院前のバス停から、中央駅へ行くバスの時刻表です。中央駅までは、ふつう20分かかります。"
+  },
+  "pertanyaan": { "teks": "雨の日の火曜日に、8時30分までに中央駅に着きたいです。さくら病院前のバス停で、いちばんおそくて何時のバスに乗らなければなりませんか。" },
+  "pilihan": [
+    { "teks": "7時30分のバス", "benar": false },
+    { "teks": "7時50分のバス", "benar": true },
+    { "teks": "8時10分のバス", "benar": false },
+    { "teks": "8時15分のバス", "benar": false }
+  ],
+  "penjelasan": "Pada hari hujan semua bus bertambah 10 menit (<jp>いつもより10分多くかかります</jp>), sehingga bus ekspres 8:10 baru tiba pukul 8:35 (15+10 menit) dan terlambat. Bus paling akhir yang tiba sebelum 8:30 adalah bus ekspres <jp>7時50分</jp> yang tiba pukul 8:15."
+}
