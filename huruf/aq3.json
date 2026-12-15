@@ -1,6 +1,6 @@
 {
   "label": ["Hanami"],
-  "gambar": "aq_yatai",
+  "situasi": { "gambar": "aq_yatai" },
   "pertanyaan": { "teks": "お祭りの【やたい】でたこ焼きを買います。\n【やたい】を漢字で書くと、どれですか。" },
   "pilihan": [
     { "teks": "屋台", "benar": true },
