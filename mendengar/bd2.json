@@ -1,0 +1,20 @@
+{
+  "label": "Periksa ke dokter",
+  "situasi": {
+    "teks": "病院で、男の医者と女の人が話しています。",
+    "gambar": ""
+  },
+  "audio": "bd",
+  "pertanyaan": {
+    "teks": "薬は、いつ飲みますか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "朝だけ", "gambar": "", "benar": false },
+    { "teks": "寝る前", "gambar": "", "benar": false },
+    { "teks": "毎食後", "gambar": "", "benar": true },
+    { "teks": "食事の前", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Dokter meminta pasien meminum obat setiap selesai makan (<jp>薬を出しますから、毎食後に飲んでください</jp>). Pilihan <jp>寝る前</jp> adalah jebakan dari saran dokter untuk tidur lebih cepat (<jp>早く寝てください</jp>), sedangkan <jp>食事の前</jp> berlawanan dengan aturan minum obat setelah makan.",
+  "transkrip": "男：山本さん、どうぞ。今日は、どうしましたか。\n女：3日前から、のどが痛くて、せきも出ます。\n男：熱はありますか。\n女：はい。昨日の夜は、38度ありました。\n男：そうですか。ちょっとのどを見ますね。口を大きく開けてください。\n女：はい。\n男：のどが赤いですね。風邪だと思います。薬を出しますから、毎食後に飲んでください。\n女：何日分ですか。\n男：5日分です。それから、今日は、お風呂に入らないで、早く寝てください。\n女：明日は、会社を休んだほうがいいですか。\n男：そうですね。熱が下がるまで、2、3日休んでください。\n女：わかりました。会社に連絡します。\n男：お大事に。\n女：ありがとうございました。"
+}
