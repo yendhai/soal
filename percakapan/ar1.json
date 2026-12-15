@@ -1,0 +1,18 @@
+{
+  "label": "Apartement",
+  "situasi": {
+    "teks": "不動産屋で部屋を探しています。駅から歩いて3分で、建物も新しくてとても（　　　　　）、家賃が思ったより安かったので、すぐに契約することにしました。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "きれいだのに", "gambar": "", "benar": false },
+    { "teks": "きれいなのに", "gambar": "", "benar": true },
+    { "teks": "きれいなので", "gambar": "", "benar": false },
+    { "teks": "きれいだったら", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Jawaban yang benar adalah <jp>きれいなのに</jp>, yang artinya \"padahal (bangunannya baru dan) sangat bersih/bagus\". Dalam kalimat ini, kondisi apartemen yang dekat stasiun dan bersih berlawanan dengan harganya yang murah (<jp>家賃が思ったより安かった</jp> = biaya sewanya lebih murah daripada yang dikira). Secara tata bahasa level N4:\n- Kata <jp>きれい</jp> termasuk golongan **kata sifat-<jp>な</jp>** (meskipun berakhiran huruf <jp>い</jp>).\n- Saat menyambung kata sifat-<jp>な</jp> bentuk non-lampau dengan <jp>のに</jp> (\"padahal / meskipun\"), wajib menggunakan <jp>な</jp> menjadi <jp>きれいなのに</jp>.\n\nAlasan pilihan lain salah (menjebak pada konjugasi kata sifat-<jp>な</jp> dan hubungan sebab-akibat):\n1. <jp>きれいだのに</jp>: Jebakan konjugasi paling sering muncul di JLPT N4. Kata sifat-<jp>な</jp> maupun kata benda **tidak boleh** memakai <jp>だ</jp> sebelum <jp>のに</jp>.\n2. <jp>きれいなので</jp>: Pola <jp>〜ので</jp> menyatakan hubungan sebab-akibat yang wajar (\"karena bersih, sewanya murah\"), padahal secara logika apartemen baru dan bersih biasanya mahal.\n3. <jp>きれいだったら</jp>: Bentuk pengandaian <jp>〜たら</jp> (\"kalau bersih\"), tidak sesuai karena pembicara sudah melihat kondisi apartemennya secara langsung dan memutuskan kontrak."
+}
