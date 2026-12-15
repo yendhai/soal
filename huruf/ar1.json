@@ -1,6 +1,6 @@
 {
   "label": ["Hari anak"],
-  "situasi": { "gambar": "as_bambu" },
+  "situasi": { "gambar": "ar_ikan" },
   "pertanyaan": { "teks": "庭に【さかな】の形をしたのぼりがあります。\n【さかな】を漢字で書くと、どれですか。" },
   "pilihan": [
     { "teks": "魚", "benar": true },
