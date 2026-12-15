@@ -1,0 +1,20 @@
+{
+  "label": "Periksa ke dokter",
+  "situasi": {
+    "teks": "病院で、男の医者と女の人が話しています。",
+    "gambar": ""
+  },
+  "audio": "bd",
+  "pertanyaan": {
+    "teks": "女の人は、いつから具合が悪いですか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "昨日から", "gambar": "", "benar": false },
+    { "teks": "二日前から", "gambar": "", "benar": false },
+    { "teks": "三日前から", "gambar": "", "benar": true },
+    { "teks": "一週間前から", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Wanita itu menjelaskan bahwa tenggorokannya sakit dan batuk sejak 3 hari yang lalu (<jp>3日前から、のどが痛くて、せきも出ます</jp>). Pilihan <jp>昨日から</jp> adalah jebakan dari waktu demamnya naik (<jp>昨日の夜は、38度ありました</jp>), sedangkan <jp>二日前から</jp> meniru saran istirahat 2 sampai 3 hari (<jp>2、3日休んでください</jp>).",
+  "transkrip": "男：山本さん、どうぞ。今日は、どうしましたか。\n女：3日前から、のどが痛くて、せきも出ます。\n男：熱はありますか。\n女：はい。昨日の夜は、38度ありました。\n男：そうですか。ちょっとのどを見ますね。口を大きく開けてください。\n女：はい。\n男：のどが赤いですね。風邪だと思います。薬を出しますから、毎食後に飲んでください。\n女：何日分ですか。\n男：5日分です。それから、今日は、お風呂に入らないで、早く寝てください。\n女：明日は、会社を休んだほうがいいですか。\n男：そうですね。熱が下がるまで、2、3日休んでください。\n女：わかりました。会社に連絡します。\n男：お大事に。\n女：ありがとうございました。"
+}
