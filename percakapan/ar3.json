@@ -1,0 +1,18 @@
+{
+  "label": "Apartement",
+  "situasi": {
+    "teks": "アパートに入居した日、管理人さんから「燃えるごみと燃えないごみはきちんと分けて、朝8時までに出す（　　　　　）」と注意を受けました。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "ために言われました", "gambar": "", "benar": false },
+    { "teks": "ように言われました", "gambar": "", "benar": true },
+    { "teks": "そうに言われました", "gambar": "", "benar": false },
+    { "teks": "ことに言われました", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Jawaban yang benar adalah <jp>ように言われました</jp> (<jp>ようにいわれました</jp>), yang artinya \"diberi tahu / diminta (oleh pengelola apartemen) supaya...\". Di apartemen Jepang (<jp>アパート</jp>), pemilahan sampah (<jp>ごみの分別</jp>) dan jam pembuangan diatur sangat ketat oleh pengelola (<jp>管理人さん</jp>). Secara tata bahasa level N4, pola <jp>［Kata Kerja Bentuk Kamus / Bentuk-ない］＋ように言う（言われる）</jp> digunakan untuk menyampaikan perintah, nasihat, atau peringatan secara tidak langsung.\n\nAlasan pilihan lain salah (menjebak pada kemiripan tata bahasa N4 yang berakhiran partikel <jp>に</jp>):\n1. <jp>ために言われました</jp>: Pola <jp>〜ために</jp> menyatakan tujuan langsung (\"demi mengeluarkan sampah\"), bukan pola kutipan tidak langsung untuk menyampaikan pesan atau aturan dari pengelola.\n2. <jp>そうに言われました</jp>: Bentuk <jp>〜そう</jp> menyatakan dugaan berdasarkan penglihatan atau kabar angin, tidak dapat digunakan setelah bentuk kamus <jp>出す</jp> untuk menyampaikan instruksi.\n3. <jp>ことに言われました</jp>: Tidak membentuk pola tata bahasa yang benar dalam bahasa Jepang (pola yang ada adalah <jp>〜ことになっています</jp> untuk aturan, bukan <jp>〜ことに言われる</jp>)."
+}
