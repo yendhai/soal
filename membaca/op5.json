@@ -1,0 +1,16 @@
+{
+  "label": ["Pabrik"],
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "工場で働いてみて",
+    "isi": "私は去年4月から、自動車の部品を作る工場で働いています。\n働く前は、工場の仕事は毎日同じことのくり返しで、つまらないと思っていました。\nたしかに、最初の2か月は、ずっと立って機械を動かすのが大変で、足がとても痛かったです。\nでも、仕事に慣れてくると、どうすればもっと速く、きれいに作れるか考えるのがおもしろくなりました。\n先月、私が考えた並べ方をみんなが使うようになって、作業の時間が少し短くなりました。\n先輩たちも親切で、わからないことを聞くと、いつでもていねいに教えてくれます。\nただ、夏は工場の中がとても暑くて、水をたくさん飲まなければなりません。\nそれでも、自分の作った部品が車に使われていると思うと、とてもうれしいです。"
+  },
+  "pertanyaan": { "teks": "この人は、今の工場の仕事について、どのように思っていますか。" },
+  "pilihan": [
+    { "teks": "毎日同じことのくり返しで、つまらないと思っている", "benar": false },
+    { "teks": "速くきれいに作る方法を考えるのがおもしろいと思っている", "benar": true },
+    { "teks": "先輩に質問しにくくて、大変だと思っている", "benar": false },
+    { "teks": "夏も工場の中がすずしくて、働きやすいと思っている", "benar": false }
+  ],
+  "penjelasan": "Penulis awalnya mengira pekerjaan pabrik membosankan, tetapi setelah terbiasa ia menulis <jp>どうすればもっと速く、きれいに作れるか考えるのがおもしろくなりました</jp>. Di musim panas pabrik justru sangat panas dan para seniornya ramah saat ditanya."
+}
