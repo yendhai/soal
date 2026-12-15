@@ -1,6 +1,6 @@
 {
   "label": ["Tsukimi"],
-  "gambar": "at_teh",
+  "situasi": { "gambar": "at_teh" },
   "pertanyaan": { "teks": "だんごを食べながら、【あつい】お茶を飲みます。\n【あつい】を漢字で書くと、どれですか。" },
   "pilihan": [
     { "teks": "熱い", "benar": true },
