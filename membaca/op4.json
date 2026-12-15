@@ -1,0 +1,16 @@
+{
+  "label": ["Pabrik"],
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "作業室に入る前の手順",
+    "isi": "食品を作る作業室に入るときは、決められた順番で準備をしなければなりません。\nまず、更衣室で作業服に着替えて、髪の毛が外に出ないようにネットとぼうしをかぶります。\n時計や指輪などのアクセサリーは、全部ロッカーに入れておきます。\n次に、作業室の前の部屋で、専用のブラシを使って作業服のごみを取り、せっけんで手をよく洗います。\n手を洗ったら、紙タオルで水をふいてから、アルコールで手を消毒します。\nそれから、エアーシャワーの部屋に入って、30秒間、風を体に当てます。\nエアーシャワーが終わったら、すぐに作業室に入ることができます。\nただし、一度外に出てトイレに行ったときは、手洗いからもう一度やり直さなければなりません。"
+  },
+  "pertanyaan": { "teks": "せっけんで手を洗ったあと、次に何をしますか。" },
+  "pilihan": [
+    { "teks": "作業服のごみをブラシで取る", "benar": false },
+    { "teks": "アルコールで手を消毒する", "benar": false },
+    { "teks": "エアーシャワーの部屋に入る", "benar": false },
+    { "teks": "紙タオルで水をふく", "benar": true }
+  ],
+  "penjelasan": "Setelah mencuci tangan dengan sabun, langkah berikutnya tertulis pada kalimat <jp>手を洗ったら、紙タオルで水をふいてから、アルコールで手を消毒します</jp>. Disinfeksi alkohol dan air shower dilakukan setelah air dikeringkan."
+}
