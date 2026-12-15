@@ -1,6 +1,6 @@
 {
   "label": ["Tanabata"],
-  "gambar": "as_kanojo",
+  "situasi": { "gambar": "as_kanojo" },
   "pertanyaan": { "teks": "【かのじょ】は浴衣を着てお祭りに行きます。\n【かのじょ】を漢字で書くと、どれですか。" },
   "pilihan": [
     { "teks": "彼女", "benar": true },
