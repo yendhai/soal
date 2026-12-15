@@ -1,6 +1,6 @@
 {
   "label": ["Hanami"],
-  "gambar": "aq_shokuji",
+  "situasi": { "gambar": "aq_shokuji" },
   "pertanyaan": { "teks": "桜の下でみんなで【食事】をします。\n【食事】の読み方はどれですか。" },
   "pilihan": [
     { "teks": "しょくじ", "benar": true },
