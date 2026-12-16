@@ -1,0 +1,20 @@
+{
+  "label": "Rencana makan malam",
+  "situasi": {
+    "teks": "外を歩きながら、友だちの男の人と女の人が話しています。",
+    "gambar": ""
+  },
+  "audio": "bi",
+  "pertanyaan": {
+    "teks": "ケンジさんは、何時ごろ女の人の家に来ますか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "4時ごろ", "gambar": "", "benar": false },
+    { "teks": "4時半ごろ", "gambar": "", "benar": false },
+    { "teks": "6時ごろ", "gambar": "", "benar": false },
+    { "teks": "6時半ごろ", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Wanita itu meminta pria tersebut memberi tahu Kenji agar datang sekitar pukul 18.30 (<jp>6時半ごろに来てって伝えて</jp>). Pilihan <jp>4時半ごろ</jp> adalah jebakan karena itu merupakan jam saat mereka sedang berbicara (<jp>今4時半だから</jp>).",
+  "transkrip": "女：うう、今日は本当に寒いね。さっきから雪も降ってきたよ。\n男：うん、今年初めての雪だね。あ、手袋、忘れたの？手がすごく赤くなってるよ。\n女：そうなんだ。急いで家を出たから、玄関に置いてきちゃった。\n男：それは寒いね。あそこに小さい店があるから、温かい飲み物でも買おうか。\n女：いいね！私はココアにするよ。\n男：じゃあ、僕は熱いコーヒーにするよ。あ、今日の晩ご飯、どうする？\n女：こんなに寒い日は、鍋がいいと思わない？うちで作って食べようよ。\n男：最高だね！何の鍋にする？キムチ鍋？\n女：うーん、辛いのはちょっと苦手なんだ。とり肉と野菜の鍋はどう？\n男：いいね、それにしよう。じゃあ、今から駅前のスーパーで材料を買っていこう。\n女：うん。白菜とねぎと、それからとり肉が必要だね。あ、豆腐も忘れないでね。\n男：わかった。ねえ、ケンジも呼ぶ？さっき暇だってメッセージが来たんだ。\n女：もちろん！3人で食べたほうが楽しいよ。今4時半だから、6時半ごろに来てって伝えて。\n男：了解。じゃあ、飲み物を買ったら、すぐスーパーへ行こう。"
+}
