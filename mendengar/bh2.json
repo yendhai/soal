@@ -1,0 +1,20 @@
+{
+  "label": "Rencana liburan musim panas",
+  "situasi": {
+    "teks": "会社で、男の人と女の人が話しています。",
+    "gambar": ""
+  },
+  "audio": "bh",
+  "pertanyaan": {
+    "teks": "次の会議は、何時からですか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "1時", "gambar": "", "benar": false },
+    { "teks": "1時5分", "gambar": "", "benar": false },
+    { "teks": "1時15分", "gambar": "", "benar": true },
+    { "teks": "1時35分", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Pria itu mengingatkan bahwa rapat berikutnya dimulai pukul 13.15 (<jp>次の会議、1時15分からでしたよね</jp>) dan wanita itu membenarkannya. Pilihan <jp>1時</jp> adalah waktu saat mereka berbicara (<jp>もうすぐ1時ですね</jp>), sedangkan <jp>1時5分</jp> dan <jp>1時35分</jp> adalah jebakan dari angka durasi jalan kaki (<jp>5分</jp>) dan suhu udara (<jp>35度</jp>).",
+  "transkrip": "女：佐藤さん、今日も本当に暑いですね。さっき天気予報を見たら、35度になるそうですよ。\n男：35度ですか。外を5分歩いただけなのに、すごく汗をかきました。\n女：わかります。水分をよく取らないといけませんね。あ、冷たい麦茶がありますけど、飲みますか。\n男：ありがとうございます。いただきます。冷たくておいしいですね。\n女：ところで、佐藤さんは来月の夏休み、どこかへ行きますか。\n男：ええと、休みは8月13日から16日までの4日間ですよね。僕は田舎へ帰るつもりです。\n女：いいですね！ご実家は、どちらですか。\n男：長野県です。山が多いから、東京よりずっと涼しいんですよ。鈴木さんは、どうですか。\n女：私は、友だちと沖縄へ行く予定です。きれいな海で泳ぎたいんです。\n男：わあ、沖縄ですか！いいですね。何日間ぐらい行くんですか。\n女：2泊3日です。飛行機のチケットは、もう先月予約しました。\n男：準備が早いですね。あ、沖縄は日差しが強いから、帽子を持っていったほうがいいですよ。\n女：そうですね。帰りに駅の前の店で、白い帽子を買うつもりです。\n男：あ、もうすぐ1時ですね。次の会議、1時15分からでしたよね。\n女：あっ、そうでした！じゃあ、資料を取りに行ってきます。\n男：はい、僕は先に会議室へ行っていますね。"
+}
