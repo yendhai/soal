@@ -1,0 +1,20 @@
+{
+  "label": "Rencana melihat daun musim gugur",
+  "situasi": {
+    "teks": "友だちの男の人と女の人が、日曜日の予定について話しています。",
+    "gambar": ""
+  },
+  "audio": "bk",
+  "pertanyaan": {
+    "teks": "二人は、日曜日の何時に待ち合わせをしますか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "8時", "gambar": "", "benar": false },
+    { "teks": "8時15分", "gambar": "", "benar": false },
+    { "teks": "8時半", "gambar": "", "benar": true },
+    { "teks": "8時45分", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Wanita itu mengajak bertemu pukul 08.30 pagi di depan pintu utara stasiun (<jp>朝の8時半に、駅の北口の前で待ち合わせしよう</jp>). Pilihan <jp>8時45分</jp> adalah jebakan karena jam tersebut adalah jadwal keberangkatan keretanya (<jp>電車は8時45分発だから</jp>).",
+  "transkrip": "女：ねえ、今週の日曜日、紅葉を見に行く約束、覚えてる？\n男：もちろん覚えてるよ。すごく楽しみにしてるんだ。\n女：どうやって行こうか。車で行く？それとも電車？\n男：日曜日は道が込むと思うから、電車のほうがいいよ。\n女：そうだね。じゃあ、朝の8時半に、駅の北口の前で待ち合わせしよう。\n男：わかった。電車は8時45分発だから、遅れないように気をつけるよ。\n女：山の上は、もう寒いかな。\n男：うん、天気予報では12度ぐらいだって。風もあるから、厚いセーターを持っていったほうがいいよ。\n女：教えてくれてありがとう。じゃあ、セーターと軽い上着を持っていくね。\n男：あ、昼ご飯はどうする？駅の近くで弁当を買っていく？\n女：山の途中に、おいしいそば屋があるんだって！そこで食べない？\n男：いいね！温かいそば、秋にぴったりだね。\n女：うん。帰りに、お土産に焼き芋か栗のお菓子も買いたいな。\n男：じゃあ、カメラの充電も忘れないようにしないとね。\n女：本当だね。晴れるといいなあ！"
+}
