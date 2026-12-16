@@ -1,0 +1,20 @@
+{
+  "label": "Pantai",
+  "situasi": {
+    "teks": "海で、友だちの男の人と女の人が話しています。",
+    "gambar": ""
+  },
+  "audio": "bl",
+  "pertanyaan": {
+    "teks": "二人は、何時に海を出ますか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "12時", "gambar": "", "benar": false },
+    { "teks": "4時", "gambar": "", "benar": true },
+    { "teks": "4時半", "gambar": "", "benar": false },
+    { "teks": "5時", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Wanita itu menjelaskan bahwa bus pulang berangkat pukul 16.30 sehingga mereka harus meninggalkan pantai pada pukul 16.00 (<jp>4時半だよ。だから、4時にはここを出ないとね</jp>). Pilihan <jp>4時半</jp> adalah jebakan dari jadwal keberangkatan busnya, sedangkan <jp>12時</jp> adalah waktu makan siang mereka (<jp>12時ごろにそこで焼きそばを食べよう</jp>).",
+  "transkrip": "女：わあ、海がすごくきれいだね！風も気持ちいいよ。\n男：本当だね。天気がよくてよかったよ。よし、青いパラソルの下に荷物を置いたよ。\n女：うん、ありがとう。泳ぐ前に、日焼け止めを塗らないとね。\n男：あっ、しまった！家に忘れちゃった。\n女：やっぱり。でも大丈夫、私が持ってきたから貸してあげるよ。\n男：ありがとう、助かったよ。じゃあ、泳いだあと、昼ご飯はどうする？\n女：あそこに海の家があるね。焼きそばとか、かき氷とか売ってるかな。\n男：いいね！じゃあ、12時ごろにそこで焼きそばを食べよう。\n女：うん、楽しみ！あ、飲み物も買っておこうか。\n男：そうだね。あそこの自動販売機で、お茶を2本買ってくるよ。\n女：ありがとう。私、ここで待ってるね。あ、お茶は冷たいのにしてね。\n男：わかった。あ、帰りのバスは何時だったっけ？\n女：ええと、4時半だよ。だから、4時にはここを出ないとね。\n男：了解。じゃあ、飲み物を買ったら、すぐ泳ぎに行こう！"
+}
