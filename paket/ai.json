@@ -1,9 +1,0 @@
-{
-  "judul": "Paket 9",
-  "jenis": "JFT",
-  "menit": 60,
-  "huruf": ["ai5.json", "ac2.json", "al1.json", "at5.json", "aj2.json", "af4.json", "ae8.json", "ar3.json", "an2.json", "am6.json", "ab7.json", "ad6.json", "aq1.json", "aa8.json", "ah5.json"],
-  "percakapan": ["ay2.json", "at5.json", "aq1.json", "av2.json", "au2.json", "am3.json", "ae1.json", "an4.json", "aj4.json", "al5.json", "ax2.json", "aw1.json", "ar2.json"],
-  "mendengar": ["ae1.json", "as1.json", "ag3.json", "bc1.json", "ai2.json", "ad2.json", "aq1.json", "ap3.json", "aa1.json", "ac2.json", "ah3.json", "ar3.json"],
-  "membaca": ["oq2.json", "al6.json", "ao3.json", "ai4.json", "ag6.json", "ah3.json", "ab6.json", "am4.json", "ae6.json", "ak2.json"]
-}
