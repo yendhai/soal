@@ -1,0 +1,20 @@
+{
+  "label": "Obrolan di pagi musim semi",
+  "situasi": {
+    "teks": "アパートの前で、男の人と女の人が話しています。",
+    "gambar": ""
+  },
+  "audio": "bj",
+  "pertanyaan": {
+    "teks": "女の人は、チューリップを全部で何本買うつもりですか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "二本", "gambar": "", "benar": false },
+    { "teks": "三本", "gambar": "", "benar": false },
+    { "teks": "六本", "gambar": "", "benar": true },
+    { "teks": "八本", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Wanita itu berencana membeli bunga tulip berwarna merah dan kuning masing-masing 3 tangkai, sehingga totalnya 6 tangkai (<jp>赤いのと黄色いのを、3本ずつ買おうかなと思っています</jp>). Pilihan <jp>三本</jp> adalah jebakan bagi yang terlewat kata <jp>ずつ</jp> (masing-masing), sedangkan <jp>二本</jp> meniru jumlah dua warna bunganya.",
+  "transkrip": "女：鈴木さん、おはようございます。今日は本当に暖かいですね。\n男：おはようございます、高橋さん。やっと春らしくなりましたね。もう厚いコートはいりませんね。\n女：そうですね。私も今日から薄いジャケットにしました。あ、鈴木さん、マスクをしていますね。かぜですか。\n男：いえ、かぜじゃないんです。花粉症なんです。毎年3月と4月は、くしゃみが止まらなくて大変ですよ。\n女：それは大変ですね。病院へ行きましたか。\n男：ええ、先週行きました。でも、飲み薬がもうすぐなくなるんです。\n女：そうですか。じゃあ、今日も病院へ行くんですか。\n男：いえ、病院は水曜日が休みなので、今日は駅の前の薬局で目薬だけ買いに行きます。\n女：そうなんですね。お大事にしてください。\n男：ありがとうございます。高橋さんは、これからどこかへお出かけですか。\n女：はい、近くの花屋へ行こうと思っています。ベランダで育てる花を買いたいんです。\n男：いいですね！どんな花を買うんですか。\n女：チューリップを買うつもりです。赤いのと黄色いのを、3本ずつ買おうかなと思っています。\n男：きれいでしょうね。あ、駅前まで方向が同じですから、途中まで一緒に行きませんか。\n女：ええ、ぜひ。あ、ちょっと待ってください。エコバッグを忘れました。すぐ取ってきますね。\n男：はい、ここで待っていますよ。"
+}
