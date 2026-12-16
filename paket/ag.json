@@ -1,0 +1,9 @@
+{
+  "judul": "Paket 7",
+  "jenis": "JFT",
+  "menit": 60,
+  "huruf": ["af1.json", "al5.json", "ar1.json", "ag7.json", "ab3.json", "ae7.json", "ac3.json", "aq4.json", "ad7.json", "aj4.json", "as1.json", "ao3.json", "aa5.json", "ap3.json", "an7.json"],
+  "percakapan": ["ax4.json", "ac5.json", "ao1.json", "av1.json", "af1.json", "ab4.json", "an1.json", "au3.json", "as4.json", "aq3.json", "ar1.json", "aa1.json", "aj3.json"],
+  "mendengar": ["au1.json", "aj3.json", "ag2.json", "ah1.json", "ap2.json", "ad3.json", "bg1.json", "af3.json", "av1.json", "be2.json", "bi2.json", "ba2.json"],
+  "membaca": ["al4.json", "af1.json", "an3.json", "ai1.json", "ag5.json", "aj2.json", "ah5.json", "op3.json", "ae5.json", "ao2.json"]
+}

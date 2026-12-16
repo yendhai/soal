@@ -1,0 +1,9 @@
+{
+  "judul": "Paket 10",
+  "jenis": "JFT",
+  "menit": 60,
+  "huruf": ["ap7.json", "ad3.json", "ar7.json", "ag5.json", "ae3.json", "ao1.json", "ak7.json", "aq7.json", "aa3.json", "ai4.json", "ah4.json", "am7.json", "an4.json", "ab5.json", "as3.json"],
+  "percakapan": ["ae5.json", "ao4.json", "ar5.json", "aw5.json", "al3.json", "ak2.json", "ab3.json", "au6.json", "aj5.json", "ax1.json", "ai2.json", "ad4.json", "ap4.json"],
+  "mendengar": ["ai1.json", "ae3.json", "ay1.json", "ab2.json", "ar2.json", "av2.json", "ah2.json", "bc3.json", "aq2.json", "au3.json", "aw4.json", "ak1.json"],
+  "membaca": ["ah4.json", "ae4.json", "ag4.json", "af3.json", "aj6.json", "op4.json", "ao4.json", "aa5.json", "am2.json", "an5.json"]
+}
