@@ -1,0 +1,20 @@
+{
+  "label": "Pulang kerja",
+  "situasi": {
+    "teks": "家で、男の人と女の人が話しています。",
+    "gambar": ""
+  },
+  "audio": "bm",
+  "pertanyaan": {
+    "teks": "男の人は、どうして明日早く出かけますか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "朝早く会議があるから", "gambar": "", "benar": false },
+    { "teks": "大阪に旅行に行くから", "gambar": "", "benar": false },
+    { "teks": "大阪に出張するから", "gambar": "", "benar": true },
+    { "teks": "仕事が終わらなかったから", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Pria itu meminta dibangunkan pukul 6 karena besok ia berangkat pagi untuk dinas ke Osaka (<jp>明日は朝早く出かけるから</jp> dan <jp>明日は大阪に出張なんだ</jp>). Pilihan <jp>大阪に旅行に行くから</jp> adalah jebakan liburan ke kota yang sama, sedangkan <jp>朝早く会議があるから</jp> dan <jp>仕事が終わらなかったから</jp> memelintir kata <jp>会議</jp> dan <jp>仕事</jp> dari kejadian hari ini.",
+  "transkrip": "男：ただいま。\n女：おかえりなさい。今日は遅かったね。\n男：うん、会議が長くて、仕事が終わるのが8時になったんだ。\n女：お疲れさま。ごはんは食べた？\n男：まだ。何かある？\n女：今日はカレーを作ったよ。すぐ温めるね。\n男：ありがとう。でも、先にお風呂に入りたいな。汗をかいたから。\n女：わかった。お風呂はもうわいてるよ。上がったら、ごはんにしよう。\n男：助かるよ。あ、明日は朝早く出かけるから、6時に起こしてくれる？\n女：6時？早いね。何かあるの？\n男：明日は大阪に出張なんだ。\n女：そうか。じゃあ、今日は早く寝たほうがいいね。\n男：そうだね。そうする。"
+}
