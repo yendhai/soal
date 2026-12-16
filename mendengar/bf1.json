@@ -1,0 +1,20 @@
+{
+  "label": "Persiapan melihat sakura",
+  "situasi": {
+    "teks": "公園で、同じ会社の男の人と女の人が話しています。",
+    "gambar": ""
+  },
+  "audio": "bf",
+  "pertanyaan": {
+    "teks": "みんなは、何時に集まりますか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "10時", "gambar": "", "benar": false },
+    { "teks": "10時半", "gambar": "", "benar": false },
+    { "teks": "11時", "gambar": "", "benar": false },
+    { "teks": "11時半", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Pria itu mengatakan bahwa peserta lain berencana berkumpul pada pukul 11.30 (<jp>11時半に集まる予定です</jp>). Pilihan <jp>10時半</jp> adalah jebakan karena itu adalah waktu kedatangan mereka untuk mengambil tempat (<jp>10時半に来てよかったですよ</jp>).",
+  "transkrip": "女：田中さん、おはようございます。桜、すごくきれいに咲いていますね。\n男：おはようございます。本当にきれいですね。今日は暖かいから、お花見にちょうどいいですよ。\n女：そうですね。いい場所が取れてよかったです。\n男：ええ、10時半に来てよかったですよ。池の近くは人気がありますからね。\n女：ほかの人は、何時に来ますか。\n男：11時半に集まる予定です。全部で8人になりますよ。\n女：じゃあ、まだ1時間ぐらいありますね。あ、お弁当はどうするんですか。\n男：お弁当は山田さんが買ってきてくれます。私は、お茶とお菓子を持ってきました。\n女：ありがとうございます。私は、サンドイッチを作ってきましたよ。\n男：わあ、楽しみですね！あ、すみません、紙コップはありますか。\n女：あっ、いけません！紙コップを買うのを忘れてしまいました。\n男：大丈夫ですよ。公園の入口の近くにコンビニがありますから、私が今から買ってきます。\n女：すみません、お願いします。あ、ゴミ袋も一緒に買ってきてもらえますか。\n男：わかりました。じゃあ、すぐ行ってきますね。"
+}
