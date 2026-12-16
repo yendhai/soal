@@ -1,0 +1,8 @@
+{
+  "judul": "Paket 3",
+  "menit": 60,
+  "huruf": ["ag2.json", "ap4.json", "af6.json", "ae4.json", "ak1.json", "ah7.json", "ao5.json", "ad5.json", "ar6.json", "aq3.json", "aa1.json", "am1.json", "at7.json", "ac6.json", "as6.json"],
+  "percakapan": ["aq2.json", "ap3.json", "ag2.json", "ak4.json", "aa3.json", "ao2.json", "au4.json", "ar4.json", "as2.json", "af2.json", "ax5.json", "am2.json", "ad2.json"],
+  "mendengar": ["bg2.json", "bd3.json", "aw1.json", "bj3.json", "aa6.json", "as2.json", "bl1.json", "ad1.json", "aq3.json", "ab3.json", "al1.json", "bh3.json"],
+  "membaca": ["ah1.json", "an1.json", "oq1.json", "ak8.json", "ab1.json", "ad4.json", "al1.json", "ac3.json", "aa6.json", "ae3.json"]
+}

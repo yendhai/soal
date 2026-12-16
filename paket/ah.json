@@ -1,0 +1,8 @@
+{
+  "judul": "Paket 8",
+  "menit": 60,
+  "huruf": ["ab4.json", "aq6.json", "af7.json", "ah3.json", "as5.json", "ae1.json", "at3.json", "ar2.json", "am5.json", "ai1.json", "an5.json", "ag4.json", "ac4.json", "al6.json", "ad2.json"],
+  "percakapan": ["ak3.json", "af4.json", "at4.json", "as1.json", "ag3.json", "ah2.json", "aq4.json", "aw6.json", "au1.json", "ad5.json", "ac1.json", "ap5.json", "ay1.json"],
+  "mendengar": ["bb2.json", "ay2.json", "ai4.json", "bl2.json", "bj2.json", "ab1.json", "be1.json", "at3.json", "bf2.json", "an3.json", "aa5.json", "am3.json"],
+  "membaca": ["ah6.json", "ak5.json", "oq3.json", "an4.json", "ae1.json", "al8.json", "aa1.json", "af2.json", "ab5.json", "ad3.json"]
+}
