@@ -1,0 +1,20 @@
+{
+  "label": "Tsukimi",
+  "situasi": {
+    "teks": "家で、男の人と女の人が話しています。",
+    "gambar": ""
+  },
+  "audio": "bg",
+  "pertanyaan": {
+    "teks": "男の人は、どうして和菓子屋で団子を買いましたか。",
+    "gambar": ""
+  },
+  "pilihan": [
+    { "teks": "和菓子屋のほうが安いから", "gambar": "", "benar": false },
+    { "teks": "スーパーの団子が売り切れていたから", "gambar": "", "benar": true },
+    { "teks": "駅の前にスーパーがないから", "gambar": "", "benar": false },
+    { "teks": "15個入りがスーパーになかったから", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Pria itu mengatakan dango di supermarket sudah habis terjual sehingga ia membelinya di toko kue tradisional Jepang depan stasiun (<jp>スーパーはもう売り切れてたんだ。だから、駅の前の和菓子屋で買ったよ</jp>). Pilihan <jp>15個入りがスーパーになかったから</jp> dan <jp>和菓子屋のほうが安いから</jp> adalah jebakan dari detail isi <jp>15個入り</jp> dan harga <jp>900円</jp> yang disebut setelahnya.",
+  "transkrip": "男：ただいま！月見団子、買ってきたよ。\n女：おかえり！わあ、おいしそう。スーパーで買ったの？\n男：ううん、スーパーはもう売り切れてたんだ。だから、駅の前の和菓子屋で買ったよ。\n女：へえ、人気があるんだね。いくつ入ってるの？\n男：十五夜だから、15個入りにしたよ。全部で900円だった。\n女：ちょうどいいね。私は花屋ですすきを買ってきたよ。ほら、あそこに飾ったの。\n男：わあ、きれい！お月見らしくなったね。\n女：さっき外を見たら、少し雲が出てたんだよね。今夜、月が見えるかな。\n男：大丈夫だよ。さっき帰ってくるとき、もう雲がなくなって、きれいな満月が見えてたから。\n女：本当？よかった！じゃあ、今6時半だから、7時になったらベランダで食べよう。\n男：うん、いいね。それまでに、僕がベランダに小さいテーブルといすを出しておくよ。\n女：ありがとう。じゃあ、私は温かいお茶を入れておくね。\n男：あ、写真も撮りたいな。カメラ、どこにあるか知ってる？\n女：居間の棚の上にあるよ。充電もしてあるから、すぐ使えるよ。\n男：助かるよ！じゃあ、さっそく準備しよう。"
+}
