@@ -8,5 +8,5 @@
     { "teks": "女の人はつくえに座って、手紙を書いています。", "benar": false },
     { "teks": "女の人は窓を開けて、外の家を見ています。", "benar": false }
   ],
-  "penjelasan": "Pada gambar, perempuan tersebut sedang duduk di kursi (<jp>いすに座って</jp>) sambil membaca buku (<jp>本を読んでいます</jp>). Pilihan lain salah karena ia tidak berdiri (<jp>立って</jp>), tidak menulis surat (<jp>手紙を書いて</jp>), dan tidak melihat ke luar jendela."
+  "penjelasan": "Kalimat soal:\n<jp>絵の説明として正しいものはどれですか。</jp>\nArtinya: \"Manakah penjelasan yang benar mengenai gambar?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>女の人はいすに座って、本を読んでいます。</jp>: Artinya \"Perempuan itu sedang duduk di kursi dan membaca buku.\" Pada gambar, perempuan tersebut memang sedang duduk di kursi (<jp>いすに座って</jp>) sambil membaca buku (<jp>本を読んでいます</jp>).\n\nJawaban lain:\n• <jp>女の人は本棚の前に立って、本を選んでいます。</jp>: Artinya \"Perempuan itu sedang berdiri di depan rak buku dan memilih buku.\" Salah karena ia tidak sedang berdiri (<jp>立って</jp>).\n• <jp>女の人はつくえに座って、手紙を書いています。</jp>: Artinya \"Perempuan itu sedang duduk di meja dan menulis surat.\" Salah karena ia tidak sedang menulis surat (<jp>手紙を書いて</jp>).\n• <jp>女の人は窓を開けて、外の家を見ています。</jp>: Artinya \"Perempuan itu membuka jendela dan melihat rumah di luar.\" Salah karena ia tidak sedang melihat ke luar jendela."
 }
