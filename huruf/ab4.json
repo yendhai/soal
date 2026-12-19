@@ -7,5 +7,5 @@
     { "teks": "りょうり", "benar": false },
     { "teks": "しゅうり", "benar": false }
   ],
-  "penjelasan": "Jawaban yang benar adalah <jp>せんたく</jp> (<jp>洗濯</jp>), yang artinya \"mencuci pakaian\". Kata ini terdiri dari kanji <jp>洗</jp> (mencuci/membasuh) dan <jp>濯</jp> (membilas). Arti kalimat soal: \"Pada hari Minggu, saya mencuci pakaian.\"\n\nAlasan pilihan lain salah (semuanya adalah kosakata kegiatan rumah tangga dengan pasangan 2 kanji yang berbeda):\n1. <jp>そうじ</jp>: Ditulis dengan kanji <jp>掃除</jp>, artinya \"bersih-bersih\" atau \"membersihkan\".\n2. <jp>りょうり</jp>: Ditulis dengan kanji <jp>料理</jp>, artinya \"memasak\" atau \"masakan\".\n3. <jp>しゅうり</jp>: Ditulis dengan kanji <jp>修理</jp>, artinya \"memperbaiki\" atau \"reparasi\"."
+  "penjelasan": "Kalimat soal:\n<jp>日曜日に【洗濯】をします。</jp>\nArtinya: \"Pada hari Minggu, saya mencuci pakaian.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>せんたく</jp> (<jp>洗濯</jp>): Artinya \"mencuci pakaian\". Kata ini terdiri dari kanji <jp>洗</jp> (mencuci/membasuh) dan <jp>濯</jp> (membilas).\n\nJawaban lain:\n• <jp>そうじ</jp>: Ditulis dengan kanji <jp>掃除</jp>, artinya \"bersih-bersih\" atau \"membersihkan\".\n• <jp>りょうり</jp>: Ditulis dengan kanji <jp>料理</jp>, artinya \"memasak\" atau \"masakan\".\n• <jp>しゅうり</jp>: Ditulis dengan kanji <jp>修理</jp>, artinya \"memperbaiki\" atau \"reparasi\"."
 }
