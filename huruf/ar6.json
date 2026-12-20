@@ -7,5 +7,5 @@
     { "teks": "じんみん", "benar": false },
     { "teks": "くにたみ", "benar": false }
   ],
-  "penjelasan": "Kalimat soal ini berarti 'Tanggal 5 Mei adalah hari libur nasional bagi warga negara Jepang'. Cara baca yang benar untuk <jp>国民</jp> adalah <jp>こくみん</jp>, gabungan on-yomi <jp>国</jp> (<jp>こく</jp>, negara) dan <jp>民</jp> (<jp>みん</jp>, rakyat). Pilihan lain adalah kosakata yang memiliki makna atau kanji terkait: <jp>しみん</jp> ditulis <jp>市民</jp> (warga kota), <jp>じんみん</jp> ditulis <jp>人民</jp> (rakyat/masyarakat), dan <jp>くにたみ</jp> adalah bacaan kun-yomi klasik untuk rakyat suatu negeri."
+  "penjelasan": "Kalimat soal:\n<jp>五月五日は日本の【国民】の祝日です。</jp>\nArtinya: \"Tanggal 5 Mei adalah hari libur nasional bagi warga negara Jepang.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>こくみん</jp> (<jp>国民</jp>): Gabungan on-yomi <jp>国</jp> (<jp>こく</jp>, negara) dan <jp>民</jp> (<jp>みん</jp>, rakyat).\n\nJawaban lain:\n• <jp>しみん</jp>: Ditulis <jp>市民</jp>, artinya warga kota.\n• <jp>じんみん</jp>: Ditulis <jp>人民</jp>, artinya rakyat atau masyarakat.\n• <jp>くにたみ</jp>: Bacaan kun-yomi klasik untuk rakyat suatu negeri."
 }
