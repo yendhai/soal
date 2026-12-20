@@ -7,5 +7,5 @@
     { "teks": "建物", "benar": false },
     { "teks": "買い物", "benar": false }
   ],
-  "penjelasan": "Kalimat soal ini berarti 'Membentangkan ( ... ) di bawah pohon sakura lalu duduk'. Jawaban yang tepat adalah <jp>敷物</jp> (<jp>しきもの</jp>, alas duduk atau tikar) karena sesuai dengan kata kerja <jp>敷く</jp> (<jp>しく</jp>, membentangkan/menggelar) dalam kalimat. Pilihan lain merupakan kosakata nyata berakhiran <jp>物</jp> (<jp>もの</jp>) yang tidak cocok untuk dibentangkan: <jp>荷物</jp> (<jp>にもつ</jp>, barang bawaan), <jp>建物</jp> (<jp>たてもの</jp>, bangunan), dan <jp>買い物</jp> (<jp>かいもの</jp>, belanjaan)."
+  "penjelasan": "Kalimat soal:\n<jp>桜の木の下に（　）を敷いて座ります。</jp>\nArtinya: \"Membentangkan ( ... ) di bawah pohon sakura lalu duduk.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>敷物</jp> (<jp>しきもの</jp>): Artinya alas duduk atau tikar. Sesuai dengan kata kerja <jp>敷く</jp> (<jp>しく</jp>, membentangkan/menggelar) dalam kalimat.\n\nJawaban lain:\n• <jp>荷物</jp> (<jp>にもつ</jp>): Artinya barang bawaan, tidak cocok untuk dibentangkan.\n• <jp>建物</jp> (<jp>たてもの</jp>): Artinya bangunan, tidak cocok untuk dibentangkan.\n• <jp>買い物</jp> (<jp>かいもの</jp>): Artinya belanjaan, tidak cocok untuk dibentangkan."
 }
