@@ -7,5 +7,5 @@
     { "teks": "ひらきました", "benar": false },
     { "teks": "おきました", "benar": false }
   ],
-  "penjelasan": "Kalimat soal ini berarti 'Bunga sakura di taman telah mekar dengan indah'. Cara baca yang benar untuk <jp>咲きました</jp> adalah <jp>さきました</jp>, yang berasal dari kata kerja <jp>咲く</jp> (<jp>さく</jp>, mekar) khusus untuk bunga. Pilihan lain adalah cara baca dari kata kerja nyata yang kanjinya mirip atau berhubungan: <jp>わらいました</jp> dari <jp>笑いました</jp> (tertawa), <jp>ひらきました</jp> dari <jp>開きました</jp> (terbuka), dan <jp>おきました</jp> dari <jp>起きました</jp> (bangun tidur)."
+  "penjelasan": "Kalimat soal:\n<jp>公園の桜がきれいに【咲きました】。</jp>\nArtinya: \"Bunga sakura di taman telah mekar dengan indah.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>さきました</jp> (<jp>咲きました</jp>): Berasal dari kata kerja <jp>咲く</jp> (<jp>さく</jp>, mekar) yang khusus digunakan untuk bunga.\n\nJawaban lain:\n• <jp>わらいました</jp>: Berasal dari kanji <jp>笑いました</jp>, artinya tertawa.\n• <jp>ひらきました</jp>: Berasal dari kanji <jp>開きました</jp>, artinya terbuka.\n• <jp>おきました</jp>: Berasal dari kanji <jp>起きました</jp>, artinya bangun tidur."
 }
