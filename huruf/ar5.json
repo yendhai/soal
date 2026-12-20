@@ -7,5 +7,5 @@
     { "teks": "注いで", "benar": false },
     { "teks": "騒いで", "benar": false }
   ],
-  "penjelasan": "Kalimat soal ini berarti 'Panji ikan koi sedang berenang di langit biru'. Penulisan kanji yang tepat untuk <jp>およいで</jp> adalah <jp>泳いで</jp> dari kata kerja <jp>泳ぐ</jp> (<jp>およぐ</jp>, berenang) yang memiliki radikal air di sebelah kiri. Pilihan lain adalah bentuk <jp>-te</jp> dari kata kerja nyata yang berbeda: <jp>急いで</jp> (<jp>いそいで</jp>, bergegas), <jp>注いで</jp> (<jp>そそいで</jp>, menuangkan), dan <jp>騒いで</jp> (<jp>さわいで</jp>, membuat gaduh)."
+  "penjelasan": "Kalimat soal:\n<jp>こいのぼりが青空を【およいで】います。</jp>\nArtinya: \"Panji ikan koi sedang berenang di langit biru.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>泳いで</jp>: Penulisan kanji yang tepat untuk <jp>およいで</jp>, berasal dari kata kerja <jp>泳ぐ</jp> (<jp>およぐ</jp>, berenang) yang memiliki radikal air (<jp>氵</jp>) di sebelah kiri.\n\nJawaban lain:\n• <jp>急いで</jp> (<jp>いそいで</jp>): Bentuk <jp>-te</jp> dari kata kerja <jp>急ぐ</jp>, artinya bergegas.\n• <jp>注いで</jp> (<jp>そそいで</jp>): Bentuk <jp>-te</jp> dari kata kerja <jp>注ぐ</jp>, artinya menuangkan.\n• <jp>騒いで</jp> (<jp>さわいで</jp>): Bentuk <jp>-te</jp> dari kata kerja <jp>騒ぐ</jp>, artinya membuat gaduh."
 }
