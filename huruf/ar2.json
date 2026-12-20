@@ -8,5 +8,5 @@
     { "teks": "髪", "benar": false },
     { "teks": "糸", "benar": false }
   ],
-  "penjelasan": "Kalimat soal ini berarti 'Anak-anak sedang melipat helm kabuto dan bangau dari kertas'. Penulisan kanji yang tepat untuk <jp>かみ</jp> adalah <jp>紙</jp> (kertas) yang memiliki radikal benang (<jp>糸</jp>) di sebelah kiri. Pilihan <jp>神</jp> (dewa/Tuhan) dan <jp>髪</jp> (rambut) sama-sama dibaca <jp>かみ</jp> tetapi berbeda arti, sedangkan <jp>糸</jp> (<jp>いと</jp>, benang) hanya mirip bentuknya."
+  "penjelasan": "Kalimat soal:\n<jp>子どもたちは【かみ】でかぶとや鶴を折っています。</jp>\nArtinya: \"Anak-anak sedang melipat helm kabuto dan bangau dari kertas.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>紙</jp>: Penulisan kanji yang tepat untuk <jp>かみ</jp> (kertas), yang memiliki radikal benang (<jp>糸</jp>) di sebelah kiri.\n\nJawaban lain:\n• <jp>神</jp>: Sama-sama dibaca <jp>かみ</jp>, tetapi artinya dewa atau Tuhan.\n• <jp>髪</jp>: Sama-sama dibaca <jp>かみ</jp>, tetapi artinya rambut.\n• <jp>糸</jp> (<jp>いと</jp>): Artinya benang, hanya mirip bentuknya (bagian radikal kiri dari <jp>紙</jp>)."
 }
