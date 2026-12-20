@@ -7,5 +7,5 @@
     { "teks": "じんみん", "benar": false },
     { "teks": "くにたみ", "benar": false }
   ],
-  "penjelasan": "Kalimat soal:\n<jp>五月五日は日本の【国民】の祝日です。</jp>\nArtinya: \"Tanggal 5 Mei adalah hari libur nasional bagi warga negara Jepang.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>こくみん</jp> (<jp>国民</jp>): Gabungan on-yomi <jp>国</jp> (<jp>こく</jp>, negara) dan <jp>民</jp> (<jp>みん</jp>, rakyat).\n\nJawaban lain:\n• <jp>しみん</jp>: Ditulis <jp>市民</jp>, artinya warga kota.\n• <jp>じんみん</jp>: Ditulis <jp>人民</jp>, artinya rakyat atau masyarakat.\n• <jp>くにたみ</jp>: Bacaan kun-yomi klasik untuk rakyat suatu negeri."
+  "penjelasan": "Kalimat soal:\n<jp>五月五日は日本の【国民】の祝日です。</jp>\nArtinya: \"Tanggal 5 Mei adalah hari libur nasional bagi warga negara Jepang.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>こくみん</jp> (<jp>国民</jp>): Artinya warga negara atau rakyat (suatu negara). Gabungan on-yomi <jp>国</jp> (<jp>こく</jp>, negara) dan <jp>民</jp> (<jp>みん</jp>, rakyat).\n\nJawaban lain:\n• <jp>しみん</jp>: Ditulis <jp>市民</jp>, artinya warga kota (<jp>市</jp>: kota, <jp>民</jp>: rakyat).\n• <jp>じんみん</jp>: Ditulis <jp>人民</jp>, artinya rakyat atau masyarakat (<jp>人</jp>: orang, <jp>民</jp>: rakyat).\n• <jp>くにたみ</jp>: Bacaan kun-yomi klasik untuk rakyat suatu negeri."
 }
