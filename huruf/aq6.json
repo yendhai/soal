@@ -1,11 +1,11 @@
 {
   "label": ["Hanami"],
-  "pertanyaan": { "teks": "春になると、【あたたかい】日が続きます。\n【あたたかい】を漢字で書くと、どれですか。" },
+  "pertanyaan": { "teks": "春の【かぜ】が吹いて、桜が散っています。\n【かぜ】を漢字で書くと、どれですか。" },
   "pilihan": [
-    { "teks": "暖かい", "benar": true },
-    { "teks": "温かい", "benar": false },
-    { "teks": "暑い", "benar": false },
-    { "teks": "明るい", "benar": false }
+    { "teks": "風", "benar": true },
+    { "teks": "凪", "benar": false },
+    { "teks": "嵐", "benar": false },
+    { "teks": "凰", "benar": false }
   ],
-  "penjelasan": "Kalimat soal ini berarti 'Ketika musim semi tiba, hari-hari yang hangat terus berlanjut'. Penulisan kanji yang tepat untuk <jp>あたたかい</jp> adalah <jp>暖かい</jp> karena radikal matahari (<jp>日</jp>) di sebelah kiri menandakan kehangatan cuaca atau suhu udara. Pilihan <jp>温かい</jp> juga dibaca <jp>あたたかい</jp>, tetapi dipakai untuk benda atau makanan hangat, <jp>暑い</jp> (<jp>あつい</jp>) berarti cuaca panas terik, dan <jp>明るい</jp> (<jp>あかるい</jp>) berarti terang atau cerah."
+  "penjelasan": "Kalimat soal:\n<jp>春の【かぜ】が吹いて、桜が散っています。</jp>\nArtinya: \"Angin musim semi berhembus, dan bunga sakura sedang berguguran.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>風</jp>: Dibaca <jp>かぜ</jp> (kun-yomi) atau <jp>フウ</jp> (on-yomi), artinya angin.\n\nJawaban lain:\n• <jp>凪</jp>: Dibaca <jp>なぎ</jp>, artinya angin tenang atau laut tenang (pengecoh bentuk karena memakai radikal <jp>几</jp> yang sama dengan <jp>風</jp>).\n• <jp>嵐</jp>: Dibaca <jp>あらし</jp>, artinya badai (memiliki komponen <jp>風</jp> di bawah <jp>山</jp>).\n• <jp>凰</jp>: Dibaca <jp>オウ</jp>, bagian dari kata <jp>鳳凰</jp> (burung phoenix), pengecoh bentuk karena bingkai luarnya sangat mirip dengan <jp>風</jp>."
 }
