@@ -8,5 +8,5 @@
     { "teks": "馬", "benar": false },
     { "teks": "貝", "benar": false }
   ],
-  "penjelasan": "Kalimat soal ini berarti 'Di halaman ada panji-panji berbentuk ikan'. Penulisan kanji yang tepat untuk <jp>さかな</jp> adalah <jp>魚</jp> (ikan), yang merujuk pada <jp>鯉のぼり</jp> (panji ikan koi) saat Hari Anak. Pilihan lain adalah kanji hewan yang bentuk bagian bawahnya mirip, yaitu <jp>鳥</jp> (<jp>とり</jp>, burung), <jp>馬</jp> (<jp>うま</jp>, kuda), dan <jp>貝</jp> (<jp>かい</jp>, kerang)."
+  "penjelasan": "Kalimat soal:\n<jp>庭に【さかな】の形をしたのぼりがあります。</jp>\nArtinya: \"Di halaman ada panji-panji berbentuk ikan.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>魚</jp>: Penulisan kanji yang tepat untuk <jp>さかな</jp> (ikan), yang merujuk pada <jp>鯉のぼり</jp> (panji ikan koi) saat Hari Anak.\n\nJawaban lain:\n• <jp>鳥</jp> (<jp>とり</jp>): Artinya burung, merupakan kanji hewan yang bentuk bagian bawahnya mirip.\n• <jp>馬</jp> (<jp>うま</jp>): Artinya kuda, merupakan kanji hewan yang bentuk bagian bawahnya mirip.\n• <jp>貝</jp> (<jp>かい</jp>): Artinya kerang, merupakan kanji hewan yang bentuk bagian bawahnya mirip."
 }
