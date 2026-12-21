@@ -1,12 +1,12 @@
 {
   "label": ["Kendaraan 1"],
   "situasi": { "gambar": "aj_pesawat" },
-  "pertanyaan": { "teks": "絵の乗り物は【飛行機】です。\n【飛行機】の読み方はどれですか。" },
+  "pertanyaan": { "teks": "飛行機は東京の【空港】を出発しました。\n【空港】の読み方はどれですか。" },
   "pilihan": [
-    { "teks": "ひこうき", "benar": true },
-    { "teks": "ひごうき", "benar": false },
-    { "teks": "ひこき", "benar": false },
-    { "teks": "ひっこうき", "benar": false }
+    { "teks": "くうこう", "benar": true },
+    { "teks": "くうき", "benar": false },
+    { "teks": "こうえん", "benar": false },
+    { "teks": "こうくう", "benar": false }
   ],
-  "penjelasan": "Kalimat soal berarti \"Kendaraan di dalam gambar adalah [pesawat terbang]\" (<jp>乗り物</jp> = kendaraan).\n\nJawaban yang tepat adalah <jp>ひこうき</jp>. Kata <jp>飛行機</jp> berarti pesawat terbang (<jp>飛</jp> dibaca <jp>ヒ</jp> / <jp>と</jp>ぶ = terbang, <jp>行</jp> dibaca <jp>コウ</jp> / <jp>い</jp>く = pergi/bergerak, <jp>機</jp> dibaca <jp>キ</jp> = mesin).\n\n• <jp>ひごうき</jp>: Pengecoh bunyi dengan menambahkan tenten pada <jp>こ</jp> menjadi <jp>ご</jp>.\n• <jp>ひこき</jp>: Pengecoh yang menghilangkan bunyi panjang <jp>う</jp> setelah <jp>こ</jp>.\n• <jp>ひっこうき</jp>: Pengecoh dengan menambahkan konsonan ganda <jp>っ</jp> sebelum <jp>こ</jp>."
+  "penjelasan": "Kalimat soal:\n<jp>飛行機は東京の【空港】を出発しました。</jp>\nArtinya: \"Pesawat terbang telah berangkat dari bandara di Tokyo.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>くうこう</jp> (<jp>空港</jp>): Artinya bandara. Terdiri dari kanji <jp>空</jp> (onyomi: <jp>クウ</jp> / kunyomi: <jp>そら</jp>, <jp>あ-く</jp>, <jp>から</jp>, artinya langit/udara/kosong) dan <jp>港</jp> (onyomi: <jp>コウ</jp> / kunyomi: <jp>みなと</jp>, artinya pelabuhan).\n\nJawaban lain:\n• <jp>くうき</jp>: Ditulis <jp>空気</jp>, artinya udara.\n• <jp>こうえん</jp>: Ditulis <jp>公園</jp>, artinya taman.\n• <jp>こうくう</jp>: Ditulis <jp>航空</jp>, artinya penerbangan atau aviasi (memiliki susunan kanji yang hampir sama namun dibalik)."
 }
