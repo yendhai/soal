@@ -8,5 +8,5 @@
     { "teks": "みじ", "benar": false },
     { "teks": "まち", "benar": false }
   ],
-  "penjelasan": "Kalimat soal berarti \"Orang di dalam gambar pergi melewati [jalan] dengan sepeda\" (<jp>自転車</jp> = sepeda, <jp>行きます</jp> = pergi).\n\nJawaban yang tepat adalah <jp>みち</jp>. Kanji <jp>道</jp> memiliki bacaan kunyomi <jp>みち</jp> (jalan) dan bacaan onyomi <jp>ドウ</jp> yang dipakai pada kata gabungan seperti <jp>道路</jp> (<jp>どうろ</jp> / jalan raya) atau <jp>歩道</jp> (<jp>ほどう</jp> / trotoar).\n\n• <jp>どうち</jp>: Pengecoh yang menggabungkan bacaan onyomi <jp>ドウ</jp> dengan <jp>ち</jp>.\n• <jp>みじ</jp>: Pengecoh bunyi yang mirip dengan <jp>みち</jp>.\n• <jp>まち</jp>: Cara baca untuk kanji <jp>町</jp> yang berarti kota atau distrik."
+  "penjelasan": "Kalimat soal:\n<jp>絵の人は自転車で【道】を行きます。</jp>\nArtinya: \"Orang di dalam gambar pergi melewati jalan dengan sepeda.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>みち</jp> (<jp>道</jp>): Artinya jalan. Kanji <jp>道</jp> (onyomi: <jp>ドウ</jp> / kunyomi: <jp>みち</jp>, artinya jalan/jalur). Bacaan onyomi dipakai pada kata gabungan seperti <jp>道路</jp> (jalan raya) atau <jp>歩道</jp> (trotoar).\n\nJawaban lain:\n• <jp>どうち</jp>: Pengecoh yang menggabungkan bacaan onyomi <jp>ドウ</jp> dengan <jp>ち</jp>.\n• <jp>みじ</jp>: Pengecoh bunyi yang mirip dengan <jp>みち</jp>.\n• <jp>まち</jp>: Cara baca untuk kanji <jp>町</jp> yang berarti kota atau distrik."
 }
