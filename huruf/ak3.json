@@ -3,9 +3,9 @@
   "pertanyaan": { "teks": "東京では【地下鉄】がとても便利です。\n【地下鉄】の読み方はどれですか。" },
   "pilihan": [
     { "teks": "ちかてつ", "benar": true },
-    { "teks": "ちがてつ", "benar": false },
-    { "teks": "ちかでつ", "benar": false },
-    { "teks": "ちかてい", "benar": false }
+    { "teks": "ちかすい", "benar": false },
+    { "teks": "ちかがい", "benar": false },
+    { "teks": "てつどう", "benar": false }
   ],
-  "penjelasan": "Kalimat soal berarti \"Di Tokyo, [kereta bawah tanah] sangat praktis\" (<jp>東京</jp> = Tokyo, <jp>便利</jp> = praktis).\n\nJawaban yang tepat adalah <jp>ちかてつ</jp>. Kata <jp>地下鉄</jp> berarti kereta bawah tanah atau subway (<jp>地</jp> dibaca <jp>チ</jp> / <jp>ジ</jp> = tanah/bumi, <jp>下</jp> dibaca <jp>カ</jp> / <jp>した</jp> = bawah, <jp>鉄</jp> dibaca <jp>テツ</jp> = besi).\n\n• <jp>ちがてつ</jp>: Pengecoh bunyi dengan menambahkan tenten pada <jp>か</jp> menjadi <jp>が</jp>.\n• <jp>ちかでつ</jp>: Pengecoh bunyi dengan menambahkan tenten pada <jp>て</jp> menjadi <jp>で</jp>.\n• <jp>ちかてい</jp>: Pengecoh yang mengganti akhiran <jp>つ</jp> dengan <jp>い</jp>."
+  "penjelasan": "Kalimat soal:\n<jp>東京では【地下鉄】がとても便利です。</jp>\nArtinya: \"Di Tokyo, kereta bawah tanah sangat praktis.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>ちかてつ</jp> (<jp>地下鉄</jp>): Artinya kereta bawah tanah. Terdiri dari kanji <jp>地</jp> (onyomi: <jp>チ</jp>/<jp>ジ</jp>, artinya tanah/bumi), <jp>下</jp> (onyomi: <jp>カ</jp>/<jp>ゲ</jp> / kunyomi: <jp>した</jp>, artinya bawah), dan <jp>鉄</jp> (onyomi: <jp>テツ</jp>, artinya besi).\n\nJawaban lain:\n• <jp>ちかすい</jp>: Ditulis dengan kanji <jp>地下水</jp>, artinya air tanah.\n• <jp>ちかがい</jp>: Ditulis dengan kanji <jp>地下街</jp>, artinya pusat perbelanjaan bawah tanah.\n• <jp>てつどう</jp>: Ditulis dengan kanji <jp>鉄道</jp>, artinya jalur kereta api atau perkeretaapian."
 }
