@@ -3,9 +3,9 @@
   "pertanyaan": { "teks": "今日、【初めて】日本のお寺に行きました。\n【初めて】の読み方はどれですか。" },
   "pilihan": [
     { "teks": "はじめて", "benar": true },
-    { "teks": "はじめで", "benar": false },
-    { "teks": "はつめて", "benar": false },
-    { "teks": "しょめて", "benar": false }
+    { "teks": "あつめて", "benar": false },
+    { "teks": "きめて", "benar": false },
+    { "teks": "やめて", "benar": false }
   ],
-  "penjelasan": "<jp>初めて</jp> dibaca <jp>はじめて</jp>, artinya untuk pertama kalinya. Bacaan <jp>はつ</jp> dan <jp>しょ</jp> dipakai pada kata gabungan lain."
+  "penjelasan": "Kalimat soal:\n<jp>今日、【初めて】日本のお寺に行きました。</jp>\nArtinya: \"Hari ini, untuk pertama kalinya saya pergi ke kuil Buddha di Jepang.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>はじめて</jp> (<jp>初めて</jp>): Artinya untuk pertama kalinya. Kanji <jp>初</jp> (onyomi: <jp>ショ</jp> / kunyomi: <jp>はじ-めて</jp>, <jp>はつ</jp>, artinya awal/pertama kali). Bacaan onyomi dipakai pada kata gabungan seperti <jp>最初</jp> (paling awal/pertama), sedangkan bacaan <jp>はつ</jp> dipakai pada kata seperti <jp>初雪</jp> (salju pertama).\n\nJawaban lain:\n• <jp>あつめて</jp>: Ditulis dengan kanji <jp>集めて</jp>, artinya mengumpulkan (bentuk-te dari kata kerja <jp>集める</jp>).\n• <jp>きめて</jp>: Ditulis dengan kanji <jp>決めて</jp>, artinya memutuskan atau menetapkan (bentuk-te dari kata kerja <jp>決める</jp>).\n• <jp>やめて</jp>: Ditulis dengan kanji <jp>辞めて</jp> atau <jp>止めて</jp>, artinya berhenti atau mengundurkan diri (bentuk-te dari kata kerja <jp>辞める</jp> / <jp>止める</jp>)."
 }
