@@ -3,9 +3,9 @@
   "pertanyaan": { "teks": "テニスのルールが（　）ので、まだわかりません。" },
   "pilihan": [
     { "teks": "難しい", "benar": true },
-    { "teks": "明るい", "benar": false },
-    { "teks": "暗い", "benar": false },
-    { "teks": "短い", "benar": false }
+    { "teks": "楽しい", "benar": false },
+    { "teks": "新しい", "benar": false },
+    { "teks": "優しい", "benar": false }
   ],
-  "penjelasan": "Kalimat soal berarti \"Karena aturan tenis ( ), saya masih belum memahaminya\" (<jp>テニス</jp> = tenis, <jp>ルール</jp> = aturan, <jp>まだ</jp> = masih, <jp>わかりません</jp> = tidak mengerti/paham).\n\nJawaban yang tepat adalah <jp>難しい</jp> (<jp>むずかしい</jp>), artinya sulit atau susah (kanji <jp>難</jp> dibaca <jp>むずか</jp>しい / <jp>ナン</jp>), sehingga cocok menjadi alasan belum memahami aturan permainan tenis.\n\n• <jp>明るい</jp> (<jp>あかるい</jp>): terang atau ceria (kanji <jp>明</jp> dibaca <jp>あか</jp>るい / <jp>メイ</jp> / <jp>ミョウ</jp>).\n• <jp>暗い</jp> (<jp>くらい</jp>): gelap atau suram (kanji <jp>暗</jp> dibaca <jp>くら</jp>い / <jp>アン</jp>).\n• <jp>短い</jp> (<jp>みじかい</jp>): pendek atau singkat (kanji <jp>短</jp> dibaca <jp>みじか</jp>い / <jp>タン</jp>)."
+  "penjelasan": "Kalimat soal:\n<jp>テニスのルールが（　）ので、まだわかりません。</jp>\nArtinya: \"Karena aturan tenis (　), saya masih belum memahaminya.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>難しい</jp>: Artinya sulit atau susah, sehingga cocok menjadi alasan belum memahami aturan permainan tenis. Kanji <jp>難</jp> (onyomi: <jp>ナン</jp> / kunyomi: <jp>むずか-しい</jp>, <jp>かた-い</jp>, artinya sulit/sukar).\n\nJawaban lain:\n• <jp>楽しい</jp>: Dibaca <jp>たのしい</jp>, artinya menyenangkan atau asyik. Kanji <jp>楽</jp> (onyomi: <jp>ガク</jp>/<jp>ラク</jp> / kunyomi: <jp>たの-しい</jp>, artinya senang/nyaman).\n• <jp>新しい</jp>: Dibaca <jp>あたらしい</jp>, artinya baru. Kanji <jp>新</jp> (onyomi: <jp>シン</jp> / kunyomi: <jp>あたら-しい</jp>, artinya baru).\n• <jp>優しい</jp>: Dibaca <jp>やさしい</jp>, artinya lembut, baik hati, atau ramah. Kanji <jp>優</jp> (onyomi: <jp>ユウ</jp> / kunyomi: <jp>やさ-しい</jp>, <jp>すぐ-れる</jp>, artinya ramah/unggul)."
 }
