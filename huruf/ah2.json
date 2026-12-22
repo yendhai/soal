@@ -4,9 +4,9 @@
   "pertanyaan": { "teks": "絵の人は【野球】をしています。\n【野球】の読み方はどれですか。" },
   "pilihan": [
     { "teks": "やきゅう", "benar": true },
-    { "teks": "やっきゅう", "benar": false },
-    { "teks": "やぎゅう", "benar": false },
-    { "teks": "のきゅう", "benar": false }
+    { "teks": "やきん", "benar": false },
+    { "teks": "やさい", "benar": false },
+    { "teks": "やこう", "benar": false }
   ],
-  "penjelasan": "Kalimat soal berarti \"Orang di dalam gambar sedang bermain [bisbol]\" (<jp>絵</jp> = gambar, <jp>人</jp> = orang, <jp>しています</jp> = sedang melakukan/bermain).\n\nJawaban yang tepat adalah <jp>やきゅう</jp>. Kata <jp>野球</jp> berarti bisbol (<jp>野</jp> dibaca <jp>ヤ</jp> / <jp>の</jp> = lapangan/alam bebas, <jp>球</jp> dibaca <jp>キュウ</jp> / <jp>たま</jp> = bola).\n\n• <jp>やっきゅう</jp>: Pengecoh bunyi dengan menambahkan konsonan ganda (<jp>っ</jp>).\n• <jp>やぎゅう</jp>: Pengecoh bunyi dengan menambahkan tenten pada <jp>き</jp> menjadi <jp>ぎ</jp>.\n• <jp>のきゅう</jp>: Pengecoh yang menggunakan bacaan kun-yomi <jp>の</jp> untuk kanji <jp>野</jp> (contoh bacaan <jp>の</jp>: <jp>野原</jp> / padang rumput)."
+  "penjelasan": "Kalimat soal:\n<jp>絵の人は【野球】をしています。</jp>\nArtinya: \"Orang di dalam gambar sedang bermain bisbol.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>やきゅう</jp> (<jp>野球</jp>): Artinya bisbol. Terdiri dari kanji <jp>野</jp> (onyomi: <jp>ヤ</jp> / kunyomi: <jp>の</jp>, artinya lapangan/alam bebas) dan <jp>球</jp> (onyomi: <jp>キュウ</jp> / kunyomi: <jp>たま</jp>, artinya bola).\n\nJawaban lain:\n• <jp>やきん</jp>: Ditulis dengan kanji <jp>夜勤</jp>, artinya kerja malam atau shift malam (<jp>夜</jp>: malam, <jp>勤</jp>: bekerja/dinas).\n• <jp>やさい</jp>: Ditulis dengan kanji <jp>野菜</jp>, artinya sayuran (<jp>野</jp>: lapangan/alam bebas, <jp>菜</jp>: sayur).\n• <jp>やこう</jp>: Ditulis dengan kanji <jp>夜行</jp>, artinya perjalanan malam (seperti pada <jp>夜行バス</jp> / bus malam; <jp>夜</jp>: malam, <jp>行</jp>: pergi/perjalanan)."
 }
