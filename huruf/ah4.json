@@ -1,11 +1,11 @@
 {
   "label": ["Olahraga 1"],
-  "pertanyaan": { "teks": "私は毎朝、【運動】をします。\n【運動】の読み方はどれですか。" },
+  "pertanyaan": { "teks": "私は毎朝、【体操】をします。\n【体操】の読み方はどれですか。" },
   "pilihan": [
-    { "teks": "うんどう", "benar": true },
-    { "teks": "たいそう", "benar": false },
+    { "teks": "たいそう", "benar": true },
+    { "teks": "うんどう", "benar": false },
     { "teks": "すいえい", "benar": false },
     { "teks": "やきゅう", "benar": false }
   ],
-  "penjelasan": "Jawaban yang benar adalah <jp>うんどう</jp> (<jp>運動</jp>), yang artinya \"olahraga\" atau \"gerak badan\". Kata ini gabungan dari kanji <jp>運</jp> (<jp>うん</jp>, menggerakkan/membawa) dan <jp>動</jp> (<jp>どう</jp>, bergerak). Arti kalimat soal: \"Saya berolahraga setiap pagi.\"\n\nAlasan pilihan lain salah (semuanya adalah kosakata asli bertema olahraga dengan 2 huruf kanji dan panjang 4 mora yang berbeda):\n1. <jp>たいそう</jp>: Ditulis dengan kanji <jp>体操</jp>, artinya \"senam\".\n2. <jp>すいえい</jp>: Ditulis dengan kanji <jp>水泳</jp>, artinya \"renang\" atau \"berenang\".\n3. <jp>やきゅう</jp>: Ditulis dengan kanji <jp>野球</jp>, artinya \"bisbol\"."
+  "penjelasan": "Kalimat soal:\n<jp>私は毎朝、【体操】をします。</jp>\nArtinya: \"Saya melakukan senam setiap pagi.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>たいそう</jp> (<jp>体操</jp>): Artinya senam. Terdiri dari kanji <jp>体</jp> (onyomi: <jp>タイ</jp>/<jp>テイ</jp> / kunyomi: <jp>からだ</jp>, artinya tubuh/badan) dan <jp>操</jp> (onyomi: <jp>ソウ</jp> / kunyomi: <jp>あやつ-る</jp>, artinya mengendalikan/mengoperasikan).\n\nJawaban lain:\n• <jp>うんどう</jp>: Ditulis dengan kanji <jp>運動</jp>, artinya olahraga atau gerak badan.\n• <jp>すいえい</jp>: Ditulis dengan kanji <jp>水泳</jp>, artinya renang atau berenang.\n• <jp>やきゅう</jp>: Ditulis dengan kanji <jp>野球</jp>, artinya bisbol."
 }
