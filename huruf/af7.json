@@ -1,11 +1,11 @@
 {
   "label": ["Rumah sakit"],
-  "pertanyaan": { "teks": "ゆっくり休んだので、もう（　）になりました。" },
+  "pertanyaan": { "teks": "この薬を飲めば、病気が（　）と思います。" },
   "pilihan": [
-    { "teks": "元気", "benar": true },
-    { "teks": "有名", "benar": false },
-    { "teks": "親切", "benar": false },
-    { "teks": "上手", "benar": false }
+    { "teks": "治る", "benar": true },
+    { "teks": "直る", "benar": false },
+    { "teks": "変える", "benar": false },
+    { "teks": "助ける", "benar": false }
   ],
-  "penjelasan": "Kalimat soal berarti \"Karena sudah beristirahat dengan santai/cukup, sekarang sudah menjadi ( )\" (<jp>ゆっくり</jp> = perlahan/santai/cukup, <jp>休んだ</jp> = beristirahat, <jp>もう</jp> = sudah, <jp>なりました</jp> = menjadi).\n\nJawaban yang tepat adalah <jp>元気</jp> (<jp>げんき</jp>), kata sifat-na yang artinya sehat, bugar, atau bersemangat (<jp>元</jp>: asal/dasar, <jp>気</jp>: jiwa/energi; kanji <jp>元</jp> dibaca <jp>ゲン</jp> / <jp>ガン</jp> / <jp>もと</jp>, kanji <jp>気</jp> dibaca <jp>キ</jp> / <jp>ケ</jp>, contoh: <jp>天気</jp> / cuaca, <jp>人気</jp> / populer). Setelah beristirahat dengan cukup, kondisi tubuh kembali menjadi sehat (<jp>元気になる</jp>).\n\n• <jp>有名</jp> (<jp>ゆうめい</jp>): terkenal (kata sifat-na; kanji <jp>有</jp> dibaca <jp>ユウ</jp> / <jp>あ</jp>る, kanji <jp>名</jp> dibaca <jp>メイ</jp> / <jp>ミョウ</jp> / <jp>な</jp>, contoh: <jp>名前</jp> / nama).\n• <jp>親切</jp> (<jp>しんせつ</jp>): ramah atau baik hati (kata sifat-na; kanji <jp>親</jp> dibaca <jp>シン</jp> / <jp>おや</jp> / <jp>した</jp>しい, kanji <jp>切</jp> dibaca <jp>セツ</jp> / <jp>き</jp>る, contoh: <jp>両親</jp> / kedua orang tua, <jp>大切</jp> / penting).\n• <jp>上手</jp> (<jp>じょうず</jp>): pandai, mahir, atau terampil (kata sifat-na; kanji <jp>上</jp> dibaca <jp>ジョウ</jp> / <jp>うえ</jp>, kanji <jp>手</jp> dibaca <jp>シュ</jp> / <jp>て</jp>, contoh: <jp>下手</jp> / tidak pandai)."
+  "penjelasan": "Kalimat soal:\n<jp>この薬を飲めば、病気が（　）と思います。</jp>\nArtinya: \"Kalau meminum obat ini, saya rasa penyakitnya akan (　).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>治る</jp>: Dibaca <jp>なおる</jp>, artinya sembuh atau pulih (khusus untuk penyakit, luka, atau kondisi tubuh). Kanji <jp>治</jp> (onyomi: <jp>ジ</jp>/<jp>チ</jp> / kunyomi: <jp>なお-る</jp>, <jp>なお-す</jp>, <jp>おさ-める</jp>, artinya menyembuhkan/memerintah, contoh: <jp>治療</jp> / pengobatan).\n\nJawaban lain:\n• <jp>直る</jp>: Sama-sama dibaca <jp>なおる</jp>, tetapi artinya diperbaiki atau kembali normal untuk benda mati/kerusakan teknis (bukan penyakit). Kanji <jp>直</jp> (onyomi: <jp>チョク</jp>/<jp>ジキ</jp> / kunyomi: <jp>なお-る</jp>, <jp>ただ-ちに</jp>, artinya lurus/memperbaiki).\n• <jp>変える</jp>: Dibaca <jp>かえる</jp>, artinya mengubah (kata kerja transitif). Kanji <jp>変</jp> (onyomi: <jp>ヘン</jp> / kunyomi: <jp>か-える</jp>, <jp>か-わる</jp>, artinya berubah/aneh).\n• <jp>助ける</jp>: Dibaca <jp>たすける</jp>, artinya menolong atau menyelamatkan. Kanji <jp>助</jp> (onyomi: <jp>ジョ</jp> / kunyomi: <jp>たす-ける</jp>, <jp>たす-かる</jp>, artinya membantu/menolong)."
 }
