@@ -1,12 +1,12 @@
 {
   "label": ["Taman 1"],
   "situasi": { "gambar": "ac_memancing" },
-  "pertanyaan": { "teks": "絵の人は川で【さかな】をつっています。\n【さかな】を漢字で書くと、どれですか。" },
+  "pertanyaan": { "teks": "絵の人は川で魚を【つって】います。\n【つって】を漢字で書くと、どれですか。" },
   "pilihan": [
-    { "teks": "魚", "benar": true },
-    { "teks": "漁", "benar": false },
-    { "teks": "鳥", "benar": false },
-    { "teks": "馬", "benar": false }
+    { "teks": "釣って", "benar": true },
+    { "teks": "約って", "benar": false },
+    { "teks": "的って", "benar": false },
+    { "teks": "豹って", "benar": false }
   ],
-  "penjelasan": "Kalimat soal berarti \"Orang di dalam gambar sedang memancing [ikan] di sungai\" (<jp>絵</jp> = gambar, <jp>人</jp> = orang, <jp>川</jp> = sungai, <jp>つっています</jp> = sedang memancing).\n\nJawaban yang tepat adalah <jp>魚</jp> (<jp>さかな</jp> / <jp>うお</jp> / <jp>ギョ</jp>), artinya ikan (contoh: <jp>金魚</jp> / ikan mas koki, <jp>焼き魚</jp> / ikan bakar). Frasa <jp>魚をつる</jp> berarti memancing ikan.\n\n• <jp>漁</jp> (<jp>ギョ</jp> / <jp>リョウ</jp>): penangkapan ikan atau perikanan (contoh: <jp>漁業</jp> / industri perikanan, <jp>漁師</jp> / nelayan). Bentuknya mirip dengan <jp>魚</jp>, tetapi memiliki radikal air (<jp>氵</jp>) di sebelah kiri.\n• <jp>鳥</jp> (<jp>とり</jp> / <jp>チョウ</jp>): burung (contoh: <jp>小鳥</jp> / burung kecil, <jp>焼き鳥</jp> / sate ayam Jepang).\n• <jp>馬</jp> (<jp>うま</jp> / <jp>バ</jp>): kuda (contoh: <jp>馬車</jp> / kereta kuda, <jp>乗馬</jp> / berkuda)."
+  "penjelasan": "Kalimat soal:\n<jp>絵の人は川で魚を【つって】います。</jp>\nArtinya: \"Orang di dalam gambar sedang memancing ikan di sungai.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>釣って</jp>: Bentuk-te dari kata kerja <jp>釣る</jp> (<jp>つる</jp>), artinya memancing. Kanji <jp>釣</jp> (onyomi: <jp>チョウ</jp> / kunyomi: <jp>つ-る</jp>, artinya memancing; terdiri dari radikal logam <jp>金</jp> di sebelah kiri dan komponen <jp>勺</jp> di sebelah kanan).\n\nJawaban lain (semuanya memiliki bentuk komponen kanan yang sama, yaitu <jp>勺</jp>, tetapi dengan radikal kiri yang berbeda):\n• <jp>約って</jp>: Kata tidak valid. Kanji <jp>約</jp> (onyomi: <jp>ヤク</jp>, artinya janji atau kira-kira, contoh: <jp>約束</jp> / janji, <jp>予約</jp> / reservasi). Menggunakan radikal benang (<jp>糸</jp>) di sebelah kiri.\n• <jp>的って</jp>: Kata tidak valid. Kanji <jp>的</jp> (onyomi: <jp>テキ</jp> / kunyomi: <jp>まと</jp>, artinya sasaran/target, contoh: <jp>目的</jp> / tujuan). Menggunakan radikal putih (<jp>白</jp>) di sebelah kiri.\n• <jp>豹って</jp>: Kata tidak valid. Kanji <jp>豹</jp> (onyomi: <jp>ヒョウ</jp>, artinya macan tutul). Menggunakan radikal hewan (<jp>豸</jp>) di sebelah kiri."
 }
