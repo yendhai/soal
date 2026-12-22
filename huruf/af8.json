@@ -1,11 +1,11 @@
 {
   "label": ["Rumah sakit"],
-  "pertanyaan": { "teks": "かぜをひいて【病（　）】になりました。\n（　）に入る漢字はどれですか。" },
+  "pertanyaan": { "teks": "この病院の【入（　）】の手続きは、とても簡単です。\n（　）に入る漢字はどれですか。" },
   "pilihan": [
-    { "teks": "気", "benar": true },
-    { "teks": "所", "benar": false },
-    { "teks": "屋", "benar": false },
-    { "teks": "物", "benar": false }
+    { "teks": "院", "benar": true },
+    { "teks": "室", "benar": false },
+    { "teks": "完", "benar": false },
+    { "teks": "退", "benar": false }
   ],
-  "penjelasan": "Kalimat soal berarti \"Saya masuk angin dan jatuh [sakit]\" (<jp>かぜをひいて</jp> = masuk angin/flu, <jp>なりました</jp> = menjadi).\n\nJawaban yang tepat adalah <jp>気</jp> untuk membentuk kata <jp>病気</jp> (<jp>びょうき</jp>), artinya sakit atau penyakit (<jp>病</jp>: sakit/penyakit, <jp>気</jp>: jiwa/kondisi/energi; kanji <jp>気</jp> dibaca <jp>キ</jp> / <jp>ケ</jp>, contoh: <jp>元気</jp> / sehat, <jp>天気</jp> / cuaca).\n\n• <jp>所</jp> (<jp>ところ</jp> / <jp>ショ</jp>): tempat (contoh: <jp>場所</jp> / tempat, <jp>台所</jp> / dapur).\n• <jp>屋</jp> (<jp>や</jp> / <jp>オク</jp>): toko, atap, atau rumah (contoh: <jp>本屋</jp> / toko buku, <jp>部屋</jp> / kamar).\n• <jp>物</jp> (<jp>もの</jp> / <jp>ブツ</jp> / <jp>モツ</jp>): benda atau barang (contoh: <jp>食べ物</jp> / makanan, <jp>買い物</jp> / berbelanja)."
+  "penjelasan": "Kalimat soal:\n<jp>この病院の【入（　）】の手続きは、とても簡単です。</jp>\nArtinya: \"Prosedur rawat inap di rumah sakit ini sangat mudah.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>院</jp>: Jika digabung dengan <jp>入</jp> membentuk kata <jp>入院</jp> (<jp>にゅういん</jp>), artinya dirawat inap di rumah sakit. Terdiri dari kanji <jp>入</jp> (onyomi: <jp>ニュウ</jp> / kunyomi: <jp>はい-る</jp>, <jp>い-れる</jp>, artinya masuk) dan <jp>院</jp> (onyomi: <jp>イン</jp>, artinya institusi/lembaga, contoh: <jp>病院</jp> / rumah sakit, <jp>退院</jp> / keluar dari rumah sakit).\n\nJawaban lain:\n• <jp>室</jp>: Onyomi <jp>シツ</jp> / kunyomi <jp>むろ</jp>, artinya ruangan/kamar (contoh: <jp>病室</jp> / ruang rawat inap, <jp>教室</jp> / ruang kelas). Jika digabung dengan <jp>入</jp> menjadi <jp>入室</jp> (masuk ke ruangan), kurang tepat untuk konteks prosedur rumah sakit.\n• <jp>完</jp>: Onyomi <jp>カン</jp>, artinya selesai atau sempurna (contoh: <jp>完成</jp> / penyelesaian). Bentuknya mirip dengan <jp>院</jp>, tetapi tanpa radikal bukit (<jp>阝</jp>) di sebelah kiri.\n• <jp>退</jp>: Onyomi <jp>タイ</jp> / kunyomi <jp>しりぞ-く</jp>, artinya mundur/keluar (contoh: <jp>退院</jp> / keluar dari rumah sakit). Jika digabung menjadi <jp>入退</jp> tidak membentuk kata yang umum untuk prosedur ini."
 }
