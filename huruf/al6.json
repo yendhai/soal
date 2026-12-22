@@ -3,9 +3,9 @@
   "pertanyaan": { "teks": "ぐあいが悪いので、医者に（　）てもらいました。" },
   "pilihan": [
     { "teks": "見", "benar": true },
-    { "teks": "買", "benar": false },
-    { "teks": "売", "benar": false },
-    { "teks": "食", "benar": false }
+    { "teks": "寝", "benar": false },
+    { "teks": "着", "benar": false },
+    { "teks": "出", "benar": false }
   ],
-  "penjelasan": "Kalimat soal berarti \"Karena kondisi badan kurang enak, saya ( ) oleh dokter\" (<jp>ぐあいが悪い</jp> = kondisi badan tidak enak/sakit, <jp>医者</jp> = dokter).\n\nJawaban yang tepat adalah <jp>見</jp> (dibaca <jp>み</jp> dalam bentuk <jp>見て</jp>, dari kata kerja <jp>見る</jp> / melihat). Pola <jp>医者に見てもらう</jp> berarti diperiksa oleh dokter (secara harfiah: menerima tindakan dilihat/diperiksa dari dokter).\n\n• <jp>買</jp> (<jp>か</jp>う / <jp>バイ</jp>): membeli (contoh: <jp>買う</jp> / membeli, <jp>買い物</jp> / berbelanja).\n• <jp>売</jp> (<jp>う</jp>る / <jp>バイ</jp>): menjual (contoh: <jp>売る</jp> / menjual, <jp>売り場</jp> / tempat penjualan).\n• <jp>食</jp> (<jp>た</jp>べる / <jp>ショク</jp>): makan (contoh: <jp>食べる</jp> / makan, <jp>食事</jp> / makanan)."
+  "penjelasan": "Kalimat soal:\n<jp>ぐあいが悪いので、医者に（　）てもらいました。</jp>\nArtinya: \"Karena kondisi badan kurang enak, saya (　) oleh dokter.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>見</jp>: Jika digabung dengan <jp>てもらいました</jp> menjadi <jp>見てもらいました</jp> (dari kata kerja <jp>見る</jp>, artinya melihat/memeriksa). Pola <jp>医者に見てもらう</jp> berarti diperiksa oleh dokter. Kanji <jp>見</jp> (onyomi: <jp>ケン</jp> / kunyomi: <jp>み-る</jp>, artinya melihat).\n\nJawaban lain:\n• <jp>寝</jp>: Dari kata kerja <jp>寝る</jp>, jika digabung menjadi <jp>寝て</jp> (tidur). Kanji <jp>寝</jp> (onyomi: <jp>シン</jp> / kunyomi: <jp>ね-る</jp>, artinya tidur).\n• <jp>着</jp>: Dari kata kerja <jp>着る</jp>, jika digabung menjadi <jp>着て</jp> (memakai baju/mengenakan). Kanji <jp>着</jp> (onyomi: <jp>チャク</jp> / kunyomi: <jp>き-る</jp>, artinya mengenakan/tiba).\n• <jp>出</jp>: Dari kata kerja <jp>出る</jp>, jika digabung menjadi <jp>出て</jp> (keluar). Kanji <jp>出</jp> (onyomi: <jp>シュツ</jp> / kunyomi: <jp>で-る</jp>, <jp>だ-す</jp>, artinya keluar/mengeluarkan)."
 }
