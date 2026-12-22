@@ -4,9 +4,9 @@
   "pertanyaan": { "teks": "絵の人は【野球】をしています。\n【野球】の読み方はどれですか。" },
   "pilihan": [
     { "teks": "やきゅう", "benar": true },
-    { "teks": "やきん", "benar": false },
-    { "teks": "やさい", "benar": false },
-    { "teks": "やこう", "benar": false }
+    { "teks": "ちきゅう", "benar": false },
+    { "teks": "かぎゅう", "benar": false },
+    { "teks": "こきゅう", "benar": false }
   ],
-  "penjelasan": "Kalimat soal:\n<jp>絵の人は【野球】をしています。</jp>\nArtinya: \"Orang di dalam gambar sedang bermain bisbol.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>やきゅう</jp> (<jp>野球</jp>): Artinya bisbol. Terdiri dari kanji <jp>野</jp> (onyomi: <jp>ヤ</jp> / kunyomi: <jp>の</jp>, artinya lapangan/alam bebas) dan <jp>球</jp> (onyomi: <jp>キュウ</jp> / kunyomi: <jp>たま</jp>, artinya bola).\n\nJawaban lain:\n• <jp>やきん</jp>: Ditulis dengan kanji <jp>夜勤</jp>, artinya kerja malam atau shift malam (<jp>夜</jp>: malam, <jp>勤</jp>: bekerja/dinas).\n• <jp>やさい</jp>: Ditulis dengan kanji <jp>野菜</jp>, artinya sayuran (<jp>野</jp>: lapangan/alam bebas, <jp>菜</jp>: sayur).\n• <jp>やこう</jp>: Ditulis dengan kanji <jp>夜行</jp>, artinya perjalanan malam (seperti pada <jp>夜行バス</jp> / bus malam; <jp>夜</jp>: malam, <jp>行</jp>: pergi/perjalanan)."
+  "penjelasan": "Kalimat soal:\n<jp>絵の人は【野球】をしています。</jp>\nArtinya: \"Orang di dalam gambar sedang bermain bisbol.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>やきゅう</jp> (<jp>野球</jp>): Artinya bisbol. Terdiri dari kanji <jp>野</jp> (onyomi: <jp>ヤ</jp> / kunyomi: <jp>の</jp>, artinya lapangan/alam bebas) dan <jp>球</jp> (onyomi: <jp>キュウ</jp> / kunyomi: <jp>たま</jp>, artinya bola).\n\nJawaban lain:\n• <jp>ちきゅう</jp>: Ditulis dengan kanji <jp>地球</jp>, artinya bumi.\n• <jp>かぎゅう</jp>: Ditulis dengan kanji <jp>蝸牛</jp>, artinya siput.\n• <jp>こきゅう</jp>: Ditulis dengan kanji <jp>呼吸</jp>, artinya pernapasan atau napas."
 }
