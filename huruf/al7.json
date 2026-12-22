@@ -1,11 +1,11 @@
 {
   "label": ["Profesi 1"],
-  "pertanyaan": { "teks": "兄の【仕（　）】は医者です。\n（　）に入る漢字はどれですか。" },
+  "pertanyaan": { "teks": "医者になるためには、いろいろな【経（　）】が必要です。\n（　）に入る漢字はどれですか。" },
   "pilihan": [
-    { "teks": "事", "benar": true },
-    { "teks": "書", "benar": false },
-    { "teks": "字", "benar": false },
-    { "teks": "画", "benar": false }
+    { "teks": "験", "benar": true },
+    { "teks": "検", "benar": false },
+    { "teks": "険", "benar": false },
+    { "teks": "剣", "benar": false }
   ],
-  "penjelasan": "Kalimat soal berarti \"[Pekerjaan] kakak laki-laki saya adalah dokter\" (<jp>兄</jp> = kakak laki-laki, <jp>医者</jp> = dokter).\n\nJawaban yang tepat adalah <jp>事</jp> untuk membentuk kata <jp>仕事</jp> (<jp>しごと</jp>), artinya pekerjaan atau tugas (<jp>仕</jp>: melayani/melakukan, <jp>事</jp>: hal/urusan; kanji <jp>事</jp> dibaca <jp>こと</jp> / <jp>ジ</jp>, contoh: <jp>食事</jp> / makanan, <jp>火事</jp> / kebakaran).\n\n• <jp>書</jp> (<jp>か</jp>く / <jp>ショ</jp>): menulis atau buku/tulisan (contoh: <jp>書く</jp> / menulis, <jp>辞書</jp> / kamus).\n• <jp>字</jp> (<jp>ジ</jp> / <jp>あざ</jp>): huruf atau karakter (contoh: <jp>漢字</jp> / kanji, <jp>文字</jp> / huruf).\n• <jp>画</jp> (<jp>ガ</jp> / <jp>カク</jp>): gambar, goresan kanji, atau rencana (contoh: <jp>映画</jp> / film, <jp>計画</jp> / rencana)."
+  "penjelasan": "Kalimat soal:\n<jp>医者になるためには、いろいろな【経（　）】が必要です。</jp>\nArtinya: \"Untuk menjadi seorang dokter, diperlukan berbagai macam pengalaman.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>験</jp>: Jika digabung dengan <jp>経</jp> membentuk kata <jp>経験</jp> (<jp>けいけん</jp>), artinya pengalaman. Terdiri dari kanji <jp>経</jp> (onyomi: <jp>ケイ</jp>/<jp>キョウ</jp> / kunyomi: <jp>へ-る</jp>, artinya melewati/melalui) dan <jp>験</jp> (onyomi: <jp>ケン</jp>/<jp>ゲン</jp>, artinya menguji/membuktikan, contoh: <jp>試験</jp> / ujian).\n\nJawaban lain (semuanya berbunyi onyomi <jp>ケン</jp> dan memiliki bentuk komponen kanan yang sama, yaitu <jp>僉</jp>):\n• <jp>検</jp>: Onyomi <jp>ケン</jp>, artinya memeriksa atau meneliti (contoh: <jp>検査</jp> / pemeriksaan medis).\n• <jp>険</jp>: Onyomi <jp>ケン</jp> / kunyomi <jp>けわ-しい</jp>, artinya bahaya atau curam (contoh: <jp>危険</jp> / berbahaya).\n• <jp>剣</jp>: Onyomi <jp>ケン</jp> / kunyomi <jp>つるぎ</jp>, artinya pedang (contoh: <jp>剣道</jp> / kendo)."
 }
