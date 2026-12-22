@@ -1,11 +1,11 @@
 {
   "label": ["Profesi 1"],
-  "pertanyaan": { "teks": "【運転者】が救急車を駐車場に止めています。\n【運転者】の読み方はどれですか。" },
+  "pertanyaan": { "teks": "運転者が【救急車】を駐車場に止めています。\n【救急車】の読み方はどれですか。" },
   "pilihan": [
-    { "teks": "うんてんしゃ", "benar": true },
-    { "teks": "きゅうきゅうしゃ", "benar": false },
+    { "teks": "きゅうきゅうしゃ", "benar": true },
+    { "teks": "うんてんしゃ", "benar": false },
     { "teks": "じどうしゃ", "benar": false },
     { "teks": "じてんしゃ", "benar": false }
   ],
-  "penjelasan": "Jawaban yang benar adalah <jp>うんてんしゃ</jp> (<jp>運転者</jp>), yang artinya \"sopir\" atau \"pengemudi\". Kata ini gabungan dari <jp>運転</jp> (<jp>うんてん</jp>, mengemudi) dan akhiran <jp>者</jp> (<jp>しゃ</jp>, orang yang melakukan suatu peran/profesi, sama seperti pada <jp>医者</jp>). Arti kalimat soal: \"Seorang sopir sedang memarkirkan ambulans di tempat parkir.\"\n\nAlasan pilihan lain salah (semuanya berakhiran bunyi <jp>しゃ</jp>, tetapi memakai kanji <jp>車</jp> yang berarti kendaraan):\n1. <jp>きゅうきゅうしゃ</jp>: Ditulis dengan kanji <jp>救急車</jp>, artinya \"ambulans\" (kata ini juga muncul di dalam kalimat soal).\n2. <jp>じどうしゃ</jp>: Ditulis dengan kanji <jp>自動車</jp>, artinya \"mobil\".\n3. <jp>じてんしゃ</jp>: Ditulis dengan kanji <jp>自転車</jp>, artinya \"sepeda\"."
+  "penjelasan": "Kalimat soal:\n<jp>運転者が【救急車】を駐車場に止めています。</jp>\nArtinya: \"Seorang pengemudi sedang menghentikan (memarkirkan) ambulans di tempat parkir.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>きゅうきゅうしゃ</jp> (<jp>救急車</jp>): Artinya ambulans. Terdiri dari kanji <jp>救</jp> (onyomi: <jp>キュウ</jp> / kunyomi: <jp>すく-う</jp>, artinya menyelamatkan), <jp>急</jp> (onyomi: <jp>キュウ</jp> / kunyomi: <jp>いそ-ぐ</jp>, artinya darurat/terburu-buru), dan <jp>車</jp> (onyomi: <jp>シャ</jp> / kunyomi: <jp>くるま</jp>, artinya kendaraan/mobil).\n\nJawaban lain:\n• <jp>うんてんしゃ</jp>: Ditulis dengan kanji <jp>運転者</jp>, artinya pengemudi atau sopir (menggunakan akhiran <jp>者</jp> yang berarti orang/pelaku).\n• <jp>じどうしゃ</jp>: Ditulis dengan kanji <jp>自動車</jp>, artinya mobil.\n• <jp>じてんしゃ</jp>: Ditulis dengan kanji <jp>自転車</jp>, artinya sepeda."
 }
