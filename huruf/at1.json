@@ -6,7 +6,7 @@
     { "teks": "熱い", "benar": true },
     { "teks": "暑い", "benar": false },
     { "teks": "厚い", "benar": false },
-    { "teks": "温かい", "benar": false }
+    { "teks": "勢い", "benar": false }
   ],
-  "penjelasan": "Kalimat soal ini berarti 'Minum teh panas sambil makan dango'. Penulisan kanji yang tepat untuk <jp>あつい</jp> pada benda atau minuman bersuhu tinggi adalah <jp>熱い</jp> (panas). Pilihan lain adalah kata homofon yang juga dibaca <jp>あつい</jp> tetapi berbeda makna, yaitu <jp>暑い</jp> (cuaca panas) dan <jp>厚い</jp> (tebal), serta <jp>温かい</jp> (<jp>あたたかい</jp>) yang berarti hangat."
+  "penjelasan": "Kalimat soal:\n<jp>だんごを食べながら、【あつい】お茶を飲みます。</jp>\nArtinya: \"Minum teh panas sambil makan dango.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>熱い</jp>: Penulisan kanji yang tepat untuk <jp>あつい</jp> pada benda atau minuman bersuhu tinggi. Kanji <jp>熱</jp> (onyomi: <jp>ネツ</jp> / kunyomi: <jp>あつ-い</jp>, artinya panas/demam, contoh: <jp>熱がある</jp> / demam).\n\nJawaban lain:\n• <jp>暑い</jp>: Sama-sama dibaca <jp>あつい</jp>, tetapi digunakan untuk cuaca atau suhu udara yang panas. Kanji <jp>暑</jp> (onyomi: <jp>ショ</jp> / kunyomi: <jp>あつ-い</jp>, artinya panas cuaca, contoh: <jp>暑さ</jp> / rasa panas).\n• <jp>厚い</jp>: Sama-sama dibaca <jp>あつい</jp>, tetapi berarti tebal (untuk buku, dinding, dll.). Kanji <jp>厚</jp> (onyomi: <jp>コウ</jp> / kunyomi: <jp>あつ-い</jp>, artinya tebal).\n• <jp>勢い</jp>: Dibaca <jp>いきおい</jp>, artinya momentum, tenaga, atau semangat yang kuat. Kanji <jp>勢</jp> (onyomi: <jp>セイ</jp> / kunyomi: <jp>いきお-い</jp>, artinya kekuatan/momentum) bentuknya sangat mirip dengan <jp>熱</jp>, hanya berbeda pada komponen kanan bawah (memakai radikal kekuatan <jp>力</jp>, bukan empat titik api <jp>灬</jp>)."
 }
