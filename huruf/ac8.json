@@ -1,11 +1,11 @@
 {
   "label": ["Taman 1"],
-  "pertanyaan": { "teks": "公園のそばで【買い（　）】をしました。\n（　）に入る漢字はどれですか。" },
+  "pertanyaan": { "teks": "公園のそばの【売（　）】で飲み物を買いました。\n（　）に入る漢字はどれですか。" },
   "pilihan": [
-    { "teks": "物", "benar": true },
-    { "teks": "品", "benar": false },
-    { "teks": "事", "benar": false },
+    { "teks": "店", "benar": true },
+    { "teks": "場", "benar": false },
+    { "teks": "所", "benar": false },
     { "teks": "屋", "benar": false }
   ],
-  "penjelasan": "Kalimat soal berarti \"Saya [berbelanja] di dekat taman\" (<jp>公園</jp> = taman, <jp>そば</jp> = dekat/di samping, <jp>しました</jp> = melakukan).\n\nJawaban yang tepat adalah <jp>物</jp> untuk membentuk kata <jp>買い物</jp> (<jp>かいもの</jp>), artinya berbelanja (<jp>買</jp>: membeli, <jp>物</jp>: benda/barang; kanji <jp>物</jp> dibaca <jp>もの</jp> / <jp>ブツ</jp> / <jp>モツ</jp>, contoh: <jp>食べ物</jp> / makanan, <jp>動物</jp> / hewan).\n\n• <jp>品</jp> (<jp>しな</jp> / <jp>ヒン</jp>): barang atau produk (contoh: <jp>商品</jp> / produk dagangan, <jp>品物</jp> / barang-barang).\n• <jp>事</jp> (<jp>こと</jp> / <jp>ジ</jp>): hal atau urusan (contoh: <jp>仕事</jp> / pekerjaan, <jp>食事</jp> / makanan).\n• <jp>屋</jp> (<jp>や</jp> / <jp>オク</jp>): toko, atap, atau rumah (contoh: <jp>本屋</jp> / toko buku, <jp>部屋</jp> / kamar)."
+  "penjelasan": "Kalimat soal:\n<jp>公園のそばの【売（　）】で飲み物を買いました。</jp>\nArtinya: \"Saya membeli minuman di kios/toko kecil di dekat taman.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>店</jp>: Jika digabung dengan <jp>売</jp> membentuk kata <jp>売店</jp> (<jp>ばいてん</jp>), artinya kios atau toko kecil (biasanya ada di dalam taman, stasiun, atau rumah sakit). Terdiri dari kanji <jp>売</jp> (onyomi: <jp>バイ</jp> / kunyomi: <jp>う-る</jp>, artinya menjual) dan <jp>店</jp> (onyomi: <jp>テン</jp> / kunyomi: <jp>みせ</jp>, artinya toko).\n\nJawaban lain:\n• <jp>場</jp>: Onyomi <jp>ジョウ</jp> / kunyomi <jp>ば</jp>, artinya tempat atau area (jika digabung menjadi <jp>売場</jp> atau <jp>売り場</jp> / tempat penjualan, biasanya dipakai untuk konter atau bagian penjualan di dalam mal/supermarket, bukan kios di taman).\n• <jp>所</jp>: Onyomi <jp>ショ</jp> / kunyomi <jp>ところ</jp>, artinya tempat (contoh: <jp>場所</jp> / tempat, <jp>台所</jp> / dapur). Gabungan <jp>売所</jp> tidak digunakan.\n• <jp>屋</jp>: Onyomi <jp>オク</jp> / kunyomi <jp>や</jp>, artinya toko atau atap (contoh: <jp>本屋</jp> / toko buku, <jp>部屋</jp> / kamar). Gabungan <jp>売屋</jp> tidak umum digunakan."
 }
