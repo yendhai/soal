@@ -5,8 +5,8 @@
   "pilihan": [
     { "teks": "今夜", "benar": true },
     { "teks": "今晩", "benar": false },
-    { "teks": "昨夜", "benar": false },
-    { "teks": "毎日", "benar": false }
+    { "teks": "今度", "benar": false },
+    { "teks": "今週", "benar": false }
   ],
-  "penjelasan": "Kalimat soal ini berarti 'Mereka berdua duduk di beranda engawa dan melihat bulan purnama malam ini'. Penulisan kanji yang tepat untuk <jp>こんや</jp> adalah <jp>今夜</jp>, gabungan <jp>今</jp> (<jp>こん</jp>, sekarang/ini) dan <jp>夜</jp> (<jp>や</jp>, malam). Pilihan lain adalah kosakata waktu nyata yang mirip: <jp>今晩</jp> (<jp>こんばん</jp>, malam ini), <jp>昨夜</jp> (<jp>さくや</jp>/<jp>ゆうべ</jp>, tadi malam), dan <jp>毎日</jp> (<jp>まいにち</jp>, setiap hari)."
+  "penjelasan": "Kalimat soal:\n<jp>二人は縁側に座って【こんや】の満月を見ています。</jp>\nArtinya: \"Mereka berdua duduk di beranda engawa dan melihat bulan purnama malam ini.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>今夜</jp>: Penulisan kanji yang tepat untuk <jp>こんや</jp>, artinya malam ini. Terdiri dari kanji <jp>今</jp> (onyomi: <jp>コン</jp>/<jp>キン</jp> / kunyomi: <jp>いま</jp>, artinya sekarang/ini) dan <jp>夜</jp> (onyomi: <jp>ヤ</jp> / kunyomi: <jp>よ</jp>, <jp>よる</jp>, artinya malam).\n\nJawaban lain (semuanya berawalan kanji <jp>今</jp> / <jp>こん</jp>):\n• <jp>今晩</jp>: Dibaca <jp>こんばん</jp>, artinya malam ini (<jp>今</jp>: ini, <jp>晩</jp>: malam/petang).\n• <jp>今度</jp>: Dibaca <jp>こんど</jp>, artinya lain kali atau kali ini (<jp>今</jp>: ini, <jp>度</jp>: kali/derajat).\n• <jp>今週</jp>: Dibaca <jp>こんしゅう</jp>, artinya minggu ini (<jp>今</jp>: ini, <jp>週</jp>: minggu)."
 }
