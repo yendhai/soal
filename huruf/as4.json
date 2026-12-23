@@ -7,5 +7,5 @@
     { "teks": "あさ", "benar": false },
     { "teks": "ゆうがた", "benar": false }
   ],
-  "penjelasan": "Kalimat soal ini berarti 'Melihat Bima Sakti pada malam tanggal 7 Juli'. Cara baca yang benar untuk <jp>夜</jp> adalah <jp>よる</jp> (malam). Pilihan lain adalah cara baca untuk kosakata waktu nyata yang berbeda: <jp>ひる</jp> ditulis <jp>昼</jp> (siang), <jp>あさ</jp> ditulis <jp>朝</jp> (pagi), dan <jp>ゆうがた</jp> ditulis <jp>夕方</jp> (sore)."
+  "penjelasan": "Kalimat soal:\n<jp>七月七日の【夜】に天の川を見ます。</jp>\nArtinya: \"Melihat Bima Sakti pada malam tanggal 7 Juli.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>よる</jp> (<jp>夜</jp>): Artinya malam. Kanji <jp>夜</jp> (onyomi: <jp>ヤ</jp> / kunyomi: <jp>よ</jp>, <jp>よる</jp>, artinya malam, contoh: <jp>今夜</jp> / malam ini, <jp>夜空</jp> / langit malam).\n\nJawaban lain:\n• <jp>ひる</jp>: Ditulis dengan kanji <jp>昼</jp> (onyomi: <jp>チュウ</jp> / kunyomi: <jp>ひる</jp>), artinya siang.\n• <jp>あさ</jp>: Ditulis dengan kanji <jp>朝</jp> (onyomi: <jp>チョウ</jp> / kunyomi: <jp>あさ</jp>), artinya pagi.\n• <jp>ゆうがた</jp>: Ditulis dengan kanji <jp>夕方</jp> (dibaca <jp>ゆうがた</jp>), artinya sore."
 }
