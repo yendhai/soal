@@ -3,9 +3,9 @@
   "pertanyaan": { "teks": "お月見の日は丸い【月】をゆっくりながめます。\n【月】の読み方はどれですか。" },
   "pilihan": [
     { "teks": "つき", "benar": true },
-    { "teks": "ほし", "benar": false },
-    { "teks": "そら", "benar": false },
-    { "teks": "くも", "benar": false }
+    { "teks": "がつ", "benar": false },
+    { "teks": "げつ", "benar": false },
+    { "teks": "ほし", "benar": false }
   ],
-  "penjelasan": "Kalimat soal ini berarti 'Pada hari Tsukimi, memandangi bulan yang bulat dengan santai'. Cara baca yang benar untuk <jp>月</jp> pada kalimat ini adalah bacaan kun-yomi <jp>つき</jp> (bulan). Pilihan lain adalah cara baca untuk kosakata langit malam nyata yang berbeda: <jp>ほし</jp> ditulis <jp>星</jp> (bintang), <jp>そら</jp> ditulis <jp>空</jp> (langit), dan <jp>くも</jp> ditulis <jp>雲</jp> (awan)."
+  "penjelasan": "Kalimat soal:\n<jp>お月見の日は丸い【月】をゆっくりながめます。</jp>\nArtinya: \"Pada hari Tsukimi, memandangi bulan yang bulat dengan santai.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>つき</jp> (<jp>月</jp>): Bacaan kunyomi yang tepat saat kanji <jp>月</jp> berdiri sendiri dengan arti bulan (benda langit). Kanji <jp>月</jp> (onyomi: <jp>ゲツ</jp>/<jp>ガツ</jp> / kunyomi: <jp>つき</jp>, artinya bulan).\n\nJawaban lain:\n• <jp>がつ</jp>: Merupakan bacaan onyomi dari <jp>月</jp>, sehingga tidak tepat jika dipakai saat berdiri sendiri. Bacaan ini digunakan untuk nama bulan dalam kalender (contoh: <jp>一月</jp> / <jp>いちがつ</jp> / Januari, <jp>九月</jp> / <jp>くがつ</jp> / September).\n• <jp>げつ</jp>: Sama seperti <jp>がつ</jp>, ini adalah bacaan onyomi dari <jp>月</jp> yang hanya dipakai dalam kata majemuk, bukan saat berdiri sendiri (contoh: <jp>月曜日</jp> / <jp>げつようび</jp> / hari Senin, <jp>今月</jp> / <jp>こんげつ</jp> / bulan ini).\n• <jp>ほし</jp>: Ditulis dengan kanji <jp>星</jp> (onyomi: <jp>セイ</jp>/<jp>ショウ</jp> / kunyomi: <jp>ほし</jp>), artinya bintang."
 }
