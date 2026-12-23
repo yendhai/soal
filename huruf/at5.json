@@ -1,11 +1,11 @@
 {
   "label": ["Tsukimi"],
-  "pertanyaan": { "teks": "夜空の月がとても【あかるい】です。\n【あかるい】を漢字で書くと、どれですか。" },
+  "pertanyaan": { "teks": "夜空の月がとてもきれいに【みえます】。\n【みえます】を漢字で書くと、どれですか。" },
   "pilihan": [
-    { "teks": "明るい", "benar": true },
-    { "teks": "暗い", "benar": false },
-    { "teks": "晴れる", "benar": false },
-    { "teks": "早い", "benar": false }
+    { "teks": "見えます", "benar": true },
+    { "teks": "貝えます", "benar": false },
+    { "teks": "目えます", "benar": false },
+    { "teks": "自えます", "benar": false }
   ],
-  "penjelasan": "Kalimat soal ini berarti 'Bulan di langit malam sangat terang'. Penulisan kanji yang tepat untuk <jp>あかるい</jp> adalah <jp>明るい</jp> (terang/cerah) yang menggabungkan radikal matahari (<jp>日</jp>) dan bulan (<jp>月</jp>). Pilihan lain adalah kata nyata yang memiliki radikal atau makna terkait: <jp>暗い</jp> (<jp>くらい</jp>, gelap), <jp>晴れる</jp> (<jp>はれる</jp>, cerah/tidak berawan), dan <jp>早い</jp> (<jp>はやい</jp>, cepat/awal)."
+  "penjelasan": "Kalimat soal:\n<jp>夜空の月がとてもきれいに【みえます】。</jp>\nArtinya: \"Bulan di langit malam terlihat sangat indah.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>見えます</jp>: Penulisan kanji yang tepat untuk <jp>みえます</jp> (terlihat). Kanji <jp>見</jp> (onyomi: <jp>ケン</jp> / kunyomi: <jp>み-る</jp>, <jp>み-える</jp>, artinya melihat/terlihat, contoh: <jp>見学</jp> / kunjungan studi, <jp>意見</jp> / pendapat).\n\nJawaban lain (jebakan kemiripan bentuk kanji):\n• <jp>貝えます</jp>: Kata tidak valid. Kanji <jp>貝</jp> (kunyomi: <jp>かい</jp>, artinya kerang) bentuknya mirip dengan <jp>見</jp>, tetapi kakinya dua titik pendek, bukan kaki melengkung.\n• <jp>目えます</jp>: Kata tidak valid. Kanji <jp>目</jp> (onyomi: <jp>モク</jp> / kunyomi: <jp>め</jp>, artinya mata) merupakan bagian atas dari kanji <jp>見</jp>.\n• <jp>自えます</jp>: Kata tidak valid. Kanji <jp>自</jp> (onyomi: <jp>ジ</jp> / kunyomi: <jp>みずか-ら</jp>, artinya diri sendiri) bentuknya mirip dengan <jp>目</jp> tetapi memiliki satu goresan pendek di bagian atas."
 }
