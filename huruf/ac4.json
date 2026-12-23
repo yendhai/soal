@@ -1,11 +1,11 @@
 {
   "label": ["Taman 1"],
-  "pertanyaan": { "teks": "日曜日に【公園】へ行きます。\n【公園】の読み方はどれですか。" },
+  "pertanyaan": { "teks": "日曜日に公園で【遊歩】をします。\n【遊歩】の読み方はどれですか。" },
   "pilihan": [
-    { "teks": "こうえん", "benar": true },
-    { "teks": "こうえい", "benar": false },
-    { "teks": "ごうえん", "benar": false },
-    { "teks": "こえん", "benar": false }
+    { "teks": "ゆうほ", "benar": true },
+    { "teks": "さんぽ", "benar": false },
+    { "teks": "うんどう", "benar": false },
+    { "teks": "どくしょ", "benar": false }
   ],
-  "penjelasan": "Kalimat soal berarti \"Pada hari Minggu saya pergi ke [taman]\" (<jp>日曜日</jp> = hari Minggu, <jp>行きます</jp> = pergi).\n\nJawaban yang tepat adalah <jp>こうえん</jp> (<jp>公園</jp>), artinya taman atau taman umum (<jp>公</jp>: umum/publik, <jp>園</jp>: taman/kebun; kanji <jp>公</jp> dibaca <jp>コウ</jp> / <jp>おおやけ</jp>, contoh: <jp>主人公</jp> / tokoh utama; kanji <jp>園</jp> dibaca <jp>エン</jp> / <jp>その</jp>, contoh: <jp>動物園</jp> / kebun binatang, <jp>幼稚園</jp> / taman kanak-kanak).\n\n• <jp>こうえい</jp>: Bacaan yang salah untuk <jp>公園</jp> (dalam bahasa Jepang kata <jp>公営</jp> dibaca <jp>こうえい</jp>, artinya dikelola oleh pemerintah/publik).\n• <jp>ごうえん</jp>: Bacaan yang salah karena kanji <jp>公</jp> tidak dibaca dengan bunyi <jp>ごう</jp>.\n• <jp>こえん</jp>: Bacaan yang salah karena vokal panjang <jp>う</jp> pada <jp>こう</jp> dihilangkan."
+  "penjelasan": "Kalimat soal:\n<jp>日曜日に公園で【遊歩】をします。</jp>\nArtinya: \"Pada hari Minggu, saya berjalan santai di taman.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>ゆうほ</jp> (<jp>遊歩</jp>): Artinya berjalan santai. Terdiri dari kanji <jp>遊</jp> (onyomi: <jp>ユウ</jp>/<jp>ユ</jp> / kunyomi: <jp>あそ-ぶ</jp>, artinya bermain/bersenang-senang) dan <jp>歩</jp> (onyomi: <jp>ホ</jp>/<jp>ブ</jp>/<jp>フ</jp> / kunyomi: <jp>ある-く</jp>, <jp>あゆ-む</jp>, artinya berjalan/melangkah). Kata ini juga sering ditemukan dalam bentuk <jp>遊歩道</jp> (jalur pejalan kaki/promenade).\n\nJawaban lain:\n• <jp>さんぽ</jp>: Ditulis dengan kanji <jp>散歩</jp>, artinya berjalan-jalan.\n• <jp>うんどう</jp>: Ditulis dengan kanji <jp>運動</jp>, artinya berolahraga.\n• <jp>どくしょ</jp>: Ditulis dengan kanji <jp>読書</jp>, artinya membaca buku."
 }
