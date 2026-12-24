@@ -1,7 +1,7 @@
 {
   "label": "Olahraga",
   "situasi": {
-    "teks": "あなたは毎週日曜日の朝、公園のコートでテニスの練習をします。友だちとスポーツの話をしています。\n友だち：「何かスポーツをしていますか。」\nあなた：「はい、毎週日曜日にテニス（　　　　　）。」",
+    "teks": "友だちとスポーツの話をしています。\n「仕事が忙しいですが、健康のために、（　　　　）公園を走るようにしています。」",
     "gambar": ""
   },
   "pertanyaan": {
@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "を見ています", "gambar": "", "benar": false },
-    { "teks": "をしていました", "gambar": "", "benar": false },
-    { "teks": "をしています", "gambar": "", "benar": true },
-    { "teks": "にしています", "gambar": "", "benar": false }
+    { "teks": "なかなか", "gambar": "", "benar": false },
+    { "teks": "あまり", "gambar": "", "benar": false },
+    { "teks": "できるだけ", "gambar": "", "benar": true },
+    { "teks": "せっかく", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Jawaban yang benar adalah <jp>をしています</jp> (<jp>毎週日曜日にテニスをしています</jp>), yang artinya \"Ya, saya bermain tenis setiap hari Minggu.\" Secara tata bahasa, selain untuk menyatakan kegiatan yang sedang berlangsung, bentuk <jp>〜ています</jp> juga digunakan untuk menyatakan **kebiasaan atau aktivitas rutin yang dilakukan berulang kali** hingga sekarang (ditandai dengan keterangan waktu <jp>毎週日曜日に</jp> / setiap hari Minggu).\n\nAlasan pilihan lain salah (semuanya berakhiran bentuk sopan yang sekilas tampak wajar, tetapi menjebak pada makna kata kerja, kala waktu, dan partikel):\n1. <jp>を見ています</jp> (<jp>みています</jp>): Artinya \"menonton (pertandingan) tenis\". Secara tata bahasa kalimat ini benar untuk kebiasaan menonton televisi/pertandingan setiap Minggu, tetapi keliru secara konteks karena pembicara berlatih langsung di lapangan (<jp>コートでテニスの練習をします</jp>), bukan sekadar menonton.\n2. <jp>をしていました</jp>: Bentuk lampau <jp>〜ていました</jp>, yang artinya \"dulu bermain tenis (sekarang sudah tidak lagi)\". Salah secara kala waktu (*tense*) karena pertanyaan teman (<jp>していますか</jp>) maupun cerita soal menyatakan kebiasaan yang masih berlangsung hingga saat ini.\n3. <jp>にしています</jp>: Pola <jp>［Kata Benda］＋にします</jp> digunakan untuk menyatakan keputusan atau pilihan di antara beberapa opsi (seperti memilih menu makanan), sehingga tidak tepat dipakai untuk menyatakan aktivitas olahraga rutin yang dilakukan."
+  "penjelasan": "Kalimat soal:\n<jp>友だちとスポーツの話をしています。\n「仕事が忙しいですが、健康のために、（　　　　）公園を走るようにしています。」</jp>\nArtinya: \"Anda sedang membicarakan olahraga bersama teman.\n'Meskipun pekerjaan saya sibuk, demi kesehatan saya berusaha untuk (......) berlari di taman.'\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>友だちとスポーツの話をしています。\n「仕事が忙しいですが、健康のために、（できるだけ）公園を走るようにしています。」</jp>\nArtinya: \"Anda sedang membicarakan olahraga bersama teman.\n'Meskipun pekerjaan saya sibuk, demi kesehatan saya berusaha untuk (sebisa mungkin) berlari di taman.'\"\nArti pilihan: <jp>できるだけ</jp> berarti \"sebisa mungkin / semampunya\". Kata keterangan (adverbia) ini sangat sering dipasangkan dengan pola positif [kata kerja bentuk kamus] + <jp>ようにしています</jp> (\"berusaha membiasakan diri untuk ...\"). Maknanya selaras dengan situasi bahwa meskipun sibuk bekerja (<jp>仕事が忙しいですが</jp>), pembicara tetap berusaha rutin berolahraga demi kesehatan (<jp>健康のために</jp>).\n\nJawaban lain (semuanya merupakan kata keterangan / adverbia level N5–N4, tetapi aturan pasangan kalimat atau maknanya tidak sesuai):\n• <jp>なかなか</jp>: Artinya \"tidak kunjung / tidak mudah\". Pola <jp>なかなか</jp> + [bentuk negatif] wajib diikuti predikat negatif (misalnya <jp>なかなか走れません</jp> = tidak mudah sempat berlari), sehingga tidak cocok dengan bentuk positif <jp>走るようにしています</jp>.\n• <jp>あまり</jp>: Artinya \"tidak begitu / jarang\". Sama seperti <jp>なかなか</jp>, pola <jp>あまり</jp> + [bentuk negatif] wajib dipasangkan dengan predikat negatif, bukan bentuk positif <jp>ようにしています</jp>.\n• <jp>せっかく</jp>: Artinya \"sudah susah-susah / mumpung ada kesempatan\". Kata keterangan ini dipakai untuk mengekspresikan momen khusus atau menyayangkan suatu kesempatan yang sudah ada (misalnya <jp>せっかく公園に来たのに</jp> = padahal sudah susah-susah datang ke taman), bukan untuk menyatakan usaha menjaga kebiasaan olahraga."
 }
