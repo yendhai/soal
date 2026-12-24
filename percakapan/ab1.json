@@ -1,18 +1,18 @@
 {
-  "label": "Memesan di restoran",
+  "label": "Restoran",
   "situasi": {
-    "teks": "友だち二人とレストランに来ました。入口で店員さんが聞きました。\n店員さん：「いらっしゃいませ。何名様ですか。」\nあなた：「（　　　　　）。」",
+    "teks": "レストランで食事が終わりました。お会計をしたいので、店員さんを呼んで伝票をもらいます。",
     "gambar": ""
   },
   "pertanyaan": {
-    "teks": "（　　）に入る言葉はどれですか。",
+    "teks": "何と言いますか。",
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "ふたりです", "gambar": "", "benar": false },
-    { "teks": "みったりです", "gambar": "", "benar": false },
-    { "teks": "さんにんです", "gambar": "", "benar": true },
-    { "teks": "みっつです", "gambar": "", "benar": false }
+    { "teks": "すみません、お会計をお願いします。", "gambar": "", "benar": true },
+    { "teks": "すみません、お会計をしてあげます。", "gambar": "", "benar": false },
+    { "teks": "すみません、お会計をわすれました。", "gambar": "", "benar": false },
+    { "teks": "すみません、お会計はもうすみましたか。", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Jawaban yang benar adalah <jp>さんにんです</jp> (<jp>三人です</jp>), yang artinya \"Tiga orang.\" Pertanyaan sopan pelayan restoran <jp>何名様ですか</jp> (<jp>なんめいさまですか</jp>) menanyakan jumlah tamu yang datang. Karena Anda datang bersama dua orang teman (<jp>友だち二人</jp>), total pengunjung termasuk diri Anda sendiri adalah **3 orang**. Dalam bahasa Jepang, hanya 1 orang (<jp>ひとり</jp>) dan 2 orang (<jp>ふたり</jp>) yang memakai bacaan khusus, sedangkan mulai 3 orang kembali memakai bacaan angka biasa + <jp>にん</jp> (<jp>さんにん</jp>).\n\nAlasan pilihan lain salah (jebakan perhitungan jumlah diri sendiri, bacaan tidak beraturan, dan satuan benda di restoran):\n1. <jp>ふたりです</jp>: Ditulis dengan kanji <jp>二人です</jp>, artinya \"Dua orang.\" Ini merupakan jebakan hitung bagi peserta yang terpaku pada angka <jp>二人</jp> di teks soal dan lupa menghitung pembicara sendiri.\n2. <jp>みったりです</jp>: Salah cara baca. Karena 1 orang dibaca <jp>ひとり</jp> dan 2 orang dibaca <jp>ふたり</jp>, pelajar sering keliru mengira 3 orang dibaca <jp>みったり</jp>, padahal bacaan yang benar untuk <jp>三人</jp> adalah <jp>さんにん</jp>.\n3. <jp>みっつです</jp>: Ditulis dengan kanji <jp>三つです</jp>, artinya \"Tiga buah/porsi.\" Satuan <jp>〜つ</jp> digunakan untuk menghitung benda umum atau porsi makanan saat memesan menu, bukan untuk menjawab pertanyaan jumlah orang (<jp>何名様</jp>)."
+  "penjelasan": "Kalimat soal:\n<jp>レストランで食事が終わりました。お会計をしたいので、店員さんを呼んで伝票をもらいます。</jp>\nArtinya: \"Anda sudah selesai makan di restoran. Karena ingin membayar, Anda memanggil pelayan untuk meminta nota atau tagihan.\"\n<jp>何と言いますか。</jp>\nArtinya: \"Apa yang akan Anda katakan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>すみません、お会計をお願いします。</jp>\nArtinya: \"Permisi, saya minta tagihannya / bill-nya.\"\nPola kalimat utamanya adalah [kata benda] + <jp>をお願いします</jp>, yaitu ungkapan sopan dan standar di Jepang untuk meminta sesuatu atau layanan (<jp>お会計</jp> = pembayaran/tagihan). Setelah selesai makan (<jp>食事が終わりました</jp>), kalimat ini adalah cara paling alami untuk meminta nota tagihan (<jp>伝票</jp>) agar dapat segera membayar.\n\nJawaban lain (semuanya diawali <jp>すみません、お会計</jp>, tetapi pola tata bahasa, arah tindakan, atau maksudnya tidak sesuai dengan situasi meminta nota tagihan):\n• <jp>すみません、お会計をしてあげます。</jp>: Artinya \"Permisi, saya akan mengurus pembayarannya untuk Anda.\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>あげます</jp> menyatakan pemberian bantuan dari pembicara kepada lawan bicara, sehingga perannya terbalik karena seharusnya pelanggan yang meminta tagihan kepada pelayan.\n• <jp>すみません、お会計をわすれました。</jp>: Artinya \"Permisi, saya lupa pembayarannya.\". Kata kerja bentuk lampau <jp>わすれました</jp> (lupa) menyatakan kelalaian yang sudah terjadi, bukan permintaan untuk meminta nota tagihan saat hendak membayar.\n• <jp>すみません、お会計はもうすみましたか。</jp>: Artinya \"Permisi, apakah pembayarannya sudah selesai?\". Pola <jp>もう</jp> + [bentuk lampau tanya] menanyakan kepada lawan bicara apakah pembayaran sudah beres, sehingga tidak sesuai untuk diucapkan pelanggan yang baru ingin meminta tagihan."
 }
