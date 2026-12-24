@@ -1,7 +1,7 @@
 {
   "label": "Pantai",
   "situasi": {
-    "teks": "夏の海は日ざしが強いです。友だちに言います。\n「日ざしが強いので、日やけ止めを（　　）ほうがいいですよ。」",
+    "teks": "夏の海は日ざしが強いので、肌が焼けないように、日やけ止めを（　　　　）ぬったほうがいいですよ。",
     "gambar": ""
   },
   "pertanyaan": {
@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "ぬった", "gambar": "", "benar": true },
-    { "teks": "つけた", "gambar": "", "benar": false },
-    { "teks": "はった", "gambar": "", "benar": false },
-    { "teks": "かぶった", "gambar": "", "benar": false }
+    { "teks": "うっかり", "gambar": "", "benar": false },
+    { "teks": "しっかり", "gambar": "", "benar": true },
+    { "teks": "びっくり", "gambar": "", "benar": false },
+    { "teks": "はっきり", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Jawaban yang benar adalah <jp>ぬった</jp> (dari kata kerja <jp>塗る</jp> / <jp>ぬる</jp>, mengoleskan), sehingga kalimatnya menjadi <jp>日やけ止めをぬったほうがいいですよ</jp> (\"Sebaiknya mengoleskan tabir surya, lho\"). Dalam bahasa Jepang, kata kerja <jp>ぬる</jp> digunakan khusus untuk mengoleskan atau melapisi permukaan dengan krim, salep, losion, mentega, atau cat, dan dipasangkan dengan pola saran <jp>〜たほうがいいです</jp>.\n\nAlasan pilihan lain salah (semuanya adalah kata kerja bentuk-<jp>た</jp> yang berkaitan dengan pemakaian pada tubuh/kulit atau perlindungan di pantai, tetapi tidak tepat dipasangkan dengan krim tabir surya <jp>日やけ止め</jp>):\n1. <jp>つけた</jp>: Dari kata kerja <jp>付ける</jp> (<jp>つける</jp>, menempelkan / membubuhkan). Ini merupakan pengecoh paling mirip karena <jp>つける</jp> sering dipakai untuk kosmetik cair atau parfum (<jp>香水をつける</jp>), tetapi untuk krim yang diratakan ke seluruh kulit seperti tabir surya atau salep (<jp>薬をぬる</jp>), bahasa Jepang membedakannya dengan memakai <jp>ぬる</jp>.\n2. <jp>はった</jp>: Dari kata kerja <jp>貼る</jp> (<jp>はる</jp>, menempelkan). Kata kerja ini juga digunakan pada kulit, tetapi khusus untuk benda berbentuk lembaran berperekat seperti koyo (<jp>シップをはる</jp>) atau plester luka (<jp>ばんそうこうをはる</jp>), bukan krim oles.\n3. <jp>かぶった</jp>: Dari kata kerja <jp>被る</jp> (<jp>かぶる</jp>, memakai di kepala). Kata ini sering muncul dalam konteks melindungi diri dari terik matahari di pantai seperti memakai topi (<jp>帽子をかぶる</jp>), tetapi tidak bisa digunakan untuk tabir surya."
+  "penjelasan": "Kalimat soal:\n<jp>夏の海は日ざしが強いので、肌が焼けないように、日やけ止めを（　　　　）ぬったほうがいいですよ。</jp>\nArtinya: \"Karena sinar matahari di pantai musim panas sangat terik, agar kulit tidak terbakar, sebaiknya Anda mengoleskan tabir surya (......), lho.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>夏の海は日ざしが強いので、肌が焼けないように、日やけ止めを（しっかり）ぬったほうがいいですよ。</jp>\nArtinya: \"Karena sinar matahari di pantai musim panas sangat terik, agar kulit tidak terbakar, sebaiknya Anda mengoleskan tabir surya (dengan baik / benar-benar), lho.\"\nArti pilihan: <jp>しっかり</jp> berarti \"dengan baik / benar-benar / mantap\". Kata keterangan (adverbia) ini digunakan untuk menerangkan suatu tindakan yang dilakukan dengan sungguh-sungguh dan menyeluruh. Pola kalimat utamanya menggabungkan [kata kerja bentuk <jp>ない</jp>] + <jp>ように</jp> (<jp>肌が焼けないように</jp> = agar kulit tidak terbakar) dengan pola saran [kata kerja bentuk <jp>た</jp>] + <jp>ほうがいいですよ</jp>.\n\nJawaban lain (semuanya merupakan kata keterangan berakhiran <jp>〜り</jp> yang sangat mirip bunyinya, tetapi maknanya tidak sesuai dengan konteks mengoleskan tabir surya):\n• <jp>うっかり</jp>: Artinya \"tidak sengaja / karena lengah\". Kata keterangan ini dipakai untuk kelalaian (misalnya <jp>うっかりわすれました</jp> = tidak sengaja lupa), sehingga bertentangan dengan saran pencegahan kulit terbakar.\n• <jp>びっくり</jp>: Artinya \"terkejut / kaget\". Biasanya dipasangkan dengan <jp>する</jp> (<jp>びっくりしました</jp> = saya terkejut), bukan dipakai untuk menerangkan cara mengoleskan tabir surya.\n• <jp>はっきり</jp>: Artinya \"dengan jelas / tegas\". Kata keterangan ini digunakan untuk hal yang dilihat, didengar, atau diucapkan (misalnya <jp>はっきり言ってください</jp> = tolong katakan dengan jelas), bukan untuk tindakan mengoleskan krim."
 }
