@@ -1,7 +1,7 @@
 {
   "label": "Pantai",
   "situasi": {
-    "teks": "夏の海は日ざしが強いです。友だちに言います。\n「海へ行くとき、ぼうしを（　　）ください。」",
+    "teks": "夏の海で夕方までたくさん遊んだので、日が暮れるころには（　　　　）疲れてしまいました。",
     "gambar": ""
   },
   "pertanyaan": {
@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "はいて", "gambar": "", "benar": false },
-    { "teks": "かぶって", "gambar": "", "benar": true },
-    { "teks": "きて", "gambar": "", "benar": false },
-    { "teks": "ぬいで", "gambar": "", "benar": false }
+    { "teks": "ぴったり", "gambar": "", "benar": false },
+    { "teks": "ゆっくり", "gambar": "", "benar": false },
+    { "teks": "すっかり", "gambar": "", "benar": true },
+    { "teks": "がっかり", "gambar": "", "benar": false }
   ],
-  "penjelasan": "<jp>ぼうしをかぶる</jp> berarti 'memakai topi', jadi <jp>かぶってください</jp> berarti 'tolong pakai'. <jp>はく</jp> dipakai untuk sepatu atau celana, <jp>きる</jp> dipakai untuk baju, dan <jp>ぬぐ</jp> berarti melepas, yang berlawanan dengan maksud melindungi diri dari matahari."
+  "penjelasan": "Kalimat soal:\n<jp>夏の海で夕方までたくさん遊んだので、日が暮れるころには（　　　　）疲れてしまいました。</jp>\nArtinya: \"Karena sudah banyak bermain di pantai musim panas sampai sore, menjelang matahari terbenam saya menjadi (......) lelah.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>夏の海で夕方までたくさん遊んだので、日が暮れるころには（すっかり）疲れてしまいました。</jp>\nArtinya: \"Karena sudah banyak bermain di pantai musim panas sampai sore, menjelang matahari terbenam saya menjadi (benar-benar / sepenuhnya) lelah.\"\nArti pilihan: <jp>すっかり</jp> berarti \"sepenuhnya / benar-benar\". Kata keterangan (adverbia) ini digunakan untuk menekankan suatu perubahan keadaan yang terjadi secara menyeluruh. Pola kalimat utamanya menggabungkan penanda alasan <jp>〜ので</jp> (<jp>たくさん遊んだので</jp> = karena banyak bermain) dengan pola <jp>〜てしまいました</jp> (menyatakan hasil yang tidak diinginkan/menyeluruh: menjadi benar-benar lelah).\n\nJawaban lain (semuanya merupakan kata keterangan berakhiran <jp>〜り</jp> yang sangat mirip bentuk dan bunyinya, tetapi maknanya tidak cocok dengan <jp>疲れてしまいました</jp>):\n• <jp>ぴったり</jp>: Artinya \"pas / tepat sekali\". Digunakan untuk ukuran baju, waktu, atau kesesuaian (misalnya <jp>サイズがぴったりです</jp> = ukurannya pas), bukan untuk menerangkan rasa lelah.\n• <jp>ゆっくり</jp>: Artinya \"pelan-pelan / dengan santai\". Kata keterangan ini cocok untuk tindakan seperti beristirahat atau berbicara (<jp>ゆっくり休む</jp> = istirahat dengan santai), bukan untuk menjelaskan tingkat kelelahan.\n• <jp>がっかり</jp>: Artinya \"kecewa\". Biasanya dipasangkan dengan <jp>する</jp> (<jp>がっかりしました</jp> = merasa kecewa), bukan untuk menerangkan perubahan keadaan menjadi lelah."
 }
