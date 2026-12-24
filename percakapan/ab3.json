@@ -1,7 +1,7 @@
 {
   "label": "Restoran",
   "situasi": {
-    "teks": "レストランでメニューを見て、食べるものを決めました。店員さんが来て聞きました。\n店員さん：「ご注文はお決まりですか。」\nあなた：「はい、カレーとお茶（　　　　）。」",
+    "teks": "ラーメン屋で注文するとき、ねぎが苦手なので、入れてほしくありません。店員さんに頼みます。\n「すみません、このラーメン、ねぎを（　　　　　　）。」",
     "gambar": ""
   },
   "pertanyaan": {
@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "にします", "gambar": "", "benar": true },
-    { "teks": "がします", "gambar": "", "benar": false },
-    { "teks": "をします", "gambar": "", "benar": false },
-    { "teks": "にしました", "gambar": "", "benar": false }
+    { "teks": "ぬいてあげましょうか", "gambar": "", "benar": false },
+    { "teks": "ぬいてもらえますか", "gambar": "", "benar": true },
+    { "teks": "ぬかれてもいいですか", "gambar": "", "benar": false },
+    { "teks": "ぬいてもかまいません", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Kalimat soal:\n<jp>レストランでメニューを見て、食べるものを決めました。店員さんが来て聞きました。\n店員さん：「ご注文はお決まりですか。」\nあなた：「はい、カレーとお茶（　　　　）。」</jp>\nArtinya: \"Anda melihat menu di restoran dan sudah menentukan makanan yang akan dimakan. Pelayan datang dan bertanya,\nPelayan: 'Apakah Anda sudah menentukan pesanan?'\nAnda: 'Ya, kari dan teh (......).'\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>レストランでメニューを見て、食べるものを決めました。店員さんが来て聞きました。\n店員さん：「ご注文はお決まりですか。」\nあなた：「はい、カレーとお茶（にします）。」</jp>\nArtinya: \"Anda melihat menu di restoran dan sudah menentukan makanan yang akan dimakan. Pelayan datang dan bertanya,\nPelayan: 'Apakah Anda sudah menentukan pesanan?'\nAnda: 'Ya, saya (memilih/memesan) kari dan teh.'\"\nArti pilihan: <jp>にします</jp> berarti \"memilih / memutuskan\". Pola kalimat utamanya adalah [kata benda] + <jp>にします</jp>, yang digunakan untuk menyatakan pilihan atau keputusan dari beberapa opsi (seperti memilih menu di restoran). Pola ini adalah cara alami untuk menyampaikan pesanan saat pelayan bertanya apakah pesanan sudah siap (<jp>ご注文はお決まりですか</jp>).\n\nJawaban lain (semuanya memakai kata kerja <jp>します</jp>, tetapi menjebak pada fungsi partikel dan kala waktu):\n• <jp>がします</jp>: Artinya \"terasa / tercium / terdengar\". Pola [kata benda] + <jp>がします</jp> digunakan untuk sensasi yang dirasakan pancaindra (seperti bau, suara, atau rasa, misalnya <jp>カレーのにおいがします</jp> = tercium bau kari), bukan untuk memesan menu.\n• <jp>をします</jp>: Artinya \"melakukan\". Partikel <jp>を</jp> sebelum <jp>します</jp> menandai objek suatu kegiatan (misalnya <jp>勉強をします</jp> = belajar), sehingga tidak bisa langsung dipasangkan setelah nama makanan untuk menyatakan pilihan pesanan.\n• <jp>にしました</jp>: Artinya \"sudah memilih / memutuskan (tadi)\". Bentuk lampau ini dipakai saat menceritakan kembali pilihan yang sudah dibuat (misalnya kepada teman), bukan saat menyampaikan pesanan secara langsung kepada pelayan di restoran."
+  "penjelasan": "Kalimat soal:\n<jp>ラーメン屋で注文するとき、ねぎが苦手なので、入れてほしくありません。店員さんに頼みます。\n「すみません、このラーメン、ねぎを（　　　　　　）。」</jp>\nArtinya: \"Saat memesan di kedai ramen, karena Anda tidak suka daun bawang, Anda tidak ingin daun bawang dimasukkan. Anda meminta kepada pelayan,\n'Permisi, untuk ramen ini, daun bawangnya (......).'\""\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>ラーメン屋で注文するとき、ねぎが苦手なので、入れてほしくありません。店員さんに頼みます。\n「すみません、このラーメン、ねぎを（ぬいてもらえますか）。」</jp>\nArtinya: \"Saat memesan di kedai ramen, karena Anda tidak suka daun bawang, Anda tidak ingin daun bawang dimasukkan. Anda meminta kepada pelayan,\n'Permisi, untuk ramen ini, (bisakah Anda tidak memasukkan / meniadakan) daun bawangnya?'\"\nArti pilihan: <jp>ぬいてもらえますか</jp> berarti \"bisakah Anda meniadakan / tidak memasukkan (untuk saya)?\". Pola kalimat utamanya adalah [kata kerja bentuk <jp>て</jp>] + <jp>もらえますか</jp>, yaitu ungkapan permintaan halus untuk meminta pelayan melakukan sesuatu demi pembicara. Kata kerja <jp>ぬく</jp> (mengeluarkan/meniadakan bahan makanan) paling tepat digunakan saat memesan makanan tanpa bahan tertentu.\n\nJawaban lain (semuanya memakai kata kerja dasar <jp>ぬく</jp>, tetapi menjebak pada arah tindakan, bentuk pasif, dan pola izin):\n• <jp>ぬいてあげましょうか</jp>: Artinya \"mau saya tiadakan / keluarkan untuk Anda?\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>あげましょうか</jp> digunakan untuk menawarkan bantuan kepada orang lain, sehingga perannya terbalik (kalimat seperti ini diucapkan oleh pelayan, bukan pelanggan).\n• <jp>ぬかれてもいいですか</jp>: Artinya \"bolehkah kalau (daun bawangnya) ditiadakan?\". Selain memakai bentuk pasif <jp>ぬかれる</jp>, pola <jp>〜てもいいですか</jp> adalah ungkapan meminta izin untuk melakukan sesuatu, bukan meminta tolong kepada pelayan.\n• <jp>ぬいてもかまいません</jp>: Artinya \"kalaupun ditiadakan tidak apa-apa / saya tidak keberatan\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>もかまいません</jp> menyatakan tidak keberatan atau memberi izin kepada lawan bicara, bukan kalimat permintaan yang jelas kepada pelayan."
 }
