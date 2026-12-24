@@ -1,7 +1,7 @@
 {
-  "label": "Memesan di restoran",
+  "label": "Restoran",
   "situasi": {
-    "teks": "レストランで食事が終わったので、これからお金を払います。店員さんを呼んで言います。\n「すみません、お会計を（　　　　　）。」",
+    "teks": "金曜日の夜はこのレストランがとても混むので、昨日電話で席を（　　　　　）。",
     "gambar": ""
   },
   "pertanyaan": {
@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "お預かりします", "gambar": "", "benar": false },
-    { "teks": "お持ちします", "gambar": "", "benar": false },
-    { "teks": "お返しします", "gambar": "", "benar": false },
-    { "teks": "お願いします", "gambar": "", "benar": true }
+    { "teks": "予約してしまいました", "gambar": "", "benar": false },
+    { "teks": "予約しておきました", "gambar": "", "benar": true },
+    { "teks": "予約してみました", "gambar": "", "benar": false },
+    { "teks": "予約してありました", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Jawaban yang benar adalah <jp>お願いします</jp> (<jp>おねがいします</jp>), sehingga kalimatnya menjadi <jp>すみません、お会計をお願いします</jp> (\"Permisi, minta tagihannya / saya mau bayar\"). Setelah selesai makan di restoran (<jp>食事が終わった</jp>), pembeli memanggil pelayan dan menggunakan pola <jp>お会計をお願いします</jp> untuk meminta proses pembayaran.\n\nAlasan pilihan lain salah (semuanya adalah ungkapan sopan <jp>謙譲語</jp> / *kenjougo* asli yang dipakai saat transaksi pembayaran di restoran, tetapi terbalik peran pembicaranya):\n1. <jp>お預かりします</jp> (<jp>おあずかりします</jp>): Artinya \"Saya terima / saya simpan sementara (uang atau kartu pembayaran Anda).\" Ungkapan ini diucapkan oleh petugas kasir saat menerima lembar tagihan, uang tunai, atau kartu dari pelanggan, bukan diucapkan oleh pembeli.\n2. <jp>お持ちします</jp> (<jp>おもちします</jp>): Artinya \"Akan saya bawakan (tagihannya).\" Ungkapan ini adalah jawaban pelayan restoran saat membawakan lembar tagihan (<jp>伝票</jp>) ke meja pelanggan.\n3. <jp>お返しします</jp> (<jp>おかえしします</jp>): Artinya \"Saya kembalikan (uang kembalian atau kartu Anda).\" Ungkapan ini juga diucapkan oleh petugas kasir di akhir transaksi setelah pembayaran selesai diproses."
+  "penjelasan": "Kalimat soal:\n<jp>金曜日の夜はこのレストランがとても混むので、昨日電話で席を（　　　　　）。</jp>\nArtinya: \"Karena restoran ini sangat ramai pada malam Jumat, kemarin saya (......) kursi lewat telepon.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>金曜日の夜はこのレストランがとても混むので、昨日電話で席を（予約しておきました）。</jp>\nArtinya: \"Karena restoran ini sangat ramai pada malam Jumat, kemarin saya (sudah memesan terlebih dahulu) kursi lewat telepon.\"\nArti pilihan: <jp>予約しておきました</jp> berarti \"sudah memesan terlebih dahulu (sebagai persiapan)\". Pola kalimat utamanya adalah [kata kerja bentuk <jp>て</jp>] + <jp>おく</jp> dalam bentuk lampau sopan <jp>〜ておきました</jp>, yang digunakan untuk menyatakan tindakan yang dilakukan lebih dahulu sebagai persiapan menghadapi suatu situasi. Karena restoran sangat ramai pada malam Jumat (<jp>とても混むので</jp>), memesan kursi sebelumnya lewat telepon merupakan tindakan persiapan yang tepat dan cocok dengan partikel objek <jp>を</jp> (<jp>席を</jp>).\n\nJawaban lain (semuanya memakai kata kerja dasar <jp>予約する</jp> dalam bentuk <jp>〜て</jp> + kata kerja bantu lampau, tetapi berbeda fungsi dan aturan partikelnya):\n• <jp>予約してしまいました</jp>: Artinya \"telanjur memesan / tidak sengaja memesan\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>しまう</jp> menambahkan nuansa penyesalan atau ketidaksengajaan, sehingga tidak sesuai dengan konteks antisipasi restoran yang ramai.\n• <jp>予約してみました</jp>: Artinya \"sudah mencoba memesan\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>みる</jp> menyatakan tindakan yang dilakukan untuk mencoba atau melihat hasilnya, bukan untuk persiapan menghadapi keramaian.\n• <jp>予約してありました</jp>: Artinya \"sudah dalam keadaan dipesan\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>ある</jp> menyatakan keadaan hasil dari suatu tindakan dan biasanya berpasangan dengan partikel subjek <jp>が</jp> (<jp>席が予約してありました</jp>), bukan partikel objek <jp>を</jp> (<jp>席を</jp>)."
 }
