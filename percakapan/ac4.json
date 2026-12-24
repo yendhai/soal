@@ -1,7 +1,7 @@
 {
   "label": "Beli baju",
   "situasi": {
-    "teks": "服屋で素敵なシャツを見つけました。値段を見ると千円です。一緒に来た友だちに言います。\n「このシャツ、（　　）デザインもいいですね。」",
+    "teks": "服屋で素敵なシャツを見つけました。値段も安くてデザインも気に入りましたが、この色が自分に（　　　　　）ので、まず試着してみることにしました。",
     "gambar": ""
   },
   "pertanyaan": {
@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "安くて", "gambar": "", "benar": true },
-    { "teks": "安い", "gambar": "", "benar": false },
-    { "teks": "安く", "gambar": "", "benar": false },
-    { "teks": "安いで", "gambar": "", "benar": false }
+    { "teks": "似合うかどうかわからない", "gambar": "", "benar": true },
+    { "teks": "似合うかどうか知っている", "gambar": "", "benar": false },
+    { "teks": "似合うようにした", "gambar": "", "benar": false },
+    { "teks": "似合うことにしていた", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Jawaban yang benar adalah <jp>安くて</jp> (<jp>やすくて</jp>), sehingga kalimatnya menjadi <jp>このシャツ、安くてデザインもいいですね</jp> (\"Kemeja ini murah dan desainnya juga bagus, ya.\"). Secara tata bahasa, ketika ingin menggabungkan dua kata sifat atau menyebutkan dua keunggulan secara berurutan, kata sifat-<jp>い</jp> (<jp>安い</jp> = murah) wajib diubah akhiran <jp>〜い</jp>-nya menjadi <jp>〜くて</jp> (<jp>安くて</jp>). Arti situasi soal: \"Anda menemukan kemeja yang bagus di toko pakaian. Saat melihat harganya, ternyata seribu yen. Anda berkata kepada teman yang datang bersama Anda: 'Kemeja ini murah dan desainnya juga bagus, ya.'\"\n\nAlasan pilihan lain salah (semuanya memakai kata dasar <jp>安い</jp>, tetapi melanggar aturan penyambungan klausa):\n1. <jp>安い</jp>: Salah karena masih dalam bentuk kamus. Bentuk dasar kata sifat-<jp>い</jp> hanya diletakkan di akhir kalimat atau langsung sebelum kata benda (misalnya <jp>安いシャツ</jp>), tidak bisa dipakai untuk menyambung dua klausa sifat secara sejajar.\n2. <jp>安く</jp>: Salah karena memakai bentuk adverbia <jp>〜く</jp>. Bentuk <jp>安く</jp> berfungsi menerangkan kata kerja atau perubahan keadaan (seperti <jp>安くなります</jp> = menjadi murah, atau <jp>安く買います</jp> = membeli dengan murah), bukan untuk menghubungkan dua sifat benda.\n3. <jp>安いで</jp>: Salah secara tata bahasa karena mencampurkan kata sifat-<jp>い</jp> dengan partikel <jp>で</jp>. Akhiran <jp>〜で</jp> untuk menyambung sifat hanya dipakai pada kata sifat-<jp>な</jp> dan kata benda (misalnya <jp>きれいで安いです</jp> = bagus/cantik dan murah)."
+  "penjelasan": "Kalimat soal:\n<jp>服屋で素敵なシャツを見つけました。値段も安くてデザインも気に入りましたが、この色が自分に（　　　　　）ので、まず試着してみることにしました。</jp>\nArtinya: \"Saya menemukan kemeja yang bagus di toko pakaian. Harganya murah dan desainnya juga saya suka, tetapi karena (......) untuk saya, saya memutuskan untuk mencoba memakainya terlebih dahulu.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>服屋で素敵なシャツを見つけました。値段も安くてデザインも気に入りましたが、この色が自分に（似合うかどうかわからない）ので、まず試着してみることにしました。</jp>\nArtinya: \"Saya menemukan kemeja yang bagus di toko pakaian. Harganya murah dan desainnya juga saya suka, tetapi karena (tidak tahu apakah warna ini cocok atau tidak) untuk saya, saya memutuskan untuk mencoba memakainya terlebih dahulu.\"\nArti pilihan: <jp>似合うかどうかわからない</jp> berarti \"tidak tahu apakah cocok atau tidak\". Pola kalimat utamanya adalah [kata kerja bentuk biasa] + <jp>かどうかわからない</jp> yang menyatakan ketidaktahuan terhadap suatu kepastian (\"tidak tahu apakah ... atau tidak\"). Hal ini menjadi alasan yang logis mengapa pembicara memutuskan untuk mencoba memakainya terlebih dahulu (<jp>まず試着してみることにしました</jp>).\n\nJawaban lain (semuanya memakai kata kerja dasar <jp>似合う</jp>, tetapi berbeda pola kalimat dan tidak sesuai konteks):\n• <jp>似合うかどうか知っている</jp>: Artinya \"tahu apakah cocok atau tidak\". Pola <jp>〜かどうか知っている</jp> bertentangan dengan kalimat setelahnya, karena jika pembicara sudah tahu warnanya cocok atau tidak, tidak ada alasan untuk mencobanya terlebih dahulu.\n• <jp>似合うようにした</jp>: Artinya \"telah berusaha supaya cocok\". Pola [kata kerja bentuk kamus] + <jp>ようにする</jp> menyatakan usaha melakukan sesuatu. Tidak sesuai dengan konteks karena kecocokan warna baju bukanlah hal yang sudah diusahakan sebelum mencobanya.\n• <jp>似合うことにしていた</jp>: Artinya \"telah memutuskan / membiasakan untuk cocok\". Pola [kata kerja bentuk kamus] + <jp>ことにする</jp> menyatakan keputusan atau kebiasaan diri sendiri, sehingga tidak masuk akal jika dipasangkan dengan kata kerja <jp>似合う</jp> (cocok/serasi)."
 }
