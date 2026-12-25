@@ -1,7 +1,7 @@
 {
   "label": "Ulang tahun",
   "situasi": {
-    "teks": "お姉さんが誕生日ケーキを切り分けようとしていますが、クリームがくっついて難しそうです。それを見てアドバイスします。\n「ケーキをきれいに（　　　　　）、少しお湯で温めたナイフを使うといいですよ。」",
+    "teks": "誕生日のパーティーには思ったよりたくさんの友だちが来たので、ケーキを小さく（　　　　　）しました。",
     "gambar": ""
   },
   "pertanyaan": {
@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "切るのに", "gambar": "", "benar": true },
+    { "teks": "切るのに", "gambar": "", "benar": false },
     { "teks": "切るように", "gambar": "", "benar": false },
-    { "teks": "切ることに", "gambar": "", "benar": false },
+    { "teks": "切ることに", "gambar": "", "benar": true },
     { "teks": "切るもので", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Jawaban yang benar adalah <jp>切るのに</jp> (<jp>きるのに</jp>), yang artinya \"untuk memotong (kue dengan rapi)\". Secara tata bahasa level N4, pola <jp>［Kata Kerja Bentuk Kamus］＋のに</jp> digunakan untuk menyatakan tujuan penggunaan suatu alat, syarat, atau evaluasi yang dibutuhkan dalam melakukan tindakan tersebut (sering diikuti ungkapan seperti <jp>〜を使うといいです</jp>, <jp>便利です</jp>, atau <jp>時間がかかります</jp>).\n\nAlasan pilihan lain salah (menjebak pada kemiripan akhiran <jp>〜に</jp> dan fungsi partikel):\n1. <jp>切るように</jp>: Pola <jp>〜ように</jp> dipakai ketika tujuan berupa kemampuan (bentuk potensial seperti <jp>切れるように</jp> = agar bisa terpotong) atau keadaan non-volisional, bukan langsung disambung dengan kata kerja aksi aktif <jp>切る</jp> untuk menjelaskan fungsi alat.\n2. <jp>切ることに</jp>: Bagian dari pola keputusan (<jp>〜ことにします</jp> / <jp>〜ことになります</jp>), tidak dapat dipakai untuk menghubungkan tujuan dengan saran penggunaan pisau.\n3. <jp>切るもので</jp>: Mengubah kata kerja menjadi kata benda (\"benda yang memotong\"), sehingga tidak masuk akal secara struktur kalimat maupun makna."
+  "penjelasan": "Kalimat soal:\n<jp>誕生日のパーティーには思ったよりたくさんの友だちが来たので、ケーキを小さく（　　　　　）しました。</jp>\nArtinya: \"Karena di pesta ulang tahun datang lebih banyak teman daripada yang diduga, saya (　　) memotong kue menjadi kecil-kecil.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>誕生日のパーティーには思ったよりたくさんの友だちが来たので、ケーキを小さく（切ることに）しました。</jp>\nArtinya: \"Karena di pesta ulang tahun datang lebih banyak teman daripada yang diduga, saya (memutuskan untuk) memotong kue menjadi kecil-kecil.\"\nArti pilihan: <jp>切ることに</jp> membentuk pola [kata kerja bentuk kamus] + <jp>ことにしました</jp>, yang berarti \"memutuskan untuk melakukan sesuatu\". Pola ini digunakan untuk menyatakan keputusan yang diambil pembicara pada situasi tertentu saat itu.\n\nJawaban lain (sama-sama diawali <jp>切る</jp>, tetapi keliru jika digabung dengan <jp>しました</jp>):\n• <jp>切るのに</jp>: Artinya \"untuk memotong\". Pola [kata kerja bentuk kamus] + <jp>のに</jp> biasanya diikuti evaluasi atau alat seperti <jp>便利です</jp>, <jp>時間がかかります</jp>, atau <jp>〜を使います</jp>, sehingga tidak tepat disambung langsung dengan <jp>しました</jp>.\n• <jp>切るように</jp>: Membentuk pola <jp>〜ようにする</jp> yang menyatakan usaha atau kebiasaan yang terus dijaga secara berkelanjutan, bukan keputusan satu kali pada suatu kejadian seperti di pesta ulang tahun.\n• <jp>切るもので</jp>: Mengubah kata kerja menjadi frasa benda \"benda yang memotong\", sehingga tidak membentuk kalimat yang benar ketika diikuti <jp>しました</jp>."
 }
