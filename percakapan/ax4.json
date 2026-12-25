@@ -1,7 +1,7 @@
 {
   "label": "Perayaan 3",
   "situasi": {
-    "teks": "今日は十五夜（お月見）の日です。昼間はあんなにいい天気（　　　　　）、夜になったら急に雲が広がって、満月が見えなくなってしまいました。",
+    "teks": "今日は十五夜（お月見）の日です。あんなにいい天気（　　　　　）、昼間だけでした。夜になったら急に雲が広がって、満月が見えなくなってしまいました。",
     "gambar": ""
   },
   "pertanyaan": {
@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "だったのに", "gambar": "", "benar": true },
-    { "teks": "だのに", "gambar": "", "benar": false },
+    { "teks": "だったのは", "gambar": "", "benar": true },
     { "teks": "だったので", "gambar": "", "benar": false },
-    { "teks": "だったら", "gambar": "", "benar": false }
+    { "teks": "だったのが", "gambar": "", "benar": false },
+    { "teks": "だったのへ", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Jawaban yang benar adalah <jp>だったのに</jp>, yang artinya \"padahal (tadi siang) cuacanya sangat cerah\". Pada perayaan <jp>お月見</jp> (<jp>おつきみ</jp>, tradisi memandang bulan purnama di musim gugur), pembicara kecewa karena bulan tertutup awan. Secara tata bahasa level N4:\n- Pola <jp>〜のに</jp> digunakan untuk menghubungkan dua hal yang bertolak belakang disertai rasa kecewa atau terkejut (\"padahal / meskipun...\").\n- Untuk kata benda (<jp>天気</jp>) dalam bentuk lampau (karena merujuk pada siang tadi / <jp>昼間は</jp>), bentuk biasa lampaunya adalah <jp>だった</jp>, sehingga langsung disambung menjadi <jp>だったのに</jp>.\n\nAlasan pilihan lain salah (menjebak pada aturan penyambungan <jp>のに</jp> dan hubungan logika antarklausa):\n1. <jp>だのに</jp>: Jebakan konjugasi paling sering muncul di JLPT N4. Kata benda maupun kata sifat-<jp>な</jp> bentuk non-lampau **tidak boleh** memakai <jp>だ</jp> sebelum <jp>のに</jp> (harus berubah menjadi <jp>なのに</jp> untuk non-lampau, atau <jp>だったのに</jp> untuk lampau).\n2. <jp>だったので</jp>: Pola <jp>〜ので</jp> menyatakan hubungan sebab-akibat yang wajar (\"karena tadi siang cuacanya cerah...\"), sehingga bertentangan secara logika dengan kalimat berikutnya yang menyatakan awan tiba-tiba menutupi bulan.\n3. <jp>だったら</jp>: Bentuk pengandaian <jp>〜たら</jp> (\"seandainya / kalau saja cuacanya cerah\"), tidak sesuai dengan fakta cerita bahwa pada siang hari cuaca memang benar-benar cerah."
+  "penjelasan": "Kalimat soal:\n<jp>今日は十五夜（お月見）の日です。あんなにいい天気（　　　　　）、昼間だけでした。夜になったら急に雲が広がって、満月が見えなくなってしまいました。</jp>\nArtinya: \"Hari ini adalah hari Jyugoya (Otsukimi). Saat cuacanya secerah itu (　　) hanya pada siang hari saja. Begitu malam tiba, tiba-tiba awan menyebar dan bulan purnama menjadi tidak terlihat lagi.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>今日は十五夜（お月見）の日です。あんなにいい天気（だったのは）、昼間だけでした。夜になったら急に雲が広がって、満月が見えなくなってしまいました。</jp>\nArtinya: \"Hari ini adalah hari Jyugoya (Otsukimi). (Waktu ketika) cuacanya secerah itu hanyalah pada siang hari saja. Begitu malam tiba, tiba-tiba awan menyebar dan bulan purnama menjadi tidak terlihat lagi.\"\nArti pilihan: <jp>だったのは</jp> berarti \"(hal / waktu ketika) tadinya adalah\". Pola [kata benda] + <jp>だった</jp> + <jp>の</jp> mengubah klausa menjadi kata benda (nomina), lalu partikel <jp>は</jp> menjadikannya topik kalimat sebelum penegasan <jp>昼間だけでした</jp> (hanya siang hari saja).\n\nJawaban lain (sama-sama diawali <jp>だったの</jp> tetapi keliru pada partikel akhirnya):\n• <jp>だったので</jp>: Artinya \"karena tadinya adalah\". Pola <jp>ので</jp> menyatakan hubungan sebab-akibat, sehingga tidak masuk akal jika disambung dengan <jp>昼間だけでした</jp> (\"karena cuacanya cerah, hanya siang hari saja\").\n• <jp>だったのが</jp>: Partikel <jp>が</jp> digunakan untuk menekankan subjek atau menyatakan pertentangan, bukan untuk menandai topik dalam struktur penegasan <jp>〜のは〜だけでした</jp> yang menuntut partikel topik <jp>は</jp>.\n• <jp>だったのへ</jp>: Partikel <jp>へ</jp> berfungsi menunjukkan arah atau tujuan perpindahan, sehingga salah secara tata bahasa apabila dipakai dalam kalimat penegasan waktu seperti ini."
 }
