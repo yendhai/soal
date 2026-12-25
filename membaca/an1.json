@@ -1,5 +1,5 @@
 {
-  "label": ["Tanabata"],
+  "label": "Tanabata",
   "bacaan": {
     "jenis": "surat",
     "tanggal": "7月1日",
@@ -8,12 +8,22 @@
     "isi": "お元気ですか。もうすぐ7月7日の七夕ですね。\n今週の日曜日、駅の近くの公園で大きな七夕祭りがあります。\nいっしょに行きませんか。\n浴衣を着て行くと、飲み物が1本無料になるそうです。\n私は5時に駅の南口で待っています。",
     "dari": "けんたより"
   },
-  "pertanyaan": { "teks": "このメールを書いた人は、何のためにメールを送りましたか。" },
+  "pertanyaan": {
+    "teks": "このメールを書いた人は、何のためにメールを送りましたか。"
+  },
   "pilihan": [
     { "teks": "七夕祭りにいっしょに行くため", "benar": true },
     { "teks": "浴衣を貸してもらうため", "benar": false },
     { "teks": "無料の飲み物を買うため", "benar": false },
     { "teks": "駅の北口で待つことを伝えるため", "benar": false }
   ],
-  "penjelasan": "Di dalam surat tertulis <jp>今週の日曜日、駅の近くの公園で大きな七夕祭りがあります。いっしょに行きませんか</jp>. Kenta mengirim pesan untuk mengajak Agus pergi bersama ke festival Tanabata."
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "1 Juli",
+    "kepada": "Untuk Agus",
+    "judul": "Ajakan ke Festival Tanabata",
+    "isi": "Apa kabar? Sebentar lagi Tanabata tanggal 7 Juli, ya.\nHari Minggu minggu ini, ada festival Tanabata besar di taman dekat stasiun.\nMaukah pergi bersama?\nKatanya, jika datang memakai yukata, akan mendapat 1 botol minuman gratis.\nSaya akan menunggu jam 5 di Pintu Selatan stasiun.",
+    "dari": "Dari Kenta"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>このメールを書いた人は、何のためにメールを送りましたか。</jp>\nArtinya: \"Untuk tujuan apa penulis email ini mengirim email?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>七夕祭りにいっしょに行くため</jp>\nArtinya: \"Untuk pergi bersama ke festival Tanabata.\"\nDi dalam surat tertulis <jp>今週の日曜日、駅の近くの公園で大きな七夕祭りがあります。いっしょに行きませんか。</jp> (\"Hari Minggu minggu ini, ada festival Tanabata besar di taman dekat stasiun. Maukah pergi bersama?\"). Jadi, Kenta mengirim email ini untuk mengajak Agus pergi bersama ke festival Tanabata.\n\nJawaban lain:\n• <jp>浴衣を貸してもらうため</jp> : Artinya \"Untuk meminjam yukata.\"\n• <jp>無料の飲み物を買うため</jp> : Artinya \"Untuk membeli minuman gratis.\"\n• <jp>駅の北口で待つことを伝えるため</jp> : Artinya \"Untuk memberi tahu bahwa akan menunggu di Pintu Utara stasiun.\""
 }
