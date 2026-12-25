@@ -1,5 +1,5 @@
 {
-  "label": ["Taman 1"],
+  "label": "Taman",
   "bacaan": {
     "jenis": "tabel",
     "judul": "さくら公園の施設のご案内",
@@ -15,12 +15,29 @@
     "catatan": "※小学生以下の子どもは、大人といっしょに使ってください。\n※雨の日は、ボートは使えません。",
     "isi": "さくら公園で使える施設の時間と料金です。"
   },
-  "pertanyaan": { "teks": "雨の日に使えない施設はどれですか。" },
+  "pertanyaan": {
+    "teks": "雨の日に使えない施設はどれですか。"
+  },
   "pilihan": [
     { "teks": "テニスコート", "benar": false },
     { "teks": "野球場", "benar": false },
     { "teks": "ボート", "benar": true },
     { "teks": "自転車", "benar": false }
   ],
-  "penjelasan": "Di catatan tertulis <jp>雨の日は、ボートは使えません</jp>. Fasilitas lain tidak disebut dilarang saat hujan."
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Informasi Fasilitas Taman Sakura",
+    "tabel": {
+      "kepala": ["Fasilitas", "Waktu", "Biaya", "Reservasi"],
+      "baris": [
+        ["Lapangan tenis", "9.00–17.00", "1 jam 600 yen", "Perlu"],
+        ["Lapangan bisbol", "9.00–17.00", "2 jam 3.000 yen", "Perlu"],
+        ["Perahu", "10.00–16.00", "30 menit 800 yen", "Tidak perlu"],
+        ["Sepeda", "10.00–17.00", "1 jam 300 yen", "Tidak perlu"]
+      ]
+    },
+    "catatan": "※Anak usia SD ke bawah harap menggunakannya bersama orang dewasa.\n※Pada hari hujan, perahu tidak dapat digunakan.",
+    "isi": "Ini adalah waktu dan biaya fasilitas yang dapat digunakan di Taman Sakura."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>雨の日に使えない施設はどれですか。</jp>\nArtinya: \"Fasilitas mana yang tidak bisa digunakan pada hari hujan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>ボート</jp>\nArtinya: \"Perahu.\"\nDi bagian catatan tertulis <jp>雨の日は、ボートは使えません。</jp> (\"Pada hari hujan, perahu tidak dapat digunakan.\"). Fasilitas lain tidak disebutkan dilarang saat hujan.\n\nJawaban lain:\n• <jp>テニスコート</jp> : Artinya \"Lapangan tenis.\"\n• <jp>野球場</jp> : Artinya \"Lapangan bisbol.\"\n• <jp>自転車</jp> : Artinya \"Sepeda.\""
 }
