@@ -1,17 +1,25 @@
 {
-  "label": ["Tanabata"],
+  "label": "Tanabata",
   "bacaan": {
     "jenis": "pengumuman",
     "judul": "七夕イベントのお知らせ",
     "isi": "7月1日から7日まで、1階のロビーに大きなささの葉を置きます。\n近くにあるカラフルな紙に、自分の願い事を書いて、ささの葉につけてください。\n紙とペンは、受付の横にあります。\n1人2枚まで書くことができます。\n書いた紙は、7月8日の朝に片付けます。",
     "dari": "さくら日本語学校"
   },
-  "pertanyaan": { "teks": "願い事を書く紙は、どこにありますか。" },
+  "pertanyaan": {
+    "teks": "願い事を書く紙は、どこにありますか。"
+  },
   "pilihan": [
     { "teks": "受付の横", "benar": true },
     { "teks": "ささの葉の下", "benar": false },
     { "teks": "教室の中", "benar": false },
     { "teks": "2階のロビー", "benar": false }
   ],
-  "penjelasan": "Di pengumuman tertulis <jp>紙とペンは、受付の横にあります</jp>. Kertas dan pulpen untuk menulis harapan disediakan di sebelah meja resepsionis."
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Acara Tanabata",
+    "isi": "Dari tanggal 1 hingga 7 Juli, daun bambu besar akan diletakkan di lobi lantai 1.\nSilakan tulis harapan Anda pada kertas warna-warni yang ada di dekatnya, lalu gantungkan di daun bambu.\nKertas dan pulpen ada di samping meja resepsionis.\nSetiap orang boleh menulis maksimal 2 lembar.\nKertas yang sudah ditulis akan dibereskan pada pagi tanggal 8 Juli.",
+    "dari": "Sekolah Bahasa Jepang Sakura"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>願い事を書く紙は、どこにありますか。</jp>\nArtinya: \"Di mana letak kertas untuk menulis harapan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>受付の横</jp>\nArtinya: \"Di samping meja resepsionis.\"\nDi dalam pengumuman tertulis <jp>紙とペンは、受付の横にあります。</jp> (\"Kertas dan pulpen ada di samping meja resepsionis.\"). Jadi, kertas untuk menulis harapan berada di samping meja resepsionis.\n\nJawaban lain:\n• <jp>ささの葉の下</jp> : Artinya \"Di bawah daun bambu.\"\n• <jp>教室の中</jp> : Artinya \"Di dalam kelas.\"\n• <jp>2階のロビー</jp> : Artinya \"Di lobi lantai 2.\""
 }
