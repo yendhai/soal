@@ -1,5 +1,5 @@
 {
-  "label": ["Halte"],
+  "label": "Halte",
   "bacaan": {
     "jenis": "tabel",
     "judul": "さくら病院前 バス停 時刻表（中央駅行き）",
@@ -15,12 +15,29 @@
     "catatan": "※平日の7時50分と8時10分のバスは急行なので、中央駅まで15分で着きます。\n※雨の日は、道がこむため、どのバスもいつもより10分多くかかります。",
     "isi": "さくら病院前のバス停から、中央駅へ行くバスの時刻表です。中央駅までは、ふつう20分かかります。"
   },
-  "pertanyaan": { "teks": "雨の日の火曜日に、8時30分までに中央駅に着きたいです。さくら病院前のバス停で、いちばんおそくて何時のバスに乗らなければなりませんか。" },
+  "pertanyaan": {
+    "teks": "雨の日の火曜日に、8時30分までに中央駅に着きたいです。さくら病院前のバス停で、いちばんおそくて何時のバスに乗らなければなりませんか。"
+  },
   "pilihan": [
     { "teks": "7時30分のバス", "benar": false },
     { "teks": "7時50分のバス", "benar": true },
     { "teks": "8時10分のバス", "benar": false },
     { "teks": "8時15分のバス", "benar": false }
   ],
-  "penjelasan": "Pada hari hujan semua bus bertambah 10 menit (<jp>いつもより10分多くかかります</jp>), sehingga bus ekspres 8:10 baru tiba pukul 8:35 (15+10 menit) dan terlambat. Bus paling akhir yang tiba sebelum 8:30 adalah bus ekspres <jp>7時50分</jp> yang tiba pukul 8:15."
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Jadwal Halte Bus Depan RS Sakura (Tujuan Stasiun Pusat)",
+    "tabel": {
+      "kepala": ["Jam", "Hari Kerja (Senin–Jumat)", "Sabtu", "Minggu & Hari Libur"],
+      "baris": [
+        ["Jam 7", "10　30　50", "15　45", "30"],
+        ["Jam 8", "10　30　50", "15　45", "00　30"],
+        ["Jam 9", "15　45", "20　50", "15　45"],
+        ["Jam 10", "15　45", "20　50", "15　45"]
+      ]
+    },
+    "catatan": "※Bus hari kerja jam 7.50 dan jam 8.10 adalah bus ekspres, sehingga tiba di Stasiun Pusat dalam 15 menit.\n※Pada hari hujan, karena jalanan macet, semua bus membutuhkan waktu 10 menit lebih lama dari biasanya.",
+    "isi": "Ini adalah jadwal bus dari Halte Depan RS Sakura menuju Stasiun Pusat. Biasanya membutuhkan waktu 20 menit ke Stasiun Pusat."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>雨の日の火曜日に、8時30分までに中央駅に着きたいです。さくら病院前のバス停で、いちばんおそくて何時のバスに乗らなければなりませんか。</jp>\nArtinya: \"Pada hari Selasa yang hujan, saya ingin tiba di Stasiun Pusat paling lambat jam 8.30. Paling lambat saya harus naik bus jam berapa dari Halte Depan RS Sakura?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>7時50分のバス</jp>\nArtinya: \"Bus jam 7.50.\"\nDi bagian catatan tertulis <jp>平日の7時50分と8時10分のバスは急行なので、中央駅まで15分で着きます。</jp> (\"Bus hari kerja jam 7.50 dan jam 8.10 adalah bus ekspres, sehingga tiba di Stasiun Pusat dalam 15 menit.\") dan <jp>雨の日は、道がこむため、どのバスもいつもより10分多くかかります。</jp> (\"Pada hari hujan, karena jalanan macet, semua bus membutuhkan waktu 10 menit lebih lama dari biasanya.\"). Jadi pada hari hujan, bus ekspres membutuhkan 15 + 10 = 25 menit. Jika naik bus <jp>8時10分</jp>, baru tiba jam 8.35 (terlambat). Maka bus paling akhir yang tiba sebelum jam 8.30 adalah <jp>7時50分のバス</jp> (tiba jam 8.15).\n\nJawaban lain:\n• <jp>7時30分のバス</jp> : Artinya \"Bus jam 7.30.\"\n• <jp>8時10分のバス</jp> : Artinya \"Bus jam 8.10.\"\n• <jp>8時15分のバス</jp> : Artinya \"Bus jam 8.15.\""
 }
