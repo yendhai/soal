@@ -1,5 +1,5 @@
 {
-  "label": ["Stasiun 1"],
+  "label": "Stasiun",
   "bacaan": {
     "jenis": "tabel",
     "judul": "さくら駅 発車時刻表(平日)",
@@ -15,12 +15,29 @@
     "catatan": "※特急に乗るときは、特急券が必要です。\n券は改札の前の券売機で買ってください。",
     "isi": "さくら駅から出る朝の電車の時刻です。"
   },
-  "pertanyaan": { "teks": "8時55分の電車に乗るために、しなければならないことは何ですか。" },
+  "pertanyaan": {
+    "teks": "8時55分の電車に乗るために、しなければならないことは何ですか。"
+  },
   "pilihan": [
     { "teks": "特急券を買う", "benar": true },
     { "teks": "急行券を買う", "benar": false },
     { "teks": "市役所前行きの切符を買う", "benar": false },
     { "teks": "1番線で待つ", "benar": false }
   ],
-  "penjelasan": "Kereta jam 8:55 adalah <jp>特急</jp> di jalur 3. Catatan di bawah tabel menyebut <jp>特急券が必要です</jp>, jadi penumpang harus membeli tiket ekspres khusus."
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Jadwal Keberangkatan Stasiun Sakura (Hari Kerja)",
+    "tabel": {
+      "kepala": ["Waktu", "Tujuan", "Jenis", "Peron"],
+      "baris": [
+        ["8.10", "Bandara", "Ekspres", "Jalur 2"],
+        ["8.25", "Bandara", "Kereta lokal", "Jalur 1"],
+        ["8.40", "Depan Balai Kota", "Ekspres", "Jalur 2"],
+        ["8.55", "Bandara", "Ekspres terbatas", "Jalur 3"]
+      ]
+    },
+    "catatan": "※Saat naik kereta ekspres terbatas, diperlukan tiket ekspres terbatas.\nTiket harap dibeli di mesin tiket di depan gerbang tiket.",
+    "isi": "Ini adalah jadwal kereta pagi yang berangkat dari Stasiun Sakura."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>8時55分の電車に乗るために、しなければならないことは何ですか。</jp>\nArtinya: \"Apa yang harus dilakukan untuk naik kereta jam 8.55?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>特急券を買う</jp>\nArtinya: \"Membeli tiket ekspres terbatas.\"\nPada tabel, kereta jam 8.55 adalah jenis <jp>特急</jp> (\"ekspres terbatas\") tujuan bandara di jalur 3 (<jp>3番線</jp>). Lalu, di bagian catatan tertulis <jp>特急に乗るときは、特急券が必要です。券は改札の前の券売機で買ってください。</jp> (\"Saat naik kereta ekspres terbatas, diperlukan tiket ekspres terbatas. Tiket harap dibeli di mesin tiket di depan gerbang tiket.\"). Jadi, penumpang harus membeli tiket ekspres terbatas.\n\nJawaban lain:\n• <jp>急行券を買う</jp> : Artinya \"Membeli tiket ekspres.\"\n• <jp>市役所前行きの切符を買う</jp> : Artinya \"Membeli tiket tujuan Depan Balai Kota.\"\n• <jp>1番線で待つ</jp> : Artinya \"Menunggu di jalur 1.\""
 }
