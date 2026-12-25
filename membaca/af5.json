@@ -1,16 +1,23 @@
 {
-  "label": ["Kebun binatang 1"],
+  "label": "Kebun binatang",
   "bacaan": {
     "jenis": "teks",
     "judul": "動物園で働く友だち",
     "isi": "私の友だちのケンさんは、月に2回、さくら動物園でボランティアをしています。\nケンさんの仕事は、動物にえさをあげることではありません。お客さんに動物の説明をすることです。\n動物園には、毎日たくさんの子どもが来ますが、動物のことをよく知らない子が多いそうです。\nそこで、ケンさんは、わかりやすい絵を描いて、子どもたちに見せています。\n先月、ケンさんは、ある男の子に「ペンギンは、どうして空を飛べないの?」と聞かれました。\nケンさんは、すぐに答えられなかったので、家に帰ってから、本で調べました。\n次の週、その男の子にもう一度会って、調べたことを話すと、男の子はとても喜びました。\nケンさんは、「子どもの質問は、私にもいろいろ勉強になる」と言っています。"
   },
-  "pertanyaan": { "teks": "ケンさんは、男の子の質問に答えるために、何をしましたか。" },
+  "pertanyaan": {
+    "teks": "ケンさんは、男の子の質問に答えるために、何をしましたか。"
+  },
   "pilihan": [
     { "teks": "動物園の人に聞いた", "benar": false },
     { "teks": "家に帰って本で調べた", "benar": true },
     { "teks": "すぐに答えた", "benar": false },
     { "teks": "絵を描いて見せた", "benar": false }
   ],
-  "penjelasan": "Di teks tertulis <jp>家に帰ってから、本で調べました</jp>. Karena tidak bisa langsung menjawab, ia mencari tahu dulu lalu menjelaskan pada minggu berikutnya."
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Teman yang Bekerja di Kebun Binatang",
+    "isi": "Teman saya, Ken, menjadi sukarelawan di Kebun Binatang Sakura dua kali sebulan.\nTugas Ken bukan memberi makan hewan, melainkan menjelaskan tentang hewan kepada para pengunjung.\nSetiap hari banyak anak datang ke kebun binatang, tetapi katanya banyak anak yang belum terlalu tahu tentang hewan.\nOleh karena itu, Ken menggambar ilustrasi yang mudah dipahami lalu menunjukkannya kepada anak-anak.\nBulan lalu, Ken ditanya oleh seorang anak laki-laki, \"Kenapa penguin tidak bisa terbang di langit?\"\nKarena tidak bisa langsung menjawab, sepulang ke rumah Ken mencarinya di buku.\nMinggu berikutnya, saat bertemu anak laki-laki itu lagi dan menceritakan hal yang sudah ia cari, anak itu sangat senang.\nKen berkata, \"Pertanyaan anak-anak juga menjadi bahan belajar yang beragam bagi saya.\""
+  },
+  "penjelasan": "Kalimat soal:\n<jp>ケンさんは、男の子の質問に答えるために、何をしましたか。</jp>\nArtinya: \"Apa yang dilakukan Ken untuk menjawab pertanyaan anak laki-laki itu?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>家に帰って本で調べた</jp>\nArtinya: \"Pulang ke rumah lalu mencari tahu di buku.\"\nDi dalam teks tertulis <jp>ケンさんは、すぐに答えられなかったので、家に帰ってから、本で調べました。</jp> (\"Karena tidak bisa langsung menjawab, sepulang ke rumah Ken mencarinya di buku.\"). Setelah itu, pada minggu berikutnya ia menjelaskan hasilnya kepada anak laki-laki tersebut.\n\nJawaban lain:\n• <jp>動物園の人に聞いた</jp> : Artinya \"Bertanya kepada petugas kebun binatang.\"\n• <jp>すぐに答えた</jp> : Artinya \"Langsung menjawab.\"\n• <jp>絵を描いて見せた</jp> : Artinya \"Menggambar lalu menunjukkannya.\""
 }
