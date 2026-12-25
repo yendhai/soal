@@ -1,7 +1,7 @@
 {
   "label": "Perayaan 3",
   "situasi": {
-    "teks": "2月3日の節分の日には、大きな声で「鬼は外！福は内！」と（　　　　　）、家の外や中に豆をまきます。",
+    "teks": "2月3日の節分の日に自分の年の数だけ豆を食べれば、（　　　　　）一年間元気に過ごせますよ。",
     "gambar": ""
   },
   "pertanyaan": {
@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "言うながら", "gambar": "", "benar": false },
-    { "teks": "言いながら", "gambar": "", "benar": true },
-    { "teks": "言ってから", "gambar": "", "benar": false },
-    { "teks": "言ったり", "gambar": "", "benar": false }
+    { "teks": "やっと", "gambar": "", "benar": false },
+    { "teks": "まるで", "gambar": "", "benar": false },
+    { "teks": "きっと", "gambar": "", "benar": true },
+    { "teks": "ぜんぜん", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Jawaban yang benar adalah <jp>言いながら</jp> (<jp>いいながら</jp>), yang artinya \"sambil mengucapkan (dengan suara lantang)\". Pada perayaan <jp>節分</jp> (<jp>せつぶん</jp>, tanggal 3 Februari menjelang awal musim semi), orang Jepang melakukan <jp>豆まき</jp> (<jp>まめまき</jp>), yaitu melemparkan kacang kedelai panggang **bersamaan** dengan meneriakkan <jp>「鬼は外！福は内！」</jp> (\"Setan keluar! Keberuntungan masuk!\"). Secara tata bahasa:\n- Pola <jp>［Kata Kerja Bentuk-ます (tanpa ます)］＋ながら</jp> digunakan untuk menyatakan dua tindakan yang dilakukan secara **bersamaan** oleh pelaku yang sama.\n- Kata kerja <jp>言う</jp> (<jp>いう</jp>) memiliki bentuk-<jp>ます</jp> yaitu <jp>言います</jp>, sehingga ketika <jp>ます</jp> dibuang menjadi <jp>言いながら</jp>.\n\nAlasan pilihan lain salah (menjebak pada aturan penyambungan <jp>ながら</jp>, urutan waktu, dan struktur tata bahasa N4):\n1. <jp>言うながら</jp>: Jebakan konjugasi tata bahasa. Akhiran <jp>〜ながら</jp> tidak pernah disambungkan dengan kata kerja bentuk kamus (<jp>言う</jp>), melainkan wajib memakai akar kata bentuk-<jp>ます</jp> (<jp>言い</jp>).\n2. <jp>言ってから</jp>: Pola <jp>〜てから</jp> menyatakan urutan waktu berurutan (\"*setelah selesai* mengucapkan, baru melempar kacang\"), padahal dalam tradisi Setsubun teriakan tersebut diucapkan bersamaan saat melempar kacang.\n3. <jp>言ったり</jp>: Pola <jp>〜たり</jp> digunakan untuk menyebutkan beberapa contoh kegiatan secara acak dan harus ditutup dengan <jp>〜たりします</jp>, sehingga tidak bisa langsung disambung ke kata kerja <jp>まきます</jp>."
+  "penjelasan": "Kalimat soal:\n<jp>2月3日の節分の日に自分の年の数だけ豆を食べれば、（　　　　　）一年間元気に過ごせますよ。</jp>\nArtinya: \"Jika pada hari Setsubun tanggal 3 Februari kamu makan kacang sebanyak usiamu, (　　) kamu dapat menjalani satu tahun dengan sehat.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>2月3日の節分の日に自分の年の数だけ豆を食べれば、（きっと）一年間元気に過ごせますよ。</jp>\nArtinya: \"Jika pada hari Setsubun tanggal 3 Februari kamu makan kacang sebanyak usiamu, (pasti) kamu dapat menjalani satu tahun dengan sehat.\"\nArti pilihan: <jp>きっと</jp> berarti \"pasti / tentu saja\". Kalimat ini menggunakan bentuk pengandaian (<jp>条件形</jp>) <jp>食べれば</jp> (jika makan) yang menyatakan syarat untuk sebuah harapan atau dugaan kuat di masa depan. Kata keterangan <jp>きっと</jp> sangat cocok berpasangan dengan bentuk <jp>〜ば</jp> untuk menegaskan keyakinan pembicara bahwa hasil baik tersebut akan terjadi.\n\nJawaban lain (sama-sama kata keterangan, tetapi tidak sesuai dengan pola <jp>条件形</jp> dan konteks kalimat):\n• <jp>やっと</jp>: Artinya \"akhirnya\". Kata keterangan ini dipakai untuk hasil yang tercapai setelah menunggu atau berusaha lama (biasanya bentuk lampau), bukan untuk dugaan atau harapan setelah syarat <jp>食べれば</jp>.\n• <jp>まるで</jp>: Artinya \"seolah-olah / persis seperti\". Pola ini dipakai untuk perumpamaan dan biasanya berpasangan dengan <jp>〜ようです</jp> atau <jp>〜みたいです</jp> di akhir kalimat, sehingga tidak cocok dengan <jp>過ごせますよ</jp>.\n• <jp>ぜんぜん</jp>: Artinya \"sama sekali tidak\". Kata keterangan ini harus berpasangan dengan predikat bentuk negatif, sehingga tidak tepat jika diikuti bentuk positif <jp>過ごせますよ</jp>."
 }
