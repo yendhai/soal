@@ -1,5 +1,5 @@
 {
-  "label": ["Apartemen 2"],
+  "label": "Apartemen 2",
   "bacaan": {
     "jenis": "tabel",
     "judul": "駐輪場・駐車場の料金",
@@ -14,12 +14,28 @@
     },
     "isi": "利用する人は、先に申し込んでください。"
   },
-  "pertanyaan": { "teks": "バイクを1年分まとめて払うと、いくらですか。" },
+  "pertanyaan": {
+    "teks": "バイクを1年分まとめて払うと、いくらですか。"
+  },
   "pilihan": [
     { "teks": "2000円", "benar": false },
     { "teks": "5000円", "benar": false },
     { "teks": "20000円", "benar": true },
     { "teks": "24000円", "benar": false }
   ],
-  "penjelasan": "Di tabel, baris <jp>バイク</jp> pada kolom <jp>1年</jp> tertulis <jp>20000円</jp>. Angka 2000 yen adalah biaya untuk 1 bulan."
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Tarif Parkir Sepeda & Mobil",
+    "tabel": {
+      "kepala": ["Jenis", "1 Bulan", "1 Tahun", "Pendaftaran"],
+      "baris": [
+        ["Sepeda", "500 yen", "5.000 yen", "Ruang pengelola"],
+        ["Sepeda motor", "2.000 yen", "20.000 yen", "Ruang pengelola"],
+        ["Mobil", "8.000 yen", "80.000 yen", "Perusahaan pengelola"],
+        ["Mobil tamu", "500 yen/hari", "Tidak ada", "Ruang pengelola"]
+      ]
+    },
+    "isi": "Bagi yang akan menggunakan, harap mendaftar terlebih dahulu."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>バイクを1年分まとめて払うと、いくらですか。</jp>\nArtinya: \"Jika membayar biaya parkir sepeda motor sekaligus untuk 1 tahun, berapa biayanya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>20000円</jp>\nArtinya: \"20.000 yen.\"\nPada tabel, baris <jp>バイク</jp> (\"sepeda motor\") pada kolom <jp>1年</jp> (\"1 tahun\") tertulis <jp>20000円</jp>. Sementara itu, <jp>2000円</jp> adalah biaya untuk 1 bulan (<jp>1か月</jp>).\n\nJawaban lain:\n• <jp>2000円</jp> : Artinya \"2.000 yen.\"\n• <jp>5000円</jp> : Artinya \"5.000 yen.\"\n• <jp>24000円</jp> : Artinya \"24.000 yen.\""
 }
