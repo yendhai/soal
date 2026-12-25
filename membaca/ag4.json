@@ -1,5 +1,5 @@
 {
-  "label": ["Pantai 1"],
+  "label": "Pantai",
   "bacaan": {
     "jenis": "tabel",
     "judul": "潮干狩りができる時間(8月)",
@@ -15,12 +15,29 @@
     "catatan": "※雨の日は、潮干狩りができません。\n※入場料は、大人500円、子ども300円です。",
     "isi": "潮干狩りは、干潮の時間の1時間前から1時間後まで、合わせて2時間できます。"
   },
-  "pertanyaan": { "teks": "8月3日に潮干狩りができるのは、何時から何時までですか。" },
+  "pertanyaan": {
+    "teks": "8月3日に潮干狩りができるのは、何時から何時までですか。"
+  },
   "pilihan": [
     { "teks": "午前11時10分から午後1時10分まで", "benar": true },
     { "teks": "午後12時10分から午後2時10分まで", "benar": false },
     { "teks": "午前11時20分から午後1時20分まで", "benar": false },
     { "teks": "午前10時10分から午後0時10分まで", "benar": false }
   ],
-  "penjelasan": "Surut pada 3 Agustus jam 12:10 dan cuacanya berawan, jadi masih boleh. Karena boleh <jp>1時間前から1時間後まで</jp>, waktunya 11:10 sampai 13:10."
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Waktu Mencari Kerang di Pantai (Agustus)",
+    "tabel": {
+      "kepala": ["Tanggal", "Waktu Air Surut", "Cuaca"],
+      "baris": [
+        ["1 Agustus (Sabtu)", "10.30", "Cerah"],
+        ["2 Agustus (Minggu)", "11.20", "Hujan"],
+        ["3 Agustus (Senin)", "12.10", "Berawan"],
+        ["4 Agustus (Selasa)", "13.00", "Cerah"]
+      ]
+    },
+    "catatan": "※Pada hari hujan, tidak dapat mencari kerang.\n※Biaya masuk adalah 500 yen untuk dewasa dan 300 yen untuk anak-anak.",
+    "isi": "Mencari kerang dapat dilakukan dari 1 jam sebelum hingga 1 jam sesudah waktu air surut, total selama 2 jam."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>8月3日に潮干狩りができるのは、何時から何時までですか。</jp>\nArtinya: \"Pada tanggal 3 Agustus, dari jam berapa sampai jam berapa pengunjung bisa mencari kerang?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>午前11時10分から午後1時10分まで</jp>\nArtinya: \"Dari jam 11.10 pagi sampai jam 1.10 siang.\"\nPada tabel, tanggal <jp>8月3日(月)</jp> waktu air surut (<jp>干潮の時間</jp>) adalah 12.10 dan cuacanya berawan (<jp>くもり</jp>), jadi tetap bisa dilakukan. Di teks tertulis <jp>潮干狩りは、干潮の時間の1時間前から1時間後まで、合わせて2時間できます。</jp> (\"Mencari kerang dapat dilakukan dari 1 jam sebelum hingga 1 jam sesudah waktu air surut, total selama 2 jam.\"). Jadi, 1 jam sebelum 12.10 adalah 11.10 pagi, dan 1 jam sesudahnya adalah 1.10 siang.\n\nJawaban lain:\n• <jp>午後12時10分から午後2時10分まで</jp> : Artinya \"Dari jam 12.10 siang sampai jam 2.10 siang.\"\n• <jp>午前11時20分から午後1時20分まで</jp> : Artinya \"Dari jam 11.20 pagi sampai jam 1.20 siang.\"\n• <jp>午前10時10分から午後0時10分まで</jp> : Artinya \"Dari jam 10.10 pagi sampai jam 12.10 siang.\""
 }
