@@ -1,5 +1,5 @@
 {
-  "label": ["Pantai 1"],
+  "label": "Pantai",
   "bacaan": {
     "jenis": "pengumuman",
     "judul": "さくら海水浴場からのお願い",
@@ -7,12 +7,21 @@
     "dari": "さくら町 観光課",
     "catatan": ["※バーベキューは、駐車場の横の広場だけでできます。", "※ペットは、海に入れません。"]
   },
-  "pertanyaan": { "teks": "花火をしたいとき、どうしなければなりませんか。" },
+  "pertanyaan": {
+    "teks": "花火をしたいとき、どうしなければなりませんか。"
+  },
   "pilihan": [
     { "teks": "決まった場所でする", "benar": true },
     { "teks": "砂浜の端でする", "benar": false },
     { "teks": "駐車場の横の広場でする", "benar": false },
     { "teks": "午後4時までにする", "benar": false }
   ],
-  "penjelasan": "Di pengumuman tertulis <jp>花火は、決まった場所でしてください</jp>. Lapangan di samping parkir hanya untuk barbekyu, dan di pasir pantai kembang api tidak boleh."
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Imbauan dari Pantai Renang Sakura",
+    "isi": "Berenang di laut dapat dilakukan mulai tanggal 15 Juli hingga 31 Agustus.\nWaktu berenang adalah dari jam 9 pagi hingga jam 4 sore.\nPenjaga pantai hanya berada di tempat yang dipasangi bendera biru. Pastikan untuk berenang di dekat area tersebut.\nDilarang masuk ke laut setelah minum alkohol.\nKembang api harap dimainkan di tempat yang telah ditentukan. Tidak boleh bermain kembang api di pasir pantai.\nSampah harap dibawa pulang.\nBarang berharga harap disimpan di loker. Biaya loker adalah 500 yen sekali pakai.",
+    "dari": "Bagian Pariwisata Kota Sakura",
+    "catatan": ["※Barbeku hanya boleh dilakukan di lapangan terbuka di samping tempat parkir.", "※Hewan peliharaan tidak boleh masuk ke laut."]
+  },
+  "penjelasan": "Kalimat soal:\n<jp>花火をしたいとき、どうしなければなりませんか。</jp>\nArtinya: \"Saat ingin bermain kembang api, apa yang harus dilakukan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>決まった場所でする</jp>\nArtinya: \"Melakukannya di tempat yang telah ditentukan.\"\nDi dalam pengumuman tertulis <jp>花火は、決まった場所でしてください。海岸の砂浜では、花火はできません。</jp> (\"Kembang api harap dimainkan di tempat yang telah ditentukan. Tidak boleh bermain kembang api di pasir pantai.\"). Sementara itu, lapangan di samping tempat parkir hanya untuk barbeku (<jp>バーベキューは、駐車場の横の広場だけでできます</jp>).\n\nJawaban lain:\n• <jp>砂浜の端でする</jp> : Artinya \"Melakukannya di tepi pasir pantai.\"\n• <jp>駐車場の横の広場でする</jp> : Artinya \"Melakukannya di lapangan terbuka di samping tempat parkir.\"\n• <jp>午後4時までにする</jp> : Artinya \"Melakukannya paling lambat sampai jam 4 sore.\""
 }
