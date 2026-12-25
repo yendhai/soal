@@ -1,5 +1,5 @@
 {
-  "label": ["Gempa 1"],
+  "label": "Gempa 1",
   "bacaan": {
     "jenis": "pengumuman",
     "judul": "地震が起きたときの行動について",
@@ -7,12 +7,21 @@
     "dari": "さくら町 防災課",
     "catatan": "※海の近くにいる人は、津波に注意して、できるだけ高い所に逃げてください。"
   },
-  "pertanyaan": { "teks": "地震のあと、家族に連絡したいとき、どうしますか。" },
+  "pertanyaan": {
+    "teks": "地震のあと、家族に連絡したいとき、どうしますか。"
+  },
   "pilihan": [
     { "teks": "電話をかける", "benar": false },
     { "teks": "災害用伝言ダイヤルを使う", "benar": true },
     { "teks": "避難所の管理人に頼む", "benar": false },
     { "teks": "小学校の運動場で待つ", "benar": false }
   ],
-  "penjelasan": "Di pengumuman tertulis <jp>電話ではなく、災害用伝言ダイヤル「171」を使ってください</jp>. Menelepon biasa tidak dianjurkan."
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Tentang Tindakan Saat Terjadi Gempa",
+    "isi": "Jika terjadi gempa besar, pertama-tama lindungi kepala dan masuklah ke bawah meja.\nSetelah gempa mereda, matikan api, buka pintu, dan buatlah jalan keluar.\nJangan menggunakan lift. Pastikan turun menggunakan tangga.\nSetelah keluar, menjauhlah dari gedung dan tembok, lalu berkumpullah di lapangan olahraga SD terdekat.\nSaat ingin menghubungi keluarga atau teman, jangan menggunakan telepon biasa, melainkan gunakan layanan pesan suara darurat bencana \"171\".\nDi tempat pengungsian, ikutilah instruksi pengelola.",
+    "dari": "Bagian Penanggulangan Bencana Kota Sakura",
+    "catatan": "※Bagi yang berada di dekat laut, waspadalah terhadap tsunami dan mengungsilah ke tempat setinggi mungkin."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>地震のあと、家族に連絡したいとき、どうしますか。</jp>\nArtinya: \"Setelah gempa, saat ingin menghubungi keluarga, apa yang harus dilakukan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>災害用伝言ダイヤルを使う</jp>\nArtinya: \"Menggunakan layanan pesan suara darurat bencana.\"\nDi dalam pengumuman tertulis <jp>家族や友達に連絡したいときは、電話ではなく、災害用伝言ダイヤル「171」を使ってください。</jp> (\"Saat ingin menghubungi keluarga atau teman, jangan menggunakan telepon biasa, melainkan gunakan layanan pesan suara darurat bencana '171'.\"). Jadi, menelepon biasa tidak dianjurkan, melainkan harus menggunakan layanan pesan suara darurat bencana.\n\nJawaban lain:\n• <jp>電話をかける</jp> : Artinya \"Menelepon.\"\n• <jp>避難所の管理人に頼む</jp> : Artinya \"Meminta tolong kepada pengelola tempat pengungsian.\"\n• <jp>小学校の運動場で待つ</jp> : Artinya \"Menunggu di lapangan olahraga SD.\""
 }
