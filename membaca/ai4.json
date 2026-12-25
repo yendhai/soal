@@ -1,5 +1,5 @@
 {
-  "label": ["Gunung 2"],
+  "label": "Gunung 2",
   "bacaan": {
     "jenis": "tabel",
     "judul": "山小屋のレンタル用品",
@@ -15,12 +15,29 @@
     "catatan": "※2日目からの料金は、1日ごとの料金です。\n※くつは、25cm以下の小さいサイズだけ、借りることができます。",
     "isi": "山小屋の受付で借りることができます。保証金は、用品を返すときにお返しします。"
   },
-  "pertanyaan": { "teks": "くつとストックを2日間借りると、料金は全部でいくらですか。" },
+  "pertanyaan": {
+    "teks": "くつとストックを2日間借りると、料金は全部でいくらですか。"
+  },
   "pilihan": [
     { "teks": "2700円", "benar": true },
     { "teks": "4000円", "benar": false },
     { "teks": "3700円", "benar": false },
     { "teks": "2000円", "benar": false }
   ],
-  "penjelasan": "Sepatu 1500+500=2000 yen dan tongkat 500+200=700 yen, totalnya 2700 yen. Uang jaminan dikembalikan sehingga <jp>保証金は、…お返しします</jp> tidak dihitung."
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Perlengkapan Sewa Pondok Gunung",
+    "tabel": {
+      "kepala": ["Perlengkapan", "Hari ke-1", "Mulai Hari ke-2", "Uang Jaminan"],
+      "baris": [
+        ["Sepatu", "1.500 yen", "500 yen", "3.000 yen"],
+        ["Tongkat pendakian", "500 yen", "200 yen", "1.000 yen"],
+        ["Jas hujan", "800 yen", "300 yen", "Tidak ada"],
+        ["Helm", "300 yen", "100 yen", "1.000 yen"]
+      ]
+    },
+    "catatan": "※Tarif mulai hari ke-2 adalah tarif per hari.\n※Sepatu hanya bisa disewa untuk ukuran kecil 25 cm ke bawah.",
+    "isi": "Dapat disewa di meja resepsionis pondok gunung. Uang jaminan akan dikembalikan saat perlengkapan dikembalikan."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>くつとストックを2日間借りると、料金は全部でいくらですか。</jp>\nArtinya: \"Jika menyewa sepatu dan tongkat pendakian selama 2 hari, berapa total biayanya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>2700円</jp>\nArtinya: \"2.700 yen.\"\nPada tabel, biaya sewa <jp>くつ</jp> (\"sepatu\") untuk 2 hari adalah 1.500 yen + 500 yen = 2.000 yen, dan biaya sewa <jp>ストック</jp> (\"tongkat pendakian\") untuk 2 hari adalah 500 yen + 200 yen = 700 yen, sehingga totalnya 2.700 yen. Uang jaminan (<jp>保証金</jp>) tidak dihitung sebagai biaya sewa karena tertulis <jp>保証金は、用品を返すときにお返しします。</jp> (\"Uang jaminan akan dikembalikan saat perlengkapan dikembalikan.\").\n\nJawaban lain:\n• <jp>4000円</jp> : Artinya \"4.000 yen.\"\n• <jp>3700円</jp> : Artinya \"3.700 yen.\"\n• <jp>2000円</jp> : Artinya \"2.000 yen.\""
 }
