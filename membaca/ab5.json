@@ -1,16 +1,23 @@
 {
-  "label": ["Apartemen 2"],
+  "label": "Apartemen 2",
   "bacaan": {
     "jenis": "teks",
     "judul": "アパートでの生活",
     "isi": "私は半年前に、このアパートに引っ越してきました。\n部屋は少し小さいですが、駅から歩いて3分なので、とても便利です。\nこのアパートには、洗濯室と自転車置き場があります。\n洗濯室は、朝7時から夜10時まで使えます。\n最初は、洗濯機の使い方がわかりませんでした。\nでも、隣の部屋のキムさんが、親切に教えてくれました。\nそれから、キムさんとはよく話すようになりました。\n今は、休みの日に、いっしょに料理をして食べることもあります。"
   },
-  "pertanyaan": { "teks": "「私」は、だれに洗濯機の使い方を教えてもらいましたか。" },
+  "pertanyaan": {
+    "teks": "「私」は、だれに洗濯機の使い方を教えてもらいましたか。"
+  },
   "pilihan": [
     { "teks": "管理人さん", "benar": false },
     { "teks": "隣の部屋のキムさん", "benar": true },
     { "teks": "同じ会社の人", "benar": false },
     { "teks": "前の部屋に住んでいた人", "benar": false }
   ],
-  "penjelasan": "Di teks tertulis <jp>隣の部屋のキムさんが、親切に教えてくれました</jp>. Kim adalah tetangga sebelah kamar yang mengajarkan cara memakai mesin cuci."
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Kehidupan di Apartemen",
+    "isi": "Setengah tahun yang lalu, saya pindah ke apartemen ini.\nKamarnya agak kecil, tetapi karena hanya 3 menit jalan kaki dari stasiun, tempat ini sangat praktis.\nDi apartemen ini ada ruang cuci dan tempat parkir sepeda.\nRuang cuci bisa digunakan dari jam 7 pagi sampai jam 10 malam.\nAwalnya, saya tidak tahu cara menggunakan mesin cuci.\nNamun, Kim dari kamar sebelah mengajarkannya dengan ramah.\nSejak itu, saya jadi sering mengobrol dengan Kim.\nSekarang, pada hari libur, kadang-kadang kami memasak dan makan bersama."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「私」は、だれに洗濯機の使い方を教えてもらいましたか。</jp>\nArtinya: \"Siapa yang mengajari 'saya' cara menggunakan mesin cuci?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>隣の部屋のキムさん</jp>\nArtinya: \"Kim dari kamar sebelah.\"\nDi dalam teks tertulis <jp>最初は、洗濯機の使い方がわかりませんでした。</jp> (\"Awalnya, saya tidak tahu cara menggunakan mesin cuci.\"), lalu dilanjutkan dengan <jp>でも、隣の部屋のキムさんが、親切に教えてくれました。</jp> (\"Namun, Kim dari kamar sebelah mengajarkannya dengan ramah.\"). Jadi, yang mengajari cara memakai mesin cuci adalah Kim dari kamar sebelah.\n\nJawaban lain:\n• <jp>管理人さん</jp> : Artinya \"Pengelola.\"\n• <jp>同じ会社の人</jp> : Artinya \"Orang dari perusahaan yang sama.\"\n• <jp>前の部屋に住んでいた人</jp> : Artinya \"Orang yang dulu tinggal di kamar sebelumnya.\""
 }
