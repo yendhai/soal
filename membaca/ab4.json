@@ -1,5 +1,5 @@
 {
-  "label": ["Apartemen 2"],
+  "label": "Apartemen 2",
   "bacaan": {
     "jenis": "tabel",
     "judul": "5月の入居者イベント",
@@ -14,12 +14,28 @@
     },
     "isi": "雨の日は、防災訓練とフリーマーケットは中止です。"
   },
-  "pertanyaan": { "teks": "集会室で行うイベントはどれですか。" },
+  "pertanyaan": {
+    "teks": "集会室で行うイベントはどれですか。"
+  },
   "pilihan": [
     { "teks": "防災訓練", "benar": false },
     { "teks": "そうじ", "benar": false },
     { "teks": "新しい人の歓迎会", "benar": true },
     { "teks": "フリーマーケット", "benar": false }
   ],
-  "penjelasan": "Di tabel, kolom tempat untuk <jp>新しい人の歓迎会</jp> tertulis <jp>集会室</jp>. Acara lain diadakan di tempat parkir atau lobi lantai 1."
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Acara Penghuni Bulan Mei",
+    "tabel": {
+      "kepala": ["Tanggal", "Waktu", "Acara", "Tempat"],
+      "baris": [
+        ["10 Mei (Sabtu)", "10.00", "Latihan penanggulangan bencana", "Tempat parkir"],
+        ["17 Mei (Sabtu)", "14.00", "Bersih-bersih", "Lobi lantai 1"],
+        ["24 Mei (Sabtu)", "18.00", "Pesta penyambutan penghuni baru", "Ruang pertemuan"],
+        ["31 Mei (Sabtu)", "10.00", "Pasar loak", "Tempat parkir"]
+      ]
+    },
+    "isi": "Jika hujan, latihan penanggulangan bencana dan pasar loak dibatalkan."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>集会室で行うイベントはどれですか。</jp>\nArtinya: \"Acara mana yang diadakan di ruang pertemuan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>新しい人の歓迎会</jp>\nArtinya: \"Pesta penyambutan penghuni baru.\"\nPada tabel, kolom tempat (<jp>場所</jp>) untuk <jp>新しい人の歓迎会</jp> tertulis <jp>集会室</jp> (\"ruang pertemuan\"). Sementara itu, acara lainnya diadakan di tempat parkir (<jp>駐車場</jp>) atau lobi lantai 1 (<jp>1階ロビー</jp>).\n\nJawaban lain:\n• <jp>防災訓練</jp> : Artinya \"Latihan penanggulangan bencana.\"\n• <jp>そうじ</jp> : Artinya \"Bersih-bersih.\"\n• <jp>フリーマーケット</jp> : Artinya \"Pasar loak.\""
 }
