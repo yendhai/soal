@@ -1,5 +1,5 @@
 {
-  "label": ["Apartemen 1"],
+  "label": "Apartemen 1",
   "bacaan": {
     "jenis": "tabel",
     "judul": "共用施設のご案内",
@@ -14,12 +14,28 @@
     },
     "isi": "利用する前に、管理室で名前を書いてください。"
   },
-  "pertanyaan": { "teks": "日曜日に使えない施設はどれですか。" },
+  "pertanyaan": {
+    "teks": "日曜日に使えない施設はどれですか。"
+  },
   "pilihan": [
     { "teks": "洗濯室", "benar": false },
     { "teks": "会議室", "benar": true },
     { "teks": "ジム", "benar": false },
     { "teks": "駐輪場", "benar": false }
   ],
-  "penjelasan": "Di tabel, kolom libur untuk <jp>会議室</jp> tertulis <jp>日曜日</jp>. Fasilitas lain libur pada hari Rabu atau tidak pernah libur."
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Informasi Fasilitas Bersama",
+    "tabel": {
+      "kepala": ["Fasilitas", "Jam Penggunaan", "Libur"],
+      "baris": [
+        ["Ruang Cuci", "07.00–22.00", "Tidak ada"],
+        ["Ruang Rapat", "09.00–18.00", "Minggu"],
+        ["Gym", "06.00–23.00", "Rabu"],
+        ["Parkir Sepeda", "24 jam", "Tidak ada"]
+      ]
+    },
+    "isi": "Sebelum menggunakan, harap tulis nama di ruang pengelola."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>日曜日に使えない施設はどれですか。</jp>\nArtinya: \"Fasilitas mana yang tidak bisa digunakan pada hari Minggu?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>会議室</jp>\nArtinya: \"Ruang rapat.\"\nPada tabel, kolom hari libur (<jp>休み</jp>) untuk <jp>会議室</jp> tertulis <jp>日曜日</jp> (\"hari Minggu\"), sehingga fasilitas ini tidak bisa digunakan pada hari Minggu. Sementara itu, fasilitas lain libur pada hari Rabu (<jp>水曜日</jp>) atau tidak memiliki hari libur (<jp>なし</jp>).\n\nJawaban lain:\n• <jp>洗濯室</jp> : Artinya \"Ruang cuci.\"\n• <jp>ジム</jp> : Artinya \"Gym.\"\n• <jp>駐輪場</jp> : Artinya \"Parkir sepeda.\""
 }
