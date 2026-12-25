@@ -1,17 +1,25 @@
 {
-  "label": ["Apartemen 2"],
+  "label": "Apartemen 2",
   "bacaan": {
     "jenis": "pengumuman",
     "judul": "ゴミの出し方のルール",
     "isi": "来月から、ゴミの出し方が少し変わります。\n燃えるゴミは、月曜日と木曜日の朝8時までに出してください。\n燃えないゴミは、第2・第4土曜日です。\nびん・かん・ペットボトルは、毎週水曜日に出してください。\nゴミは、必ず決まった袋に入れてください。\n袋は1階の管理室で売っています。\n大きいゴミは、管理室に電話をして、予約してください。\nルールを守らないゴミは、持って行きません。",
     "dari": "管理人"
   },
-  "pertanyaan": { "teks": "大きいゴミを出したいとき、どうしますか。" },
+  "pertanyaan": {
+    "teks": "大きいゴミを出したいとき、どうしますか。"
+  },
   "pilihan": [
     { "teks": "管理室に電話して予約する", "benar": true },
     { "teks": "水曜日の朝に出す", "benar": false },
     { "teks": "第2土曜日にゴミ置き場に出す", "benar": false },
     { "teks": "管理室で袋を買って出す", "benar": false }
   ],
-  "penjelasan": "Di pengumuman tertulis <jp>大きいゴミは、管理室に電話をして、予約してください</jp>. Sampah besar tidak dibuang di hari biasa, tetapi harus dipesan dulu lewat kantor pengelola."
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Aturan Cara Membuang Sampah",
+    "isi": "Mulai bulan depan, cara membuang sampah akan sedikit berubah.\nSampah yang bisa dibakar harap dibuang paling lambat jam 8 pagi setiap hari Senin dan Kamis.\nSampah yang tidak bisa dibakar adalah hari Sabtu ke-2 dan ke-4.\nBotol, kaleng, dan botol plastik harap dibuang setiap hari Rabu.\nSampah harus dimasukkan ke dalam kantong yang sudah ditentukan.\nKantong tersebut dijual di ruang pengelola lantai 1.\nUntuk sampah besar, harap telepon ruang pengelola dan lakukan reservasi.\nSampah yang tidak mengikuti aturan tidak akan diangkut.",
+    "dari": "Pengelola"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>大きいゴミを出したいとき、どうしますか。</jp>\nArtinya: \"Saat ingin membuang sampah besar, apa yang harus dilakukan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>管理室に電話して予約する</jp>\nArtinya: \"Menelepon ruang pengelola dan melakukan reservasi.\"\nDi dalam pengumuman tertulis <jp>大きいゴミは、管理室に電話をして、予約してください。</jp> (\"Untuk sampah besar, harap telepon ruang pengelola dan lakukan reservasi.\"). Jadi, sampah besar tidak dibuang pada jadwal sampah biasa, melainkan harus dipesan terlebih dahulu dengan menelepon ruang pengelola.\n\nJawaban lain:\n• <jp>水曜日の朝に出す</jp> : Artinya \"Membuangnya pada Rabu pagi.\"\n• <jp>第2土曜日にゴミ置き場に出す</jp> : Artinya \"Membuangnya ke tempat pembuangan sampah pada hari Sabtu ke-2.\"\n• <jp>管理室で袋を買って出す</jp> : Artinya \"Membeli kantong di ruang pengelola lalu membuangnya.\""
 }
