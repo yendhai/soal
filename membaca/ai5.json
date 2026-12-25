@@ -1,16 +1,23 @@
 {
-  "label": ["Gunung 2"],
+  "label": "Gunung 2",
   "bacaan": {
     "jenis": "teks",
     "judul": "山で道に迷った日",
     "isi": "去年の秋、私は一人で、近くの山に登りました。\n天気がよかったので、地図を持たずに出かけてしまいました。\n頂上で写真をとったあと、いつもと違う道で下りようとしました。\nしばらく歩くと、道がわからなくなり、とても不安になりました。\nそのとき、私は、持っていた携帯電話で、山小屋に電話をかけました。\n山小屋の人は、私がいる場所を聞いて、「その場所なら、右に曲がって、川に沿って下りてください」と教えてくれました。\nそのとおりに歩いたら、30分ぐらいで、駐車場に着くことができました。\nそれから、私は、どんなに近い山でも、地図を必ず持って行くことにしています。"
   },
-  "pertanyaan": { "teks": "「私」は、道に迷ったとき、どうしましたか。" },
+  "pertanyaan": {
+    "teks": "「私」は、道に迷ったとき、どうしましたか。"
+  },
   "pilihan": [
     { "teks": "山小屋に電話をかけた", "benar": true },
     { "teks": "来た道を戻った", "benar": false },
     { "teks": "地図を見て歩いた", "benar": false },
     { "teks": "ほかの登山者に聞いた", "benar": false }
   ],
-  "penjelasan": "Di teks tertulis <jp>持っていた携帯電話で、山小屋に電話をかけました</jp>. Ia tidak membawa peta, jadi tidak bisa melihat peta."
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Hari Ketika Tersesat di Gunung",
+    "isi": "Musim gugur tahun lalu, saya mendaki gunung terdekat sendirian.\nKarena cuacanya cerah, saya terlanjur berangkat tanpa membawa peta.\nSetelah mengambil foto di puncak, saya mencoba turun melalui jalan yang berbeda dari biasanya.\nSetelah berjalan beberapa saat, saya tidak tahu jalannya dan menjadi sangat cemas.\nSaat itu, saya menelepon pondok gunung menggunakan ponsel yang saya bawa.\nPetugas pondok gunung menanyakan posisi saya, lalu memberi tahu, \"Kalau di tempat itu, belok kanan lalu turunlah menyusuri sungai.\"\nKetika saya berjalan mengikuti petunjuk tersebut, sekitar 30 menit kemudian saya bisa tiba di tempat parkir.\nSejak saat itu, sedekat apa pun gunungnya, saya selalu membiasakan diri membawa peta."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「私」は、道に迷ったとき、どうしましたか。</jp>\nArtinya: \"Apa yang dilakukan 'saya' saat tersesat?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>山小屋に電話をかけた</jp>\nArtinya: \"Menelepon pondok gunung.\"\nDi dalam teks tertulis <jp>そのとき、私は、持っていた携帯電話で、山小屋に電話をかけました。</jp> (\"Saat itu, saya menelepon pondok gunung menggunakan ponsel yang saya bawa.\"). Ia juga tidak membawa peta (<jp>地図を持たずに出かけてしまいました</jp>), sehingga tidak bisa melihat peta.\n\nJawaban lain:\n• <jp>来た道を戻った</jp> : Artinya \"Kembali melewati jalan yang tadi dilalui.\"\n• <jp>地図を見て歩いた</jp> : Artinya \"Berjalan sambil melihat peta.\"\n• <jp>ほかの登山者に聞いた</jp> : Artinya \"Bertanya kepada pendaki lain.\""
 }
