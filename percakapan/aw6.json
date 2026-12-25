@@ -1,18 +1,18 @@
 {
   "label": "Sejarah",
   "situasi": {
-    "teks": "友だちが言いました。\n「このお寺は、千年前にできました。」",
+    "teks": "このお寺は、むかし火事で燃えてしまいましたが、町の人たちによってもう一度（　　　　　）。",
     "gambar": ""
   },
   "pertanyaan": {
-    "teks": "あなたは何と言いますか。",
+    "teks": "（　　）に入る言葉はどれですか。",
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "そうですか。とても新しいですね。", "gambar": "", "benar": false },
-    { "teks": "そうですか。とても古いですね。", "gambar": "", "benar": true },
-    { "teks": "そうですか。とても安いですね。", "gambar": "", "benar": false },
-    { "teks": "そうですか。いってきます。", "gambar": "", "benar": false }
+    { "teks": "建て直しました", "gambar": "", "benar": false },
+    { "teks": "建て直されました", "gambar": "", "benar": true },
+    { "teks": "建て直させました", "gambar": "", "benar": false },
+    { "teks": "建て直していました", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Karena kuil itu dibangun seribu tahun yang lalu, tanggapan yang wajar adalah <jp>そうですか。とても古いですね</jp>, 'oh begitu, tua sekali ya'. <jp>新しい</jp> berarti baru sehingga bertentangan, <jp>安い</jp> berarti murah sehingga tidak berhubungan dengan usia kuil, dan <jp>いってきます</jp> diucapkan saat berangkat dari rumah."
+  "penjelasan": "Kalimat soal:\n<jp>このお寺は、むかし火事で燃えてしまいましたが、町の人たちによってもう一度（　　　　　）。</jp>\nArtinya: \"Kuil ini dulu pernah terbakar, tetapi (　　) kembali oleh warga kota.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>このお寺は、むかし火事で燃えてしまいましたが、町の人たちによってもう一度（建て直されました）。</jp>\nArtinya: \"Kuil ini dulu pernah terbakar, tetapi (dibangun kembali) oleh warga kota.\"\nArti pilihan: <jp>建て直されました</jp> berarti \"dibangun kembali\" (bentuk pasif lampau dari <jp>建て直す</jp>). Karena subjek kalimatnya adalah benda mati (<jp>このお寺は</jp>) dan terdapat penanda pelaku pasif <jp>〜によって</jp> (oleh), predikatnya harus berbentuk pasif.\n\nJawaban lain (sama-sama berasal dari kata kerja <jp>建て直す</jp>, tetapi salah pada bentuk kalimatnya):\n• <jp>建て直しました</jp>: Artinya \"membangun kembali\" (bentuk aktif). Kalimat aktif membutuhkan subjek pelaku (manusia) dan partikel objek <jp>を</jp>, sehingga tidak cocok dengan <jp>このお寺は</jp> dan <jp>町の人たちによって</jp>.\n• <jp>建て直させました</jp>: Artinya \"menyuruh membangun kembali\" (bentuk kausatif). Bentuk ini dipakai saat seseorang memerintahkan orang lain untuk membangun ulang sesuatu, bukan untuk kalimat pasif dengan subjek <jp>このお寺は</jp>.\n• <jp>建て直していました</jp>: Artinya \"sedang membangun kembali\" (bentuk aktif lampau berkelanjutan). Seperti <jp>建て直しました</jp>, bentuk aktif ini tidak dapat berpasangan dengan <jp>町の人たちによって</jp> dan subjek benda <jp>このお寺は</jp>."
 }
