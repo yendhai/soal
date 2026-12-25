@@ -1,16 +1,23 @@
 {
-  "label": ["Obon"],
+  "label": "Obon",
   "bacaan": {
     "jenis": "teks",
     "judul": "日本のお盆",
     "isi": "日本では、毎年8月の半ばに「お盆」という大切な行事があります。\nこの期間には、亡くなった家族の魂が家に戻ってくると考えられています。\nそのため、多くの人が実家に帰って、家族といっしょにお墓参りをします。\nまた、お盆の時期には、会社や学校が休みになることが多いです。\nそのため、新幹線や高速道路は、帰省する人たちでとても混雑します。"
   },
-  "pertanyaan": { "teks": "お盆の時期に、新幹線や道路が混雑するのはどうしてですか。" },
+  "pertanyaan": {
+    "teks": "お盆の時期に、新幹線や道路が混雑するのはどうしてですか。"
+  },
   "pilihan": [
     { "teks": "実家に帰る人が多いから", "benar": true },
     { "teks": "お墓参りをしてはいけないから", "benar": false },
     { "teks": "会社や学校が始まるから", "benar": false },
     { "teks": "外国へ旅行に行く人が多いから", "benar": false }
   ],
-  "penjelasan": "Di dalam teks tertulis <jp>多くの人が実家に帰って</jp> dan <jp>帰省する人たちでとても混雑します</jp>. Kepadatan terjadi karena banyak orang yang mudik pulang ke kampung halaman."
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Obon di Jepang",
+    "isi": "Di Jepang, setiap tahun pada pertengahan bulan Agustus terdapat acara penting yang disebut \"Obon\".\nPada periode ini, arwah keluarga yang telah meninggal dipercaya kembali ke rumah.\nOleh karena itu, banyak orang pulang ke rumah orang tua dan berziarah ke makam bersama keluarga.\nSelain itu, pada masa Obon, perusahaan dan sekolah sering kali libur.\nKarena itu, shinkansen dan jalan tol menjadi sangat padat oleh orang-orang yang mudik."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>お盆の時期に、新幹線や道路が混雑するのはどうしてですか。</jp>\nArtinya: \"Mengapa shinkansen dan jalan raya menjadi padat pada masa Obon?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>実家に帰る人が多いから</jp>\nArtinya: \"Karena banyak orang yang pulang ke rumah orang tua.\"\nDi dalam teks tertulis <jp>そのため、多くの人が実家に帰って、家族といっしょにお墓参りをします。</jp> (\"Oleh karena itu, banyak orang pulang ke rumah orang tua dan berziarah ke makam bersama keluarga.\") dan <jp>そのため、新幹線や高速道路は、帰省する人たちでとても混雑します。</jp> (\"Karena itu, shinkansen dan jalan tol menjadi sangat padat oleh orang-orang yang mudik.\").\n\nJawaban lain:\n• <jp>お墓参りをしてはいけないから</jp> : Artinya \"Karena tidak boleh berziarah ke makam.\"\n• <jp>会社や学校が始まるから</jp> : Artinya \"Karena perusahaan dan sekolah mulai masuk.\"\n• <jp>外国へ旅行に行く人が多いから</jp> : Artinya \"Karena banyak orang yang pergi berwisata ke luar negeri.\""
 }
