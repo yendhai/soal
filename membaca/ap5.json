@@ -1,0 +1,23 @@
+{
+  "label": "Pabrik",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "工場で働いてみて",
+    "isi": "私は去年4月から、自動車の部品を作る工場で働いています。\n働く前は、工場の仕事は毎日同じことのくり返しで、つまらないと思っていました。\nたしかに、最初の2か月は、ずっと立って機械を動かすのが大変で、足がとても痛かったです。\nでも、仕事に慣れてくると、どうすればもっと速く、きれいに作れるか考えるのがおもしろくなりました。\n先月、私が考えた並べ方をみんなが使うようになって、作業の時間が少し短くなりました。\n先輩たちも親切で、わからないことを聞くと、いつでもていねいに教えてくれます。\nただ、夏は工場の中がとても暑くて、水をたくさん飲まなければなりません。\nそれでも、自分の作った部品が車に使われていると思うと、とてもうれしいです。"
+  },
+  "pertanyaan": {
+    "teks": "この人は、今の工場の仕事について、どのように思っていますか。"
+  },
+  "pilihan": [
+    { "teks": "毎日同じことのくり返しで、つまらないと思っている", "benar": false },
+    { "teks": "速くきれいに作る方法を考えるのがおもしろいと思っている", "benar": true },
+    { "teks": "先輩に質問しにくくて、大変だと思っている", "benar": false },
+    { "teks": "夏も工場の中がすずしくて、働きやすいと思っている", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Pengalaman Bekerja di Pabrik",
+    "isi": "Sejak April tahun lalu, saya bekerja di pabrik yang membuat suku cadang mobil.\nSebelum bekerja, saya mengira pekerjaan pabrik hanyalah mengulang hal yang sama setiap hari dan membosankan.\nMemang, pada 2 bulan pertama, terus berdiri mengoperasikan mesin itu berat sehingga kaki saya sangat sakit.\nNamun, setelah terbiasa dengan pekerjaan, memikirkan bagaimana cara membuat lebih cepat dan rapi menjadi menarik.\nBulan lalu, cara menyusun yang saya pikirkan mulai digunakan oleh semua orang, sehingga waktu kerja menjadi sedikit lebih singkat.\nPara senior juga ramah; jika saya menanyakan hal yang tidak dipahami, mereka selalu mengajarkannya dengan teliti.\nHanya saja, pada musim panas bagian dalam pabrik sangat panas sehingga harus minum banyak air.\nMeskipun begitu, ketika memikirkan suku cadang buatan sendiri digunakan pada mobil, saya merasa sangat senang."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>この人は、今の工場の仕事について、どのように思っていますか。</jp>\nArtinya: \"Bagaimana pendapat orang ini tentang pekerjaan pabriknya saat ini?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>速くきれいに作る方法を考えるのがおもしろいと思っている</jp>\nArtinya: \"Merasa bahwa memikirkan cara membuat lebih cepat dan rapi itu menarik.\"\nDi dalam teks tertulis <jp>でも、仕事に慣れてくると、どうすればもっと速く、きれいに作れるか考えるのがおもしろくなりました。</jp> (\"Namun, setelah terbiasa dengan pekerjaan, memikirkan bagaimana cara membuat lebih cepat dan rapi menjadi menarik.\"). Anggapan membosankan hanyalah pikirannya sebelum bekerja, para senior ramah saat ditanya, dan di musim panas pabrik justru sangat panas.\n\nJawaban lain:\n• <jp>毎日同じことのくり返しで、つまらないと思っている</jp> : Artinya \"Merasa bahwa mengulang hal yang sama setiap hari itu membosankan.\"\n• <jp>先輩に質問しにくくて、大変だと思っている</jp> : Artinya \"Merasa sulit bertanya kepada senior dan berat.\"\n• <jp>夏も工場の中がすずしくて、働きやすいと思っている</jp> : Artinya \"Merasa bahwa pada musim panas pun bagian dalam pabrik sejuk dan nyaman untuk bekerja.\""
+}
