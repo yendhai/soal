@@ -1,16 +1,23 @@
 {
-  "label": ["Apartemen 1"],
+  "label": "Apartemen 1",
   "bacaan": {
     "jenis": "teks",
     "judul": "新しい部屋",
     "isi": "私は先月から、駅の近くのアパートに住んでいます。\n部屋は2階で、とても静かです。\nでも、隣の部屋の人は夜遅くまでテレビを見ているので、時々音が聞こえます。\n先週、管理人さんに音のことを相談しました。\n管理人さんは、隣の人に話してくれると言いました。"
   },
-  "pertanyaan": { "teks": "「私」は管理人さんに何を相談しましたか。" },
+  "pertanyaan": {
+    "teks": "「私」は管理人さんに何を相談しましたか。"
+  },
   "pilihan": [
     { "teks": "隣の部屋から聞こえる音のこと", "benar": true },
     { "teks": "部屋が2階で高いこと", "benar": false },
     { "teks": "駅から遠いこと", "benar": false },
     { "teks": "引っ越しの日のこと", "benar": false }
   ],
-  "penjelasan": "Di teks tertulis <jp>管理人さんに音のことを相談しました</jp>. Suara itu berasal dari tetangga yang menonton TV sampai larut malam."
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Kamar Baru",
+    "isi": "Sejak bulan lalu, saya tinggal di apartemen dekat stasiun.\nKamarnya di lantai 2 dan sangat tenang.\nAkan tetapi, karena orang di kamar sebelah menonton TV sampai larut malam, kadang-kadang suaranya terdengar.\nMinggu lalu, saya berkonsultasi dengan pengelola mengenai masalah suara tersebut.\nPengelola mengatakan akan berbicara kepada orang di sebelah."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「私」は管理人さんに何を相談しましたか。</jp>\nArtinya: \"Apa yang dikonsultasikan 'saya' kepada pengelola?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>隣の部屋から聞こえる音のこと</jp>\nArtinya: \"Tentang suara yang terdengar dari kamar sebelah.\"\nDi dalam teks tertulis <jp>隣の部屋の人は夜遅くまでテレビを見ているので、時々音が聞こえます。</jp> (\"Karena orang di kamar sebelah menonton TV sampai larut malam, kadang-kadang suaranya terdengar.\"), lalu dilanjutkan dengan <jp>先週、管理人さんに音のことを相談しました。</jp> (\"Minggu lalu, saya berkonsultasi dengan pengelola mengenai masalah suara tersebut.\"). Jadi, yang dikonsultasikan adalah suara yang terdengar dari kamar sebelah.\n\nJawaban lain:\n• <jp>部屋が2階で高いこと</jp> : Artinya \"Tentang kamar yang berada di lantai 2 dan tinggi.\"\n• <jp>駅から遠いこと</jp> : Artinya \"Tentang lokasinya yang jauh dari stasiun.\"\n• <jp>引っ越しの日のこと</jp> : Artinya \"Tentang hari pindahan.\""
 }
