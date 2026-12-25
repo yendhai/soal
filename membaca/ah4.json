@@ -1,5 +1,5 @@
 {
-  "label": ["Gunung 1"],
+  "label": "Gunung 1",
   "bacaan": {
     "jenis": "pengumuman",
     "judul": "登山者の皆様へ(大切なお知らせ)",
@@ -7,12 +7,21 @@
     "dari": "ふじみ山 登山管理事務所",
     "catatan": "※10月15日から、山小屋は冬の準備のため、休みになります。"
   },
-  "pertanyaan": { "teks": "10月20日に登る人は、どうしなければなりませんか。" },
+  "pertanyaan": {
+    "teks": "10月20日に登る人は、どうしなければなりませんか。"
+  },
   "pilihan": [
     { "teks": "山小屋で水を買う", "benar": false },
     { "teks": "水を1リットル以上持って行く", "benar": true },
     { "teks": "山小屋に泊まって、朝出発する", "benar": false },
     { "teks": "登山届を山小屋に出す", "benar": false }
   ],
-  "penjelasan": "Pondok tutup mulai 15 Oktober, jadi air tidak bisa dibeli di sana. Karena itu harus membawa sendiri, sesuai <jp>水は、1人1リットル以上持って行ってください</jp>."
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Kepada Para Pendaki (Pemberitahuan Penting)",
+    "isi": "Mulai bulan Oktober, suhu di puncak gunung turun hingga sekitar 0 derajat.\nSebelum mendaki, pastikan untuk melihat prakiraan cuaca.\nKarena cuaca pada siang hari sering memburuk, disarankan untuk berangkat paling lambat jam 5 pagi.\nHarap bawa air minimal 1 liter per orang. Di pondok gunung dijual air, tetapi harganya 400 yen per botol.\nFormulir laporan pendakian harap dimasukkan ke kotak pos di pintu masuk.\nToilet hanya ada di depan pondok gunung.\nSampah wajib dibawa pulang.",
+    "dari": "Kantor Pengelola Pendakian Gunung Fujimi",
+    "catatan": "※Mulai 15 Oktober, pondok gunung tutup untuk persiapan musim dingin."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>10月20日に登る人は、どうしなければなりませんか。</jp>\nArtinya: \"Apa yang harus dilakukan oleh orang yang mendaki pada tanggal 20 Oktober?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>水を1リットル以上持って行く</jp>\nArtinya: \"Membawa air 1 liter atau lebih.\"\nDi dalam pengumuman tertulis <jp>水は、1人1リットル以上持って行ってください。</jp> (\"Harap bawa air minimal 1 liter per orang.\"). Selain itu, di bagian catatan tertulis <jp>10月15日から、山小屋は冬の準備のため、休みになります。</jp> (\"Mulai 15 Oktober, pondok gunung tutup untuk persiapan musim dingin.\"), sehingga pada tanggal 20 Oktober pendaki tidak bisa membeli air maupun menginap di pondok gunung.\n\nJawaban lain:\n• <jp>山小屋で水を買う</jp> : Artinya \"Membeli air di pondok gunung.\"\n• <jp>山小屋に泊まって、朝出発する</jp> : Artinya \"Menginap di pondok gunung lalu berangkat pagi hari.\"\n• <jp>登山届を山小屋に出す</jp> : Artinya \"Menyerahkan formulir laporan pendakian ke pondok gunung.\""
 }
