@@ -1,17 +1,25 @@
 {
-  "label": ["Apartemen 1"],
+  "label": "Apartemen 1",
   "bacaan": {
     "jenis": "pengumuman",
     "judul": "エレベーター工事のお知らせ",
     "isi": "11月20日と21日は、エレベーターの工事があります。\n両日とも、午前9時から午後3時まで、エレベーターが使えません。\n階段を使ってください。\n大きい荷物がある人は、管理室に連絡してください。",
     "dari": "管理室"
   },
-  "pertanyaan": { "teks": "大きい荷物がある人は、どうしなければなりませんか。" },
+  "pertanyaan": {
+    "teks": "大きい荷物がある人は、どうしなければなりませんか。"
+  },
   "pilihan": [
     { "teks": "管理室に連絡する", "benar": true },
     { "teks": "22日まで待つ", "benar": false },
     { "teks": "荷物を管理人に預ける", "benar": false },
     { "teks": "工事の日を変えてもらう", "benar": false }
   ],
-  "penjelasan": "Di pengumuman tertulis <jp>大きい荷物がある人は、管理室に連絡してください</jp>. Orang yang punya barang besar diminta menghubungi kantor pengelola."
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Perbaikan Lift",
+    "isi": "Pada tanggal 20 dan 21 November, akan ada perbaikan lift.\nPada kedua hari tersebut, lift tidak dapat digunakan dari jam 9 pagi hingga jam 3 sore.\nHarap gunakan tangga.\nBagi yang memiliki barang bawaan besar, harap hubungi ruang pengelola.",
+    "dari": "Ruang Pengelola"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>大きい荷物がある人は、どうしなければなりませんか。</jp>\nArtinya: \"Apa yang harus dilakukan oleh orang yang memiliki barang bawaan besar?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>管理室に連絡する</jp>\nArtinya: \"Menghubungi ruang pengelola.\"\nDi dalam pengumuman tertulis <jp>大きい荷物がある人は、管理室に連絡してください。</jp> (\"Bagi yang memiliki barang bawaan besar, harap hubungi ruang pengelola.\"). Jadi, orang yang membawa barang besar diminta untuk menghubungi ruang pengelola.\n\nJawaban lain:\n• <jp>22日まで待つ</jp> : Artinya \"Menunggu sampai tanggal 22.\"\n• <jp>荷物を管理人に預ける</jp> : Artinya \"Menitipkan barang kepada pengelola.\"\n• <jp>工事の日を変えてもらう</jp> : Artinya \"Meminta agar hari perbaikan diubah.\""
 }
