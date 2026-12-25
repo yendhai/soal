@@ -1,5 +1,5 @@
 {
-  "label": ["Konbini 1"],
+  "label": "Konbini",
   "bacaan": {
     "jenis": "surat",
     "tanggal": "11月5日",
@@ -8,12 +8,22 @@
     "isi": "こんにちは。お元気ですか。\n先週話したコンビニのアルバイトですが、店長に聞いてみました。\n仕事は、朝6時から10時までと、夜10時から朝2時までの2つがあります。\n朝のほうが給料は安いですが、夜は1時間に200円高くなります。\nホアさんは、夜は大学の授業があるので、朝のほうがいいと思います。\n店では、制服を貸してくれますが、くつは自分で用意しなければなりません。\n来週の水曜日の午後3時に、店で面接があります。\n行く前に、履歴書を書いておいてください。\nもし都合が悪かったら、今週中に私に連絡してください。",
     "dari": "ミナより"
   },
-  "pertanyaan": { "teks": "ホアさんは、面接の前に何をしなければなりませんか。" },
+  "pertanyaan": {
+    "teks": "ホアさんは、面接の前に何をしなければなりませんか。"
+  },
   "pilihan": [
     { "teks": "履歴書を書く", "benar": true },
     { "teks": "くつを買う", "benar": false },
     { "teks": "制服を借りる", "benar": false },
     { "teks": "店長に電話する", "benar": false }
   ],
-  "penjelasan": "Di surat tertulis <jp>行く前に、履歴書を書いておいてください</jp>. Sepatu dan seragam dibahas untuk saat bekerja, bukan persiapan sebelum wawancara."
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "5 November",
+    "kepada": "Untuk Hoa",
+    "judul": "Tentang Kerja Paruh Waktu di Konbini",
+    "isi": "Halo. Apa kabar?\nMengenai kerja paruh waktu di konbini yang kita bicarakan minggu lalu, saya sudah bertanya kepada manajer toko.\nPekerjaannya ada 2 pilihan: dari jam 6 sampai jam 10 pagi, dan dari jam 10 malam sampai jam 2 pagi.\nGaji pagi lebih murah, sedangkan malam lebih tinggi 200 yen per jam.\nKarena Hoa ada kuliah di universitas pada malam hari, menurut saya shift pagi lebih baik.\nDi toko seragam dipinjamkan, tetapi sepatu harus disiapkan sendiri.\nHari Rabu minggu depan jam 3 sore, ada wawancara di toko.\nSebelum pergi, tolong tulis daftar riwayat hidup terlebih dahulu.\nJika waktunya tidak cocok, tolong hubungi saya minggu ini.",
+    "dari": "Dari Mina"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>ホアさんは、面接の前に何をしなければなりませんか。</jp>\nArtinya: \"Apa yang harus dilakukan Hoa sebelum wawancara?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>履歴書を書く</jp>\nArtinya: \"Menulis daftar riwayat hidup.\"\nDi dalam surat tertulis <jp>来週の水曜日の午後3時に、店で面接があります。行く前に、履歴書を書いておいてください。</jp> (\"Hari Rabu minggu depan jam 3 sore, ada wawancara di toko. Sebelum pergi, tolong tulis daftar riwayat hidup terlebih dahulu.\"). Sementara itu, sepatu dan seragam dibahas untuk saat bekerja, bukan persiapan sebelum wawancara.\n\nJawaban lain:\n• <jp>くつを買う</jp> : Artinya \"Membeli sepatu.\"\n• <jp>制服を借りる</jp> : Artinya \"Meminjam seragam.\"\n• <jp>店長に電話する</jp> : Artinya \"Menelepon manajer toko.\""
 }
