@@ -1,5 +1,5 @@
 {
-  "label": ["Stasiun 1"],
+  "label": "Stasiun",
   "bacaan": {
     "jenis": "pengumuman",
     "judul": "電車の運転についてのお知らせ",
@@ -7,12 +7,21 @@
     "dari": "中央線 駅長",
     "catatan": ["※払い戻しは、駅の窓口でします。", "※自動券売機では、できません。"]
   },
-  "pertanyaan": { "teks": "切符の払い戻しをしたいとき、どこへ行きますか。" },
+  "pertanyaan": {
+    "teks": "切符の払い戻しをしたいとき、どこへ行きますか。"
+  },
   "pilihan": [
     { "teks": "駅の窓口", "benar": true },
     { "teks": "自動券売機", "benar": false },
     { "teks": "改札の駅員のところ", "benar": false },
     { "teks": "地下鉄の駅", "benar": false }
   ],
-  "penjelasan": "Di catatan tertulis <jp>払い戻しは、駅の窓口でします</jp>. Mesin tiket otomatis tidak bisa dipakai, dan petugas di gerbang hanya diberi tahu oleh penumpang yang terburu-buru."
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Mengenai Operasional Kereta",
+    "isi": "Karena kecelakaan pagi ini, Jalur Chuo berhenti beroperasi antara Stasiun Shinjuku dan Stasiun Tokyo sejak sekitar jam 7 pagi.\nOperasional direncanakan dimulai kembali sekitar jam 10 pagi.\nHingga saat itu, harap gunakan kereta bawah tanah atau bus.\nBagi penumpang yang terburu-buru, harap beri tahu petugas di gerbang tiket.\nTiket dapat dikembalikan dananya.",
+    "dari": "Kepala Stasiun Jalur Chuo",
+    "catatan": ["※Pengembalian dana dilakukan di loket stasiun.", "※Tidak dapat dilakukan di mesin tiket otomatis."]
+  },
+  "penjelasan": "Kalimat soal:\n<jp>切符の払い戻しをしたいとき、どこへ行きますか。</jp>\nArtinya: \"Saat ingin meminta pengembalian dana tiket, ke mana harus pergi?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>駅の窓口</jp>\nArtinya: \"Loket stasiun.\"\nDi bagian catatan tertulis <jp>払い戻しは、駅の窓口でします。</jp> (\"Pengembalian dana dilakukan di loket stasiun.\") dan <jp>自動券売機では、できません。</jp> (\"Tidak dapat dilakukan di mesin tiket otomatis.\"). Sementara itu, petugas di gerbang tiket hanya diberi tahu oleh penumpang yang terburu-buru.\n\nJawaban lain:\n• <jp>自動券売機</jp> : Artinya \"Mesin tiket otomatis.\"\n• <jp>改札の駅員のところ</jp> : Artinya \"Tempat petugas di gerbang tiket.\"\n• <jp>地下鉄の駅</jp> : Artinya \"Stasiun kereta bawah tanah.\""
 }
