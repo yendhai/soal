@@ -1,17 +1,25 @@
 {
-  "label": ["Kebun binatang 1"],
+  "label": "Kebun binatang",
   "bacaan": {
     "jenis": "pengumuman",
     "judul": "臨時休園のお知らせ",
     "isi": "台風が近づいているため、11月14日(土)は、さくら動物園を休みます。\n14日に使う予定だったチケットは、11月末まで使えます。\n払い戻しを希望する方は、チケットを買った店で手続きをしてください。ただし、動物園の窓口では、払い戻しができません。\n15日(日)は、いつもの時間に開園する予定です。\n台風の様子によって、変わることがあります。くわしくは、ホームページを見てください。",
     "dari": "さくら動物園"
   },
-  "pertanyaan": { "teks": "払い戻しをしたい人は、どうしますか。" },
+  "pertanyaan": {
+    "teks": "払い戻しをしたい人は、どうしますか。"
+  },
   "pilihan": [
     { "teks": "チケットを買った店で手続きをする", "benar": true },
     { "teks": "動物園の窓口に行く", "benar": false },
     { "teks": "ホームページで申し込む", "benar": false },
     { "teks": "11月末に動物園に電話する", "benar": false }
   ],
-  "penjelasan": "Di pengumuman tertulis <jp>チケットを買った店で手続きをしてください</jp>. Loket kebun binatang tidak melayani pengembalian uang."
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Tutup Sementara",
+    "isi": "Karena topan sedang mendekat, pada tanggal 14 November (Sabtu) Kebun Binatang Sakura tutup.\nTiket yang rencananya digunakan pada tanggal 14 dapat digunakan hingga akhir November.\nBagi yang menginginkan pengembalian dana, harap lakukan prosedur di toko tempat tiket dibeli. Namun, pengembalian dana tidak dapat dilakukan di loket kebun binatang.\nPada tanggal 15 (Minggu), kebun binatang direncanakan buka pada jam seperti biasa.\nHal ini dapat berubah tergantung kondisi topan. Untuk informasi lebih lanjut, silakan lihat situs web.",
+    "dari": "Kebun Binatang Sakura"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>払い戻しをしたい人は、どうしますか。</jp>\nArtinya: \"Orang yang ingin meminta pengembalian dana, apa yang harus dilakukan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>チケットを買った店で手続きをする</jp>\nArtinya: \"Melakukan prosedur di toko tempat tiket dibeli.\"\nDi dalam pengumuman tertulis <jp>払い戻しを希望する方は、チケットを買った店で手続きをしてください。ただし、動物園の窓口では、払い戻しができません。</jp> (\"Bagi yang menginginkan pengembalian dana, harap lakukan prosedur di toko tempat tiket dibeli. Namun, pengembalian dana tidak dapat dilakukan di loket kebun binatang.\"). Jadi, pengembalian dana harus diurus di toko tempat membeli tiket.\n\nJawaban lain:\n• <jp>動物園の窓口に行く</jp> : Artinya \"Pergi ke loket kebun binatang.\"\n• <jp>ホームページで申し込む</jp> : Artinya \"Mendaftar melalui situs web.\"\n• <jp>11月末に動物園に電話する</jp> : Artinya \"Menelepon kebun binatang pada akhir November.\""
 }
