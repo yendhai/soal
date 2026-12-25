@@ -1,5 +1,5 @@
 {
-  "label": ["Tanabata"],
+  "label": "Tanabata",
   "bacaan": {
     "jenis": "tabel",
     "judul": "七夕まつりのスケジュール",
@@ -15,12 +15,29 @@
     },
     "catatan": "※雨の日は、花火と子どものダンスは中止になります。\n※浴衣コンテストに出たい人は、17時までにステージの横で申し込んでください。"
   },
-  "pertanyaan": { "teks": "浴衣コンテストに出たい人は、どうしなければなりませんか。" },
+  "pertanyaan": {
+    "teks": "浴衣コンテストに出たい人は、どうしなければなりませんか。"
+  },
   "pilihan": [
     { "teks": "17時までにステージの横で申し込む", "benar": true },
     { "teks": "18時までに入り口で申し込む", "benar": false },
     { "teks": "15時に願い事の紙をもらう", "benar": false },
     { "teks": "雨の日は広場に行く", "benar": false }
   ],
-  "penjelasan": "Pada bagian catatan tertulis <jp>浴衣コンテストに出たい人は、17時までにステージの横で申し込んでください</jp>. Peserta harus mendaftar di samping panggung sebelum pukul 17.00."
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Jadwal Festival Tanabata",
+    "isi": "Ini adalah jadwal acara Festival Tanabata yang diadakan pada tanggal 7 Juli.",
+    "tabel": {
+      "kepala": ["Waktu", "Acara", "Tempat"],
+      "baris": [
+        ["15.00", "Pembagian kertas harapan", "Pintu masuk"],
+        ["16.30", "Tarian anak-anak", "Panggung"],
+        ["18.00", "Kontes yukata", "Panggung"],
+        ["20.00", "Kembang api", "Lapangan terbuka"]
+      ]
+    },
+    "catatan": "※Pada hari hujan, kembang api dan tarian anak-anak dibatalkan.\n※Bagi yang ingin mengikuti kontes yukata, harap mendaftar di samping panggung paling lambat jam 17."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>浴衣コンテストに出たい人は、どうしなければなりませんか。</jp>\nArtinya: \"Orang yang ingin mengikuti kontes yukata harus melakukan apa?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>17時までにステージの横で申し込む</jp>\nArtinya: \"Mendaftar di samping panggung paling lambat jam 17.\"\nDi bagian catatan tertulis <jp>浴衣コンテストに出たい人は、17時までにステージの横で申し込んでください。</jp> (\"Bagi yang ingin mengikuti kontes yukata, harap mendaftar di samping panggung paling lambat jam 17.\"). Jadi, peserta harus mendaftar di samping panggung paling lambat jam 17.\n\nJawaban lain:\n• <jp>18時までに入り口で申し込む</jp> : Artinya \"Mendaftar di pintu masuk paling lambat jam 18.\"\n• <jp>15時に願い事の紙をもらう</jp> : Artinya \"Menerima kertas harapan pada jam 15.\"\n• <jp>雨の日は広場に行く</jp> : Artinya \"Pergi ke lapangan terbuka pada hari hujan.\""
 }
