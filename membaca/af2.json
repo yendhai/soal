@@ -1,5 +1,5 @@
 {
-  "label": ["Kebun binatang 1"],
+  "label": "Kebun binatang",
   "bacaan": {
     "jenis": "surat",
     "tanggal": "10月20日",
@@ -8,12 +8,22 @@
     "isi": "秋の遠足で、5年生は、さくら動物園に行きます。\n日時は、11月8日(金)、午前8時30分に学校に集まってください。\n動物園までは、バスで行きます。雨が降っても、遠足はあります。\n昼ごはんは、お弁当を持たせてください。飲み物は、水かお茶だけにしてください。\nおやつは、500円までです。\nバスで酔いやすい子は、前の席に座ります。薬が必要な場合は、先生に伝えてください。\n11月1日までに、同意書を出してください。",
     "dari": "5年1組担任 山本"
   },
-  "pertanyaan": { "teks": "保護者は、11月1日までに何をしなければなりませんか。" },
+  "pertanyaan": {
+    "teks": "保護者は、11月1日までに何をしなければなりませんか。"
+  },
   "pilihan": [
     { "teks": "同意書を出す", "benar": true },
     { "teks": "お弁当を学校に預ける", "benar": false },
     { "teks": "酔い止めの薬を先生に渡す", "benar": false },
     { "teks": "おやつのお金を払う", "benar": false }
   ],
-  "penjelasan": "Di surat tertulis <jp>11月1日までに、同意書を出してください</jp>. Soal obat hanya perlu diberi tahu kepada guru jika diperlukan, tanpa batas tanggal."
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "20 Oktober",
+    "kepada": "Kepada Para Orang Tua/Wali Murid",
+    "judul": "Tentang Karya Wisata ke Kebun Binatang",
+    "isi": "Pada karya wisata musim gugur, siswa kelas 5 akan pergi ke Kebun Binatang Sakura.\nWaktunya adalah 8 November (Jumat), harap berkumpul di sekolah jam 8.30 pagi.\nKe kebun binatang naik bus. Meskipun hujan turun, karya wisata tetap dilaksanakan.\nUntuk makan siang, harap bawakan bekal makanan. Minuman hanya boleh air putih atau teh.\nUang jajanan maksimal 500 yen.\nAnak yang mudah mabuk perjalanan di bus akan duduk di kursi depan. Jika memerlukan obat, harap beri tahu guru.\nHarap kumpulkan surat persetujuan paling lambat tanggal 1 November.",
+    "dari": "Wali Kelas 5-1, Yamamoto"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>保護者は、11月1日までに何をしなければなりませんか。</jp>\nArtinya: \"Apa yang harus dilakukan orang tua/wali murid paling lambat tanggal 1 November?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>同意書を出す</jp>\nArtinya: \"Mengumpulkan surat persetujuan.\"\nDi dalam surat tertulis <jp>11月1日までに、同意書を出してください。</jp> (\"Harap kumpulkan surat persetujuan paling lambat tanggal 1 November.\"). Jadi, hal yang wajib dilakukan paling lambat tanggal 1 November adalah mengumpulkan surat persetujuan.\n\nJawaban lain:\n• <jp>お弁当を学校に預ける</jp> : Artinya \"Menitipkan bekal makanan ke sekolah.\"\n• <jp>酔い止めの薬を先生に渡す</jp> : Artinya \"Menyerahkan obat antimabuk kepada guru.\"\n• <jp>おやつのお金を払う</jp> : Artinya \"Membayar uang jajanan.\""
 }
