@@ -1,17 +1,25 @@
 {
-  "label": ["Pantai 1"],
+  "label": "Pantai",
   "bacaan": {
     "jenis": "pengumuman",
     "judul": "海の旗の意味",
     "isi": "海岸には、色のちがう旗が立っています。\n緑の旗は、安全です。海に入ることができます。\n黄色の旗は、波が少し高いので、気をつけてください。子どもは、大人といっしょに入ってください。\n赤い旗は、危険です。海に入ってはいけません。\n黒い旗は、台風などで、海岸に入ることもできません。\n旗の色は、朝9時と午後1時に、変わることがあります。",
     "dari": "海岸管理事務所"
   },
-  "pertanyaan": { "teks": "黄色の旗が立っているとき、子どもはどうしなければなりませんか。" },
+  "pertanyaan": {
+    "teks": "黄色の旗が立っているとき、子どもはどうしなければなりませんか。"
+  },
   "pilihan": [
     { "teks": "大人といっしょに入る", "benar": true },
     { "teks": "海に入ってはいけない", "benar": false },
     { "teks": "浅い所だけで泳ぐ", "benar": false },
     { "teks": "旗の色が変わるまで待つ", "benar": false }
   ],
-  "penjelasan": "Di pengumuman tertulis <jp>黄色の旗は、…子どもは、大人といっしょに入ってください</jp>. Larangan masuk laut sepenuhnya berlaku untuk bendera merah."
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Arti Bendera di Pantai",
+    "isi": "Di pantai terpasang bendera dengan warna yang berbeda-beda.\nBendera hijau berarti aman. Pengunjung boleh masuk ke laut.\nBendera kuning berarti ombak agak tinggi, jadi harap berhati-hati. Anak-anak harap masuk bersama orang dewasa.\nBendera merah berarti berbahaya. Dilarang masuk ke laut.\nBendera hitam berarti karena topan atau hal lainnya, masuk ke area pantai pun tidak diperbolehkan.\nWarna bendera dapat berubah pada jam 9 pagi dan jam 1 siang.",
+    "dari": "Kantor Pengelola Pantai"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>黄色の旗が立っているとき、子どもはどうしなければなりませんか。</jp>\nArtinya: \"Saat bendera kuning terpasang, apa yang harus dilakukan anak-anak?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>大人といっしょに入る</jp>\nArtinya: \"Masuk bersama orang dewasa.\"\nDi dalam pengumuman tertulis <jp>黄色の旗は、波が少し高いので、気をつけてください。子どもは、大人といっしょに入ってください。</jp> (\"Bendera kuning berarti ombak agak tinggi, jadi harap berhati-hati. Anak-anak harap masuk bersama orang dewasa.\"). Sementara itu, larangan masuk ke laut sepenuhnya berlaku saat bendera merah (<jp>赤い旗</jp>).\n\nJawaban lain:\n• <jp>海に入ってはいけない</jp> : Artinya \"Tidak boleh masuk ke laut.\"\n• <jp>浅い所だけで泳ぐ</jp> : Artinya \"Hanya berenang di tempat yang dangkal.\"\n• <jp>旗の色が変わるまで待つ</jp> : Artinya \"Menunggu sampai warna bendera berubah.\""
 }
