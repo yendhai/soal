@@ -1,16 +1,23 @@
 {
-  "label": ["Gempa 1"],
+  "label": "Gempa 1",
   "bacaan": {
     "jenis": "teks",
     "judul": "初めての地震",
     "isi": "去年の夏、私は、日本に来て、初めて地震を経験しました。\n夜、アパートで寝ていたとき、突然、部屋が大きく揺れました。\n私の国には地震がほとんどないので、何が起きたのかわかりませんでした。\n私は、とてもこわくて、ふとんの中で、動けませんでした。\n10秒ぐらいで、揺れはおさまりましたが、心臓が、まだどきどきしていました。\nそのとき、隣の部屋の人が、ドアをたたいて、「大丈夫ですか」と聞いてくれました。\n私は、少し安心して、外に出ました。\n次の日、会社で同僚に聞いたら、日本では、地震が起きたら、まず、机やテーブルの下に入るのがいいと教えてくれました。"
   },
-  "pertanyaan": { "teks": "「私」は、地震が起きたとき、どうしましたか。" },
+  "pertanyaan": {
+    "teks": "「私」は、地震が起きたとき、どうしましたか。"
+  },
   "pilihan": [
     { "teks": "すぐに外に出た", "benar": false },
     { "teks": "ふとんの中で動けなかった", "benar": true },
     { "teks": "机の下に入った", "benar": false },
     { "teks": "隣の部屋の人に電話した", "benar": false }
   ],
-  "penjelasan": "Di teks tertulis <jp>とてもこわくて、ふとんの中で、動けませんでした</jp>. Berlindung di bawah meja baru ia ketahui keesokan harinya dari rekan kerja."
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Gempa Pertama",
+    "isi": "Musim panas tahun lalu, saya mengalami gempa untuk pertama kalinya sejak datang ke Jepang.\nPada malam hari saat sedang tidur di apartemen, tiba-tiba kamar berguncang hebat.\nKarena di negara saya hampir tidak pernah ada gempa, saya tidak tahu apa yang sedang terjadi.\nSaya sangat ketakutan sehingga tidak bisa bergerak di dalam futon.\nSekitar 10 detik kemudian guncangannya mereda, tetapi jantung saya masih berdebar-debar.\nSaat itu, orang dari kamar sebelah mengetuk pintu dan bertanya, \"Apakah kamu baik-baik saja?\"\nSaya merasa sedikit tenang lalu keluar.\nKeesokan harinya, ketika saya bertanya kepada rekan kerja di perusahaan, ia memberi tahu bahwa di Jepang, jika terjadi gempa, pertama-tama sebaiknya masuk ke bawah meja."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「私」は、地震が起きたとき、どうしましたか。</jp>\nArtinya: \"Apa yang dilakukan 'saya' saat gempa terjadi?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>ふとんの中で動けなかった</jp>\nArtinya: \"Tidak bisa bergerak di dalam futon.\"\nDi dalam teks tertulis <jp>私は、とてもこわくて、ふとんの中で、動けませんでした。</jp> (\"Saya sangat ketakutan sehingga tidak bisa bergerak di dalam futon.\"). Sementara itu, ia baru keluar setelah guncangan mereda dan tetangganya datang, serta baru mengetahui tentang berlindung di bawah meja pada keesokan harinya dari rekan kerja.\n\nJawaban lain:\n• <jp>すぐに外に出た</jp> : Artinya \"Langsung keluar.\"\n• <jp>机の下に入った</jp> : Artinya \"Masuk ke bawah meja.\"\n• <jp>隣の部屋の人に電話した</jp> : Artinya \"Menelepon orang di kamar sebelah.\""
 }
