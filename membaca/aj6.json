@@ -1,5 +1,5 @@
 {
-  "label": ["Sekolah 1"],
+  "label": "Sekolah",
   "bacaan": {
     "jenis": "tabel",
     "judul": "部活動のご案内",
@@ -15,12 +15,29 @@
     "catatan": "※テストの1週間前は、すべての部活が休みです。\n※雨の日は、サッカー部は体育館で練習します。",
     "isi": "新入生のための部活の案内です。"
   },
-  "pertanyaan": { "teks": "火曜日と木曜日の両方に活動している部はどれですか。" },
+  "pertanyaan": {
+    "teks": "火曜日と木曜日の両方に活動している部はどれですか。"
+  },
   "pilihan": [
     { "teks": "サッカー部", "benar": false },
     { "teks": "吹奏楽部", "benar": true },
     { "teks": "美術部", "benar": false },
     { "teks": "英語部", "benar": false }
   ],
-  "penjelasan": "Klub orkestra tiup (<jp>吹奏楽部</jp>) berkegiatan pada hari Selasa dan Kamis. Klub bahasa Inggris hanya bertemu hari Senin dan Kamis."
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Informasi Kegiatan Klub",
+    "tabel": {
+      "kepala": ["Klub", "Hari", "Waktu", "Tempat"],
+      "baris": [
+        ["Klub Sepak Bola", "Senin, Rabu, Jumat", "16.00–18.00", "Lapangan olahraga"],
+        ["Klub Orkestra Tiup", "Selasa, Kamis", "16.00–17.30", "Ruang musik"],
+        ["Klub Seni Rupa", "Rabu", "15.30–17.00", "Ruang seni rupa"],
+        ["Klub Bahasa Inggris", "Senin, Kamis", "16.00–17.00", "Perpustakaan"]
+      ]
+    },
+    "catatan": "※Satu minggu sebelum ujian, semua kegiatan klub libur.\n※Pada hari hujan, Klub Sepak Bola berlatih di gedung olahraga.",
+    "isi": "Ini adalah panduan kegiatan klub untuk siswa baru."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>火曜日と木曜日の両方に活動している部はどれですか。</jp>\nArtinya: \"Klub mana yang berkegiatan pada kedua hari, yaitu Selasa dan Kamis?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>吹奏楽部</jp>\nArtinya: \"Klub orkestra tiup.\"\nPada tabel, kolom hari (<jp>曜日</jp>) untuk <jp>吹奏楽部</jp> tertulis <jp>火・木</jp> (\"Selasa dan Kamis\"). Sementara itu, <jp>英語部</jp> berkegiatan pada hari Senin dan Kamis (<jp>月・木</jp>), bukan Selasa.\n\nJawaban lain:\n• <jp>サッカー部</jp> : Artinya \"Klub sepak bola.\"\n• <jp>美術部</jp> : Artinya \"Klub seni rupa.\"\n• <jp>英語部</jp> : Artinya \"Klub bahasa Inggris.\""
 }
