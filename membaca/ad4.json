@@ -1,16 +1,23 @@
 {
-  "label": ["Taman 1"],
+  "label": "Taman",
   "bacaan": {
     "jenis": "teks",
     "judul": "公園のそうじ",
     "isi": "私の町の公園では、毎月第1日曜日に、みんなでそうじをします。\n先月、私は初めて参加しました。\n朝8時に集まって、ごみを拾ったり、草を取ったりしました。\n子どもからお年寄りまで、30人ぐらいが来ていました。\n3時間働くと、公園はとてもきれいになりました。\n終わってから、みんなでお茶を飲みながら話しました。\nそのとき、近所の人と友達になれたので、うれしかったです。\n来月も、また参加したいです。"
   },
-  "pertanyaan": { "teks": "そうじのあと、みんなは何をしましたか。" },
+  "pertanyaan": {
+    "teks": "そうじのあと、みんなは何をしましたか。"
+  },
   "pilihan": [
     { "teks": "お茶を飲みながら話した", "benar": true },
     { "teks": "公園で昼ごはんを食べた", "benar": false },
     { "teks": "ごみを種類ごとに分けた", "benar": false },
     { "teks": "新しい花を植えた", "benar": false }
   ],
-  "penjelasan": "Di teks tertulis <jp>終わってから、みんなでお茶を飲みながら話しました</jp>. Kegiatan membuang sampah dan mencabut rumput dilakukan sebelum itu."
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Bersih-Bersih Taman",
+    "isi": "Di taman kota saya, setiap hari Minggu pertama tiap bulan, semua orang melakukan bersih-bersih bersama.\nBulan lalu, saya ikut serta untuk pertama kalinya.\nKami berkumpul jam 8 pagi, lalu memungut sampah dan mencabuti rumput.\nDari anak-anak hingga orang lanjut usia, ada sekitar 30 orang yang datang.\nSetelah bekerja selama 3 jam, taman menjadi sangat bersih.\nSetelah selesai, kami semua berbincang-bincang sambil minum teh.\nSaat itu, saya senang karena bisa berteman dengan tetangga.\nBulan depan, saya ingin ikut serta lagi."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>そうじのあと、みんなは何をしましたか。</jp>\nArtinya: \"Setelah bersih-bersih, apa yang dilakukan semua orang?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>お茶を飲みながら話した</jp>\nArtinya: \"Berbincang-bincang sambil minum teh.\"\nDi dalam teks tertulis <jp>終わってから、みんなでお茶を飲みながら話しました。</jp> (\"Setelah selesai, kami semua berbincang-bincang sambil minum teh.\"). Sementara itu, memungut sampah dan mencabuti rumput dilakukan saat bersih-bersih berlangsung.\n\nJawaban lain:\n• <jp>公園で昼ごはんを食べた</jp> : Artinya \"Makan siang di taman.\"\n• <jp>ごみを種類ごとに分けた</jp> : Artinya \"Memisahkan sampah berdasarkan jenisnya.\"\n• <jp>新しい花を植えた</jp> : Artinya \"Menanam bunga baru.\""
 }
