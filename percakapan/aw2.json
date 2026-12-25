@@ -1,7 +1,7 @@
 {
   "label": "Sejarah",
   "situasi": {
-    "teks": "古いお寺を見ながら、友だちに話します。\n「このお寺は、千年（　　）にできました。」",
+    "teks": "古いお寺を見ながら、友だちに話します。\n「このお寺は千年以上前にできたのに、今でも（　　）きれいですね。」",
     "gambar": ""
   },
   "pertanyaan": {
@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "後", "gambar": "", "benar": false },
-    { "teks": "前", "gambar": "", "benar": true },
-    { "teks": "中", "gambar": "", "benar": false },
-    { "teks": "間", "gambar": "", "benar": false }
+    { "teks": "せっかく", "gambar": "", "benar": false },
+    { "teks": "やっと", "gambar": "", "benar": false },
+    { "teks": "ずいぶん", "gambar": "", "benar": true },
+    { "teks": "きっと", "gambar": "", "benar": false }
   ],
-  "penjelasan": "<jp>千年前にできました</jp> berarti 'dibangun seribu tahun yang lalu'. <jp>〜年前</jp> menyatakan '... tahun yang lalu'. <jp>後</jp> berarti 'setelah', <jp>中</jp> berarti 'di dalam', dan <jp>間</jp> berarti 'selama', sehingga tidak cocok dengan <jp>できました</jp> untuk menyatakan sesuatu yang sudah terjadi di masa lalu."
+  "penjelasan": "Kalimat soal:\n<jp>古いお寺を見ながら、友だちに話します。「このお寺は千年以上前にできたのに、今でも（　　）きれいですね。」</jp>\nArtinya: \"Sambil melihat kuil tua, Anda berkata kepada teman, 'Padahal kuil ini dibangun lebih dari seribu tahun yang lalu, tetapi sampai sekarang masih (　　) bagus, ya.'\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>古いお寺を見ながら、友だちに話します。「このお寺は千年以上前にできたのに、今でも（ずいぶん）きれいですね。」</jp>\nArtinya: \"Sambil melihat kuil tua, Anda berkata kepada teman, 'Padahal kuil ini dibangun lebih dari seribu tahun yang lalu, tetapi sampai sekarang masih (cukup / sangat) bagus, ya.'\"\nArti pilihan: <jp>ずいぶん</jp> berarti \"cukup / sangat (jauh melebihi dugaan)\". Kata keterangan ini digunakan untuk menyatakan rasa kagum atau terkejut terhadap tingkat atau keadaan sesuatu yang diamati secara langsung, sehingga sangat cocok dengan <jp>〜のに</jp> dan <jp>きれいですね</jp>.\n\nJawaban lain (sama-sama kata keterangan, tetapi berbeda fungsi dan nuansa):\n• <jp>せっかく</jp>: Artinya \"sudah susah-susah / mumpung\". Kata keterangan ini digunakan untuk menghargai usaha atau kesempatan yang sayang jika disia-siakan, bukan untuk memuji keadaan bangunan tua yang masih terawat.\n• <jp>やっと</jp>: Artinya \"akhirnya\". Kata keterangan ini menyatakan hasil yang berhasil dicapai setelah usaha atau penantian panjang, bukan untuk menggambarkan keadaan yang masih tampak bagus.\n• <jp>きっと</jp>: Artinya \"pasti\". Kata keterangan ini dipakai untuk menyatakan dugaan atau keyakinan terhadap hal yang belum dipastikan langsung, sedangkan dalam situasi ini pembicara sedang melihat kuil tersebut secara langsung."
 }
