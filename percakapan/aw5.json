@@ -1,7 +1,7 @@
 {
   "label": "Sejarah",
   "situasi": {
-    "teks": "歴史の授業で、先生が言いました。\n「むかしの人は、くるまがなかったので、（　　）に乗りました。」",
+    "teks": "歴史の授業で、先生が言いました。\n「むかしの人は、くるまがなかったので、遠くへ行くときは馬に乗る（　　　　　）。」",
     "gambar": ""
   },
   "pertanyaan": {
@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "ひこうき", "gambar": "", "benar": false },
-    { "teks": "しんかんせん", "gambar": "", "benar": false },
-    { "teks": "馬", "gambar": "", "benar": true },
-    { "teks": "バス", "gambar": "", "benar": false }
+    { "teks": "だけではありませんでした", "gambar": "", "benar": false },
+    { "teks": "しかありませんでした", "gambar": "", "benar": true },
+    { "teks": "つもりではありませんでした", "gambar": "", "benar": false },
+    { "teks": "ことにしていました", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Pada zaman dulu orang belum punya mobil, jadi mereka menunggang kuda: <jp>馬に乗りました</jp>. <jp>ひこうき</jp> berarti pesawat, <jp>しんかんせん</jp> berarti kereta cepat, dan <jp>バス</jp> berarti bus, yaitu kendaraan modern yang tidak cocok dengan keadaan zaman dulu."
+  "penjelasan": "Kalimat soal:\n<jp>歴史の授業で、先生が言いました。「むかしの人は、くるまがなかったので、遠くへ行くときは馬に乗る（　　　　　）。」</jp>\nArtinya: \"Di pelajaran sejarah, guru berkata, 'Orang zaman dulu, karena tidak ada mobil, saat pergi ke tempat jauh (　　) naik kuda.'\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>歴史の授業で、先生が言いました。「むかしの人は、くるまがなかったので、遠くへ行くときは馬に乗る（しかありませんでした）。」</jp>\nArtinya: \"Di pelajaran sejarah, guru berkata, 'Orang zaman dulu, karena tidak ada mobil, saat pergi ke tempat jauh (tidak ada pilihan lain selain) naik kuda.'\"\nArti pilihan: <jp>しかありませんでした</jp> berarti \"tidak ada pilihan lain selain\". Pola [kata kerja bentuk kamus] + <jp>しかありません</jp> digunakan untuk menyatakan bahwa hanya ada satu cara atau pilihan yang tersisa. Bentuk lampaunya cocok dengan alasan <jp>くるまがなかったので</jp> (karena tidak ada mobil).\n\nJawaban lain (sama-sama pola kalimat berakhiran lampau, tetapi berbeda makna):\n• <jp>だけではありませんでした</jp>: Artinya \"bukan hanya ~ saja\". Pola ini menyatakan bahwa masih ada pilihan atau hal lain, sehingga bertentangan dengan alasan tidak adanya mobil.\n• <jp>つもりではありませんでした</jp>: Artinya \"tidak bermaksud untuk ~\". Pola [kata kerja bentuk kamus] + <jp>つもり</jp> menyatakan niat pribadi, tidak sesuai dengan konteks fakta sejarah keterbatasan transportasi.\n• <jp>ことにしていました</jp>: Artinya \"telah memutuskan / membiasakan diri untuk ~\". Pola ini menggambarkan keputusan atau kebiasaan atas kemauan sendiri, bukan keterpaksaan karena tidak adanya pilihan kendaraan lain."
 }
