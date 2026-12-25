@@ -1,7 +1,7 @@
 {
   "label": "Pindah rumah",
   "situasi": {
-    "teks": "友だちが新しい部屋に来ました。あなたはげんかんで言います。\n「どうぞ、上がってください。ここで（　　）をぬいでくださいね。」",
+    "teks": "友だちが新しい部屋に来ました。あなたは言います。\n「どうぞ入ってください。引っ越したばかりなので、まだ（　　）片づいていませんが、ゆっくりしてくださいね。」",
     "gambar": ""
   },
   "pertanyaan": {
@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "くつ", "gambar": "", "benar": true },
-    { "teks": "かさ", "gambar": "", "benar": false },
-    { "teks": "かぎ", "gambar": "", "benar": false },
-    { "teks": "手紙", "gambar": "", "benar": false }
+    { "teks": "すっかり", "gambar": "", "benar": false },
+    { "teks": "やっと", "gambar": "", "benar": false },
+    { "teks": "ちょうど", "gambar": "", "benar": false },
+    { "teks": "ぜんぜん", "gambar": "", "benar": true }
   ],
-  "penjelasan": "<jp>ぬぐ</jp> dipakai untuk melepas pakaian atau alas kaki. Di Jepang, orang melepas <jp>くつ</jp> (sepatu) di <jp>げんかん</jp> sebelum masuk rumah. <jp>かさ</jp> (payung) biasanya ditutup atau ditaruh, <jp>かぎ</jp> (kunci) dipakai untuk membuka pintu, dan <jp>手紙</jp> (surat) dibaca atau dikirim, jadi tidak cocok dengan <jp>ぬぐ</jp>."
+  "penjelasan": "Kalimat soal:\n<jp>友だちが新しい部屋に来ました。あなたは言います。「どうぞ入ってください。引っ越したばかりなので、まだ（　　）片づいていませんが、ゆっくりしてくださいね。」</jp>\nArtinya: \"Teman Anda datang ke kamar baru Anda. Anda berkata, 'Silakan masuk. Karena baru saja pindah, masih (　　) belum beres, tetapi silakan santai ya.'\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>友だちが新しい部屋に来ました。あなたは言います。「どうぞ入ってください。引っ越したばかりなので、まだ（ぜんぜん）片づいていませんが、ゆっくりしてくださいね。」</jp>\nArtinya: \"Teman Anda datang ke kamar baru Anda. Anda berkata, 'Silakan masuk. Karena baru saja pindah, masih (sama sekali) belum beres, tetapi silakan santai ya.'\"\nArti pilihan: <jp>ぜんぜん</jp> berarti \"sama sekali (tidak)\". Kata keterangan ini wajib berpasangan dengan predikat bentuk negatif, seperti <jp>片づいていません</jp> (belum beres). Karena pembicara baru saja pindah, ungkapan <jp>まだぜんぜん片づいていません</jp> sangat alami dipakai untuk merendah saat menyambut tamu.\n\nJawaban lain (sama-sama kata keterangan, tetapi tidak cocok dengan predikat negatif <jp>片づいていません</jp>):\n• <jp>すっかり</jp>: Artinya \"seluruhnya / benar-benar\". Kata keterangan ini dipakai untuk perubahan keadaan yang sudah tuntas (biasanya positif lampau seperti <jp>すっかり片づきました</jp>), sehingga tidak cocok dengan bentuk negatif.\n• <jp>やっと</jp>: Artinya \"akhirnya\". Kata keterangan ini dipakai untuk menyatakan hasil positif yang tercapai setelah berusaha atau menunggu lama, bukan untuk menyatakan sesuatu yang masih belum selesai.\n• <jp>ちょうど</jp>: Artinya \"pas / tepat sekali\". Kata keterangan ini digunakan untuk menyatakan waktu, ukuran, atau jumlah yang tepat, sehingga tidak sesuai dengan konteks ruangan yang belum dibereskan."
 }
