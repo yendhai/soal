@@ -1,5 +1,5 @@
 {
-  "label": ["Taman 1"],
+  "label": "Taman",
   "bacaan": {
     "jenis": "surat",
     "tanggal": "4月3日",
@@ -8,12 +8,22 @@
     "isi": "こんにちは。\n来週の日曜日に、桜公園でお花見をします。\n朝9時に、公園の入り口で集まってください。\n私は、お弁当とお茶を持って行きます。\nミンさんは、飲み物とレジャーシートをお願いします。\nもし雨が降ったら、お花見は来月の第1日曜日にします。\n来られるかどうか、金曜日までに教えてください。",
     "dari": "アンナより"
   },
-  "pertanyaan": { "teks": "ミンさんは、何を持って行きますか。" },
+  "pertanyaan": {
+    "teks": "ミンさんは、何を持って行きますか。"
+  },
   "pilihan": [
     { "teks": "飲み物とレジャーシート", "benar": true },
     { "teks": "お弁当とお茶", "benar": false },
     { "teks": "お弁当と飲み物", "benar": false },
     { "teks": "レジャーシートとお茶", "benar": false }
   ],
-  "penjelasan": "Di surat tertulis <jp>ミンさんは、飲み物とレジャーシートをお願いします</jp>. Bekal dan teh dibawa oleh Anna."
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "3 April",
+    "kepada": "Untuk Minh",
+    "judul": "Pemberitahuan Hanami",
+    "isi": "Halo.\nHari Minggu minggu depan, kita akan mengadakan hanami (melihat bunga sakura) di Taman Sakura.\nHarap berkumpul di pintu masuk taman jam 9 pagi.\nSaya akan membawa bekal makanan dan teh.\nMinh tolong bawa minuman dan tikar piknik.\nJika hujan turun, hanami akan diadakan pada hari Minggu pertama bulan depan.\nTolong beri tahu paling lambat hari Jumat apakah bisa datang atau tidak.",
+    "dari": "Dari Anna"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>ミンさんは、何を持って行きますか。</jp>\nArtinya: \"Apa yang akan dibawa oleh Minh?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>飲み物とレジャーシート</jp>\nArtinya: \"Minuman dan tikar piknik.\"\nDi dalam surat tertulis <jp>ミンさんは、飲み物とレジャーシートをお願いします。</jp> (\"Minh tolong bawa minuman dan tikar piknik.\"). Sementara itu, bekal makanan dan teh (<jp>お弁当とお茶</jp>) dibawa oleh Anna.\n\nJawaban lain:\n• <jp>お弁当とお茶</jp> : Artinya \"Bekal makanan dan teh.\"\n• <jp>お弁当と飲み物</jp> : Artinya \"Bekal makanan dan minuman.\"\n• <jp>レジャーシートとお茶</jp> : Artinya \"Tikar piknik dan teh.\""
 }
