@@ -1,16 +1,23 @@
 {
-  "label": ["Gunung 1"],
+  "label": "Gunung 1",
   "bacaan": {
     "jenis": "teks",
     "judul": "山小屋の夜",
     "isi": "山小屋に泊まったのは、初めてでした。\n夕食は午後5時で、カレーライスでした。ご飯はおかわりができるので、私は2杯食べました。\n消灯は午後8時でしたが、山の夜は早く暗くなるので、みんなすぐにねました。\n夜中に目が覚めたとき、外に出てみると、星がとてもきれいでした。\n東京では、あんなにたくさんの星は見られません。\n次の朝は、3時30分に起きて、日の出を見に行きました。\n寒かったので、毛布を持って行きましたが、それでも手が冷たくなりました。"
   },
-  "pertanyaan": { "teks": "「私」は、次の朝、何時に起きましたか。" },
+  "pertanyaan": {
+    "teks": "「私」は、次の朝、何時に起きましたか。"
+  },
   "pilihan": [
     { "teks": "午前3時30分", "benar": true },
     { "teks": "午前5時", "benar": false },
     { "teks": "午後5時", "benar": false },
     { "teks": "午前8時", "benar": false }
   ],
-  "penjelasan": "Di teks tertulis <jp>次の朝は、3時30分に起きて、日の出を見に行きました</jp>. Pukul 5 sore adalah waktu makan malam."
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Malam di Pondok Gunung",
+    "isi": "Ini adalah pertama kalinya saya menginap di pondok gunung.\nMakan malamnya jam 5 sore dengan menu nasi kari. Karena boleh tambah nasi, saya makan 2 piring.\nWaktu mematikan lampu adalah jam 8 malam, tetapi karena malam di gunung cepat gelap, semua orang langsung tidur.\nKetika terbangun di tengah malam lalu keluar, bintang-bintang terlihat sangat indah.\nDi Tokyo, bintang sebanyak itu tidak bisa dilihat.\nKeesokan paginya, saya bangun jam 3.30 untuk pergi melihat matahari terbit.\nKarena dingin, saya membawa selimut, tetapi tangan saya tetap terasa dingin."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「私」は、次の朝、何時に起きましたか。</jp>\nArtinya: \"Jam berapa 'saya' bangun keesokan paginya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>午前3時30分</jp>\nArtinya: \"Jam 3.30 pagi.\"\nDi dalam teks tertulis <jp>次の朝は、3時30分に起きて、日の出を見に行きました。</jp> (\"Keesokan paginya, saya bangun jam 3.30 untuk pergi melihat matahari terbit.\"). Sementara itu, jam 5 sore (<jp>午後5時</jp>) adalah waktu makan malam, dan jam 8 malam (<jp>午後8時</jp>) adalah waktu mematikan lampu.\n\nJawaban lain:\n• <jp>午前5時</jp> : Artinya \"Jam 5 pagi.\"\n• <jp>午後5時</jp> : Artinya \"Jam 5 sore.\"\n• <jp>午前8時</jp> : Artinya \"Jam 8 pagi.\""
 }
