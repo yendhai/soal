@@ -1,16 +1,23 @@
 {
-  "label": ["Pantai 1"],
+  "label": "Pantai",
   "bacaan": {
     "jenis": "teks",
     "judul": "海でのひろい物",
     "isi": "先週の日曜日、私は家族と海へ行きました。\n砂浜をゆっくり歩いていると、きれいな貝を見つけました。\n私は、うれしくなって、持って帰ろうと思いました。\nそのとき、近くにいた男の人が「その貝の中には、まだ生きているものがいるよ」と教えてくれました。\n私が貝を見ると、少し動いていました。\n私はびっくりして、貝を海にもどしました。\n男の人は、「生きている貝は、海にもどすのがいいですよ」と言って、笑いました。\nその日は、貝は持って帰れませんでしたが、いい勉強になりました。"
   },
-  "pertanyaan": { "teks": "「私」は、どうして貝を海にもどしましたか。" },
+  "pertanyaan": {
+    "teks": "「私」は、どうして貝を海にもどしましたか。"
+  },
   "pilihan": [
     { "teks": "貝が生きていたから", "benar": true },
     { "teks": "男の人に頼まれたから", "benar": false },
     { "teks": "貝が小さかったから", "benar": false },
     { "teks": "家族が帰りたいと言ったから", "benar": false }
   ],
-  "penjelasan": "Di teks tertulis <jp>私が貝を見ると、少し動いていました</jp>. Karena kerang itu masih hidup, ia mengembalikannya ke laut."
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Barang Temuan di Pantai",
+    "isi": "Minggu lalu, saya pergi ke pantai bersama keluarga.\nKetika sedang berjalan pelan di pasir pantai, saya menemukan kerang yang indah.\nSaya merasa senang dan berniat membawanya pulang.\nSaat itu, seorang pria yang berada di dekat situ memberi tahu, \"Di dalam kerang itu ada yang masih hidup, lho.\"\nKetika saya melihat kerangnya, ternyata sedikit bergerak.\nSaya terkejut, lalu mengembalikan kerang itu ke laut.\nPria itu tersenyum dan berkata, \"Kerang yang masih hidup sebaiknya dikembalikan ke laut.\"\nHari itu saya tidak jadi membawa pulang kerang, tetapi saya mendapat pelajaran yang berharga."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「私」は、どうして貝を海にもどしましたか。</jp>\nArtinya: \"Mengapa 'saya' mengembalikan kerang ke laut?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>貝が生きていたから</jp>\nArtinya: \"Karena kerangnya masih hidup.\"\nDi dalam teks tertulis <jp>そのとき、近くにいた男の人が「その貝の中には、まだ生きているものがいるよ」と教えてくれました。私が貝を見ると、少し動いていました。私はびっくりして、貝を海にもどしました。</jp> (\"Saat itu, seorang pria yang berada di dekat situ memberi tahu, 'Di dalam kerang itu ada yang masih hidup, lho.' Ketika saya melihat kerangnya, ternyata sedikit bergerak. Saya terkejut, lalu mengembalikan kerang itu ke laut.\"). Jadi, ia mengembalikannya karena kerang itu masih hidup.\n\nJawaban lain:\n• <jp>男の人に頼まれたから</jp> : Artinya \"Karena diminta oleh pria tersebut.\"\n• <jp>貝が小さかったから</jp> : Artinya \"Karena kerangnya kecil.\"\n• <jp>家族が帰りたいと言ったから</jp> : Artinya \"Karena keluarga mengatakan ingin pulang.\""
 }
