@@ -1,16 +1,41 @@
 {
-  "label": ["Random 2"],
+  "label": "Bandara",
   "bacaan": {
-    "jenis": "teks",
-    "judul": "自転車で通勤して",
-    "isi": "半年前から、私は、電車をやめて、自転車で会社に通っています。\n家から会社までは、約8キロで、自転車で35分ぐらいかかります。\n電車だと、乗り換えがあって、50分かかるので、時間は、自転車のほうが短いです。\n最初の1週間は、足が痛くて、大変でした。でも、今は、慣れて、全然疲れません。\n自転車にしてから、定期代がいらなくなったので、1か月に1万2000円、お金が助かっています。\nただし、雨の日は、困ります。そのときは、電車で行くので、会社に、レインコートと傘を置いてあります。\n最近は、体の調子もよくなって、会社の人にも、「元気になったね」と言われました。"
+    "jenis": "tabel",
+    "judul": "空港リムジンバス 時刻・料金表（中央駅行き）",
+    "tabel": {
+      "kepala": ["便名", "空港出発", "中央駅到着", "片道料金"],
+      "baris": [
+        ["第1便", "7:30", "8:20", "1,200円"],
+        ["第2便", "10:00", "10:50", "1,200円"],
+        ["第3便（急行）", "13:15", "13:55", "1,500円"],
+        ["第4便", "18:30", "19:30", "1,200円"]
+      ]
+    },
+    "catatan": "※往復きっぷを買うと、合計金額から200円安くなります（ただし、急行便には使えません）。\n※小学生以下の子どもは、どの便も半額です。",
+    "isi": "空港1階の3番のりばから出発する、中央駅行きのバスです。第3便は途中の駅に止まらない急行のため、料金が異なります。"
   },
-  "pertanyaan": { "teks": "自転車のほうが、電車より、通勤時間は何分短いですか。" },
+  "pertanyaan": { "teks": "大人1人と小学生の子ども1人が、第3便（急行）の片道に乗ると、料金は全部でいくらですか。" },
   "pilihan": [
-    { "teks": "5分", "benar": false },
-    { "teks": "15分", "benar": true },
-    { "teks": "35分", "benar": false },
-    { "teks": "50分", "benar": false }
+    { "teks": "1,800円", "benar": false },
+    { "teks": "2,250円", "benar": true },
+    { "teks": "2,400円", "benar": false },
+    { "teks": "3,000円", "benar": false }
   ],
-  "penjelasan": "Naik sepeda sekitar 35 menit, sedangkan naik kereta <jp>50分かかる</jp>. Selisihnya 15 menit."
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Jadwal & Daftar Tarif Bus Limusin Bandara (Tujuan Stasiun Pusat)",
+    "tabel": {
+      "kepala": ["Nomor Bus", "Berangkat Bandara", "Tiba Stasiun Pusat", "Tarif Sekali Jalan"],
+      "baris": [
+        ["Bus ke-1", "07.30", "08.20", "1.200 yen"],
+        ["Bus ke-2", "10.00", "10.50", "1.200 yen"],
+        ["Bus ke-3 (Ekspres)", "13.15", "13.55", "1.500 yen"],
+        ["Bus ke-4", "18.30", "19.30", "1.200 yen"]
+      ]
+    },
+    "catatan": "※Jika membeli tiket pulang-pergi, mendapat potongan 200 yen dari total harga (namun tidak berlaku untuk bus ekspres).\n※Anak-anak usia SD ke bawah dikenakan setengah harga untuk semua bus.",
+    "isi": "Ini adalah bus tujuan Stasiun Pusat yang berangkat dari halte nomor 3 di lantai 1 bandara. Bus ke-3 merupakan bus ekspres yang tidak berhenti di halte perantara, sehingga tarifnya berbeda."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>大人1人と小学生の子ども1人が、第3便（急行）の片道に乗ると、料金は全部でいくらですか。</jp>\nArtinya: \"Jika 1 orang dewasa dan 1 anak SD naik Bus ke-3 (Ekspres) sekali jalan, berapa total biayanya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>2,250円</jp>\nArtinya: \"2.250 yen.\"\nPada tabel tertulis tarif sekali jalan <jp>第3便（急行）</jp> adalah <jp>1,500円</jp>. Berdasarkan catatan <jp>小学生以下の子どもは、どの便も半額です。</jp>, tarif untuk anak SD adalah setengahnya, yaitu 750 yen. Total untuk 1 dewasa dan 1 anak SD adalah 1.500 yen + 750 yen = 2.250 yen.\n\nJawaban lain:\n• <jp>1,800円</jp> : Artinya \"1.800 yen.\"\n• <jp>2,400円</jp> : Artinya \"2.400 yen.\"\n• <jp>3,000円</jp> : Artinya \"3.000 yen.\""
 }

@@ -1,17 +1,25 @@
 {
-  "label": ["Random 2"],
+  "label": "Bandara",
   "bacaan": {
     "jenis": "pengumuman",
-    "judul": "さくら銀行 ATMのご利用について",
-    "isi": "システムの点検のため、次の時間は、ATMが使えなくなります。\n12月14日(土)の午後10時から、15日(日)の午前6時まで。\nこの間は、お金を出すことも、入れることも、できません。\n振り込みも、できません。\nなお、窓口は、土曜日と日曜日は、もともと休みです。\nお金が必要な人は、14日の午後10時までに、出しておいてください。\nコンビニのATMは、いつもどおり使えます。",
-    "dari": "さくら銀行"
+    "judul": "手荷物宅配サービスのご案内",
+    "isi": "重いスーツケースを持たずに、手ぶらで旅行を楽しみませんか。\nそら宅配サービスでは、空港からご自宅やホテルまで、荷物をお届けします。\n料金は、スーツケース1個につき2,200円です。\n午後2時までに受付をすませると、関東地方なら、その日の夜にお届けできます。\n午後2時を過ぎた場合は、翌日のお届けになります。\nただいま春のキャンペーン中で、2個以上まとめて送ると、合計金額から500円引きになります。\n1階の到着ロビーにあるカウンターで、毎日朝7時から夜9時まで受け付けています。",
+    "dari": "そら宅配サービス 空港カウンター",
+    "catatan": "※サイズが大きい荷物（縦・横・高さの合計が160cm以上）は、1個につき500円の追加料金がかかります。"
   },
-  "pertanyaan": { "teks": "14日の夜11時に、お金を出したいとき、どうすればいいですか。" },
+  "pertanyaan": { "teks": "普通サイズのスーツケースを2個、空港から自宅へ送ると、料金は全部でいくらですか。" },
   "pilihan": [
-    { "teks": "さくら銀行のATMを使う", "benar": false },
-    { "teks": "さくら銀行の窓口に行く", "benar": false },
-    { "teks": "コンビニのATMを使う", "benar": true },
-    { "teks": "15日の午前5時まで待つ", "benar": false }
+    { "teks": "3,400円", "benar": false },
+    { "teks": "3,900円", "benar": true },
+    { "teks": "4,400円", "benar": false },
+    { "teks": "4,900円", "benar": false }
   ],
-  "penjelasan": "Di pengumuman tertulis <jp>コンビニのATMは、いつもどおり使えます</jp>. ATM bank dan loket tidak bisa dipakai pada waktu itu."
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Informasi Layanan Pengiriman Bagasi",
+    "isi": "Tidakkah Anda ingin menikmati perjalanan dengan tangan kosong tanpa membawa koper berat?\nDi Layanan Pengiriman Sora, kami mengantarkan barang dari bandara hingga ke rumah atau hotel Anda.\nBiayanya adalah 2.200 yen per 1 koper.\nJika menyelesaikan pendaftaran sebelum pukul 14.00, untuk wilayah Kanto dapat diantarkan pada malam hari itu juga.\nJika melewati pukul 14.00, pengiriman akan dilakukan pada keesokan harinya.\nSaat ini sedang berlangsung kampanye musim semi, jika mengirim 2 buah atau lebih sekaligus, mendapat potongan 500 yen dari total biaya.\nKami melayani pendaftaran setiap hari mulai pukul 07.00 pagi hingga 21.00 malam di konter yang berada di lobi kedatangan lantai 1.",
+    "dari": "Konter Bandara Layanan Pengiriman Sora",
+    "catatan": "※Barang berukuran besar (jumlah panjang, lebar, dan tinggi 160 cm atau lebih) dikenakan biaya tambahan 500 yen per buah."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>普通サイズのスーツケースを2個、空港から自宅へ送ると、料金は全部でいくらですか。</jp>\nArtinya: \"Jika mengirim 2 koper ukuran biasa dari bandara ke rumah, berapa total biayanya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>3,900円</jp>\nArtinya: \"3.900 yen.\"\nBiaya normal untuk 1 koper adalah <jp>2,200円</jp>, sehingga untuk 2 koper menjadi 4.400 yen. Karena mengirim 2 buah sekaligus, berlaku aturan <jp>2個以上まとめて送ると、合計金額から500円引きになります。</jp> (potongan 500 yen dari total biaya), dan karena ukuran biasa tidak kena biaya tambahan di catatan. Jadi totalnya 4.400 yen - 500 yen = 3.900 yen.\n\nJawaban lain:\n• <jp>3,400円</jp> : Artinya \"3.400 yen.\"\n• <jp>4,400円</jp> : Artinya \"4.400 yen.\"\n• <jp>4,900円</jp> : Artinya \"4.900 yen.\""
 }

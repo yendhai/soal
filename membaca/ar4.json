@@ -1,0 +1,21 @@
+{
+  "label": "Kantor Polisi",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "物をなくしたときの交番での手続き",
+    "isi": "外で財布や携帯電話などをなくしたときは、できるだけ早く近くの交番へ行きましょう。\nまず、警察官に、いつ、どこで、何をなくしたかをくわしく話します。\n次に、交番にある「遺失届」という紙に、自分の名前や住所、連絡先、なくした物の特徴を書きます。\n財布の場合は、中に入っていたお金の金額や、カードの種類もわかる範囲で書いてください。\n書き終わったら、警察官に紙を渡して、内容を確認してもらいます。\n確認が終わると、受付番号が書かれた小さな紙をもらえますので、なくさないように大切にしまってください。\nあとから警察に問い合わせをするときや、物が見つかって受け取るときに、この番号が必要になります。\nなお、自分の家の中でなくした物は、交番に届け出る必要はありません。"
+  },
+  "pertanyaan": { "teks": "交番で「遺失届」の紙を警察官に渡したあと、何をもらいますか。" },
+  "pilihan": [
+    { "teks": "「遺失届」の新しい紙", "benar": false },
+    { "teks": "受付番号が書かれた小さな紙", "benar": true },
+    { "teks": "なくした財布や携帯電話", "benar": false },
+    { "teks": "警察官の連絡先が書かれたカード", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Prosedur di Pos Polisi Saat Kehilangan Barang",
+    "isi": "Ketika kehilangan dompet, ponsel, atau barang lain di luar, pergilah ke pos polisi terdekat secepat mungkin.\nPertama, ceritakan secara rinci kepada petugas polisi tentang kapan, di mana, dan apa yang hilang.\nBerikutnya, pada formulir bernama \"Laporan Barang Hilang\" yang ada di pos polisi, tuliskan nama, alamat, kontak Anda, serta ciri-ciri barang yang hilang.\nJika barangnya dompet, tuliskan juga jumlah uang di dalamnya dan jenis kartu sejauh yang Anda ingat.\nSetelah selesai menulis, serahkan formulir tersebut kepada petugas polisi agar isinya diperiksa.\nSetelah pemeriksaan selesai, Anda akan menerima secarik kertas kecil yang bertuliskan nomor registrasi, jadi simpanlah baik-baik agar tidak hilang.\nNomor ini akan diperlukan nanti saat menanyakan perkembangan ke polisi atau saat mengambil barang ketika sudah ditemukan.\nSebagai informasi, barang yang hilang di dalam rumah sendiri tidak perlu dilaporkan ke pos polisi."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>交番で「遺失届」の紙を警察官に渡したあと、何をもらいますか。</jp>\nArtinya: \"Setelah menyerahkan formulir 'Laporan Barang Hilang' kepada petugas polisi di pos polisi, apa yang akan diterima?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>受付番号が書かれた小さな紙</jp>\nArtinya: \"Secarik kertas kecil yang bertuliskan nomor registrasi.\"\nDi dalam teks tertulis <jp>確認が終わると、受付番号が書かれた小さな紙をもらえますので、なくさないように大切にしまってください。</jp> (\"Setelah pemeriksaan selesai, Anda akan menerima secarik kertas kecil yang bertuliskan nomor registrasi, jadi simpanlah baik-baik agar tidak hilang.\").\n\nJawaban lain:\n• <jp>「遺失届」の新しい紙</jp> : Artinya \"Formulir baru 'Laporan Barang Hilang'.\"\n• <jp>なくした財布や携帯電話</jp> : Artinya \"Dompet atau ponsel yang hilang.\"\n• <jp>警察官の連絡先が書かれたカード</jp> : Artinya \"Kartu bertuliskan kontak petugas polisi.\""
+}

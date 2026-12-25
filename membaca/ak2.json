@@ -1,19 +1,25 @@
 {
-  "label": ["Random 1"],
+  "label": "Bank",
   "bacaan": {
-    "jenis": "surat",
-    "tanggal": "6月3日",
-    "kepada": "山本課長へ",
-    "judul": "来週の出張について",
-    "isi": "お疲れ様です。\n来週の出張について、ご報告します。\n大阪の会社には、6月10日(月)の午後2時に伺う予定です。\n新幹線は、朝9時に東京駅を出発する予定ですが、チケットは、まだ取っていません。\n先方から、資料を前の日までに送ってほしいと言われましたので、金曜日までに、準備します。\n出張のあとは、大阪に1泊して、火曜日の朝に帰ります。\nホテルは、駅の近くに予約しました。\n何かご指示がありましたら、教えてください。",
-    "dari": "リーより"
+    "jenis": "pengumuman",
+    "judul": "窓口の営業時間変更とATM休止のお知らせ",
+    "isi": "いつもみどり銀行駅前支店をご利用いただき、ありがとうございます。\n工事のため、来月5月12日（月）から5月16日（金）まで、窓口の営業時間を変更します。\n通常は9時から15時までですが、この5日間は9時から14時までとなります。\nまた、5月17日（土）は、システムの点検のため、すべてのATMが1日中使えません。\n5月18日（日）の朝9時から、ATMでのお金の引き出しや預け入れ、振り込みは通常通り使えます。\nただし、通帳の記入だけは、5月19日（月）の朝9時までできません。\nご不便をおかけしますが、よろしくお願いいたします。",
+    "dari": "みどり銀行 駅前支店",
+    "catatan": "※工事の期間中も、平日のATMは通常通り21時まで使えます。"
   },
-  "pertanyaan": { "teks": "リーさんは、金曜日までに何をしなければなりませんか。" },
+  "pertanyaan": { "teks": "5月18日（日）の朝10時に、この支店のATMでできないことは何ですか。" },
   "pilihan": [
-    { "teks": "新幹線のチケットを取る", "benar": false },
-    { "teks": "先方に送る資料を準備する", "benar": true },
-    { "teks": "ホテルを予約する", "benar": false },
-    { "teks": "大阪の会社に伺う", "benar": false }
+    { "teks": "お金を引き出すこと", "benar": false },
+    { "teks": "お金を預け入れること", "benar": false },
+    { "teks": "振り込みをすること", "benar": false },
+    { "teks": "通帳の記入をすること", "benar": true }
   ],
-  "penjelasan": "Di surat tertulis bahwa pihak sana meminta dokumen sehari sebelumnya, dan <jp>金曜日までに、準備します</jp>. Hotel sudah dipesan, dan kunjungan ke Osaka dilakukan hari Senin."
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Perubahan Jam Operasional Loket dan Penghentian Sementara ATM",
+    "isi": "Terima kasih selalu menggunakan Bank Midori Cabang Depan Stasiun.\nKarena adanya perbaikan, mulai bulan depan tanggal 12 Mei (Senin) hingga 16 Mei (Jumat), jam operasional loket akan diubah.\nBiasanya pukul 09.00 sampai 15.00, tetapi selama 5 hari ini menjadi pukul 09.00 sampai 14.00.\nSelain itu, pada 17 Mei (Sabtu), seluruh ATM tidak dapat digunakan seharian karena pemeriksaan sistem.\nMulai 18 Mei (Minggu) pukul 09.00 pagi, penarikan, penyetoran, dan transfer uang di ATM dapat digunakan seperti biasa.\nNamun, khusus untuk pencetakan buku tabungan tidak dapat dilakukan sampai 19 Mei (Senin) pukul 09.00 pagi.\nKami mohon maaf atas ketidaknyamanannya, dan terima kasih atas pengertian Anda.",
+    "dari": "Bank Midori Cabang Depan Stasiun",
+    "catatan": "※Selama masa perbaikan pun, ATM pada hari kerja dapat digunakan seperti biasa hingga pukul 21.00."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>5月18日（日）の朝10時に、この支店のATMでできないことは何ですか。</jp>\nArtinya: \"Hal apa yang tidak bisa dilakukan di ATM cabang ini pada hari Minggu, 18 Mei pukul 10.00 pagi?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>通帳の記入をすること</jp>\nArtinya: \"Melakukan pencetakan buku tabungan.\"\nPada pengumuman tertulis bahwa mulai 18 Mei pukul 09.00 pagi penarikan, penyetoran, dan transfer sudah normal, namun ada pengecualian <jp>ただし、通帳の記入だけは、5月19日（月）の朝9時までできません。</jp> (\"Namun, khusus pencetakan buku tabungan tidak dapat dilakukan sampai Senin, 19 Mei pukul 09.00 pagi.\").\n\nJawaban lain:\n• <jp>お金を引き出すこと</jp> : Artinya \"Menarik uang.\"\n• <jp>お金を預け入れること</jp> : Artinya \"Menyetorkan uang.\"\n• <jp>振り込みをすること</jp> : Artinya \"Melakukan transfer.\""
 }

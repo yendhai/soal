@@ -1,0 +1,27 @@
+{
+  "label": "Kantor Polisi",
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "10月8日（水）",
+    "kepada": "リー様",
+    "judul": "落とし物が見つかりました（受付番号：2045）",
+    "isi": "昨日、駅前交番に届け出のあった黒い財布が見つかりました。\n現在、中央警察署の会計課でお預かりしています。\n受け取りに来るときは、在留カードや運転免許証など、本人確認ができるものを持って来てください。\nまた、交番でもらった受理番号の紙も必要です。\n受け取りの時間は、平日の朝8時30分から夕方5時15分までです。\n土曜日・日曜日・祝日は受け取りができませんので、ご注意ください。\nなお、本人が来られない場合は、家族や友達に代わりに取りに来てもらうこともできますが、委任状が必要です。\n保管期間は10月22日（水）までですので、お早めにお越しください。",
+    "dari": "中央警察署 会計課"
+  },
+  "pertanyaan": { "teks": "リーさんが自分で財布を取りに行くとき、持って行かなければならないものは何ですか。" },
+  "pilihan": [
+    { "teks": "在留カードと委任状", "benar": false },
+    { "teks": "本人確認ができるものと受理番号の紙", "benar": true },
+    { "teks": "受理番号の紙と委任状", "benar": false },
+    { "teks": "本人確認ができるものと印鑑", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "8 Oktober (Rabu)",
+    "kepada": "Yth. Sdr. Lee",
+    "judul": "Barang Hilang Telah Ditemukan (Nomor Registrasi: 2045)",
+    "isi": "Dompet hitam yang dilaporkan hilang kemarin di Pos Polisi Depan Stasiun telah ditemukan.\nSaat ini, barang tersebut disimpan di Bagian Keuangan Kantor Polisi Pusat.\nSaat datang mengambilnya, harap membawa identitas diri yang dapat memverifikasi Anda seperti kartu izin tinggal atau SIM.\nSelain itu, kertas nomor laporan yang diterima di pos polisi juga diperlukan.\nWaktu pengambilan adalah hari kerja mulai pukul 08.30 pagi hingga 17.15 sore.\nHarap diperhatikan bahwa pengambilan tidak dapat dilakukan pada hari Sabtu, Minggu, dan hari libur nasional.\nSebagai informasi, jika yang bersangkutan tidak bisa datang, keluarga atau teman dapat mengambilkannya sebagai wakil, namun diperlukan surat kuasa.\nMasa penyimpanan adalah sampai 22 Oktober (Rabu), jadi silakan datang secepatnya.",
+    "dari": "Bagian Keuangan, Kantor Polisi Pusat"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>リーさんが自分で財布を取りに行くとき、持って行かなければならないものは何ですか。</jp>\nArtinya: \"Apa yang harus dibawa saat Lee pergi mengambil dompetnya sendiri?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>本人確認ができるものと受理番号の紙</jp>\nArtinya: \"Identitas diri untuk verifikasi dan kertas nomor laporan.\"\nDi dalam surat tertulis <jp>受け取りに来るときは、在留カードや運転免許証など、本人確認ができるものを持って来てください。また、交番でもらった受理番号の紙も必要です。</jp> Adapun <jp>委任状</jp> (surat kuasa) hanya diperlukan jika diwakilkan oleh orang lain.\n\nJawaban lain:\n• <jp>在留カードと委任状</jp> : Artinya \"Kartu izin tinggal dan surat kuasa.\"\n• <jp>受理番号の紙と委任状</jp> : Artinya \"Kertas nomor laporan dan surat kuasa.\"\n• <jp>本人確認ができるものと印鑑</jp> : Artinya \"Identitas diri untuk verifikasi dan stempel.\""
+}

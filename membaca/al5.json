@@ -1,16 +1,21 @@
 {
-  "label": ["Random 2"],
+  "label": "Bandara",
   "bacaan": {
     "jenis": "teks",
-    "judul": "自転車で通勤して",
-    "isi": "半年前から、私は、電車をやめて、自転車で会社に通っています。\n家から会社までは、約8キロで、自転車で35分ぐらいかかります。\n電車だと、乗り換えがあって、50分かかるので、時間は、自転車のほうが短いです。\n最初の1週間は、足が痛くて、大変でした。でも、今は、慣れて、全然疲れません。\n自転車にしてから、定期代がいらなくなったので、1か月に1万2000円、お金が助かっています。\nただし、雨の日は、困ります。そのときは、電車で行くので、会社に、レインコートと傘を置いてあります。\n最近は、体の調子もよくなって、会社の人にも、「元気になったね」と言われました。"
+    "judul": "自動チェックイン機の使い方",
+    "isi": "最近は、空港のカウンターに並ばずに、自動チェックイン機で手続きをする人が増えています。\n使い方はとても簡単で、まず最初の画面で使いたい言語を選んでください。\n次に、パスポートの顔写真のページを開いて、機械の読み取り部分に置きます。\n画面に予約の情報が表示されたら、自分の名前と行き先に間違いがないか確認します。\nそれから、座席を自分で選びたい人は、座席変更のボタンを押して好きな席を選んでください。\n最後に、「発券」のボタンを押すと、搭乗券が印刷されて出てきます。\nただし、預けるスーツケースがある人は、このあと手荷物カウンターへ行って荷物を預ける必要があります。\nなお、出発の30分前を過ぎると自動チェックイン機は使えなくなるので、早めの手続きをおすすめします。"
   },
-  "pertanyaan": { "teks": "雨の日、「私」はどうしますか。" },
+  "pertanyaan": { "teks": "自動チェックイン機で搭乗券を受け取ったあと、預けるスーツケースがある人はどうしますか。" },
   "pilihan": [
-    { "teks": "電車で会社に行く", "benar": true },
-    { "teks": "自転車で行って、会社でレインコートを着る", "benar": false },
-    { "teks": "会社を休む", "benar": false },
-    { "teks": "傘をさして、自転車に乗る", "benar": false }
+    { "teks": "そのまま飛行機に乗る場所へ行く", "benar": false },
+    { "teks": "手荷物カウンターへ行って荷物を預ける", "benar": true },
+    { "teks": "もう一度パスポートを機械に置く", "benar": false },
+    { "teks": "座席変更のボタンを押して席を選ぶ", "benar": false }
   ],
-  "penjelasan": "Di teks tertulis <jp>雨の日は、…電車で行く</jp>. Jas hujan dan payung hanya disimpan di kantor."
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Cara Menggunakan Mesin Check-in Otomatis",
+    "isi": "Akhir-akhir ini, semakin banyak orang yang melakukan prosedur di mesin check-in otomatis tanpa mengantre di konter bandara.\nCara menggunakannya sangat mudah, pertama-tama pilih bahasa yang ingin digunakan pada layar awal.\nBerikutnya, buka halaman foto wajah paspor lalu letakkan pada bagian pemindai mesin.\nSetelah informasi reservasi tampil di layar, periksa apakah nama dan tujuan Anda tidak ada kesalahan.\nSetelah itu, bagi yang ingin memilih kursi sendiri, silakan tekan tombol ubah kursi lalu pilih kursi yang disukai.\nTerakhir, jika menekan tombol \"Cetak Tiket\", boarding pass akan tercetak dan keluar.\nNamun, bagi yang memiliki koper untuk dibagasikan, setelah ini perlu pergi ke konter bagasi untuk menitipkan barang.\nSebagai informasi, jika sudah melewati 30 menit sebelum keberangkatan mesin check-in otomatis tidak bisa digunakan lagi, sehingga disarankan melakukan prosedur lebih awal."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>自動チェックイン機で搭乗券を受け取ったあと、預けるスーツケースがある人はどうしますか。</jp>\nArtinya: \"Setelah menerima boarding pass dari mesin check-in otomatis, apa yang harus dilakukan orang yang memiliki koper untuk dibagasikan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>手荷物カウンターへ行って荷物を預ける</jp>\nArtinya: \"Pergi ke konter bagasi untuk menitipkan barang.\"\nDi dalam teks tertulis <jp>ただし、預けるスーツケースがある人は、このあと手荷物カウンターへ行って荷物を預ける必要があります。</jp> (\"Namun, bagi yang memiliki koper untuk dibagasikan, setelah ini perlu pergi ke konter bagasi untuk menitipkan barang.\").\n\nJawaban lain:\n• <jp>そのまま飛行機に乗る場所へ行く</jp> : Artinya \"Langsung pergi ke tempat naik pesawat.\"\n• <jp>もう一度パスポートを機械に置く</jp> : Artinya \"Meletakkan paspor di mesin sekali lagi.\"\n• <jp>座席変更のボタンを押して席を選ぶ</jp> : Artinya \"Menekan tombol ubah kursi lalu memilih kursi.\""
 }

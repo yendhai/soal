@@ -1,26 +1,27 @@
 {
-  "label": ["Random 1"],
+  "label": "Bank",
   "bacaan": {
-    "jenis": "tabel",
-    "judul": "図書館で借りられるもの",
-    "tabel": {
-      "kepala": ["資料", "借りられる数", "期間", "延長"],
-      "baris": [
-        ["本", "10冊", "2週間", "1回できる"],
-        ["雑誌", "5冊", "1週間", "できない"],
-        ["CD", "3枚", "1週間", "1回できる"],
-        ["DVD", "2枚", "1週間", "できない"]
-      ]
-    },
-    "catatan": "※新しく出た本は、延長できません。\n※返す日が閉館日のときは、次の開館日までに返してください。",
-    "isi": "市立図書館で借りることができるものの案内です。"
+    "jenis": "surat",
+    "tanggal": "3月28日（金）",
+    "kepada": "新入社員のみなさん",
+    "judul": "銀行口座の開設について",
+    "isi": "来月から、みなさんの給料を銀行口座に振り込みます。\nまだ日本の銀行口座を持っていない人は、4月4日（金）までに、会社の近くの「あおば銀行」で口座を作ってください。\n口座を作るときは、在留カードと印鑑、そして社員証を持って行く必要があります。\nただし、社員証は4月1日の入社式で渡しますので、それより前に銀行へ行かないでください。\nあおば銀行の窓口は、平日の9時から15時まで開いています。\nなお、口座を作る手続きは時間がかかるため、受付は14時30分までとなっています。\n口座ができたら、通帳の1ページ目のコピーを、4月7日（月）までに総務部の佐藤まで出してください。\nわからないことがあれば、いつでも私に連絡してください。",
+    "dari": "総務部 佐藤"
   },
-  "pertanyaan": { "teks": "延長することができない資料は、どれとどれですか。" },
+  "pertanyaan": { "teks": "まだ日本の銀行口座を持っていない人は、いつ銀行へ行けばいいですか。" },
   "pilihan": [
-    { "teks": "雑誌とDVD", "benar": true },
-    { "teks": "本とCD", "benar": false },
-    { "teks": "雑誌とCD", "benar": false },
-    { "teks": "DVDと本", "benar": false }
+    { "teks": "3月28日から4月4日までの9時から15時まで", "benar": false },
+    { "teks": "4月1日から4月4日までの9時から14時30分まで", "benar": true },
+    { "teks": "4月1日から4月4日までの9時から15時まで", "benar": false },
+    { "teks": "4月1日から4月7日までの9時から14時30分まで", "benar": false }
   ],
-  "penjelasan": "Di kolom perpanjangan, <jp>雑誌</jp> dan <jp>DVD</jp> tertulis <jp>できない</jp>. Buku dan CD bisa diperpanjang satu kali."
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "28 Maret (Jumat)",
+    "kepada": "Para Karyawan Baru",
+    "judul": "Mengenai Pembukaan Rekening Bank",
+    "isi": "Mulai bulan depan, gaji Anda semua akan ditransfer ke rekening bank.\nBagi yang belum memiliki rekening bank Jepang, silakan buat rekening di \"Bank Aoba\" dekat perusahaan paling lambat 4 April (Jumat).\nSaat membuat rekening, Anda perlu membawa kartu izin tinggal, stempel, dan kartu identitas karyawan.\nNamun, kartu identitas karyawan akan diberikan pada upacara penerimaan karyawan baru tanggal 1 April, jadi jangan pergi ke bank sebelum itu.\nLoket Bank Aoba buka pada hari kerja pukul 09.00 hingga 15.00.\nPerlu diketahui, karena prosedur pembuatan rekening memakan waktu, pendaftarannya hanya diterima sampai pukul 14.30.\nSetelah rekening selesai dibuat, silakan serahkan fotokopi halaman pertama buku tabungan kepada Sato di Bagian Umum paling lambat 7 April (Senin).\nJika ada hal yang tidak dipahami, silakan hubungi saya kapan saja.",
+    "dari": "Sato, Bagian Umum"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>まだ日本の銀行口座を持っていない人は、いつ銀行へ行けばいいですか。</jp>\nArtinya: \"Kapan orang yang belum memiliki rekening bank Jepang sebaiknya pergi ke bank?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>4月1日から4月4日までの9時から14時30分まで</jp>\nArtinya: \"Dari 1 April sampai 4 April, pukul 09.00 sampai 14.30.\"\nBatas pembuatan rekening adalah <jp>4月4日（金）まで</jp>, tetapi kartu karyawan baru diberikan pada 1 April sehingga <jp>それより前に銀行へ行かないでください。</jp> Selain itu, meskipun loket buka sampai pukul 15.00, pendaftaran pembuatan rekening tertulis <jp>受付は14時30分までとなっています。</jp> (\"pendaftaran diterima hingga pukul 14.30\").\n\nJawaban lain:\n• <jp>3月28日から4月4日までの9時から15時まで</jp> : Artinya \"Dari 28 Maret sampai 4 April, pukul 09.00 sampai 15.00.\"\n• <jp>4月1日から4月4日までの9時から15時まで</jp> : Artinya \"Dari 1 April sampai 4 April, pukul 09.00 sampai 15.00.\"\n• <jp>4月1日から4月7日までの9時から14時30分まで</jp> : Artinya \"Dari 1 April sampai 7 April, pukul 09.00 sampai 14.30.\""
 }

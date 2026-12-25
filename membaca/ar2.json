@@ -1,0 +1,41 @@
+{
+  "label": "Kantor Polisi",
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "中央警察署 運転免許手続きのご案内",
+    "tabel": {
+      "kepala": ["手続きの内容", "受付曜日", "受付時間", "手数料"],
+      "baris": [
+        ["免許の更新（優良）", "月〜金・日", "8:30〜11:00 / 13:00〜16:00", "3,000円"],
+        ["免許の更新（一般）", "月〜金", "8:30〜11:00 / 13:00〜15:00", "3,300円"],
+        ["住所・名前の変更", "月〜金", "8:30〜16:30", "無料"],
+        ["免許の再発行（紛失）", "月〜金", "8:30〜11:00 / 13:00〜15:30", "2,250円"]
+      ]
+    },
+    "catatan": "※祝日と年末年始（12月29日〜1月3日）は、日曜日でも受付を休みます。\n※住所・名前の変更は、昼休み（12:00〜13:00）の間も受け付けています。",
+    "isi": "運転免許証のいろいろな手続きの受付時間と手数料です。内容によって、日曜日に手続きできるかどうかが違います。"
+  },
+  "pertanyaan": { "teks": "日曜日の午後2時に、中央警察署でできる手続きはどれですか（祝日ではありません）。" },
+  "pilihan": [
+    { "teks": "免許の更新（優良）", "benar": true },
+    { "teks": "免許の更新（一般）", "benar": false },
+    { "teks": "住所・名前の変更", "benar": false },
+    { "teks": "免許の再発行（紛失）", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Informasi Prosedur SIM Kantor Polisi Pusat",
+    "tabel": {
+      "kepala": ["Jenis Prosedur", "Hari Layanan", "Jam Layanan", "Biaya Admin"],
+      "baris": [
+        ["Perpanjangan SIM (Pengemudi Teladan)", "Senin–Jumat & Minggu", "08.30–11.00 / 13.00–16.00", "3.000 yen"],
+        ["Perpanjangan SIM (Umum)", "Senin–Jumat", "08.30–11.00 / 13.00–15.00", "3.300 yen"],
+        ["Perubahan Alamat / Nama", "Senin–Jumat", "08.30–16.30", "Gratis"],
+        ["Penerbitan Ulang SIM (Hilang)", "Senin–Jumat", "08.30–11.00 / 13.00–15.30", "2.250 yen"]
+      ]
+    },
+    "catatan": "※Pada hari libur nasional dan libur akhir/awal tahun (29 Desember–3 Januari), layanan tutup meskipun hari Minggu.\n※Perubahan alamat dan nama tetap dilayani selama jam istirahat siang (12.00–13.00).",
+    "isi": "Ini adalah jam layanan dan biaya admin untuk berbagai prosedur SIM. Tergantung jenisnya, ada yang dapat diurus pada hari Minggu dan ada yang tidak."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>日曜日の午後2時に、中央警察署でできる手続きはどれですか（祝日ではありません）。</jp>\nArtinya: \"Prosedur manakah yang bisa dilakukan di Kantor Polisi Pusat pada hari Minggu pukul 14.00 (bukan hari libur nasional)?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>免許の更新（優良）</jp>\nArtinya: \"Perpanjangan SIM (Pengemudi Teladan).\"\nPada tabel, satu-satunya prosedur yang melayani hari Minggu (<jp>月〜金・日</jp>) adalah <jp>免許の更新（優良）</jp>, dan pukul 14.00 masuk dalam jam layanan <jp>13:00〜16:00</jp>.\n\nJawaban lain:\n• <jp>免許の更新（一般）</jp> : Artinya \"Perpanjangan SIM (Umum).\"\n• <jp>住所・名前の変更</jp> : Artinya \"Perubahan alamat dan nama.\"\n• <jp>免許の再発行（紛失）</jp> : Artinya \"Penerbitan ulang SIM (hilang).\""
+}

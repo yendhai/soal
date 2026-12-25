@@ -1,18 +1,41 @@
 {
-  "label": ["Random 1"],
+  "label": "Bank",
   "bacaan": {
-    "jenis": "pengumuman",
-    "judul": "さくら病院 外来診療のお知らせ",
-    "isi": "12月から、外来の受付時間が変わります。\n午前の受付は、8時30分から11時30分までです。以前より30分短くなります。\n午後の受付は、1時から4時までです。ただし、木曜日の午後は、休診です。\n初めて来る人は、保険証を受付に出して、問診票に書いてください。\n診察券を持っている人は、自動受付機を使ってください。\n予約をしている人は、予約の時間の15分前までに、受付をしてください。\n電話での予約は、平日の午後2時から5時までです。",
-    "dari": "さくら病院",
-    "catatan": "※日曜日と祝日は、救急の患者さんだけです。"
+    "jenis": "tabel",
+    "judul": "さくら銀行 ATM手数料のご案内",
+    "tabel": {
+      "kepala": ["利用時間", "引き出し", "預け入れ", "他行への振り込み"],
+      "baris": [
+        ["平日 8:45〜18:00", "無料", "無料", "220円"],
+        ["平日 18:00〜21:00", "110円", "無料", "330円"],
+        ["土曜日 9:00〜17:00", "110円", "110円", "330円"],
+        ["日曜・祝日 9:00〜17:00", "220円", "110円", "440円"]
+      ]
+    },
+    "catatan": "※毎月25日は、平日なら18時以降も引き出しが無料になります。\n※ただし、25日が土曜日・日曜日・祝日の場合は、表の通りの手数料がかかります。",
+    "isi": "さくら銀行のキャッシュカードを使って、当行のATMを利用するときの手数料です。時間や曜日によって金額が違います。"
   },
-  "pertanyaan": { "teks": "診察券を持っている人は、受付でどうしますか。" },
+  "pertanyaan": { "teks": "4月25日（木曜日）の19時に、さくら銀行のATMで1回引き出して、他行へ1回振り込むと、手数料は全部でいくらですか。" },
   "pilihan": [
-    { "teks": "自動受付機を使う", "benar": true },
-    { "teks": "保険証を受付に出す", "benar": false },
-    { "teks": "問診票に書く", "benar": false },
-    { "teks": "予約の15分前に電話する", "benar": false }
+    { "teks": "220円", "benar": false },
+    { "teks": "330円", "benar": true },
+    { "teks": "440円", "benar": false },
+    { "teks": "550円", "benar": false }
   ],
-  "penjelasan": "Di pengumuman tertulis <jp>診察券を持っている人は、自動受付機を使ってください</jp>. Menyerahkan kartu asuransi dan mengisi formulir hanya untuk pasien yang baru pertama kali datang."
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Informasi Biaya Admin ATM Bank Sakura",
+    "tabel": {
+      "kepala": ["Jam Penggunaan", "Penarikan", "Penyetoran", "Transfer ke Bank Lain"],
+      "baris": [
+        ["Hari kerja 08.45–18.00", "Gratis", "Gratis", "220 yen"],
+        ["Hari kerja 18.00–21.00", "110 yen", "Gratis", "330 yen"],
+        ["Sabtu 09.00–17.00", "110 yen", "110 yen", "330 yen"],
+        ["Minggu & hari libur 09.00–17.00", "220 yen", "110 yen", "440 yen"]
+      ]
+    },
+    "catatan": "※Setiap tanggal 25, jika jatuh pada hari kerja, penarikan setelah pukul 18.00 pun menjadi gratis.\n※Namun, jika tanggal 25 jatuh pada hari Sabtu, Minggu, atau hari libur nasional, biaya admin berlaku sesuai tabel.",
+    "isi": "Ini adalah biaya admin saat menggunakan ATM bank kami dengan kartu ATM Bank Sakura. Jumlahnya berbeda-beda tergantung jam dan hari."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>4月25日（木曜日）の19時に、さくら銀行のATMで1回引き出して、他行へ1回振り込むと、手数料は全部でいくらですか。</jp>\nArtinya: \"Jika pada hari Kamis, 25 April pukul 19.00 melakukan 1 kali penarikan dan 1 kali transfer ke bank lain di ATM Bank Sakura, berapa total biaya adminnya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>330円</jp>\nArtinya: \"330 yen.\"\nTanggal 25 April adalah hari Kamis (hari kerja), sehingga berdasarkan catatan <jp>毎月25日は、平日なら18時以降も引き出しが無料になります。</jp> biaya penarikan menjadi gratis (0 yen). Sementara itu, biaya <jp>他行への振り込み</jp> pada jam <jp>平日 18:00〜21:00</jp> adalah <jp>330円</jp>, sehingga totalnya 0 yen + 330 yen = 330 yen.\n\nJawaban lain:\n• <jp>220円</jp> : Artinya \"220 yen.\"\n• <jp>440円</jp> : Artinya \"440 yen.\"\n• <jp>550円</jp> : Artinya \"550 yen.\""
 }

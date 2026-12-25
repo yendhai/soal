@@ -1,0 +1,25 @@
+{
+  "label": "Kantor Polisi",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "無料防犯アプリ「あんしんマップ」を使ってみませんか",
+    "isi": "毎日の通勤や通学をもっと安全にするために、警察の公式アプリ「あんしんマップ」が新しくなりました。\nこのアプリでは、住んでいる地域の事件や不審者の情報を、リアルタイムで受け取ることができます。\nまた、夜道で不安なときに、画面のボタンを1回押すだけで大きな音が鳴る防犯ブザー機能も付いています。\n登録料や毎月の利用料はすべて無料です。\nただいまダウンロードキャンペーン中で、6月1日から6月30日までに登録した方の中から、抽選で200名様に反射材キーホルダーをプレゼントします。\nお年寄りや子どもがいるご家庭にも大変おすすめです。\nぜひ、この機会にスマートフォンにインストールしてご活用ください。",
+    "dari": "県警察本部 生活安全課",
+    "catatan": "※アプリの利用は無料ですが、インターネットの通信料は利用者の負担となります。"
+  },
+  "pertanyaan": { "teks": "「あんしんマップ」について、正しい説明はどれですか。" },
+  "pilihan": [
+    { "teks": "登録すると、全員に反射材キーホルダーがもらえる", "benar": false },
+    { "teks": "毎月の利用料はかからないが、インターネットの通信料は自分で払う", "benar": true },
+    { "teks": "不審者の情報は、1週間に1回まとめて届く", "benar": false },
+    { "teks": "防犯ブザーを使うには、毎月お金を払う必要がある", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Mari Coba Gunakan Aplikasi Keamanan Gratis \"Anshin Map\"",
+    "isi": "Agar perjalanan kerja dan sekolah setiap hari menjadi lebih aman, aplikasi resmi polisi \"Anshin Map\" telah diperbarui.\nPada aplikasi ini, Anda dapat menerima informasi kejadian kriminal atau orang mencurigakan di wilayah tempat tinggal Anda secara waktu nyata.\nSelain itu, tersedia juga fitur alarm keamanan yang mengeluarkan suara keras hanya dengan menekan tombol di layar 1 kali saat merasa khawatir di jalan malam.\nBiaya pendaftaran maupun biaya penggunaan bulanan semuanya gratis.\nSaat ini sedang berlangsung kampanye unduhan, bagi yang mendaftar dari 1 Juni hingga 30 Juni akan diundi untuk 200 orang guna mendapatkan hadiah gantungan kunci reflektor.\nSangat direkomendasikan juga untuk keluarga yang memiliki lansia atau anak-anak.\nSilakan instal di ponsel pintar Anda pada kesempatan ini dan manfaatkanlah.",
+    "dari": "Bagian Keamanan Hidup, Markas Besar Kepolisian Prefektur",
+    "catatan": "※Penggunaan aplikasi gratis, namun biaya kuota komunikasi internet ditanggung oleh pengguna."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「あんしんマップ」について、正しい説明はどれですか。</jp>\nArtinya: \"Manakah penjelasan yang benar mengenai 'Anshin Map'?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>毎月の利用料はかからないが、インターネットの通信料は自分で払う</jp>\nArtinya: \"Tidak dikenakan biaya penggunaan bulanan, tetapi biaya komunikasi internet dibayar sendiri.\"\nDi dalam teks tertulis <jp>登録料や毎月の利用料はすべて無料です。</jp>, dan di catatan ditegaskan <jp>アプリの利用は無料ですが、インターネットの通信料は利用者の負担となります。</jp> (\"Penggunaan aplikasi gratis, namun biaya komunikasi internet ditanggung pengguna.\").\n\nJawaban lain:\n• <jp>登録すると、全員に反射材キーホルダーがもらえる</jp> : Artinya \"Jika mendaftar, semua orang mendapatkan gantungan kunci reflektor.\"\n• <jp>不審者の情報は、1週間に1回まとめて届く</jp> : Artinya \"Informasi orang mencurigakan dikirim sekaligus seminggu sekali.\"\n• <jp>防犯ブザーを使うには、毎月お金を払う必要がある</jp> : Artinya \"Untuk menggunakan alarm keamanan, perlu membayar uang setiap bulan.\""
+}

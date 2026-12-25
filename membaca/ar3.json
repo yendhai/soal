@@ -1,0 +1,25 @@
+{
+  "label": "Kantor Polisi",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "市民マラソン大会にともなう交通規制のお知らせ",
+    "isi": "11月9日（日）に、市内中心部で「さくら市民マラソン大会」が開かれます。\nそのため、当日は朝8時から昼の12時まで、駅前大通りの車の通行が禁止されます。\nバスもこの時間は別の道を通るため、駅前バス停は使えなくなります。\nまた、自転車も押して歩くことはできますが、乗って通ることはできません。\nただし、救急車や消防車などの緊急車両は、規制の時間中でも通ることができます。\nマラソンが終わったあと、安全が確認できしだい、12時より早く規制が終わる場合もあります。\n近くにお住まいのみなさまにはご迷惑をおかけしますが、ご協力をお願いします。",
+    "dari": "さくら警察署 交通課",
+    "catatan": "※雨で大会が中止になった場合は、交通規制は行いません。"
+  },
+  "pertanyaan": { "teks": "11月9日（日）の朝10時に、駅前大通りを通ることができるのは、どれですか（大会は予定通り行われます）。" },
+  "pilihan": [
+    { "teks": "普通の自動車", "benar": false },
+    { "teks": "駅前バス停に止まるバス", "benar": false },
+    { "teks": "自転車に乗って通る人", "benar": false },
+    { "teks": "自転車を押して歩く人", "benar": true }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Pembatasan Lalu Lintas Sehubungan dengan Lomba Maraton Warga",
+    "isi": "Pada 9 November (Minggu), akan diadakan \"Lomba Maraton Warga Sakura\" di pusat kota.\nOleh karena itu, pada hari tersebut mulai pukul 08.00 pagi hingga 12.00 siang, kendaraan roda empat dilarang melintas di Jalan Raya Depan Stasiun.\nBus juga akan melewati jalur lain pada jam ini, sehingga Halte Bus Depan Stasiun tidak dapat digunakan.\nSelain itu, sepeda boleh dituntun sambil berjalan, tetapi tidak boleh dikendarai saat melintas.\nNamun, kendaraan darurat seperti ambulans dan mobil pemadam kebakaran tetap dapat melintas selama jam pembatasan.\nSetelah maraton selesai, segera setelah keamanan dipastikan, pembatasan mungkin berakhir lebih awal dari pukul 12.00.\nKami mohon maaf atas ketidaknyamanan bagi warga yang tinggal di sekitar, dan terima kasih atas kerja samanya.",
+    "dari": "Bagian Lalu Lintas, Kantor Polisi Sakura",
+    "catatan": "※Jika lomba dibatalkan karena hujan, pembatasan lalu lintas tidak akan diberlakukan."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>11月9日（日）の朝10時に、駅前大通りを通ることができるのは、どれですか（大会は予定通り行われます）。</jp>\nArtinya: \"Manakah yang dapat melewati Jalan Raya Depan Stasiun pada hari Minggu, 9 November pukul 10.00 pagi (lomba dilaksanakan sesuai jadwal)?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>自転車を押して歩く人</jp>\nArtinya: \"Orang yang berjalan sambil menuntun sepeda.\"\nDi dalam pengumuman tertulis <jp>自転車も押して歩くことはできますが、乗って通ることはできません。</jp> (\"Sepeda boleh dituntun sambil berjalan, tetapi tidak boleh dikendarai saat melintas.\"). Mobil dilarang dan bus dialihkan ke jalur lain.\n\nJawaban lain:\n• <jp>普通の自動車</jp> : Artinya \"Mobil biasa.\"\n• <jp>駅前バス停に止まるバス</jp> : Artinya \"Bus yang berhenti di Halte Bus Depan Stasiun.\"\n• <jp>自転車に乗って通る人</jp> : Artinya \"Orang yang melintas dengan mengendarai sepeda.\""
+}

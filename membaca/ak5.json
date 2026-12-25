@@ -1,16 +1,21 @@
 {
-  "label": ["Random 1"],
+  "label": "Bank",
   "bacaan": {
     "jenis": "teks",
-    "judul": "料理教室に行って",
-    "isi": "先月から、私は、駅の近くの料理教室に通っています。\n教室は、毎週土曜日の午前10時から12時までです。\n先生は、50歳ぐらいの女の人で、とても親切です。\n最初の日は、味噌汁の作り方を習いました。家では、インスタントの味噌汁ばかり飲んでいたので、だしから作るのは、初めてでした。\n先生は、「だしをとると、味が全然違いますよ」と言いました。本当に、とてもおいしかったです。\n先週は、卵焼きに挑戦しましたが、うまく巻けなくて、少し焦がしてしまいました。\nでも、先生は、「最初はみんなそうですよ。練習すれば、上手になります」と言ってくれました。\n来月は、私の好きな天ぷらを習う予定です。今から、とても楽しみにしています。"
+    "judul": "銀行のアプリを使ってみて",
+    "isi": "私は半年前まで、いつも紙の通帳を持って、銀行のATMへ通っていました。\nでも、仕事が終わるのが遅いので、ATMが空いている時間に間に合わないことが多くて困っていました。\nそこで、友達にすすめられて、銀行のスマートフォンアプリを使い始めました。\nアプリを使うと、家にいながら24時間いつでも残高を確認できるし、電気代や水道代の支払いもすぐにできます。\nさらに、ATMで他の銀行へ振り込むより、アプリの方が手数料が安いのも嬉しいです。\nただ、スマートフォンの充電が切れたり、インターネットにつながらなかったりすると使えないのは不便だと思います。\nまた、暗証番号を忘れると、もう一度設定するのに時間がかかるので注意が必要です。\nそれでも、銀行へ行く時間が減ってとても便利なので、これからもアプリを使い続けようと思います。"
   },
-  "pertanyaan": { "teks": "先週、「私」が作った卵焼きは、どうでしたか。" },
+  "pertanyaan": { "teks": "書いた人が、銀行のアプリについて「不便だ」と言っていることは何ですか。" },
   "pilihan": [
-    { "teks": "とてもおいしかった", "benar": false },
-    { "teks": "少し焦げてしまった", "benar": true },
-    { "teks": "上手に巻くことができた", "benar": false },
-    { "teks": "先生にほめられた", "benar": false }
+    { "teks": "インターネットにつながらないと使えないこと", "benar": true },
+    { "teks": "他の銀行へ振り込むとき、手数料が高いこと", "benar": false },
+    { "teks": "電気代や水道代の支払いができないこと", "benar": false },
+    { "teks": "ATMが空いている時間に間に合わないこと", "benar": false }
   ],
-  "penjelasan": "Di teks tertulis <jp>うまく巻けなくて、少し焦がしてしまいました</jp>. Guru hanya menyemangati bahwa pemula biasanya begitu, bukan memuji hasilnya."
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Pengalaman Mencoba Aplikasi Bank",
+    "isi": "Sampai setengah tahun yang lalu, saya selalu membawa buku tabungan kertas dan pergi ke ATM bank.\nAkan tetapi, karena pekerjaan saya selesai larut malam, saya sering kesulitan tidak sempat mengejar jam buka ATM.\nOleh karena itu, atas saran teman, saya mulai menggunakan aplikasi ponsel pintar milik bank.\nDengan menggunakan aplikasi, saya bisa mengecek saldo kapan saja selama 24 jam sambil berada di rumah, dan pembayaran tagihan listrik maupun air juga bisa langsung dilakukan.\nSelain itu, saya juga senang karena biaya admin transfer ke bank lain lewat aplikasi lebih murah dibandingkan lewat ATM.\nHanya saja, menurut saya tidak praktis jika aplikasi tidak bisa dipakai saat baterai ponsel habis atau saat tidak terhubung ke internet.\nSelain itu, perlu berhati-hati karena jika lupa nomor PIN, butuh waktu untuk mengaturnya kembali.\nMeskipun begitu, karena waktu untuk pergi ke bank berkurang dan sangat praktis, ke depannya saya berniat terus menggunakan aplikasi ini."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>書いた人が、銀行のアプリについて「不便だ」と言っていることは何ですか。</jp>\nArtinya: \"Hal apa tentang aplikasi bank yang dikatakan 'tidak praktis' oleh penulis?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>インターネットにつながらないと使えないこと</jp>\nArtinya: \"Tidak bisa digunakan jika tidak terhubung ke internet.\"\nDi dalam teks, penulis menyatakan <jp>ただ、スマートフォンの充電が切れたり、インターネットにつながらなかったりすると使えないのは不便だと思います。</jp> (\"Hanya saja, menurut saya tidak praktis jika tidak bisa dipakai saat baterai ponsel habis atau saat tidak terhubung ke internet.\").\n\nJawaban lain:\n• <jp>他の銀行へ振り込むとき、手数料が高いこと</jp> : Artinya \"Biaya admin tinggi saat transfer ke bank lain.\"\n• <jp>電気代や水道代の支払いができないこと</jp> : Artinya \"Tidak bisa membayar tagihan listrik dan air.\"\n• <jp>ATMが空いている時間に間に合わないこと</jp> : Artinya \"Tidak sempat mengejar jam buka ATM.\""
 }

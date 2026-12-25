@@ -1,0 +1,21 @@
+{
+  "label": "Kantor Polisi",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "「110番」と「#9110」の違い",
+    "isi": "日本で警察に電話をするとき、番号が2つあるのを知っていますか。\n1つ目は「110番」で、事故が起きたときや、どろぼうが入ったときなど、すぐに警察官に来てほしいときにかけます。\n110番は24時間いつでもつながり、通話料金は無料です。\n一方、今すぐ助けが必要ではないけれど、警察に相談したいことがあるときは、「#9110」を使います。\nたとえば、近所の騒音トラブルや、落とし物の相談、あやしいメールについての質問などです。\nただし、「#9110」は平日の昼間だけ受け付けている地域が多く、夜や休日は自動音声の案内になります。\nまた、「110番」と違って、「#9110」は通話料金がかかるので注意してください。\n急ぎではない用件で110番にかけると、本当に困っている人の電話がつながりにくくなるため、正しく使い分けることが大切です。"
+  },
+  "pertanyaan": { "teks": "「#9110」について、文章の内容と合っているものはどれですか。" },
+  "pilihan": [
+    { "teks": "通話料金は無料である", "benar": false },
+    { "teks": "事故が起きてすぐ警察官を呼びたいときに使う", "benar": false },
+    { "teks": "24時間いつでも直接警察官に相談できる", "benar": false },
+    { "teks": "落とし物や近所のトラブルなどを相談したいときに使う", "benar": true }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Perbedaan Nomor \"110\" dan \"#9110\"",
+    "isi": "Tahukah Anda bahwa saat menelepon polisi di Jepang, ada 2 nomor?\nYang pertama adalah \"110\", yang dihubungi ketika ingin petugas polisi segera datang, seperti saat terjadi kecelakaan atau kemasukan pencuri.\nNomor 110 tersambung kapan saja selama 24 jam, dan biaya teleponnya gratis.\nSebaliknya, ketika tidak membutuhkan bantuan segera tetapi ada hal yang ingin dikonsultasikan kepada polisi, gunakan \"#9110\".\nMisalnya, masalah kebisingan tetangga, konsultasi barang hilang, atau pertanyaan tentang email mencurigakan.\nNamun, di banyak daerah \"#9110\" hanya melayani pada siang hari di hari kerja, sedangkan pada malam hari atau hari libur dialihkan ke panduan suara otomatis.\nSelain itu, berbeda dengan \"110\", harap perhatikan bahwa \"#9110\" dikenakan biaya telepon.\nJika menelepon 110 untuk urusan tidak mendesak, telepon dari orang yang benar-benar kesulitan akan susah tersambung, sehingga penting untuk membedakan penggunaannya dengan benar."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「#9110」について、文章の内容と合っているものはどれですか。</jp>\nArtinya: \"Mengenai '#9110', manakah yang sesuai dengan isi teks?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>落とし物や近所のトラブルなどを相談したいときに使う</jp>\nArtinya: \"Digunakan saat ingin berkonsultasi mengenai barang hilang atau masalah tetangga.\"\nDi dalam teks tertulis <jp>警察に相談したいことがあるときは、「#9110」を使います。たとえば、近所の騒音トラブルや、落とし物の相談、あやしいメールについての質問などです。</jp> Adapun yang gratis dan 24 jam untuk keadaan darurat adalah <jp>110番</jp>.\n\nJawaban lain:\n• <jp>通話料金は無料である</jp> : Artinya \"Biaya teleponnya gratis.\"\n• <jp>事故が起きてすぐ警察官を呼びたいときに使う</jp> : Artinya \"Digunakan saat terjadi kecelakaan dan ingin segera memanggil petugas polisi.\"\n• <jp>24時間いつでも直接警察官に相談できる</jp> : Artinya \"Bisa berkonsultasi langsung dengan petugas polisi kapan saja selama 24 jam.\""
+}
