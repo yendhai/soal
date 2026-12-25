@@ -1,5 +1,5 @@
 {
-  "label": ["Gunung 1"],
+  "label": "Gunung 1",
   "bacaan": {
     "jenis": "surat",
     "tanggal": "8月2日",
@@ -8,12 +8,22 @@
     "isi": "お世話になっております。\n8月20日に、大人3人で予約していた佐藤です。\n仕事の都合で、1人が行けなくなりました。そのため、人数を2人に変えていただけませんか。\nまた、泊まる日も、8月20日から8月21日に変えたいです。\nもし、21日が満室でしたら、20日のままでかまいません。\n夕食は、3人分のうち、1人分はキャンセルしますが、朝ごはんは2人分お願いします。\nお返事は、メールでお願いいたします。",
     "dari": "佐藤より"
   },
-  "pertanyaan": { "teks": "21日が満室だったら、佐藤さんはどうしたいですか。" },
+  "pertanyaan": {
+    "teks": "21日が満室だったら、佐藤さんはどうしたいですか。"
+  },
   "pilihan": [
     { "teks": "20日に2人で泊まりたい", "benar": true },
     { "teks": "20日に3人で泊まりたい", "benar": false },
     { "teks": "21日に2人で泊まりたい", "benar": false },
     { "teks": "予約をキャンセルしたい", "benar": false }
   ],
-  "penjelasan": "Di surat tertulis <jp>21日が満室でしたら、20日のままでかまいません</jp>. Jumlah orang tetap diubah menjadi 2 karena satu orang tidak bisa ikut."
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "2 Agustus",
+    "kepada": "Untuk Seluruh Staf Pondok Gunung \"Asahi\"",
+    "judul": "Permohonan Perubahan Reservasi Menginap",
+    "isi": "Terima kasih atas bantuan Anda.\nSaya Sato yang telah memesan untuk 3 orang dewasa pada tanggal 20 Agustus.\nKarena urusan pekerjaan, 1 orang tidak bisa ikut. Oleh karena itu, bisakah jumlah orang diubah menjadi 2 orang?\nSelain itu, saya juga ingin mengubah tanggal menginap dari 20 Agustus menjadi 21 Agustus.\nJika tanggal 21 sudah penuh, tidak masalah tetap tanggal 20.\nUntuk makan malam, dari 3 porsi saya batalkan 1 porsi, sedangkan untuk sarapan tolong siapkan 2 porsi.\nMohon balasannya melalui email.",
+    "dari": "Dari Sato"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>21日が満室だったら、佐藤さんはどうしたいですか。</jp>\nArtinya: \"Jika tanggal 21 penuh, apa yang ingin dilakukan Sato?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>20日に2人で泊まりたい</jp>\nArtinya: \"Ingin menginap berdua pada tanggal 20.\"\nDi dalam surat tertulis <jp>そのため、人数を2人に変えていただけませんか。</jp> (\"Oleh karena itu, bisakah jumlah orang diubah menjadi 2 orang?\") dan <jp>もし、21日が満室でしたら、20日のままでかまいません。</jp> (\"Jika tanggal 21 sudah penuh, tidak masalah tetap tanggal 20.\"). Jadi, jika tanggal 21 penuh, Sato ingin tetap menginap pada tanggal 20 dengan jumlah 2 orang.\n\nJawaban lain:\n• <jp>20日に3人で泊まりたい</jp> : Artinya \"Ingin menginap bertiga pada tanggal 20.\"\n• <jp>21日に2人で泊まりたい</jp> : Artinya \"Ingin menginap berdua pada tanggal 21.\"\n• <jp>予約をキャンセルしたい</jp> : Artinya \"Ingin membatalkan reservasi.\""
 }
