@@ -1,5 +1,5 @@
 {
-  "label": ["Obon"],
+  "label": "Obon",
   "bacaan": {
     "jenis": "surat",
     "tanggal": "8月1日",
@@ -8,12 +8,22 @@
     "isi": "毎日暑い日が続いていますが、お元気ですか。\n来週のお盆休みは、どう過ごしますか。\n私は8月13日から16日まで、家族といっしょに田舎の両親の家へ帰ります。\n15日の夜は、近くの公園で盆踊り大会があるので、とても楽しみです。\n東京に戻ったら、また食事に行きましょう。",
     "dari": "佐藤より"
   },
-  "pertanyaan": { "teks": "佐藤さんは、お盆休みに何をしますか。" },
+  "pertanyaan": {
+    "teks": "佐藤さんは、お盆休みに何をしますか。"
+  },
   "pilihan": [
     { "teks": "両親の家へ帰る", "benar": true },
     { "teks": "木村さんと食事に行く", "benar": false },
     { "teks": "東京で盆踊りを見る", "benar": false },
     { "teks": "仕事をする", "benar": false }
   ],
-  "penjelasan": "Di surat tertulis <jp>家族といっしょに田舎の両親の家へ帰ります</jp>. Sato pulang ke rumah orang tuanya di kampung halaman bersama keluarga saat libur Obon."
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "1 Agustus",
+    "kepada": "Untuk Kimura",
+    "judul": "Tentang Rencana Obon",
+    "isi": "Hari-hari panas terus berlanjut setiap hari, apa kabar?\nBagaimana rencana Anda menghabiskan libur Obon minggu depan?\nDari tanggal 13 hingga 16 Agustus, saya akan pulang ke rumah orang tua di kampung halaman bersama keluarga.\nPada malam tanggal 15, ada festival tari Bon Odori di taman terdekat, jadi saya sangat menantikannya.\nSetelah kembali ke Tokyo, ayo kita pergi makan bersama lagi.",
+    "dari": "Dari Sato"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>佐藤さんは、お盆休みに何をしますか。</jp>\nArtinya: \"Apa yang dilakukan Sato saat libur Obon?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>両親の家へ帰る</jp>\nArtinya: \"Pulang ke rumah orang tua.\"\nDi dalam surat tertulis <jp>私は8月13日から16日まで、家族といっしょに田舎の両親の家へ帰ります。</jp> (\"Dari tanggal 13 hingga 16 Agustus, saya akan pulang ke rumah orang tua di kampung halaman bersama keluarga.\"). Sementara itu, makan bersama Kimura direncanakan setelah kembali ke Tokyo, dan Bon Odori diadakan di taman dekat rumah orang tuanya di kampung halaman.\n\nJawaban lain:\n• <jp>木村さんと食事に行く</jp> : Artinya \"Pergi makan bersama Kimura.\"\n• <jp>東京で盆踊りを見る</jp> : Artinya \"Menonton Bon Odori di Tokyo.\"\n• <jp>仕事をする</jp> : Artinya \"Bekerja.\""
 }
