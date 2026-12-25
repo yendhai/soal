@@ -1,5 +1,5 @@
 {
-  "label": ["Konbini 1"],
+  "label": "Konbini",
   "bacaan": {
     "jenis": "tabel",
     "judul": "弁当・おにぎり 値引きのお知らせ",
@@ -15,12 +15,29 @@
     "catatan": "※サラダは、20時になっても値段が変わりません。\n※ポイントカードを見せると、値引き後の値段から、1つにつき10円安くなります。",
     "isi": "売れ残りを減らすために、時間によって値段を下げます。20時から22時までと、22時からでは、値段が違います。"
   },
-  "pertanyaan": { "teks": "ポイントカードを見せて、21時にサンドイッチを1つ買うと、いくらですか。" },
+  "pertanyaan": {
+    "teks": "ポイントカードを見せて、21時にサンドイッチを1つ買うと、いくらですか。"
+  },
   "pilihan": [
     { "teks": "280円", "benar": false },
     { "teks": "220円", "benar": false },
     { "teks": "210円", "benar": true },
     { "teks": "140円", "benar": false }
   ],
-  "penjelasan": "Jam 21 berada di antara <jp>20時から</jp> dan 22時, jadi harganya 220 yen. Dengan kartu poin dikurangi 10 yen sehingga menjadi 210 yen."
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Pemberitahuan Diskon Bento & Onigiri",
+    "tabel": {
+      "kepala": ["Produk", "Harga Normal", "Mulai Jam 20", "Mulai Jam 22"],
+      "baris": [
+        ["Bento", "500 yen", "400 yen", "250 yen"],
+        ["Onigiri", "130 yen", "110 yen", "65 yen"],
+        ["Sandwich", "280 yen", "220 yen", "140 yen"],
+        ["Salad", "350 yen", "350 yen", "200 yen"]
+      ]
+    },
+    "catatan": "※Untuk salad, harga tidak berubah meskipun sudah jam 20.\n※Jika menunjukkan kartu poin, mendapat potongan 10 yen per item dari harga setelah diskon.",
+    "isi": "Untuk mengurangi sisa barang yang tidak terjual, harga diturunkan berdasarkan waktu. Harga mulai jam 20 hingga jam 22 berbeda dengan mulai jam 22."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>ポイントカードを見せて、21時にサンドイッチを1つ買うと、いくらですか。</jp>\nArtinya: \"Jika menunjukkan kartu poin dan membeli 1 sandwich pada jam 21, berapa harganya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>210円</jp>\nArtinya: \"210 yen.\"\nPada tabel, harga <jp>サンドイッチ</jp> (\"sandwich\") mulai jam 20 (<jp>20時から</jp>) hingga sebelum jam 22 adalah <jp>220円</jp> (220 yen). Lalu di bagian catatan tertulis <jp>ポイントカードを見せると、値引き後の値段から、1つにつき10円安くなります。</jp> (\"Jika menunjukkan kartu poin, mendapat potongan 10 yen per item dari harga setelah diskon.\"). Jadi, 220 yen dikurangi 10 yen menjadi 210 yen.\n\nJawaban lain:\n• <jp>280円</jp> : Artinya \"280 yen.\"\n• <jp>220円</jp> : Artinya \"220 yen.\"\n• <jp>140円</jp> : Artinya \"140 yen.\""
 }
