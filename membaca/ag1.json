@@ -1,5 +1,5 @@
 {
-  "label": ["Pantai 1"],
+  "label": "Pantai",
   "bacaan": {
     "jenis": "surat",
     "tanggal": "7月20日",
@@ -8,12 +8,22 @@
     "isi": "お元気ですか。毎日暑いですね。\n来月の8日(土)に、会社の友達4人で、海に行くことになりました。アリさんもいっしょに行きませんか。\n朝6時に、駅の前に集まって、車で行きます。海までは、高速道路で2時間ぐらいかかります。\n車は、田中さんが運転してくれます。ガソリン代と高速代は、みんなで分けます。1人2000円ぐらいになると思います。\n海では、泳いだり、バーベキューをしたりする予定です。肉や野菜は、私が買っておきます。\nアリさんは、飲み物とタオルをお願いします。水着も忘れないでくださいね。\n帰りは、夕方5時に海を出る予定です。\n行けるかどうか、今月の25日までに、返事をください。",
     "dari": "ゆうこより"
   },
-  "pertanyaan": { "teks": "アリさんが持って行かなければならないものは何ですか。" },
+  "pertanyaan": {
+    "teks": "アリさんが持って行かなければならないものは何ですか。"
+  },
   "pilihan": [
     { "teks": "飲み物とタオルと水着", "benar": true },
     { "teks": "肉と野菜", "benar": false },
     { "teks": "肉と飲み物", "benar": false },
     { "teks": "車とタオル", "benar": false }
   ],
-  "penjelasan": "Di surat tertulis <jp>飲み物とタオルをお願いします。水着も忘れないでくださいね</jp>. Daging dan sayur dibeli oleh Yuko, dan mobil disiapkan oleh Tanaka."
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "20 Juli",
+    "kepada": "Untuk Ari",
+    "judul": "Rencana Pergi ke Pantai",
+    "isi": "Apa kabar? Setiap hari panas sekali, ya.\nPada tanggal 8 bulan depan (Sabtu), kami berempat teman perusahaan memutuskan untuk pergi ke pantai. Maukah Ari juga ikut?\nKita berkumpul di depan stasiun jam 6 pagi dan pergi naik mobil. Ke pantai membutuhkan waktu sekitar 2 jam lewat jalan tol.\nMobil akan disetir oleh Tanaka. Biaya bensin dan tol kita bagi bersama. Kira-kira sekitar 2.000 yen per orang.\nDi pantai, rencananya kita akan berenang dan barbeku. Daging dan sayuran akan saya beli terlebih dahulu.\nAri tolong bawa minuman dan handuk. Jangan lupa bawa baju renang juga, ya.\nUntuk pulang, rencananya berangkat dari pantai jam 5 sore.\nTolong beri balasan paling lambat tanggal 25 bulan ini apakah bisa ikut atau tidak.",
+    "dari": "Dari Yuko"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>アリさんが持って行かなければならないものは何ですか。</jp>\nArtinya: \"Apa saja yang harus dibawa oleh Ari?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>飲み物とタオルと水着</jp>\nArtinya: \"Minuman, handuk, dan baju renang.\"\nDi dalam surat tertulis <jp>アリさんは、飲み物とタオルをお願いします。水着も忘れないでくださいね。</jp> (\"Ari tolong bawa minuman dan handuk. Jangan lupa bawa baju renang juga, ya.\"). Sementara itu, daging dan sayuran dibeli oleh Yuko, sedangkan mobil disiapkan dan disetir oleh Tanaka.\n\nJawaban lain:\n• <jp>肉と野菜</jp> : Artinya \"Daging dan sayuran.\"\n• <jp>肉と飲み物</jp> : Artinya \"Daging dan minuman.\"\n• <jp>車とタオル</jp> : Artinya \"Mobil dan handuk.\""
 }
