@@ -1,16 +1,23 @@
 {
-  "label": ["Tanabata"],
+  "label": "Tanabata",
   "bacaan": {
     "jenis": "teks",
     "judul": "初めての七夕まつり",
     "isi": "昨日、友達といっしょに近くの商店街の七夕まつりに行きました。\n道の上には、大きくてきれいな飾りがたくさんありました。\nとてもにぎやかで、いろいろな食べ物のお店も出ていました。\n私は初めて焼きそばを食べましたが、少し甘くておいしかったです。\nそれから、紙に「日本語が上手になりますように」と書いて、ささの葉につけました。\n来年もまた行きたいと思いました。"
   },
-  "pertanyaan": { "teks": "「私」は、七夕まつりで何をしましたか。" },
+  "pertanyaan": {
+    "teks": "「私」は、七夕まつりで何をしましたか。"
+  },
   "pilihan": [
     { "teks": "焼きそばを食べて、願い事を書いた", "benar": true },
     { "teks": "きれいな飾りを自分で作った", "benar": false },
     { "teks": "食べ物のお店でアルバイトをした", "benar": false },
     { "teks": "ささの葉を家へ持って帰った", "benar": false }
   ],
-  "penjelasan": "Di dalam catatan harian tertulis <jp>私は初めて焼きそばを食べました</jp> dan <jp>紙に「日本語が上手になりますように」と書いて、ささの葉につけました</jp>."
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Festival Tanabata Pertama",
+    "isi": "Kemarin, saya pergi ke festival Tanabata di jalan pertokoan terdekat bersama teman.\nDi atas jalan terdapat banyak hiasan yang besar dan indah.\nSuasananya sangat ramai, dan berbagai kios makanan juga buka.\nSaya makan yakisoba untuk pertama kalinya; rasanya sedikit manis dan enak.\nSetelah itu, saya menulis \"Semoga bahasa Jepang saya menjadi mahir\" di kertas lalu menggantungkannya di daun bambu.\nSaya ingin pergi lagi tahun depan."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「私」は、七夕まつりで何をしましたか。</jp>\nArtinya: \"Apa yang dilakukan 'saya' di festival Tanabata?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>焼きそばを食べて、願い事を書いた</jp>\nArtinya: \"Makan yakisoba dan menulis harapan.\"\nDi dalam teks tertulis <jp>私は初めて焼きそばを食べましたが、少し甘くておいしかったです。</jp> (\"Saya makan yakisoba untuk pertama kalinya; rasanya sedikit manis dan enak.\") dan <jp>それから、紙に「日本語が上手になりますように」と書いて、ささの葉につけました。</jp> (\"Setelah itu, saya menulis 'Semoga bahasa Jepang saya menjadi mahir' di kertas lalu menggantungkannya di daun bambu.\").\n\nJawaban lain:\n• <jp>きれいな飾りを自分で作った</jp> : Artinya \"Membuat sendiri hiasan yang indah.\"\n• <jp>食べ物のお店でアルバイトをした</jp> : Artinya \"Bekerja paruh waktu di kios makanan.\"\n• <jp>ささの葉を家へ持って帰った</jp> : Artinya \"Membawa pulang daun bambu ke rumah.\""
 }
