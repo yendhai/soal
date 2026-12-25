@@ -1,16 +1,23 @@
 {
-  "label": ["Pabrik"],
+  "label": "Pabrik",
   "bacaan": {
     "jenis": "teks",
     "judul": "作業室に入る前の手順",
     "isi": "食品を作る作業室に入るときは、決められた順番で準備をしなければなりません。\nまず、更衣室で作業服に着替えて、髪の毛が外に出ないようにネットとぼうしをかぶります。\n時計や指輪などのアクセサリーは、全部ロッカーに入れておきます。\n次に、作業室の前の部屋で、専用のブラシを使って作業服のごみを取り、せっけんで手をよく洗います。\n手を洗ったら、紙タオルで水をふいてから、アルコールで手を消毒します。\nそれから、エアーシャワーの部屋に入って、30秒間、風を体に当てます。\nエアーシャワーが終わったら、すぐに作業室に入ることができます。\nただし、一度外に出てトイレに行ったときは、手洗いからもう一度やり直さなければなりません。"
   },
-  "pertanyaan": { "teks": "せっけんで手を洗ったあと、次に何をしますか。" },
+  "pertanyaan": {
+    "teks": "せっけんで手を洗ったあと、次に何をしますか。"
+  },
   "pilihan": [
     { "teks": "作業服のごみをブラシで取る", "benar": false },
     { "teks": "アルコールで手を消毒する", "benar": false },
     { "teks": "エアーシャワーの部屋に入る", "benar": false },
     { "teks": "紙タオルで水をふく", "benar": true }
   ],
-  "penjelasan": "Setelah mencuci tangan dengan sabun, langkah berikutnya tertulis pada kalimat <jp>手を洗ったら、紙タオルで水をふいてから、アルコールで手を消毒します</jp>. Disinfeksi alkohol dan air shower dilakukan setelah air dikeringkan."
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Prosedur Sebelum Masuk Ruang Kerja",
+    "isi": "Saat masuk ke ruang kerja pengolahan makanan, harus melakukan persiapan sesuai urutan yang ditentukan.\nPertama, ganti pakaian dengan seragam kerja di ruang ganti, lalu pakai jaring rambut dan topi agar rambut tidak keluar.\nAksesori seperti jam tangan dan cincin semuanya disimpan di dalam loker.\nSelanjutnya, di ruangan sebelum ruang kerja, bersihkan kotoran pada seragam kerja menggunakan sikat khusus, lalu cuci tangan dengan sabun hingga bersih.\nSetelah mencuci tangan, lap air dengan tisu kertas terlebih dahulu, lalu disinfeksi tangan dengan alkohol.\nSetelah itu, masuk ke ruang air shower dan biarkan angin menerpa tubuh selama 30 detik.\nSetelah air shower selesai, Anda bisa langsung masuk ke ruang kerja.\nNamun, jika sempat keluar untuk pergi ke toilet, harus mengulang lagi dari mencuci tangan."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>せっけんで手を洗ったあと、次に何をしますか。</jp>\nArtinya: \"Setelah mencuci tangan dengan sabun, apa yang dilakukan selanjutnya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>紙タオルで水をふく</jp>\nArtinya: \"Mengelap air dengan tisu kertas.\"\nDi dalam teks tertulis <jp>手を洗ったら、紙タオルで水をふいてから、アルコールで手を消毒します。</jp> (\"Setelah mencuci tangan, lap air dengan tisu kertas terlebih dahulu, lalu disinfeksi tangan dengan alkohol.\"). Jadi, langkah tepat setelah mencuci tangan dengan sabun adalah mengelap air dengan tisu kertas, baru kemudian disinfeksi alkohol dan masuk ruang air shower.\n\nJawaban lain:\n• <jp>作業服のごみをブラシで取る</jp> : Artinya \"Membersihkan kotoran pada seragam kerja dengan sikat.\"\n• <jp>アルコールで手を消毒する</jp> : Artinya \"Mendisinfeksi tangan dengan alkohol.\"\n• <jp>エアーシャワーの部屋に入る</jp> : Artinya \"Masuk ke ruang air shower.\""
 }
