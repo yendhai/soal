@@ -1,0 +1,29 @@
+{
+  "label": "Pabrik",
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "9月8日（月）",
+    "kepada": "第2ラインのみなさんへ",
+    "judul": "今週の金曜日の工場見学について",
+    "isi": "おつかれさまです。\n今週の金曜日（9月12日）の午後2時から、新しいお客さんが工場の見学に来ます。\nそのため、見学の前に、みんなで作業場をきれいに掃除します。\n掃除は金曜日の午後1時から始めますから、昼休みのあと、いつもより10分早く作業場に集まってください。\n見学のときは、機械を止めないで、ふつうに仕事を続けます。\nただし、いつもの青いぼうしではなく、新しい白いぼうしをかぶってください。\n白いぼうしは、木曜日の夕方までに、1階の事務所で山下さんから受け取ってください。\nわからないことがあったら、私か、リーダーの鈴木さんに聞いてください。",
+    "dari": "山田"
+  },
+  "pertanyaan": {
+    "teks": "第2ラインの人は、木曜日の夕方までに何をしなければなりませんか。"
+  },
+  "pilihan": [
+    { "teks": "1階の事務所で山下さんから白いぼうしをもらう", "benar": true },
+    { "teks": "1階の事務所で山田さんから青いぼうしをもらう", "benar": false },
+    { "teks": "午後1時から作業場をきれいに掃除する", "benar": false },
+    { "teks": "リーダーの鈴木さんに機械の止め方を聞く", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "8 September (Senin)",
+    "kepada": "Untuk Semua Anggota Jalur ke-2",
+    "judul": "Tentang Kunjungan Pabrik Hari Jumat Minggu Ini",
+    "isi": "Terima kasih atas kerja kerasnya.\nHari Jumat minggu ini (12 September) mulai jam 2 siang, tamu baru akan datang berkunjung ke pabrik.\nOleh karena itu, sebelum kunjungan, kita semua akan membersihkan area kerja dengan rapi.\nKarena bersih-bersih dimulai pada hari Jumat jam 1 siang, setelah istirahat siang harap berkumpul di area kerja 10 menit lebih awal dari biasanya.\nSaat kunjungan berlangsung, jangan mematikan mesin dan tetaplah bekerja seperti biasa.\nNamun, jangan memakai topi biru seperti biasa, melainkan pakailah topi putih yang baru.\nTopi putih harap diambil dari Yamashita di kantor lantai 1 paling lambat hari Kamis sore.\nJika ada hal yang belum jelas, silakan bertanya kepada saya atau pemimpin tim, Suzuki.",
+    "dari": "Yamada"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>第2ラインの人は、木曜日の夕方までに何をしなければなりませんか。</jp>\nArtinya: \"Apa yang harus dilakukan anggota Jalur ke-2 paling lambat hari Kamis sore?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>1階の事務所で山下さんから白いぼうしをもらう</jp>\nArtinya: \"Mengambil topi putih dari Yamashita di kantor lantai 1.\"\nDi dalam surat tertulis <jp>白いぼうしは、木曜日の夕方までに、1階の事務所で山下さんから受け取ってください。</jp> (\"Topi putih harap diambil dari Yamashita di kantor lantai 1 paling lambat hari Kamis sore.\"). Sementara itu, bersih-bersih area kerja dilakukan pada hari Jumat, bukan Kamis, dan pengambilannya dari <jp>山下さん</jp> (Yamashita), bukan <jp>山田さん</jp> (Yamada).\n\nJawaban lain:\n• <jp>1階の事務所で山田さんから青いぼうしをもらう</jp> : Artinya \"Mengambil topi biru dari Yamada di kantor lantai 1.\"\n• <jp>午後1時から作業場をきれいに掃除する</jp> : Artinya \"Membersihkan area kerja dengan rapi mulai jam 1 siang.\"\n• <jp>リーダーの鈴木さんに機械の止め方を聞く</jp> : Artinya \"Bertanya cara mematikan mesin kepada pemimpin tim, Suzuki.\""
+}
