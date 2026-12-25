@@ -1,16 +1,23 @@
 {
-  "label": ["Sekolah 1"],
+  "label": "Sekolah",
   "bacaan": {
     "jenis": "teks",
     "judul": "クラスの友だち",
     "isi": "私のクラスには、先月、中国から来たリンさんという女の子がいます。\nリンさんは、日本語があまり話せないので、最初は、一人でいることが多かったです。\n私は、リンさんに話しかけたいと思いましたが、何を話したらいいかわかりませんでした。\nある日、リンさんが、教室で中国の歌を小さい声で歌っているのを聞きました。\n私は、その歌がとてもすてきだと思って、「その歌、教えてくれませんか」と言いました。\nリンさんは、びっくりしましたが、うれしそうに笑って、教えてくれました。\nそれから、私たちは、毎日いっしょに昼ごはんを食べるようになりました。\n今は、私がリンさんに日本語を教えて、リンさんが私に中国語を教えてくれています。"
   },
-  "pertanyaan": { "teks": "「私」は、どうやってリンさんと仲よくなりましたか。" },
+  "pertanyaan": {
+    "teks": "「私」は、どうやってリンさんと仲よくなりましたか。"
+  },
   "pilihan": [
     { "teks": "歌を教えてほしいと言った", "benar": true },
     { "teks": "日本語を教えると言った", "benar": false },
     { "teks": "リンさんが先に話しかけてくれた", "benar": false },
     { "teks": "いっしょに昼ごはんに誘った", "benar": false }
   ],
-  "penjelasan": "Di teks tertulis <jp>その歌、教えてくれませんか</jp>. Makan siang bersama baru dimulai setelah itu, dan mengajar bahasa baru dilakukan sekarang."
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Teman Sekelas",
+    "isi": "Di kelas saya, ada seorang siswi bernama Lin yang datang dari Tiongkok bulan lalu.\nKarena Lin belum begitu bisa berbahasa Jepang, awalnya ia sering sendirian.\nSaya ingin mengajaknya berbicara, tetapi tidak tahu harus membicarakan apa.\nSuatu hari, saya mendengar Lin menyanyikan lagu Tiongkok dengan suara pelan di kelas.\nSaya merasa lagu itu sangat indah, lalu berkata, \"Maukah kamu mengajariku lagu itu?\"\nLin terkejut, tetapi ia tersenyum senang dan mengajarikannya kepada saya.\nSejak itu, kami mulai makan siang bersama setiap hari.\nSekarang, saya mengajari Lin bahasa Jepang, dan Lin mengajari saya bahasa Mandarin."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「私」は、どうやってリンさんと仲よくなりましたか。</jp>\nArtinya: \"Bagaimana cara 'saya' menjadi akrab dengan Lin?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>歌を教えてほしいと言った</jp>\nArtinya: \"Mengatakan ingin diajari lagu.\"\nDi dalam teks tertulis <jp>私は、その歌がとてもすてきだと思って、「その歌、教えてくれませんか」と言いました。</jp> (\"Saya merasa lagu itu sangat indah, lalu berkata, 'Maukah kamu mengajariku lagu itu?'\"). Makan siang bersama baru dimulai setelah kejadian itu, sedangkan saling mengajari bahasa baru dilakukan sekarang.\n\nJawaban lain:\n• <jp>日本語を教えると言った</jp> : Artinya \"Mengatakan akan mengajari bahasa Jepang.\"\n• <jp>リンさんが先に話しかけてくれた</jp> : Artinya \"Lin yang menyapa lebih dulu.\"\n• <jp>いっしょに昼ごはんに誘った</jp> : Artinya \"Mengajak makan siang bersama.\""
 }
