@@ -1,5 +1,5 @@
 {
-  "label": ["Sekolah 1"],
+  "label": "Sekolah",
   "bacaan": {
     "jenis": "surat",
     "tanggal": "11月10日",
@@ -8,12 +8,22 @@
     "isi": "寒くなってきましたが、いかがお過ごしでしょうか。\n進路について話し合うために、三者面談を行います。\n期間は、11月25日から11月29日までです。1回の面談は、15分です。\n希望の日時を、同封のプリントに書いて、11月15日までに、担任に出してください。\n仕事で都合が悪い場合は、午後5時以降の時間も用意していますので、プリントに書いてください。\n11月15日までにプリントが出ない場合は、こちらで日時を決めます。\n当日は、保護者の方と生徒本人の2人で、教室の前に5分前までに来てください。\n日時が決まったら、11月20日までに、お知らせします。",
     "dari": "3年2組担任 山口"
   },
-  "pertanyaan": { "teks": "保護者は、11月15日までに何をしなければなりませんか。" },
+  "pertanyaan": {
+    "teks": "保護者は、11月15日までに何をしなければなりませんか。"
+  },
   "pilihan": [
     { "teks": "希望の日時を書いたプリントを担任に出す", "benar": true },
     { "teks": "面談の日時を担任に電話で決めてもらう", "benar": false },
     { "teks": "教室の前に来て、順番を待つ", "benar": false },
     { "teks": "午後5時以降の面談を予約する", "benar": false }
   ],
-  "penjelasan": "Di surat tertulis <jp>希望の日時を、同封のプリントに書いて、11月15日までに、担任に出してください</jp>. Jadwal pukul 17.00 ke atas hanya pilihan yang boleh ditulis di kertas itu."
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "10 November",
+    "kepada": "Kepada Para Orang Tua/Wali Murid",
+    "judul": "Pemberitahuan Pertemuan Tiga Pihak",
+    "isi": "Cuaca sudah mulai dingin, bagaimana kabar Anda?\nUntuk membicarakan rencana masa depan siswa, akan diadakan pertemuan tiga pihak (guru, orang tua, dan siswa).\nPeriodenya adalah dari 25 November hingga 29 November. Setiap sesi pertemuan berlangsung selama 15 menit.\nHarap tuliskan tanggal dan waktu yang diinginkan pada lembar terlampir, lalu kumpulkan kepada wali kelas paling lambat tanggal 15 November.\nJika berhalangan karena pekerjaan, tersedia juga jadwal mulai jam 5 sore ke atas, jadi silakan tuliskan pada lembar tersebut.\nJika lembar tidak dikumpulkan hingga 15 November, pihak sekolah yang akan menentukan jadwalnya.\nPada hari pelaksanaan, orang tua dan siswa yang bersangkutan harap datang berdua ke depan kelas paling lambat 5 menit sebelum jadwal.\nSetelah jadwal ditetapkan, kami akan memberitahukannya paling lambat tanggal 20 November.",
+    "dari": "Wali Kelas 3-2, Yamaguchi"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>保護者は、11月15日までに何をしなければなりませんか。</jp>\nArtinya: \"Apa yang harus dilakukan orang tua/wali murid paling lambat tanggal 15 November?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>希望の日時を書いたプリントを担任に出す</jp>\nArtinya: \"Mengumpulkan lembar yang sudah ditulis tanggal dan waktu yang diinginkan kepada wali kelas.\"\nDi dalam surat tertulis <jp>希望の日時を、同封のプリントに書いて、11月15日までに、担任に出してください。</jp> (\"Harap tuliskan tanggal dan waktu yang diinginkan pada lembar terlampir, lalu kumpulkan kepada wali kelas paling lambat tanggal 15 November.\"). Jadwal mulai jam 5 sore ke atas hanyalah opsi yang bisa dituliskan di lembar tersebut jika berhalangan karena pekerjaan.\n\nJawaban lain:\n• <jp>面談の日時を担任に電話で決めてもらう</jp> : Artinya \"Meminta wali kelas menentukan jadwal pertemuan lewat telepon.\"\n• <jp>教室の前に来て、順番を待つ</jp> : Artinya \"Datang ke depan kelas dan menunggu giliran.\"\n• <jp>午後5時以降の面談を予約する</jp> : Artinya \"Memesan pertemuan mulai jam 5 sore ke atas.\""
 }
