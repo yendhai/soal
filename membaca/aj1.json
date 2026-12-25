@@ -1,5 +1,5 @@
 {
-  "label": ["Sekolah 1"],
+  "label": "Sekolah",
   "bacaan": {
     "jenis": "pengumuman",
     "judul": "避難訓練のお知らせ",
@@ -7,12 +7,21 @@
     "dari": "安全委員会",
     "catatan": "※訓練の間は、携帯電話を使ってはいけません。"
   },
-  "pertanyaan": { "teks": "非常ベルが鳴ったとき、生徒はどうしなければなりませんか。" },
+  "pertanyaan": {
+    "teks": "非常ベルが鳴ったとき、生徒はどうしなければなりませんか。"
+  },
   "pilihan": [
     { "teks": "先生の指示を聞いて、静かに運動場に出る", "benar": true },
     { "teks": "くつをはき替えてから運動場に出る", "benar": false },
     { "teks": "話しながら、急いで運動場に出る", "benar": false },
     { "teks": "携帯電話で家族に連絡する", "benar": false }
   ],
-  "penjelasan": "Di pengumuman tertulis <jp>先生の指示を聞いて、話さずに、静かに運動場に出てください</jp>. Sepatu tidak perlu diganti, dan ponsel tidak boleh dipakai selama latihan."
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Latihan Evakuasi",
+    "isi": "Hari Kamis minggu depan, mulai jam 10.30, akan diadakan latihan evakuasi dengan simulasi kebakaran.\nSaat pelajaran berlangsung, bel darurat akan berbunyi. Ketika bel berbunyi, dengarkan instruksi guru, jangan berbicara, dan keluarlah dengan tenang ke lapangan olahraga.\nBoleh keluar ke lapangan olahraga dengan tetap memakai sepatu dalam ruangan.\nDi lapangan olahraga, berbarislah sesuai kelas masing-masing dan akan dilakukan presensi.\nLatihan selesai dalam waktu sekitar 20 menit.\nJika hujan, latihan diadakan di gedung olahraga.\nBagi yang berhalangan hadir pada hari pelaksanaan, harap hubungi wali kelas paling lambat sehari sebelumnya.",
+    "dari": "Komite Keselamatan",
+    "catatan": "※Selama latihan berlangsung, dilarang menggunakan ponsel."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>非常ベルが鳴ったとき、生徒はどうしなければなりませんか。</jp>\nArtinya: \"Saat bel darurat berbunyi, apa yang harus dilakukan siswa?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>先生の指示を聞いて、静かに運動場に出る</jp>\nArtinya: \"Mendengarkan instruksi guru dan keluar ke lapangan olahraga dengan tenang.\"\nDi dalam pengumuman tertulis <jp>ベルが鳴ったら、先生の指示を聞いて、話さずに、静かに運動場に出てください。</jp> (\"Ketika bel berbunyi, dengarkan instruksi guru, jangan berbicara, dan keluarlah dengan tenang ke lapangan olahraga.\"). Sepatu tidak perlu diganti (<jp>うわばきのままで出てかまいません</jp>) dan ponsel dilarang dipakai selama latihan (<jp>訓練の間は、携帯電話を使ってはいけません</jp>).\n\nJawaban lain:\n• <jp>くつをはき替えてから運動場に出る</jp> : Artinya \"Mengganti sepatu terlebih dahulu lalu keluar ke lapangan olahraga.\"\n• <jp>話しながら、急いで運動場に出る</jp> : Artinya \"Keluar ke lapangan olahraga dengan terburu-buru sambil berbicara.\"\n• <jp>携帯電話で家族に連絡する</jp> : Artinya \"Menghubungi keluarga dengan ponsel.\""
 }
