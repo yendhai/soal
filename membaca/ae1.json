@@ -1,5 +1,5 @@
 {
-  "label": ["Konbini 1"],
+  "label": "Konbini",
   "bacaan": {
     "jenis": "pengumuman",
     "judul": "ポイントカードのお知らせ",
@@ -7,12 +7,21 @@
     "dari": "さくらマート 店長",
     "catatan": ["※ポイントは、買い物をした日から1年間使えます。", "※カードの交換は、午前9時から午後6時までレジでできます。"]
   },
-  "pertanyaan": { "teks": "火曜日に1000円の弁当を買うと、ポイントはいくつたまりますか。" },
+  "pertanyaan": {
+    "teks": "火曜日に1000円の弁当を買うと、ポイントはいくつたまりますか。"
+  },
   "pilihan": [
     { "teks": "10ポイント", "benar": false },
     { "teks": "20ポイント", "benar": true },
     { "teks": "40ポイント", "benar": false },
     { "teks": "100ポイント", "benar": false }
   ],
-  "penjelasan": "Setiap 100 yen mendapat 1 poin, jadi 1000 yen menjadi 10 poin, dan hari Selasa poinnya <jp>2倍</jp>. Hasilnya 20 poin."
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Kartu Poin",
+    "isi": "Di Sakura Mart, mulai tanggal 1 Desember akan dimulai kartu poin baru.\nKartu dapat didaftarkan di kasir. Pendaftaran gratis.\nSetiap kelipatan 100 yen akan terkumpul 1 poin. Namun, rokok dan prangko tidak mendapatkan poin.\nJika sudah terkumpul 500 poin, bisa digunakan untuk berbelanja senilai 500 yen.\nSetiap hari Selasa, poin menjadi 2 kali lipat.\nBagi yang memiliki kartu lama, harap tukarkan dengan kartu baru paling lambat akhir Desember.\nMulai bulan Januari, kartu lama tidak dapat digunakan lagi.\nJika kartu hilang, harap segera hubungi toko.",
+    "dari": "Manajer Toko Sakura Mart",
+    "catatan": ["※Poin dapat digunakan selama 1 tahun sejak tanggal berbelanja.", "※Penukaran kartu dapat dilakukan di kasir dari jam 9 pagi sampai jam 6 sore."]
+  },
+  "penjelasan": "Kalimat soal:\n<jp>火曜日に1000円の弁当を買うと、ポイントはいくつたまりますか。</jp>\nArtinya: \"Jika membeli bento seharga 1.000 yen pada hari Selasa, berapa poin yang terkumpul?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>20ポイント</jp>\nArtinya: \"20 poin.\"\nDi dalam pengumuman tertulis <jp>100円ごとに、1ポイントがたまります。</jp> (\"Setiap kelipatan 100 yen akan terkumpul 1 poin.\") dan <jp>毎週火曜日は、ポイントが2倍になります。</jp> (\"Setiap hari Selasa, poin menjadi 2 kali lipat.\"). Untuk pembelian bento seharga 1.000 yen, poin dasarnya adalah 10 poin; karena hari Selasa poin menjadi 2 kali lipat, totalnya menjadi 20 poin.\n\nJawaban lain:\n• <jp>10ポイント</jp> : Artinya \"10 poin.\"\n• <jp>40ポイント</jp> : Artinya \"40 poin.\"\n• <jp>100ポイント</jp> : Artinya \"100 poin.\""
 }
