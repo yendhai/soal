@@ -1,16 +1,23 @@
 {
-  "label": ["Gunung 1"],
+  "label": "Gunung 1",
   "bacaan": {
     "jenis": "teks",
     "judul": "初めての登山",
     "isi": "先月、私は会社の同僚と、初めて山に登りました。\n私は、運動が得意ではないので、とても心配でした。\n登る前の日は、緊張して、あまりねむれませんでした。\n山を登り始めてから1時間ぐらいたったとき、足が痛くなりました。同僚は、「ゆっくりでいいよ」と言って、何回も休んでくれました。\n頂上に着いたのは、予定より1時間遅い午後1時でした。\nそこで食べたおにぎりは、今までで一番おいしかったです。\n下りるときは、足がふるえましたが、無事に帰ることができました。\n今は、また登りたいと思っています。"
   },
-  "pertanyaan": { "teks": "予定では、何時に頂上に着くはずでしたか。" },
+  "pertanyaan": {
+    "teks": "予定では、何時に頂上に着くはずでしたか。"
+  },
   "pilihan": [
     { "teks": "午前11時", "benar": false },
     { "teks": "昼の12時", "benar": true },
     { "teks": "午後1時", "benar": false },
     { "teks": "午後2時", "benar": false }
   ],
-  "penjelasan": "Di teks tertulis <jp>予定より1時間遅い午後1時</jp>. Jadi rencana awalnya tiba di puncak pukul 12 siang."
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Pendakian Pertama",
+    "isi": "Bulan lalu, saya mendaki gunung untuk pertama kalinya bersama rekan kerja di perusahaan.\nKarena tidak pandai berolahraga, saya sangat khawatir.\nSehari sebelum mendaki, saya gugup sehingga tidak bisa tidur nyenyak.\nSekitar 1 jam setelah mulai mendaki gunung, kaki saya terasa sakit. Rekan kerja saya berkata, \"Pelan-pelan saja tidak apa-apa,\" lalu beberapa kali ikut beristirahat bersama saya.\nKami tiba di puncak pada jam 1 siang, terlambat 1 jam dari rencana.\nOnigiri yang dimakan di sana adalah yang paling enak selama ini.\nSaat turun kaki saya gemetar, tetapi kami berhasil pulang dengan selamat.\nSekarang, saya ingin mendaki lagi."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>予定では、何時に頂上に着くはずでしたか。</jp>\nArtinya: \"Menurut rencana, jam berapa seharusnya tiba di puncak?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>昼の12時</jp>\nArtinya: \"Jam 12 siang.\"\nDi dalam teks tertulis <jp>頂上に着いたのは、予定より1時間遅い午後1時でした。</jp> (\"Kami tiba di puncak pada jam 1 siang, terlambat 1 jam dari rencana.\"). Karena jam 1 siang terlambat 1 jam dari rencana, artinya rencana awalnya adalah tiba pada jam 12 siang.\n\nJawaban lain:\n• <jp>午前11時</jp> : Artinya \"Jam 11 pagi.\"\n• <jp>午後1時</jp> : Artinya \"Jam 1 siang.\"\n• <jp>午後2時</jp> : Artinya \"Jam 2 siang.\""
 }
