@@ -1,5 +1,5 @@
 {
-  "label": ["Gunung 2"],
+  "label": "Gunung 2",
   "bacaan": {
     "jenis": "surat",
     "tanggal": "10月8日",
@@ -8,12 +8,21 @@
     "isi": "こんにちは。最近、朝晩は涼しくなりましたね。\n今度の連休に、会社の山登りの会で、紅葉を見に行きます。スミスさんも、いっしょに行きませんか。\n日にちは、10月12日(日)で、朝7時に会社の前に集まります。\n山には、バスで行きます。バス代は会社が払いますが、ロープウェイ代は、自分で払ってください。\nお昼は、山の上で、お弁当を食べます。お弁当は、会社が用意するので、持ってこなくてもいいです。\nただし、飲み物と雨具は、自分で用意してください。\n雨が降ったら、前の日の夕方5時までに、メールでお知らせします。",
     "dari": "木村より"
   },
-  "pertanyaan": { "teks": "雨が降りそうなとき、お知らせはいつまでにありますか。" },
+  "pertanyaan": {
+    "teks": "雨が降りそうなとき、お知らせはいつまでにありますか。"
+  },
   "pilihan": [
     { "teks": "10月12日の朝7時まで", "benar": false },
     { "teks": "10月11日の夕方5時まで", "benar": true },
     { "teks": "10月12日の夕方5時まで", "benar": false },
     { "teks": "10月10日の夕方5時まで", "benar": false }
   ],
-  "penjelasan": "Di surat tertulis <jp>雨が降ったら、前の日の夕方5時までに、メールでお知らせします</jp>. Hari acara 12 Oktober, jadi pemberitahuan sampai 11 Oktober pukul 17.00."
-}
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "8 Oktober",
+    "kepada": "Untuk Smith",
+    "judul": "Maukah Pergi Melihat Daun Musim Gugur?",
+    "isi": "Halo. Akhir-akhir ini, pagi dan malam sudah menjadi sejuk, ya.\nPada liburan panjang kali ini, klub pendakian gunung perusahaan akan pergi melihat daun musim gugur. Maukah Smith juga ikut bersama?\nTanggalnya adalah 12 Oktober (Minggu), berkumpul di depan perusahaan jam 7 pagi.\nKita pergi ke gunung naik bus. Biaya bus dibayar oleh perusahaan, tetapi biaya kereta gantung harap dibayar sendiri.\nSiangnya, kita makan bekal di atas gunung. Karena bekal disiapkan oleh perusahaan, tidak perlu membawa sendiri.\nNamun, minuman dan perlengkapan hujan harap disiapkan sendiri.\nJika turun hujan, akan diumumkan melalui email paling lambat jam 5 sore sehari sebelumnya.",
+    "dari": "Dari Kimura"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>雨が降りそうなとき、お知らせはいつまでにありますか。</jp>\nArtinya: \"Saat diperkirakan akan turun hujan, paling lambat kapan pemberitahuannya diberikan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>10月11日の夕方5時まで</jp>\nArtinya: \"Paling lambat jam 5 sore tanggal 11 Oktober.\"\nDi dalam surat tertulis <jp>日にちは、10月12日(日)で、朝7時に会社の前に集まります。</jp> (\"Tanggalnya adalah 12 Oktober (Minggu), berkumpul di depan perusahaan jam 7 pagi.\") dan <jp>雨が降ったら、前の日の夕方5時までに、メールでお知らせします。</jp> (\"Jika turun hujan, akan diumumkan melalui email paling lambat jam 5 sore sehari sebelumnya.\"). Karena acaranya tanggal 12 Oktober, sehari sebelumnya adalah tanggal 11 Oktober jam 5 sore.\n\nJawaban lain:\n• <jp>10月12日の朝7時まで</jp> : Artinya \"Paling lambat jam 7 pagi tanggal 12 Oktober.\"\n• <jp>10月12日の夕方5時まで</jp> : Artinya \"Paling lambat jam 5 sore tanggal 12 Oktober.\"\n• <jp>10月10日の夕方5時まで</jp> : Artinya \"Paling lambat jam 5 sore
