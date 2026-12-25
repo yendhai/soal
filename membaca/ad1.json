@@ -1,5 +1,5 @@
 {
-  "label": ["Taman 1"],
+  "label": "Taman",
   "bacaan": {
     "jenis": "pengumuman",
     "judul": "公園を使う人へ",
@@ -7,12 +7,21 @@
     "dari": "市役所 公園課",
     "catatan": "※バーベキューをしたい人は、1週間前までに、市役所に申し込んでください。"
   },
-  "pertanyaan": { "teks": "バーベキューをしたい人は、どうしますか。" },
+  "pertanyaan": {
+    "teks": "バーベキューをしたい人は、どうしますか。"
+  },
   "pilihan": [
     { "teks": "1週間前までに市役所に申し込む", "benar": true },
     { "teks": "当日、公園で管理人に頼む", "benar": false },
     { "teks": "広場だけでする", "benar": false },
     { "teks": "夜8時までに申し込む", "benar": false }
   ],
-  "penjelasan": "Di catatan tertulis <jp>1週間前までに、市役所に申し込んでください</jp>. Penggunaan api memerlukan izin dari kantor kota, bukan dari pengelola di hari acara."
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Kepada Pengunjung Taman",
+    "isi": "Taman ini dapat dimasuki dari jam 6 pagi sampai jam 8 malam.\nSaat membawa anjing, harap pasangkan tali pengikat.\nKotoran anjing harap dibawa pulang.\nDilarang memetik bunga atau mematahkan pohon.\nSaat menggunakan api, diperlukan izin dari balai kota.\nBermain bola hanya boleh dilakukan di lapangan terbuka.",
+    "dari": "Bagian Pertamanan Balai Kota",
+    "catatan": "※Bagi yang ingin mengadakan barbeku, harap mendaftar ke balai kota paling lambat 1 minggu sebelumnya."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>バーベキューをしたい人は、どうしますか。</jp>\nArtinya: \"Orang yang ingin mengadakan barbeku harus melakukan apa?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>1週間前までに市役所に申し込む</jp>\nArtinya: \"Mendaftar ke balai kota paling lambat 1 minggu sebelumnya.\"\nDi bagian catatan tertulis <jp>バーベキューをしたい人は、1週間前までに、市役所に申し込んでください。</jp> (\"Bagi yang ingin mengadakan barbeku, harap mendaftar ke balai kota paling lambat 1 minggu sebelumnya.\"). Penggunaan api juga memerlukan izin dari balai kota (<jp>火を使うときは、市役所の許可が必要です</jp>), bukan meminta izin kepada pengelola pada hari pelaksanaan.\n\nJawaban lain:\n• <jp>当日、公園で管理人に頼む</jp> : Artinya \"Meminta izin kepada pengelola di taman pada hari pelaksanaan.\"\n• <jp>広場だけでする</jp> : Artinya \"Melakukannya hanya di lapangan terbuka.\"\n• <jp>夜8時までに申し込む</jp> : Artinya \"Mendaftar paling lambat jam 8 malam.\""
 }
