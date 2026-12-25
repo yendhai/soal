@@ -1,7 +1,7 @@
 {
   "label": "Ulang tahun",
   "situasi": {
-    "teks": "来週の土曜日はあなたの誕生日です。友だちを家に呼んで、みんなで楽しく過ごしたいと思っています。友だちに言います。\n「来週の土曜日に、うちで誕生日のパーティーを（　　　　）。よかったら、来ませんか。」",
+    "teks": "来週の土曜日はあなたの誕生日です。友だちを家に呼んで、みんなで楽しく過ごしたいと思っています。友だちに言います。\n「来週の土曜日に、うちで誕生日のパーティーをします。（　　　　）、来てくださいね。」",
     "gambar": ""
   },
   "pertanyaan": {
@@ -9,10 +9,10 @@
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "つくります", "gambar": "", "benar": false },
-    { "teks": "でます", "gambar": "", "benar": false },
-    { "teks": "します", "gambar": "", "benar": true },
-    { "teks": "しました", "gambar": "", "benar": false }
+    { "teks": "ぜひ", "gambar": "", "benar": true },
+    { "teks": "やっと", "gambar": "", "benar": false },
+    { "teks": "たぶん", "gambar": "", "benar": false },
+    { "teks": "ぜんぜん", "gambar": "", "benar": false }
   ],
-  "penjelasan": "Jawaban yang benar adalah <jp>します</jp>, sehingga kalimatnya menjadi <jp>うちで誕生日のパーティーをします</jp> (\"Saya akan mengadakan pesta ulang tahun di rumah\"). Secara tata bahasa, pola <jp>［Nama Acara/Kegiatan］＋をします</jp> digunakan untuk menyatakan penyelenggaraan suatu acara atau kegiatan, dan bentuk non-lampau <jp>します</jp> dipakai karena acara tersebut merupakan rencana pada Sabtu minggu depan (<jp>来週の土曜日に</jp>).\n\nAlasan pilihan lain salah (menjebak pada terjemahan literal bahasa Indonesia, perbedaan peran tuan rumah vs tamu, dan kala waktu):\n1. <jp>つくります</jp> (<jp>作ります</jp>): Merupakan jebakan terjemahan langsung dari bahasa Indonesia (\"membuat pesta\"). Dalam bahasa Jepang, kata kerja <jp>作る</jp> hanya digunakan untuk membuat benda fisik atau makanan (seperti <jp>ケーキを作る</jp> = membuat kue), sedangkan untuk menyelenggarakan acara pesta digunakan <jp>パーティーをする</jp> atau <jp>パーティーを開く</jp> (<jp>ひらく</jp>).\n2. <jp>でます</jp> (<jp>出ます</jp>): Kata kerja <jp>出る</jp> jika dipasangkan dengan kata benda acara (<jp>パーティーに出る</jp>) berarti \"menghadiri / ikut serta dalam pesta\" sebagai tamu, sehingga tidak cocok dengan konteks pembicara yang menjadi tuan rumah di rumahnya sendiri (<jp>うちで</jp>). Selain itu, <jp>出る</jp> membutuhkan partikel <jp>に</jp>, bukan <jp>を</jp>.\n3. <jp>しました</jp>: Bentuk lampau yang berarti \"sudah mengadakan (pesta)\". Pilihan ini bertentangan dengan keterangan waktu masa depan <jp>来週の土曜日</jp> (Sabtu minggu depan) serta kalimat ajakan <jp>よかったら、来ませんか</jp> (\"Kalau berkenan, maukah datang?\")."
+  "penjelasan": "Kalimat soal:\n<jp>来週の土曜日はあなたの誕生日です。友だちを家に呼んで、みんなで楽しく過ごしたいと思っています。友だちに言います。「来週の土曜日に、うちで誕生日のパーティーをします。（　　　　）、来てくださいね。」</jp>\nArtinya: \"Sabtu minggu depan adalah ulang tahun Anda. Anda ingin mengundang teman ke rumah agar bisa bersenang-senang bersama. Anda berkata kepada teman, 'Sabtu minggu depan saya akan mengadakan pesta ulang tahun di rumah. (　　) datang, ya.'\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>来週の土曜日はあなたの誕生日です。友だちを家に呼んで、みんなで楽しく過ごしたいと思っています。友だちに言います。「来週の土曜日に、うちで誕生日のパーティーをします。（ぜひ）、来てくださいね。」</jp>\nArtinya: \"Sabtu minggu depan adalah ulang tahun Anda. Anda ingin mengundang teman ke rumah agar bisa bersenang-senang bersama. Anda berkata kepada teman, 'Sabtu minggu depan saya akan mengadakan pesta ulang tahun di rumah. (Pastikan / tolong benar-benar) datang, ya.'\"\nArti pilihan: <jp>ぜひ</jp> berarti \"tentu / dengan sangat berharap\". Kata keterangan ini dipakai untuk menekankan keinginan atau ajakan yang tulus, dan sangat sering berpasangan dengan bentuk permintaan atau ajakan seperti <jp>〜てください</jp> atau <jp>〜ましょう</jp>.\n\nJawaban lain (sama-sama kata keterangan, tetapi tidak cocok dengan kalimat ajakan <jp>来てくださいね</jp>):\n• <jp>やっと</jp>: Artinya \"akhirnya\". Kata keterangan ini digunakan untuk hasil yang berhasil dicapai setelah berusaha atau menunggu lama (biasanya lampau), bukan untuk mengajak teman datang.\n• <jp>たぶん</jp>: Artinya \"mungkin\". Kata keterangan ini dipakai untuk menyatakan dugaan atau perkiraan, sehingga tidak cocok dipasangkan dengan kalimat ajakan atau permintaan <jp>来てくださいね</jp>.\n• <jp>ぜんぜん</jp>: Artinya \"sama sekali tidak\". Kata keterangan ini wajib berpasangan dengan predikat bentuk negatif, sehingga salah jika diikuti bentuk positif <jp>来てくださいね</jp>."
 }
