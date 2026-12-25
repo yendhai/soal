@@ -1,0 +1,25 @@
+{
+  "label": "Halte",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "この町のバスの乗り方",
+    "isi": "この町のバスに乗るときは、まずバス停で、バスの行き先と番号をよく確認してください。\n同じバス停に、ちがう方向へ行くバスが止まることもあります。\nバスが来たら、うしろのドアから乗ります。\n現金で払う人は、ドアの横の機械から、番号が書いてある整理券（せいりけん）を必ず1枚取ってください。\nICカードを使う人は、整理券は取らないで、カードを機械にタッチします。\nただし、最初のバス停から乗るときは、現金で払う人も整理券が出ませんから、そのまま席に座ってください。\n降りたいバス停の名前が聞こえたら、近くのボタンを押して、運転手に知らせます。\nバスが完全に止まってから席を立って、前のドアから降ります。\n降りるときは、整理券の番号と同じ料金を前の画面で確認して、現金の人はお金と整理券をいっしょに箱に入れ、ICカードの人はもういちど機械にタッチしてください。",
+    "catatan": "※両替（りょうがえ）が必要なときは、1,000円札までしか使えません。5,000円札や1万円札は使えないので、注意してください。"
+  },
+  "pertanyaan": {
+    "teks": "ICカードを使う人は、バスに乗るときどうしますか。"
+  },
+  "pilihan": [
+    { "teks": "前のドアから乗って、カードを機械にタッチする", "benar": false },
+    { "teks": "うしろのドアから乗って、整理券を取ってから、カードをタッチする", "benar": false },
+    { "teks": "うしろのドアから乗って、整理券は取らないで、カードをタッチする", "benar": true },
+    { "teks": "最初のバス停から乗るときは、カードをタッチしないで座る", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Cara Naik Bus di Kota Ini",
+    "isi": "Saat naik bus di kota ini, pertama-tama periksalah tujuan dan nomor bus dengan baik di halte.\nDi halte yang sama, terkadang bus yang menuju arah berbeda juga berhenti.\nSaat bus datang, naiklah dari pintu belakang.\nBagi yang membayar tunai, pastikan mengambil 1 lembar tiket bernomor dari mesin di samping pintu.\nBagi yang menggunakan kartu IC, jangan mengambil tiket bernomor, melainkan tempelkan kartu pada mesin.\nNamun, saat naik dari halte pertama, bagi yang membayar tunai pun tiket bernomor tidak keluar, jadi langsung saja duduk di kursi.\nSaat nama halte tempat Anda ingin turun terdengar, tekan tombol terdekat untuk memberi tahu pengemudi.\nBerdirilah dari kursi setelah bus benar-benar berhenti, lalu turunlah dari pintu depan.\nSaat turun, periksa tarif yang sesuai dengan nomor tiket di layar depan; bagi yang membayar tunai masukkan uang bersama tiket bernomor ke dalam kotak, sedangkan bagi pengguna kartu IC tempelkan kembali kartu pada mesin.",
+    "catatan": "※Saat perlu menukar uang, hanya uang kertas sampai 1.000 yen yang bisa digunakan. Harap perhatikan bahwa uang kertas 5.000 yen dan 10.000 yen tidak dapat digunakan."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>ICカードを使う人は、バスに乗るときどうしますか。</jp>\nArtinya: \"Orang yang menggunakan kartu IC, apa yang dilakukan saat naik bus?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>うしろのドアから乗って、整理券は取らないで、カードをタッチする</jp>\nArtinya: \"Naik dari pintu belakang, tidak mengambil tiket bernomor, lalu menempelkan kartu.\"\nDi dalam teks tertulis <jp>バスが来たら、うしろのドアから乗ります。</jp> (\"Saat bus datang, naiklah dari pintu belakang.\") dan <jp>ICカードを使う人は、整理券は取らないで、カードを機械にタッチします。</jp> (\"Bagi yang menggunakan kartu IC, jangan mengambil tiket bernomor, melainkan tempelkan kartu pada mesin.\"). Sementara itu, pengecualian tiket bernomor di halte pertama hanya berlaku untuk pembayaran tunai.\n\nJawaban lain:\n• <jp>前のドアから乗って、カードを機械にタッチする</jp> : Artinya \"Naik dari pintu depan lalu menempelkan kartu pada mesin.\"\n• <jp>うしろのドアから乗って、整理券を取ってから、カードをタッチする</jp> : Artinya \"Naik dari pintu belakang, mengambil tiket bernomor terlebih dahulu, lalu menempelkan kartu.\"\n• <jp>最初のバス停から乗るときは、カードをタッチしないで座る</jp> : Artinya \"Saat naik dari halte pertama, langsung duduk tanpa menempelkan kartu.\""
+}
