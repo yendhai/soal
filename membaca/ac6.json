@@ -1,5 +1,5 @@
 {
-  "label": ["Stasiun 1"],
+  "label": "Stasiun",
   "bacaan": {
     "jenis": "tabel",
     "judul": "さくら駅からの運賃",
@@ -13,12 +13,27 @@
     },
     "catatan": ["※子どもは、半額です。", "※ICカードは、駅の機械でチャージできます。"]
   },
-  "pertanyaan": { "teks": "子どもが切符で中央駅まで行くと、いくらですか。" },
+  "pertanyaan": {
+    "teks": "子どもが切符で中央駅まで行くと、いくらですか。"
+  },
   "pilihan": [
     { "teks": "200円", "benar": false },
     { "teks": "100円", "benar": true },
     { "teks": "198円", "benar": false },
     { "teks": "99円", "benar": false }
   ],
-  "penjelasan": "Tiket dewasa ke <jp>中央駅</jp> adalah 200 yen, dan catatan menyebut <jp>子どもは、半額です</jp>. Jadi tiket anak 100 yen; 99 yen adalah setengah tarif kartu IC."
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Tarif dari Stasiun Sakura",
+    "tabel": {
+      "kepala": ["Tujuan", "Tiket", "Kartu IC"],
+      "baris": [
+        ["Stasiun Pusat", "200 yen", "198 yen"],
+        ["Stasiun Pelabuhan", "350 yen", "346 yen"],
+        ["Bandara", "780 yen", "775 yen"]
+      ]
+    },
+    "catatan": ["※Anak-anak setengah harga.", "※Kartu IC dapat diisi ulang di mesin stasiun."]
+  },
+  "penjelasan": "Kalimat soal:\n<jp>子どもが切符で中央駅まで行くと、いくらですか。</jp>\nArtinya: \"Jika anak-anak pergi ke Stasiun Pusat menggunakan tiket, berapa biayanya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>100円</jp>\nArtinya: \"100 yen.\"\nPada tabel, tarif tiket (<jp>きっぷ</jp>) ke <jp>中央駅</jp> (\"Stasiun Pusat\") adalah <jp>200円</jp> (200 yen). Di bagian catatan tertulis <jp>子どもは、半額です。</jp> (\"Anak-anak setengah harga.\"). Jadi, tarif tiket untuk anak-anak adalah 200 ÷ 2 = 100 yen, sedangkan 99 yen adalah setengah dari tarif kartu IC.\n\nJawaban lain:\n• <jp>200円</jp> : Artinya \"200 yen.\"\n• <jp>198円</jp> : Artinya \"198 yen.\"\n• <jp>99円</jp> : Artinya \"99 yen.\""
 }
