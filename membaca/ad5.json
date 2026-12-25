@@ -1,5 +1,5 @@
 {
-  "label": ["Taman 1"],
+  "label": "Taman",
   "bacaan": {
     "jenis": "pengumuman",
     "judul": "子ども広場のイベント",
@@ -7,12 +7,21 @@
     "dari": "公園管理事務所",
     "catatan": "※体育館は、公園の北門から歩いて5分です。"
   },
-  "pertanyaan": { "teks": "雨が降ったら、イベントはどこでしますか。" },
+  "pertanyaan": {
+    "teks": "雨が降ったら、イベントはどこでしますか。"
+  },
   "pilihan": [
     { "teks": "体育館", "benar": true },
     { "teks": "子ども広場", "benar": false },
     { "teks": "北門の前", "benar": false },
     { "teks": "駐車場", "benar": false }
   ],
-  "penjelasan": "Di pengumuman tertulis <jp>雨の日は、体育館で行います</jp>. Gerbang utara hanya penunjuk arah ke gedung olahraga, dan tidak ada tempat parkir."
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Acara Lapangan Anak",
+    "isi": "Pada tanggal 23 November (Minggu), akan diadakan \"Festival Anak Musim Gugur\" di Lapangan Anak.\nWaktunya dari jam 10 pagi hingga jam 3 sore.\nAnak-anak hingga usia SD dapat menikmati permainan dan mainan secara gratis.\nMakanan dan minuman dapat dibeli seharga 100 yen per buah.\nKarena tidak ada tempat parkir, harap datang menggunakan kereta atau bus.\nPada hari hujan, acara diadakan di gedung olahraga.",
+    "dari": "Kantor Pengelola Taman",
+    "catatan": "※Gedung olahraga berjarak 5 menit jalan kaki dari Gerbang Utara taman."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>雨が降ったら、イベントはどこでしますか。</jp>\nArtinya: \"Jika hujan turun, di mana acara akan diadakan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>体育館</jp>\nArtinya: \"Gedung olahraga.\"\nDi dalam pengumuman tertulis <jp>雨の日は、体育館で行います。</jp> (\"Pada hari hujan, acara diadakan di gedung olahraga.\"). Sementara itu, Gerbang Utara (<jp>北門</jp>) hanya merupakan patokan arah menuju gedung olahraga, dan tempat parkir tidak tersedia.\n\nJawaban lain:\n• <jp>子ども広場</jp> : Artinya \"Lapangan Anak.\"\n• <jp>北門の前</jp> : Artinya \"Depan Gerbang Utara.\"\n• <jp>駐車場</jp> : Artinya \"Tempat parkir.\""
 }
