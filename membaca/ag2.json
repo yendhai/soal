@@ -1,5 +1,5 @@
 {
-  "label": ["Pantai 1"],
+  "label": "Pantai",
   "bacaan": {
     "jenis": "surat",
     "tanggal": "7月20日",
@@ -8,12 +8,22 @@
     "isi": "お元気ですか。毎日暑いですね。\n来月の8日(土)に、会社の友達4人で、海に行くことになりました。アリさんもいっしょに行きませんか。\n朝6時に、駅の前に集まって、車で行きます。海までは、高速道路で2時間ぐらいかかります。\n車は、田中さんが運転してくれます。ガソリン代と高速代は、みんなで分けます。1人2000円ぐらいになると思います。\n海では、泳いだり、バーベキューをしたりする予定です。肉や野菜は、私が買っておきます。\nアリさんは、飲み物とタオルをお願いします。水着も忘れないでくださいね。\n帰りは、夕方5時に海を出る予定です。\n行けるかどうか、今月の25日までに、返事をください。",
     "dari": "ゆうこより"
   },
-  "pertanyaan": { "teks": "アリさんは、いつまでに返事をしなければなりませんか。" },
+  "pertanyaan": {
+    "teks": "アリさんは、いつまでに返事をしなければなりませんか。"
+  },
   "pilihan": [
     { "teks": "7月25日まで", "benar": true },
     { "teks": "8月8日まで", "benar": false },
     { "teks": "8月25日まで", "benar": false },
     { "teks": "7月20日まで", "benar": false }
   ],
-  "penjelasan": "Surat ini bertanggal 20 Juli dan tertulis <jp>今月の25日までに、返事をください</jp>. Jadi batasnya 25 Juli, bukan 8 Agustus yang merupakan hari pergi ke pantai."
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "20 Juli",
+    "kepada": "Untuk Ari",
+    "judul": "Rencana Pergi ke Pantai",
+    "isi": "Apa kabar? Setiap hari panas sekali, ya.\nPada tanggal 8 bulan depan (Sabtu), kami berempat teman perusahaan memutuskan untuk pergi ke pantai. Maukah Ari juga ikut?\nKita berkumpul di depan stasiun jam 6 pagi dan pergi naik mobil. Ke pantai membutuhkan waktu sekitar 2 jam lewat jalan tol.\nMobil akan disetir oleh Tanaka. Biaya bensin dan tol kita bagi bersama. Kira-kira sekitar 2.000 yen per orang.\nDi pantai, rencananya kita akan berenang dan barbeku. Daging dan sayuran akan saya beli terlebih dahulu.\nAri tolong bawa minuman dan handuk. Jangan lupa bawa baju renang juga, ya.\nUntuk pulang, rencananya berangkat dari pantai jam 5 sore.\nTolong beri balasan paling lambat tanggal 25 bulan ini apakah bisa ikut atau tidak.",
+    "dari": "Dari Yuko"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>アリさんは、いつまでに返事をしなければなりませんか。</jp>\nArtinya: \"Paling lambat kapan Ari harus memberi balasan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>7月25日まで</jp>\nArtinya: \"Paling lambat tanggal 25 Juli.\"\nSurat ini bertanggal <jp>7月20日</jp> (20 Juli) dan di kalimat terakhir tertulis <jp>行けるかどうか、今月の25日までに、返事をください。</jp> (\"Tolong beri balasan paling lambat tanggal 25 bulan ini apakah bisa ikut atau tidak.\"). Karena bulan ini adalah bulan Juli, batas balasannya adalah tanggal 25 Juli, bukan 8 Agustus yang merupakan hari pergi ke pantai.\n\nJawaban lain:\n• <jp>8月8日まで</jp> : Artinya \"Paling lambat tanggal 8 Agustus.\"\n• <jp>8月25日まで</jp> : Artinya \"Paling lambat tanggal 25 Agustus.\"\n• <jp>7月20日まで</jp> : Artinya \"Paling lambat tanggal 20 Juli.\""
 }
