@@ -1,18 +1,18 @@
 {
   "label": "Sejarah",
   "situasi": {
-    "teks": "友だちが聞きました。\n「日本の歴史に、きょうみがありますか。」あなたは歴史が好きです。",
+    "teks": "友だちと日本の歴史について話しています。\n「日本の歴史に興味があるので、本を（　　　　　）、インターネットで調べたりしています。」",
     "gambar": ""
   },
   "pertanyaan": {
-    "teks": "あなたは何と言いますか。",
+    "teks": "（　　）に入る言葉はどれですか。",
     "gambar": ""
   },
   "pilihan": [
-    { "teks": "いいえ、とてもきょうみがあります。", "gambar": "", "benar": false },
-    { "teks": "はい、きょうみがありません。", "gambar": "", "benar": false },
-    { "teks": "どういたしまして。", "gambar": "", "benar": false },
-    { "teks": "はい、とてもきょうみがあります。昔の話がおもしろいです。", "gambar": "", "benar": true }
+    { "teks": "読んでから", "gambar": "", "benar": false },
+    { "teks": "読みながら", "gambar": "", "benar": false },
+    { "teks": "読んだり", "gambar": "", "benar": true },
+    { "teks": "読んでも", "gambar": "", "benar": false }
   ],
-  "penjelasan": "<jp>きょうみがありますか</jp> menanyakan apakah kamu tertarik. Karena kamu suka sejarah, jawab <jp>はい、とてもきょうみがあります</jp> lalu beri alasan <jp>昔の話がおもしろいです</jp>. <jp>いいえ、とてもきょうみがあります</jp> dan <jp>はい、きょうみがありません</jp> saling bertentangan, sedangkan <jp>どういたしまして</jp> adalah jawaban atas ucapan terima kasih."
+  "penjelasan": "Kalimat soal:\n<jp>友だちと日本の歴史について話しています。「日本の歴史に興味があるので、本を（　　　　　）、インターネットで調べたりしています。」</jp>\nArtinya: \"Sedang berbicara dengan teman tentang sejarah Jepang. 'Karena tertarik pada sejarah Jepang, saya (　　) buku, mencari informasi di internet, dan sebagainya.'\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>友だちと日本の歴史について話しています。「日本の歴史に興味があるので、本を（読んだり）、インターネットで調べたりしています。」</jp>\nArtinya: \"Sedang berbicara dengan teman tentang sejarah Jepang. 'Karena tertarik pada sejarah Jepang, saya (melakukan hal seperti membaca) buku, mencari informasi di internet, dan sebagainya.'\"\nArti pilihan: <jp>読んだり</jp> berarti \"(seperti) membaca\". Pola [kata kerja bentuk <jp>た</jp>] + <jp>り</jp> digunakan untuk menyebutkan beberapa contoh kegiatan, dan pada kalimat ini berpasangan langsung dengan <jp>調べたりしています</jp> di bagian akhir.\n\nJawaban lain (sama-sama kata kerja <jp>読む</jp> ditambah partikel penghubung, tetapi tidak berpasangan dengan <jp>調べたりしています</jp>):\n• <jp>読んでから</jp>: Artinya \"setelah membaca\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>から</jp> menyatakan urutan waktu bahwa kegiatan pertama harus selesai dulu, tidak bisa dipasangkan dengan <jp>調べたりしています</jp>.\n• <jp>読みながら</jp>: Artinya \"sambil membaca\". Pola [kata kerja bentuk <jp>ます</jp> tanpa <jp>ます</jp>] + <jp>ながら</jp> menyatakan dua kegiatan yang dilakukan bersamaan, sehingga tidak sesuai dengan pola daftar contoh <jp>〜たりします</jp>.\n• <jp>読んでも</jp>: Artinya \"meskipun membaca\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>も</jp> menyatakan pertentangan atau syarat kebalikan, tidak cocok dengan konteks menyebutkan kebiasaan belajar sejarah."
 }
