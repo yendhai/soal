@@ -1,0 +1,27 @@
+{
+  "label": "Pabrik",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "工場の送迎バス 時間変更のお知らせ",
+    "isi": "来週の月曜日（5月12日）から、工場の送迎バスの時間が変わります。\nこれまで朝は7時30分と8時00分の2本でしたが、8時00分のバスは7時50分に出発します。\n7時30分のバスは、今までどおり変わりません。\n夕方の工場発のバスは、17時20分と18時10分の2本です。\nただし、水曜日だけは工場の掃除があるため、17時20分のバスはなく、18時10分のバスだけになります。\n乗り場は今までと同じ、南駅の東口です。\n遅れないように、出発の5分前までに来てください。",
+    "dari": "総務課",
+    "catatan": "※5月12日から16日までは、工事のため、乗り場が南駅の西口に変わります。"
+  },
+  "pertanyaan": {
+    "teks": "5月14日（水）の朝、2本目のバスに乗る人は、何時までにどこへ行かなければなりませんか。"
+  },
+  "pilihan": [
+    { "teks": "7時45分までに、南駅の東口へ行く", "benar": false },
+    { "teks": "7時50分までに、南駅の西口へ行く", "benar": false },
+    { "teks": "7時45分までに、南駅の西口へ行く", "benar": true },
+    { "teks": "7時55分までに、南駅の東口へ行く", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Perubahan Jadwal Bus Antar-Jemput Pabrik",
+    "isi": "Mulai hari Senin minggu depan (12 Mei), jadwal bus antar-jemput pabrik akan berubah.\nSebelumnya pada pagi hari ada 2 bus, yaitu jam 7.30 dan jam 8.00, tetapi bus jam 8.00 akan berangkat jam 7.50.\nBus jam 7.30 tidak berubah seperti sebelumnya.\nBus sore yang berangkat dari pabrik ada 2, yaitu jam 17.20 dan jam 18.10.\nNamun, khusus hari Rabu karena ada bersih-bersih pabrik, bus jam 17.20 ditiadakan dan hanya ada bus jam 18.10.\nTempat naik tetap sama seperti sebelumnya, yaitu Pintu Timur Stasiun Minami.\nAgar tidak terlambat, harap datang paling lambat 5 menit sebelum keberangkatan.",
+    "dari": "Bagian Umum",
+    "catatan": "※Dari tanggal 12 hingga 16 Mei, karena ada perbaikan, tempat naik dipindahkan ke Pintu Barat Stasiun Minami."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>5月14日（水）の朝、2本目のバスに乗る人は、何時までにどこへ行かなければなりませんか。</jp>\nArtinya: \"Pada pagi hari 14 Mei (Rabu), orang yang naik bus kedua harus pergi ke mana dan paling lambat jam berapa?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>7時45分までに、南駅の西口へ行く</jp>\nArtinya: \"Pergi ke Pintu Barat Stasiun Minami paling lambat jam 7.45.\"\nDi dalam pengumuman tertulis <jp>8時00分のバスは7時50分に出発します。</jp> (\"Bus jam 8.00 akan berangkat jam 7.50.\") dan <jp>出発の5分前までに来てください。</jp> (\"Harap datang paling lambat 5 menit sebelum keberangkatan.\"), sehingga harus datang paling lambat jam 7.45. Selain itu, di bagian catatan tertulis <jp>5月12日から16日までは、工事のため、乗り場が南駅の西口に変わります。</jp> (\"Dari tanggal 12 hingga 16 Mei, karena ada perbaikan, tempat naik dipindahkan ke Pintu Barat Stasiun Minami.\"). Karena tanggal 14 Mei termasuk periode tersebut, tempat naiknya adalah Pintu Barat Stasiun Minami.\n\nJawaban lain:\n• <jp>7時45分までに、南駅の東口へ行く</jp> : Artinya \"Pergi ke Pintu Timur Stasiun Minami paling lambat jam 7.45.\"\n• <jp>7時50分までに、南駅の西口へ行く</jp> : Artinya \"Pergi ke Pintu Barat Stasiun Minami paling lambat jam 7.50.\"\n• <jp>7時55分までに、南駅の東口へ行く</jp> : Artinya \"Pergi ke Pintu Timur Stasiun Minami paling lambat jam 7.55.\""
+}
