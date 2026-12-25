@@ -1,5 +1,5 @@
 {
-  "label": ["Sekolah 1"],
+  "label": "Sekolah",
   "bacaan": {
     "jenis": "surat",
     "tanggal": "11月10日",
@@ -8,12 +8,22 @@
     "isi": "寒くなってきましたが、いかがお過ごしでしょうか。\n進路について話し合うために、三者面談を行います。\n期間は、11月25日から11月29日までです。1回の面談は、15分です。\n希望の日時を、同封のプリントに書いて、11月15日までに、担任に出してください。\n仕事で都合が悪い場合は、午後5時以降の時間も用意していますので、プリントに書いてください。\n11月15日までにプリントが出ない場合は、こちらで日時を決めます。\n当日は、保護者の方と生徒本人の2人で、教室の前に5分前までに来てください。\n日時が決まったら、11月20日までに、お知らせします。",
     "dari": "3年2組担任 山口"
   },
-  "pertanyaan": { "teks": "面談の日時が決まったという知らせは、いつまでにありますか。" },
+  "pertanyaan": {
+    "teks": "面談の日時が決まったという知らせは、いつまでにありますか。"
+  },
   "pilihan": [
     { "teks": "11月15日まで", "benar": false },
     { "teks": "11月20日まで", "benar": true },
     { "teks": "11月25日まで", "benar": false },
     { "teks": "11月29日まで", "benar": false }
   ],
-  "penjelasan": "Di surat tertulis <jp>日時が決まったら、11月20日までに、お知らせします</jp>. Tanggal 15 November adalah batas pengumpulan kertas, dan 25 sampai 29 November adalah masa wawancara."
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "10 November",
+    "kepada": "Kepada Para Orang Tua/Wali Murid",
+    "judul": "Pemberitahuan Pertemuan Tiga Pihak",
+    "isi": "Cuaca sudah mulai dingin, bagaimana kabar Anda?\nUntuk membicarakan rencana masa depan siswa, akan diadakan pertemuan tiga pihak (guru, orang tua, dan siswa).\nPeriodenya adalah dari 25 November hingga 29 November. Setiap sesi pertemuan berlangsung selama 15 menit.\nHarap tuliskan tanggal dan waktu yang diinginkan pada lembar terlampir, lalu kumpulkan kepada wali kelas paling lambat tanggal 15 November.\nJika berhalangan karena pekerjaan, tersedia juga jadwal mulai jam 5 sore ke atas, jadi silakan tuliskan pada lembar tersebut.\nJika lembar tidak dikumpulkan hingga 15 November, pihak sekolah yang akan menentukan jadwalnya.\nPada hari pelaksanaan, orang tua dan siswa yang bersangkutan harap datang berdua ke depan kelas paling lambat 5 menit sebelum jadwal.\nSetelah jadwal ditetapkan, kami akan memberitahukannya paling lambat tanggal 20 November.",
+    "dari": "Wali Kelas 3-2, Yamaguchi"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>面談の日時が決まったという知らせは、いつまでにありますか。</jp>\nArtinya: \"Paling lambat kapan pemberitahuan bahwa jadwal pertemuan sudah ditetapkan akan diberikan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>11月20日まで</jp>\nArtinya: \"Paling lambat tanggal 20 November.\"\nDi kalimat terakhir surat tertulis <jp>日時が決まったら、11月20日までに、お知らせします。</jp> (\"Setelah jadwal ditetapkan, kami akan memberitahukannya paling lambat tanggal 20 November.\"). Sementara itu, tanggal 15 November adalah batas pengumpulan lembar pilihan jadwal, dan tanggal 25–29 November adalah periode pelaksanaan pertemuan.\n\nJawaban lain:\n• <jp>11月15日まで</jp> : Artinya \"Paling lambat tanggal 15 November.\"\n• <jp>11月25日まで</jp> : Artinya \"Paling lambat tanggal 25 November.\"\n• <jp>11月29日まで</jp> : Artinya \"Paling lambat tanggal 29 November.\""
 }
