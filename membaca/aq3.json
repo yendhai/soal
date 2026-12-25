@@ -1,0 +1,27 @@
+{
+  "label": "Halte",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "「北公園前」バス停 場所変更のお知らせ",
+    "isi": "道路の工事のため、「北公園前」のバス停の場所を一時的に変えます。\n期間は、11月1日（日）から11月10日（火）までです。\nこの期間、駅行きのバス停は、今の場所から北へ50メートル行ったコンビニの前に移ります。\n反対側にある山の手団地行きのバス停は、今のまま変わりません。\nバスの出発時間や料金は変わりません。\nただし、雨が降って工事ができない日は、工事の期間がのびることがあります。\nご迷惑をおかけしますが、よろしくお願いいたします。",
+    "dari": "さくらバス株式会社",
+    "catatan": "※11月4日（水）は工事が休みなので、駅行きのバスも元の場所に止まります。"
+  },
+  "pertanyaan": {
+    "teks": "11月4日（水）に、「北公園前」から駅行きのバスに乗る人は、どこで待てばいいですか。"
+  },
+  "pilihan": [
+    { "teks": "今の場所から北へ50メートルのコンビニの前", "benar": false },
+    { "teks": "反対側の山の手団地行きのバス停", "benar": false },
+    { "teks": "元の駅行きのバス停", "benar": true },
+    { "teks": "駅の前のバス停", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Perubahan Lokasi Halte Bus \"Depan Taman Utara\"",
+    "isi": "Karena adanya perbaikan jalan, lokasi Halte Bus \"Depan Taman Utara\" akan dipindahkan sementara.\nPeriodenya mulai dari 1 November (Minggu) hingga 10 November (Selasa).\nSelama periode ini, halte bus tujuan stasiun dipindahkan ke depan minimarket yang berjarak 50 meter ke arah utara dari lokasi sekarang.\nHalte bus tujuan Perumahan Yamanote yang berada di seberang tidak berubah dan tetap di tempat semula.\nJadwal keberangkatan dan tarif bus tidak berubah.\nNamun, jika turun hujan sehingga perbaikan tidak bisa dilakukan, periode perbaikan dapat diperpanjang.\nKami mohon maaf atas ketidaknyamanannya, dan terima kasih atas pengertian Anda.",
+    "dari": "PT Sakura Bus",
+    "catatan": "※Pada tanggal 4 November (Rabu), karena perbaikan jalan libur, bus tujuan stasiun juga berhenti di tempat semula."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>11月4日（水）に、「北公園前」から駅行きのバスに乗る人は、どこで待てばいいですか。</jp>\nArtinya: \"Pada tanggal 4 November (Rabu), orang yang naik bus tujuan stasiun dari 'Depan Taman Utara' sebaiknya menunggu di mana?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>元の駅行きのバス停</jp>\nArtinya: \"Halte bus tujuan stasiun yang semula.\"\nMeskipun tanggal 4 November termasuk dalam periode perbaikan jalan (1–10 November), di bagian catatan tertulis <jp>11月4日（水）は工事が休みなので、駅行きのバスも元の場所に止まります。</jp> (\"Pada tanggal 4 November (Rabu), karena perbaikan jalan libur, bus tujuan stasiun juga berhenti di tempat semula.\"). Jadi, penumpang menunggu di halte bus tujuan stasiun yang semula.\n\nJawaban lain:\n• <jp>今の場所から北へ50メートルのコンビニの前</jp> : Artinya \"Di depan minimarket 50 meter ke arah utara dari lokasi sekarang.\"\n• <jp>反対側の山の手団地行きのバス停</jp> : Artinya \"Halte bus tujuan Perumahan Yamanote di seberang.\"\n• <jp>駅の前のバス停</jp> : Artinya \"Halte bus di depan stasiun.\""
+}
