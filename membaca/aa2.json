@@ -1,17 +1,25 @@
 {
-  "label": ["Apartemen 1"],
+  "label": "Apartemen 1",
   "bacaan": {
     "jenis": "pengumuman",
     "judul": "ゴミの出し方について",
     "isi": "燃えるゴミは、月曜日と木曜日の朝8時までに、1階のゴミ置き場に出してください。\nびんとかんは、毎週水曜日です。\n夜にゴミを出してはいけません。",
     "dari": "管理人"
   },
-  "pertanyaan": { "teks": "燃えるゴミはいつ出しますか。" },
+  "pertanyaan": {
+    "teks": "燃えるゴミはいつ出しますか。"
+  },
   "pilihan": [
     { "teks": "月曜日と木曜日の朝8時まで", "benar": true },
     { "teks": "水曜日の朝8時まで", "benar": false },
     { "teks": "月曜日と木曜日の夜", "benar": false },
     { "teks": "毎日朝8時まで", "benar": false }
   ],
-  "penjelasan": "Di pengumuman tertulis <jp>燃えるゴミは、月曜日と木曜日の朝8時までに</jp>. Hari Rabu adalah untuk botol dan kaleng, dan sampah tidak boleh dibuang pada malam hari."
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Tentang Cara Membuang Sampah",
+    "isi": "Sampah yang bisa dibakar harap dibuang ke tempat pembuangan sampah lantai 1 paling lambat jam 8 pagi setiap hari Senin dan Kamis.\nBotol dan kaleng setiap hari Rabu.\nSampah tidak boleh dibuang pada malam hari.",
+    "dari": "Pengelola"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>燃えるゴミはいつ出しますか。</jp>\nArtinya: \"Kapan sampah yang bisa dibakar dibuang?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>月曜日と木曜日の朝8時まで</jp>\nArtinya: \"Paling lambat jam 8 pagi hari Senin dan Kamis.\"\nDi dalam pengumuman tertulis <jp>燃えるゴミは、月曜日と木曜日の朝8時までに、1階のゴミ置き場に出してください。</jp> (\"Sampah yang bisa dibakar harap dibuang ke tempat pembuangan sampah lantai 1 paling lambat jam 8 pagi hari Senin dan Kamis.\"). Sementara itu, hari Rabu adalah jadwal untuk botol dan kaleng (<jp>びんとかんは、毎週水曜日です。</jp>), dan sampah tidak boleh dibuang pada malam hari (<jp>夜にゴミを出してはいけません。</jp>).\n\nJawaban lain:\n• <jp>水曜日の朝8時まで</jp> : Artinya \"Paling lambat jam 8 pagi hari Rabu.\"\n• <jp>月曜日と木曜日の夜</jp> : Artinya \"Malam hari Senin dan Kamis.\"\n• <jp>毎日朝8時まで</jp> : Artinya \"Paling lambat jam 8 pagi setiap hari.\""
 }
