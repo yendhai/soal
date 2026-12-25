@@ -1,5 +1,5 @@
 {
-  "label": ["Kebun binatang 1"],
+  "label": "Kebun binatang 1",
   "bacaan": {
     "jenis": "pengumuman",
     "judul": "さくら動物園 入園のご案内",
@@ -7,12 +7,21 @@
     "dari": "さくら動物園",
     "catatan": ["※11月から2月までは、入れるのは午後3時30分までです。", "※駐車場は、1日600円です。"]
   },
-  "pertanyaan": { "teks": "12月の火曜日に、動物園に入れるのは、何時までですか。" },
+  "pertanyaan": {
+    "teks": "12月の火曜日に、動物園に入れるのは、何時までですか。"
+  },
   "pilihan": [
     { "teks": "午後4時30分", "benar": false },
     { "teks": "午後4時", "benar": false },
     { "teks": "午後3時30分", "benar": true },
     { "teks": "午前9時30分", "benar": false }
   ],
-  "penjelasan": "Di catatan tertulis <jp>11月から2月までは、入れるのは午後3時30分までです</jp>. Desember termasuk periode itu, dan hari Selasa bukan hari libur."
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Informasi Masuk Kebun Binatang Sakura",
+    "isi": "Kebun Binatang Sakura buka dari jam 9.30 pagi sampai jam 4.30 sore. Namun, batas masuk terakhir adalah jam 4 sore.\nTiket masuknya adalah 800 yen untuk dewasa, 400 yen untuk siswa SMP, dan gratis untuk siswa SD ke bawah.\nBagi yang berusia 65 tahun ke atas, jika menunjukkan tanda pengenal yang mencantumkan usia, mendapat potongan setengah harga.\nUntuk rombongan 10 orang atau lebih, mendapat potongan 100 yen per orang.\nHari Senin tutup. Namun, jika hari Senin adalah hari libur nasional, kebun binatang buka dan hari berikutnya tutup.\nDilarang memberi makan hewan.\nMinuman boleh dibawa masuk, tetapi bekal makanan harap dimakan di tempat istirahat di dalam area kebun binatang.",
+    "dari": "Kebun Binatang Sakura",
+    "catatan": ["※Dari bulan November sampai Februari, batas masuk terakhir adalah jam 3.30 sore.", "※Biaya parkir adalah 600 yen per hari."]
+  },
+  "penjelasan": "Kalimat soal:\n<jp>12月の火曜日に、動物園に入れるのは、何時までですか。</jp>\nArtinya: \"Pada hari Selasa bulan Desember, sampai jam berapa pengunjung bisa masuk ke kebun binatang?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>午後3時30分</jp>\nArtinya: \"Jam 3.30 sore.\"\nDi bagian catatan tertulis <jp>11月から2月までは、入れるのは午後3時30分までです。</jp> (\"Dari bulan November sampai Februari, batas masuk terakhir adalah jam 3.30 sore.\"). Karena bulan Desember termasuk dalam periode tersebut dan hari Selasa buka seperti biasa, pengunjung bisa masuk sampai jam 3.30 sore.\n\nJawaban lain:\n• <jp>午後4時30分</jp> : Artinya \"Jam 4.30 sore.\"\n• <jp>午後4時</jp> : Artinya \"Jam 4 sore.\"\n• <jp>午前9時30分</jp> : Artinya \"Jam 9.30 pagi.\""
 }
