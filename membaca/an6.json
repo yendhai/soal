@@ -1,17 +1,25 @@
 {
-  "label": ["Tanabata"],
+  "label": "Tanabata",
   "bacaan": {
     "jenis": "pengumuman",
     "judul": "七夕飾りコンクール",
     "isi": "みなみ商店街では、7月5日から7日まで七夕飾りのコンクールを行います。\n一番きれいだとおもった飾りに投票してください。\n投票箱は、商店街の真ん中にある案内所の前にあります。\n投票した人の中から、抽選で30名に商店街で使える1000円分の商品券をプレゼントします。\n結果は、7月10日にホームページで発表します。",
     "dari": "みなみ商店街"
   },
-  "pertanyaan": { "teks": "商品券をもらうことができるのは、どんな人ですか。" },
+  "pertanyaan": {
+    "teks": "商品券をもらうことができるのは、どんな人ですか。"
+  },
   "pilihan": [
     { "teks": "投票した人の中から選ばれた30人", "benar": true },
     { "teks": "投票した人全員", "benar": false },
     { "teks": "一番きれいな飾りを作った人", "benar": false },
     { "teks": "7月10日に案内所へ行った人", "benar": false }
   ],
-  "penjelasan": "Di pengumuman tertulis <jp>投票した人の中から、抽選で30名に商店街で使える1000円分の商品券をプレゼントします</jp>. Voucher belanja diberikan kepada 30 orang yang terpilih lewat undian dari peserta yang memberikan suara."
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Lomba Hiasan Tanabata",
+    "isi": "Di Jalan Pertokoan Minami, mulai 5 hingga 7 Juli akan diadakan lomba hiasan Tanabata.\nSilakan pilih hiasan yang menurut Anda paling indah.\nKotak suara berada di depan pusat informasi di tengah jalan pertokoan.\nDari orang-orang yang memberikan suara, akan dipilih 30 orang melalui undian untuk mendapatkan hadiah voucer belanja senilai 1.000 yen yang dapat digunakan di jalan pertokoan.\nHasilnya akan diumumkan di situs web pada tanggal 10 Juli.",
+    "dari": "Jalan Pertokoan Minami"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>商品券をもらうことができるのは、どんな人ですか。</jp>\nArtinya: \"Orang seperti apa yang bisa mendapatkan voucer belanja?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>投票した人の中から選ばれた30人</jp>\nArtinya: \"30 orang yang terpilih dari orang-orang yang memberikan suara.\"\nDi dalam pengumuman tertulis <jp>投票した人の中から、抽選で30名に商店街で使える1000円分の商品券をプレゼントします。</jp> (\"Dari orang-orang yang memberikan suara, akan dipilih 30 orang melalui undian untuk mendapatkan hadiah voucer belanja senilai 1.000 yen yang dapat digunakan di jalan pertokoan.\"). Jadi, voucer diberikan kepada 30 orang yang terpilih lewat undian dari peserta yang memberikan suara, bukan semua orang yang memilih.\n\nJawaban lain:\n• <jp>投票した人全員</jp> : Artinya \"Semua orang yang memberikan suara.\"\n• <jp>一番きれいな飾りを作った人</jp> : Artinya \"Orang yang membuat hiasan paling indah.\"\n• <jp>7月10日に案内所へ行った人</jp> : Artinya \"Orang yang pergi ke pusat informasi pada tanggal 10 Juli.\""
 }
