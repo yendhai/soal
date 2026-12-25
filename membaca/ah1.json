@@ -1,5 +1,5 @@
 {
-  "label": ["Gunung 1"],
+  "label": "Gunung 1",
   "bacaan": {
     "jenis": "tabel",
     "judul": "ふじみ山 登山コースの案内",
@@ -14,12 +14,28 @@
     "catatan": "※Cコースは、7月から9月だけ通れます。\n※山小屋に泊まる人は、1か月前までに予約してください。\n※下りは、のぼりの半分の時間で歩けます。",
     "isi": "ふじみ山には、3つのコースがあります。歩く時間は、のぼりの時間です。"
   },
-  "pertanyaan": { "teks": "5月に山小屋に泊まりたい人は、どのコースを選びますか。" },
+  "pertanyaan": {
+    "teks": "5月に山小屋に泊まりたい人は、どのコースを選びますか。"
+  },
   "pilihan": [
     { "teks": "Aコース", "benar": true },
     { "teks": "Bコース", "benar": false },
     { "teks": "Cコース", "benar": false },
     { "teks": "どのコースも泊まれない", "benar": false }
   ],
-  "penjelasan": "Jalur yang punya pondok adalah A dan C, tetapi <jp>Cコースは、7月から9月だけ通れます</jp>. Jadi pada bulan Mei yang bisa dipilih hanya jalur A."
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Panduan Jalur Pendakian Gunung Fujimi",
+    "tabel": {
+      "kepala": ["Jalur", "Waktu Jalan", "Tingkat Kesulitan", "Pondok Gunung"],
+      "baris": [
+        ["Jalur A", "3 jam", "Mudah", "Ada"],
+        ["Jalur B", "4 jam 30 menit", "Sedang", "Tidak ada"],
+        ["Jalur C", "6 jam", "Sulit", "Ada"]
+      ]
+    },
+    "catatan": "※Jalur C hanya bisa dilalui dari bulan Juli hingga September.\n※Bagi yang menginap di pondok gunung, harap memesan paling lambat 1 bulan sebelumnya.\n※Perjalanan turun dapat ditempuh dalam setengah waktu perjalanan naik.",
+    "isi": "Di Gunung Fujimi terdapat 3 jalur. Waktu jalan adalah waktu untuk perjalanan naik."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>5月に山小屋に泊まりたい人は、どのコースを選びますか。</jp>\nArtinya: \"Orang yang ingin menginap di pondok gunung pada bulan Mei memilih jalur yang mana?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>Aコース</jp>\nArtinya: \"Jalur A.\"\nPada tabel, jalur yang memiliki pondok gunung (<jp>山小屋</jp> : <jp>ある</jp>) ada dua, yaitu <jp>Aコース</jp> dan <jp>Cコース</jp>. Namun, di bagian catatan tertulis <jp>Cコースは、7月から9月だけ通れます。</jp> (\"Jalur C hanya bisa dilalui dari bulan Juli hingga September.\"). Oleh karena itu, pada bulan Mei yang bisa dipilih hanyalah <jp>Aコース</jp>.\n\nJawaban lain:\n• <jp>Bコース</jp> : Artinya \"Jalur B.\"\n• <jp>Cコース</jp> : Artinya \"Jalur C.\"\n• <jp>どのコースも泊まれない</jp> : Artinya \"Tidak bisa menginap di jalur mana pun.\""
 }
