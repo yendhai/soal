@@ -1,5 +1,5 @@
 {
-  "label": ["Obon"],
+  "label": "Obon",
   "bacaan": {
     "jenis": "tabel",
     "judul": "お盆期間のゴミ収集スケジュール",
@@ -15,12 +15,29 @@
     },
     "catatan": "※休みの日に出たゴミは、次の収集日まで家の中に置いてください。\n※8月17日（月）からは、いつものスケジュールに戻ります。"
   },
-  "pertanyaan": { "teks": "8月14日（金）に出せるゴミはどれですか。" },
+  "pertanyaan": {
+    "teks": "8月14日（金）に出せるゴミはどれですか。"
+  },
   "pilihan": [
     { "teks": "燃えないゴミ", "benar": true },
     { "teks": "燃えるゴミ", "benar": false },
     { "teks": "びん・かん", "benar": false },
     { "teks": "プラスチック", "benar": false }
   ],
-  "penjelasan": "Pada tabel baris <jp>燃えないゴミ</jp> tertulis <jp>8月14日（金）は通常通り</jp>. Pengambilan sampah tidak terbakar pada Jumat 14 Agustus tetap berjalan seperti biasa."
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Jadwal Pengangkutan Sampah Periode Obon",
+    "isi": "Selama periode Obon, hari pembuangan sampah berubah dari biasanya, harap diperhatikan.",
+    "tabel": {
+      "kepala": ["Jenis Sampah", "Hari Biasa", "Periode Obon (13/8–16/8)"],
+      "baris": [
+        ["Sampah yang bisa dibakar", "Senin & Kamis", "13 Agustus (Kamis) libur"],
+        ["Sampah yang tidak bisa dibakar", "Jumat ke-2", "14 Agustus (Jumat) seperti biasa"],
+        ["Plastik", "Rabu", "Tidak ada perubahan"],
+        ["Botol & kaleng", "Sabtu", "15 Agustus (Sabtu) libur"]
+      ]
+    },
+    "catatan": "※Sampah pada hari libur harap disimpan di dalam rumah sampai hari pengangkutan berikutnya.\n※Mulai 17 Agustus (Senin), jadwal kembali seperti biasa."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>8月14日（金）に出せるゴミはどれですか。</jp>\nArtinya: \"Sampah mana yang bisa dibuang pada tanggal 14 Agustus (Jumat)?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>燃えないゴミ</jp>\nArtinya: \"Sampah yang tidak bisa dibakar.\"\nPada tabel, baris <jp>燃えないゴミ</jp> tertulis <jp>8月14日（金）は通常通り</jp> (\"14 Agustus (Jumat) seperti biasa\"). Jadi, sampah yang dapat dibuang pada hari Jumat 14 Agustus adalah <jp>燃えないゴミ</jp>.\n\nJawaban lain:\n• <jp>燃えるゴミ</jp> : Artinya \"Sampah yang bisa dibakar.\"\n• <jp>びん・かん</jp> : Artinya \"Botol dan kaleng.\"\n• <jp>プラスチック</jp> : Artinya \"Plastik.\""
 }
