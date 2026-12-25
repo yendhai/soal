@@ -1,5 +1,5 @@
 {
-  "label": ["Apartemen 2"],
+  "label": "Apartemen 2",
   "bacaan": {
     "jenis": "surat",
     "tanggal": "4月2日",
@@ -8,12 +8,22 @@
     "isi": "いつもお世話になっております。\n403号室の田中です。\n3日前から、台所の水道の下から水がもれています。\n自分で直そうとしましたが、できませんでした。\n来週の月曜日と火曜日は、仕事で夜まで部屋にいません。\nですから、水曜日の午後に、見に来ていただけませんか。\nよろしくお願いいたします。",
     "dari": "田中より"
   },
-  "pertanyaan": { "teks": "田中さんは、いつ管理人に部屋に来てほしいですか。" },
+  "pertanyaan": {
+    "teks": "田中さんは、いつ管理人に部屋に来てほしいですか。"
+  },
   "pilihan": [
     { "teks": "月曜日の夜", "benar": false },
     { "teks": "火曜日の午後", "benar": false },
     { "teks": "水曜日の午後", "benar": true },
     { "teks": "3日前の午後", "benar": false }
   ],
-  "penjelasan": "Di surat tertulis <jp>水曜日の午後に、見に来ていただけませんか</jp>. Hari Senin dan Selasa Tanaka tidak ada di kamar sampai malam karena bekerja."
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "2 April",
+    "kepada": "Untuk Pengelola Sato",
+    "judul": "Tentang Kebocoran Air di Kamar",
+    "isi": "Terima kasih atas bantuan Anda selama ini.\nSaya Tanaka dari kamar 403.\nSejak 3 hari yang lalu, air bocor dari bawah keran dapur.\nSaya sudah mencoba memperbaikinya sendiri, tetapi tidak bisa.\nHari Senin dan Selasa minggu depan, saya tidak ada di kamar sampai malam karena bekerja.\nOleh karena itu, maukah Anda datang melihatnya pada Rabu siang?\nTerima kasih banyak.",
+    "dari": "Dari Tanaka"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>田中さんは、いつ管理人に部屋に来てほしいですか。</jp>\nArtinya: \"Kapan Tanaka ingin pengelola datang ke kamarnya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>水曜日の午後</jp>\nArtinya: \"Rabu siang.\"\nDi dalam surat tertulis <jp>ですから、水曜日の午後に、見に来ていただけませんか。</jp> (\"Oleh karena itu, maukah Anda datang melihatnya pada Rabu siang?\"). Hari Senin dan Selasa Tanaka tidak berada di kamar sampai malam karena bekerja (<jp>来週の月曜日と火曜日は、仕事で夜まで部屋にいません。</jp>), sehingga ia meminta pengelola datang pada Rabu siang.\n\nJawaban lain:\n• <jp>月曜日の夜</jp> : Artinya \"Senin malam.\"\n• <jp>火曜日の午後</jp> : Artinya \"Selasa siang.\"\n• <jp>3日前の午後</jp> : Artinya \"Siang 3 hari yang lalu.\""
 }
