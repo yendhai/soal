@@ -1,5 +1,5 @@
 {
-  "label": ["Musim panas"],
+  "label": ["Natsu.夏"],
   "pertanyaan": { "teks": "夏はプールで【水（　）】をします。\n（　）に入る漢字はどれですか。" },
   "pilihan": [
     { "teks": "泳", "benar": true },
