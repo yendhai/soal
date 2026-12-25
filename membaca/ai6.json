@@ -1,5 +1,5 @@
 {
-  "label": ["Gunung 2"],
+  "label": "Gunung 2",
   "bacaan": {
     "jenis": "tabel",
     "judul": "登山口から駅へのバス",
@@ -15,12 +15,29 @@
     "catatan": "※11月から3月までは、4番のバスはありません。\n※バス代は、大人400円、子ども200円です。",
     "isi": "登山口から駅まで帰るバスの時刻です。"
   },
-  "pertanyaan": { "teks": "12月の火曜日に、登山口から駅へ帰る一番遅いバスは、何時に駅に着きますか。" },
+  "pertanyaan": {
+    "teks": "12月の火曜日に、登山口から駅へ帰る一番遅いバスは、何時に駅に着きますか。"
+  },
   "pilihan": [
     { "teks": "15:00", "benar": false },
     { "teks": "16:30", "benar": true },
     { "teks": "18:00", "benar": false },
     { "teks": "12:30", "benar": false }
   ],
-  "penjelasan": "Selasa bukan akhir pekan, jadi bus 2 tidak jalan. Bus 4 tidak ada pada <jp>11月から3月まで</jp>, sehingga bus terakhir adalah bus 3 yang tiba pukul 16:30."
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Bus dari Pintu Masuk Pendakian ke Stasiun",
+    "tabel": {
+      "kepala": ["Bus", "Berangkat dari Pintu Masuk Pendakian", "Tiba di Stasiun", "Hari Operasi"],
+      "baris": [
+        ["No. 1", "12.00", "12.30", "Setiap hari"],
+        ["No. 2", "14.30", "15.00", "Sabtu, Minggu, Hari Libur"],
+        ["No. 3", "16.00", "16.30", "Setiap hari"],
+        ["No. 4", "17.30", "18.00", "Setiap hari"]
+      ]
+    },
+    "catatan": "※Dari bulan November sampai Maret, bus No. 4 tidak beroperasi.\n※Tarif bus adalah 400 yen untuk dewasa dan 200 yen untuk anak-anak.",
+    "isi": "Ini adalah jadwal bus pulang dari pintu masuk pendakian ke stasiun."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>12月の火曜日に、登山口から駅へ帰る一番遅いバスは、何時に駅に着きますか。</jp>\nArtinya: \"Pada hari Selasa bulan Desember, bus paling akhir untuk pulang dari pintu masuk pendakian ke stasiun tiba di stasiun jam berapa?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>16:30</jp>\nArtinya: \"Jam 16.30.\"\nDi bagian catatan tertulis <jp>11月から3月までは、4番のバスはありません。</jp> (\"Dari bulan November sampai Maret, bus No. 4 tidak beroperasi.\"), sehingga pada bulan Desember bus <jp>4番</jp> tidak ada. Selain itu, hari Selasa bukan akhir pekan atau hari libur sehingga bus <jp>2番</jp> juga tidak beroperasi. Maka bus paling akhir adalah bus <jp>3番</jp> yang berangkat pukul 16.00 dan tiba di stasiun (<jp>駅着</jp>) pukul 16.30.\n\nJawaban lain:\n• <jp>15:00</jp> : Artinya \"Jam 15.00.\"\n• <jp>18:00</jp> : Artinya \"Jam 18.00.\"\n• <jp>12:30</jp> : Artinya \"Jam 12.30.\""
 }
