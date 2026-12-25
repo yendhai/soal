@@ -1,5 +1,5 @@
 {
-  "label": ["Gunung 2"],
+  "label": "Gunung 2",
   "bacaan": {
     "jenis": "pengumuman",
     "judul": "ロープウェイ冬ダイヤのお知らせ",
@@ -7,12 +7,21 @@
     "dari": "さくら山ロープウェイ",
     "catatan": ["※65歳以上の方は、往復料金が1割引きになります。", "※4歳以下の子どもは、無料です。"]
   },
-  "pertanyaan": { "teks": "歩いて山に登って、ロープウェイで下りる大人は、いくら払いますか。" },
+  "pertanyaan": {
+    "teks": "歩いて山に登って、ロープウェイで下りる大人は、いくら払いますか。"
+  },
   "pilihan": [
     { "teks": "2000円", "benar": false },
     { "teks": "1200円", "benar": true },
     { "teks": "600円", "benar": false },
     { "teks": "1800円", "benar": false }
   ],
-  "penjelasan": "Di pengumuman tertulis <jp>下りだけ乗る場合も、片道の料金</jp>. Tarif sekali jalan untuk dewasa adalah 1200 yen."
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Jadwal Musim Dingin Kereta Gantung",
+    "isi": "Kereta gantung menuju puncak gunung akan menggunakan jadwal musim dingin mulai 1 November.\nJam operasionalnya dari jam 9 pagi sampai jam 4.30 sore, selesai 1 jam lebih awal dibandingkan musim panas.\nPerjalanan turun terakhir berangkat dari stasiun puncak pada jam 4.15 sore.\nNamun, pada hari berangin kencang atau bersalju, operasional dapat dihentikan. Jika hal itu terjadi, akan diumumkan di papan informasi elektronik stasiun.\nTarif pulang-pergi adalah 2.000 yen untuk dewasa dan 1.000 yen untuk anak-anak. Jika naik sekali jalan saja, 1.200 yen untuk dewasa dan 600 yen untuk anak-anak.\nJika mendaki dengan berjalan kaki dan hanya naik saat turun, dikenakan tarif sekali jalan.\nTempat parkir di stasiun kaki gunung gratis hingga 4 jam bagi penumpang kereta gantung.",
+    "dari": "Kereta Gantung Gunung Sakura",
+    "catatan": ["※Bagi yang berusia 65 tahun ke atas, tarif pulang-pergi mendapat diskon 10%.", "※Anak usia 4 tahun ke bawah gratis."]
+  },
+  "penjelasan": "Kalimat soal:\n<jp>歩いて山に登って、ロープウェイで下りる大人は、いくら払いますか。</jp>\nArtinya: \"Orang dewasa yang mendaki gunung dengan berjalan kaki lalu turun naik kereta gantung membayar berapa?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>1200円</jp>\nArtinya: \"1.200 yen.\"\nDi dalam pengumuman tertulis <jp>歩いて登って、下りだけ乗る場合も、片道の料金になります。</jp> (\"Jika mendaki dengan berjalan kaki dan hanya naik saat turun, dikenakan tarif sekali jalan.\") dan <jp>片道だけ乗る場合は、大人1200円、子ども600円です。</jp> (\"Jika naik sekali jalan saja, 1.200 yen untuk dewasa dan 600 yen untuk anak-anak.\"). Jadi, orang dewasa membayar 1.200 yen.\n\nJawaban lain:\n• <jp>2000円</jp> : Artinya \"2.000 yen.\"\n• <jp>600円</jp> : Artinya \"600 yen.\"\n• <jp>1800円</jp> : Artinya \"1.800 yen.\""
 }
