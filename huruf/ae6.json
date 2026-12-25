@@ -1,5 +1,5 @@
 {
-  "label": ["Musim panas"],
+  "label": ["Natsu.夏"],
   "pertanyaan": { "teks": "夏は（　）が長くて、夜の八時まで明るいです。" },
   "pilihan": [
     { "teks": "昼", "benar": true },
