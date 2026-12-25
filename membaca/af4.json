@@ -1,16 +1,23 @@
 {
-  "label": ["Kebun binatang 1"],
+  "label": "Kebun binatang",
   "bacaan": {
     "jenis": "teks",
     "judul": "動物園で働く友だち",
     "isi": "私の友だちのケンさんは、月に2回、さくら動物園でボランティアをしています。\nケンさんの仕事は、動物にえさをあげることではありません。お客さんに動物の説明をすることです。\n動物園には、毎日たくさんの子どもが来ますが、動物のことをよく知らない子が多いそうです。\nそこで、ケンさんは、わかりやすい絵を描いて、子どもたちに見せています。\n先月、ケンさんは、ある男の子に「ペンギンは、どうして空を飛べないの?」と聞かれました。\nケンさんは、すぐに答えられなかったので、家に帰ってから、本で調べました。\n次の週、その男の子にもう一度会って、調べたことを話すと、男の子はとても喜びました。\nケンさんは、「子どもの質問は、私にもいろいろ勉強になる」と言っています。"
   },
-  "pertanyaan": { "teks": "ケンさんのボランティアの仕事は何ですか。" },
+  "pertanyaan": {
+    "teks": "ケンさんのボランティアの仕事は何ですか。"
+  },
   "pilihan": [
     { "teks": "動物にえさをあげる", "benar": false },
     { "teks": "お客さんに動物の説明をする", "benar": true },
     { "teks": "子どもたちに絵を教える", "benar": false },
     { "teks": "動物園の入り口で切符を売る", "benar": false }
   ],
-  "penjelasan": "Di teks tertulis <jp>お客さんに動物の説明をすることです</jp>. Ia memberi makan hewan bukan tugasnya, dan menggambar hanya cara untuk menjelaskan."
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Teman yang Bekerja di Kebun Binatang",
+    "isi": "Teman saya, Ken, menjadi sukarelawan di Kebun Binatang Sakura dua kali sebulan.\nTugas Ken bukan memberi makan hewan, melainkan menjelaskan tentang hewan kepada para pengunjung.\nSetiap hari banyak anak datang ke kebun binatang, tetapi katanya banyak anak yang belum terlalu tahu tentang hewan.\nOleh karena itu, Ken menggambar ilustrasi yang mudah dipahami lalu menunjukkannya kepada anak-anak.\nBulan lalu, Ken ditanya oleh seorang anak laki-laki, \"Kenapa penguin tidak bisa terbang di langit?\"\nKarena tidak bisa langsung menjawab, sepulang ke rumah Ken mencarinya di buku.\nMinggu berikutnya, saat bertemu anak laki-laki itu lagi dan menceritakan hal yang sudah ia cari, anak itu sangat senang.\nKen berkata, \"Pertanyaan anak-anak juga menjadi bahan belajar yang beragam bagi saya.\""
+  },
+  "penjelasan": "Kalimat soal:\n<jp>ケンさんのボランティアの仕事は何ですか。</jp>\nArtinya: \"Apa tugas sukarelawan Ken?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>お客さんに動物の説明をする</jp>\nArtinya: \"Menjelaskan tentang hewan kepada para pengunjung.\"\nDi dalam teks tertulis <jp>ケンさんの仕事は、動物にえさをあげることではありません。お客さんに動物の説明をすることです。</jp> (\"Tugas Ken bukan memberi makan hewan, melainkan menjelaskan tentang hewan kepada para pengunjung.\"). Menggambar ilustrasi hanyalah cara untuk mempermudah penjelasannya kepada anak-anak.\n\nJawaban lain:\n• <jp>動物にえさをあげる</jp> : Artinya \"Memberi makan hewan.\"\n• <jp>子どもたちに絵を教える</jp> : Artinya \"Mengajar menggambar kepada anak-anak.\"\n• <jp>動物園の入り口で切符を売る</jp> : Artinya \"Menjual tiket di pintu masuk kebun binatang.\""
 }
