@@ -1,5 +1,5 @@
 {
-  "label": ["Kebun binatang 1"],
+  "label": "Kebun binatang",
   "bacaan": {
     "jenis": "tabel",
     "judul": "きょうのイベント",
@@ -16,12 +16,30 @@
     "catatan": "※雨の日は、サバンナ広場のイベントは中止です。\n※ふれあい広場は、小学生以下の子どもだけが入れます。\n※夜の動物園は、金曜日と土曜日だけです。",
     "isi": "きょうのイベントの時間と場所、料金です。"
   },
-  "pertanyaan": { "teks": "大人が一人で参加できて、お金がかかるイベントはどれですか。" },
+  "pertanyaan": {
+    "teks": "大人が一人で参加できて、お金がかかるイベントはどれですか。"
+  },
   "pilihan": [
     { "teks": "ウサギにさわる", "benar": false },
     { "teks": "夜の動物園", "benar": true },
     { "teks": "ライオンのごはん", "benar": false },
     { "teks": "ペンギンのえさやり", "benar": false }
   ],
-  "penjelasan": "Yang berbayar adalah <jp>ウサギにさわる</jp> dan <jp>夜の動物園</jp>. Tetapi catatan menyebut taman kelinci hanya untuk anak SD ke bawah, jadi orang dewasa hanya bisa ikut kebun binatang malam."
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Acara Hari Ini",
+    "tabel": {
+      "kepala": ["Acara", "Waktu", "Tempat", "Biaya"],
+      "baris": [
+        ["Memberi makan penguin", "11.00", "Gedung Penguin", "Gratis"],
+        ["Makan singa", "13.30", "Lapangan Sabana", "Gratis"],
+        ["Gajah mandi", "14.00", "Kandang Gajah", "Gratis"],
+        ["Menyentuh kelinci", "10.30–15.00", "Taman Interaksi", "200 yen"],
+        ["Kebun binatang malam", "18.00", "Gerbang Utama", "1.000 yen"]
+      ]
+    },
+    "catatan": "※Pada hari hujan, acara di Lapangan Sabana dibatalkan.\n※Taman Interaksi hanya boleh dimasuki anak usia SD ke bawah.\n※Kebun binatang malam hanya ada pada hari Jumat dan Sabtu.",
+    "isi": "Ini adalah waktu, tempat, dan biaya acara hari ini."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>大人が一人で参加できて、お金がかかるイベントはどれですか。</jp>\nArtinya: \"Acara mana yang bisa diikuti oleh orang dewasa sendirian dan berbayar?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>夜の動物園</jp>\nArtinya: \"Kebun binatang malam.\"\nPada tabel, acara yang berbayar ada dua, yaitu <jp>ウサギにさわる</jp> (200 yen) dan <jp>夜の動物園</jp> (1.000 yen). Namun, di bagian catatan tertulis <jp>ふれあい広場は、小学生以下の子どもだけが入れます。</jp> (\"Taman Interaksi hanya boleh dimasuki anak usia SD ke bawah.\"), sehingga orang dewasa tidak bisa ikut <jp>ウサギにさわる</jp>. Oleh karena itu, pilihan yang tepat adalah <jp>夜の動物園</jp>.\n\nJawaban lain:\n• <jp>ウサギにさわる</jp> : Artinya \"Menyentuh kelinci.\"\n• <jp>ライオンのごはん</jp> : Artinya \"Makan singa.\"\n• <jp>ペンギンのえさやり</jp> : Artinya \"Memberi makan penguin.\""
 }
