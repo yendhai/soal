@@ -1,5 +1,5 @@
 {
-  "label": ["Taman 1"],
+  "label": "Taman",
   "bacaan": {
     "jenis": "surat",
     "tanggal": "6月12日",
@@ -8,12 +8,22 @@
     "isi": "先週の土曜日の午後、さくら公園のベンチに、青い傘を忘れました。\n白い取っ手がついていて、名前のシールが付いています。\n3時ごろまで、池の近くのベンチにいました。\nもし見つかったら、連絡をいただけませんか。\n平日は夜7時まで電話に出られませんので、メールでお願いします。",
     "dari": "鈴木より"
   },
-  "pertanyaan": { "teks": "鈴木さんは、見つかったらどうしてほしいですか。" },
+  "pertanyaan": {
+    "teks": "鈴木さんは、見つかったらどうしてほしいですか。"
+  },
   "pilihan": [
     { "teks": "メールで連絡してほしい", "benar": true },
     { "teks": "夜7時前に電話してほしい", "benar": false },
     { "teks": "管理事務所に預けてほしい", "benar": false },
     { "teks": "家まで届けてほしい", "benar": false }
   ],
-  "penjelasan": "Di surat tertulis <jp>平日は夜7時まで電話に出られませんので、メールでお願いします</jp>. Jadi Suzuki ingin dihubungi lewat email."
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "12 Juni",
+    "kepada": "Kepada Seluruh Staf Kantor Pengelola Taman",
+    "judul": "Tentang Barang yang Tertinggal",
+    "isi": "Sabtu sore minggu lalu, saya meninggalkan payung biru di bangku Taman Sakura.\nPayungnya bergagang putih dan terdapat stiker nama.\nSampai sekitar jam 3, saya berada di bangku dekat kolam.\nJika ditemukan, maukah Anda menghubungi saya?\nKarena pada hari kerja saya tidak bisa mengangkat telepon sampai jam 7 malam, mohon hubungi melalui email.",
+    "dari": "Dari Suzuki"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>鈴木さんは、見つかったらどうしてほしいですか。</jp>\nArtinya: \"Jika barangnya ditemukan, Suzuki ingin pihak pengelola melakukan apa?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>メールで連絡してほしい</jp>\nArtinya: \"Ingin dihubungi melalui email.\"\nDi dalam surat tertulis <jp>もし見つかったら、連絡をいただけませんか。平日は夜7時まで電話に出られませんので、メールでお願いします。</jp> (\"Jika ditemukan, maukah Anda menghubungi saya? Karena pada hari kerja saya tidak bisa mengangkat telepon sampai jam 7 malam, mohon hubungi melalui email.\"). Jadi, Suzuki ingin dihubungi melalui email.\n\nJawaban lain:\n• <jp>夜7時前に電話してほしい</jp> : Artinya \"Ingin ditelepon sebelum jam 7 malam.\"\n• <jp>管理事務所に預けてほしい</jp> : Artinya \"Ingin dititipkan di kantor pengelola.\"\n• <jp>家まで届けてほしい</jp> : Artinya \"Ingin diantarkan sampai ke rumah.\""
 }
