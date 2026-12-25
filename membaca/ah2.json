@@ -1,5 +1,5 @@
 {
-  "label": ["Gunung 1"],
+  "label": "Gunung 1",
   "bacaan": {
     "jenis": "tabel",
     "judul": "ふじみ山 登山コースの案内",
@@ -14,12 +14,28 @@
     "catatan": "※Cコースは、7月から9月だけ通れます。\n※山小屋に泊まる人は、1か月前までに予約してください。\n※下りは、のぼりの半分の時間で歩けます。",
     "isi": "ふじみ山には、3つのコースがあります。歩く時間は、のぼりの時間です。"
   },
-  "pertanyaan": { "teks": "Bコースを下りるとき、どのぐらい時間がかかりますか。" },
+  "pertanyaan": {
+    "teks": "Bコースを下りるとき、どのぐらい時間がかかりますか。"
+  },
   "pilihan": [
     { "teks": "4時間30分", "benar": false },
     { "teks": "2時間15分", "benar": true },
     { "teks": "3時間", "benar": false },
     { "teks": "2時間", "benar": false }
   ],
-  "penjelasan": "Waktu naik jalur B adalah 4 jam 30 menit, dan catatan menyebut <jp>下りは、のぼりの半分の時間で歩けます</jp>. Setengahnya adalah 2 jam 15 menit."
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Panduan Jalur Pendakian Gunung Fujimi",
+    "tabel": {
+      "kepala": ["Jalur", "Waktu Jalan", "Tingkat Kesulitan", "Pondok Gunung"],
+      "baris": [
+        ["Jalur A", "3 jam", "Mudah", "Ada"],
+        ["Jalur B", "4 jam 30 menit", "Sedang", "Tidak ada"],
+        ["Jalur C", "6 jam", "Sulit", "Ada"]
+      ]
+    },
+    "catatan": "※Jalur C hanya bisa dilalui dari bulan Juli hingga September.\n※Bagi yang menginap di pondok gunung, harap memesan paling lambat 1 bulan sebelumnya.\n※Perjalanan turun dapat ditempuh dalam setengah waktu perjalanan naik.",
+    "isi": "Di Gunung Fujimi terdapat 3 jalur. Waktu jalan adalah waktu untuk perjalanan naik."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>Bコースを下りるとき、どのぐらい時間がかかりますか。</jp>\nArtinya: \"Saat menuruni Jalur B, kira-kira berapa lama waktu yang dibutuhkan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>2時間15分</jp>\nArtinya: \"2 jam 15 menit.\"\nPada tabel, waktu jalan naik untuk <jp>Bコース</jp> adalah <jp>4時間30分</jp> (4 jam 30 menit). Lalu, di bagian catatan tertulis <jp>下りは、のぼりの半分の時間で歩けます。</jp> (\"Perjalanan turun dapat ditempuh dalam setengah waktu perjalanan naik.\"). Jadi, setengah dari 4 jam 30 menit adalah 2 jam 15 menit.\n\nJawaban lain:\n• <jp>4時間30分</jp> : Artinya \"4 jam 30 menit.\"\n• <jp>3時間</jp> : Artinya \"3 jam.\"\n• <jp>2時間</jp> : Artinya \"2 jam.\""
 }
