@@ -1,17 +1,25 @@
 {
-  "label": ["Obon"],
+  "label": "Obon",
   "bacaan": {
     "jenis": "pengumuman",
     "judul": "お盆休みのお知らせ",
     "isi": "いつも当店をご利用いただき、ありがとうございます。\n誠に勝手ながら、8月13日（木）から8月16日（日）まで、お盆休みとさせていただきます。\n8月17日（月）からは、通常通り朝10時から営業いたします。\nお休みの間は、お電話での予約もできません。\nご不便をおかけしますが、よろしくお願いいたします。",
     "dari": "レストラン・さくら"
   },
-  "pertanyaan": { "teks": "このレストランで食事ができるのは、いつからですか。" },
+  "pertanyaan": {
+    "teks": "このレストランで食事ができるのは、いつからですか。"
+  },
   "pilihan": [
     { "teks": "8月17日の朝10時から", "benar": true },
     { "teks": "8月13日の朝10時から", "benar": false },
     { "teks": "8月16日の朝10時から", "benar": false },
     { "teks": "8月15日の朝から", "benar": false }
   ],
-  "penjelasan": "Di pengumuman tertulis <jp>8月17日（月）からは、通常通り朝10時から営業いたします</jp>. Restoran mulai buka kembali seperti biasa pada tanggal 17 Agustus pukul 10 pagi."
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Libur Obon",
+    "isi": "Terima kasih selalu mengunjungi restoran kami.\nMohon maaf, mulai 13 Agustus (Kamis) hingga 16 Agustus (Minggu), kami libur Obon.\nMulai 17 Agustus (Senin), kami beroperasi seperti biasa dari jam 10 pagi.\nSelama libur, reservasi melalui telepon juga tidak dapat dilakukan.\nMohon maaf atas ketidaknyamanannya, dan terima kasih atas pengertian Anda.",
+    "dari": "Restoran Sakura"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>このレストランで食事ができるのは、いつからですか。</jp>\nArtinya: \"Mulai kapan pengunjung bisa makan di restoran ini?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>8月17日の朝10時から</jp>\nArtinya: \"Mulai jam 10 pagi tanggal 17 Agustus.\"\nDi dalam pengumuman tertulis <jp>8月17日（月）からは、通常通り朝10時から営業いたします。</jp> (\"Mulai 17 Agustus (Senin), kami beroperasi seperti biasa dari jam 10 pagi.\"). Karena tanggal 13 sampai 16 Agustus libur, restoran baru buka kembali mulai 17 Agustus jam 10 pagi.\n\nJawaban lain:\n• <jp>8月13日の朝10時から</jp> : Artinya \"Mulai jam 10 pagi tanggal 13 Agustus.\"\n• <jp>8月16日の朝10時から</jp> : Artinya \"Mulai jam 10 pagi tanggal 16 Agustus.\"\n• <jp>8月15日の朝から</jp> : Artinya \"Mulai pagi tanggal 15 Agustus.\""
 }
