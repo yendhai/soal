@@ -1,5 +1,5 @@
 {
-  "label": ["Pabrik"],
+  "label": "Pabrik",
   "bacaan": {
     "jenis": "tabel",
     "judul": "社員食堂 ランチメニューのご案内",
@@ -15,12 +15,29 @@
     "catatan": "※社員証を見せると、どのメニューも1つにつき50円安くなります。\n※毎月20日は「食堂の日」なので、カレーライスだけ半額になります。ただし、社員証の割引とは一緒に使えません。",
     "isi": "工場の2階にある社員食堂のメニューと値段です。利用時間は11時30分から13時30分までです。"
   },
-  "pertanyaan": { "teks": "田中さんとサントスさんは、6月20日に社員証を見せて、カレーライスを1つと、日替わり定食を1つ買いました。2人で全部でいくらですか。" },
+  "pertanyaan": {
+    "teks": "田中さんとサントスさんは、6月20日に社員証を見せて、カレーライスを1つと、日替わり定食を1つ買いました。2人で全部でいくらですか。"
+  },
   "pilihan": [
     { "teks": "610円", "benar": false },
     { "teks": "660円", "benar": true },
     { "teks": "710円", "benar": false },
     { "teks": "820円", "benar": false }
   ],
-  "penjelasan": "Pada tanggal 20, kari menjadi setengah harga (<jp>カレーライスだけ半額になります</jp>) yaitu 210 yen tanpa diskon kartu karyawan. Paket harian mendapat potongan 50 yen dari <jp>社員証を見せると、どのメニューも1つにつき50円安くなります</jp> menjadi 450 yen, sehingga totalnya 660 yen."
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Informasi Menu Makan Siang Kantin Karyawan",
+    "tabel": {
+      "kepala": ["Menu", "Harga", "Hari Tersedia"],
+      "baris": [
+        ["Paket harian", "500 yen", "Setiap hari"],
+        ["Nasi kari", "420 yen", "Setiap hari"],
+        ["Ramen kecap asin", "480 yen", "Senin, Rabu, Jumat"],
+        ["Paket udon", "450 yen", "Selasa, Kamis"]
+      ]
+    },
+    "catatan": "※Jika menunjukkan kartu karyawan, semua menu mendapat potongan 50 yen per item.\n※Setiap tanggal 20 adalah \"Hari Kantin\", sehingga khusus nasi kari menjadi setengah harga. Namun, tidak dapat digabung dengan diskon kartu karyawan.",
+    "isi": "Ini adalah menu dan harga kantin karyawan di lantai 2 pabrik. Jam buka mulai 11.30 hingga 13.30."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>田中さんとサントスさんは、6月20日に社員証を見せて、カレーライスを1つと、日替わり定食を1つ買いました。2人で全部でいくらですか。</jp>\nArtinya: \"Pada tanggal 20 Juni, Tanaka dan Santos menunjukkan kartu karyawan lalu membeli 1 nasi kari dan 1 paket harian. Berapa total harga untuk mereka berdua?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>660円</jp>\nArtinya: \"660 yen.\"\nDi bagian catatan tertulis <jp>毎月20日は「食堂の日」なので、カレーライスだけ半額になります。ただし、社員証の割引とは一緒に使えません。</jp> (\"Setiap tanggal 20 adalah 'Hari Kantin', sehingga khusus nasi kari menjadi setengah harga. Namun, tidak dapat digabung dengan diskon kartu karyawan.\"). Jadi, harga <jp>カレーライス</jp> menjadi 420 ÷ 2 = 210 yen (tanpa potongan kartu karyawan). Sementara itu, <jp>日替わり定食</jp> mendapat potongan 50 yen (<jp>社員証を見せると、どのメニューも1つにつき50円安くなります。</jp>) menjadi 500 - 50 = 450 yen. Totalnya 210 + 450 = 660 yen.\n\nJawaban lain:\n• <jp>610円</jp> : Artinya \"610 yen.\"\n• <jp>710円</jp> : Artinya \"710 yen.\"\n• <jp>820円</jp> : Artinya \"820 yen.\""
 }
