@@ -1,16 +1,23 @@
 {
-  "label": ["Konbini 1"],
+  "label": "Konbini",
   "bacaan": {
     "jenis": "teks",
     "judul": "コンビニで働いて",
     "isi": "私は、去年の春から、家の近くのコンビニでアルバイトをしています。\n最初は、レジの使い方が難しくて、よく間違えました。\nお客さんに「早くしてください」と言われて、悲しくなったこともあります。\nでも、店長が「だれでも最初は同じだよ。ゆっくり覚えればいい」と言ってくれたので、やめないで続けました。\n今は、レジだけでなく、荷物を受け取ったり、コピーをしたりする仕事もできるようになりました。\nいちばん大変なのは、夜に弁当を並べる仕事です。商品が多いので、1時間ぐらいかかります。\nでも、いっしょに働いている先輩が、いつも親切に手伝ってくれます。\nこの仕事のおかげで、日本語が上手になったと思います。"
   },
-  "pertanyaan": { "teks": "「私」がアルバイトをやめないで続けた理由は何ですか。" },
+  "pertanyaan": {
+    "teks": "「私」がアルバイトをやめないで続けた理由は何ですか。"
+  },
   "pilihan": [
     { "teks": "店長がゆっくり覚えればいいと言ってくれたから", "benar": true },
     { "teks": "お客さんに早くしてくださいと言われたから", "benar": false },
     { "teks": "家からコンビニが近いから", "benar": false },
     { "teks": "給料がいいから", "benar": false }
   ],
-  "penjelasan": "Di teks tertulis <jp>店長が「だれでも最初は同じだよ。ゆっくり覚えればいい」と言ってくれたので、やめないで続けました</jp>. Kalimat pelanggan justru membuatnya sedih."
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Bekerja di Konbini",
+    "isi": "Sejak musim semi tahun lalu, saya bekerja paruh waktu di konbini dekat rumah.\nAwalnya, cara menggunakan mesin kasir terasa sulit sehingga saya sering melakukan kesalahan.\nSaya juga pernah merasa sedih karena dikatakan \"Tolong lebih cepat\" oleh pelanggan.\nNamun, karena manajer toko berkata, \"Siapa pun awalnya sama saja kok. Pelan-pelan saja menghafalnya,\" saya tidak berhenti dan tetap melanjutkannya.\nSekarang, bukan hanya kasir, saya juga sudah bisa menerima paket dan membantu fotokopi.\nPekerjaan yang paling berat adalah menata bento pada malam hari. Karena barangnya banyak, membutuhkan waktu sekitar 1 jam.\nNamun, senior yang bekerja bersama selalu membantu dengan ramah.\nBerkat pekerjaan ini, saya merasa bahasa Jepang saya menjadi lebih mahir."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「私」がアルバイトをやめないで続けた理由は何ですか。</jp>\nArtinya: \"Apa alasan 'saya' tidak berhenti dan tetap melanjutkan kerja paruh waktu?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>店長がゆっくり覚えればいいと言ってくれたから</jp>\nArtinya: \"Karena manajer toko mengatakan pelan-pelan saja menghafalnya.\"\nDi dalam teks tertulis <jp>でも、店長が「だれでも最初は同じだよ。ゆっくり覚えればいい」と言ってくれたので、やめないで続けました。</jp> (\"Namun, karena manajer toko berkata, 'Siapa pun awalnya sama saja kok. Pelan-pelan saja menghafalnya,' saya tidak berhenti dan tetap melanjutkannya.\"). Sementara itu, perkataan pelanggan justru membuatnya merasa sedih.\n\nJawaban lain:\n• <jp>お客さんに早くしてくださいと言われたから</jp> : Artinya \"Karena diminta lebih cepat oleh pelanggan.\"\n• <jp>家からコンビニが近いから</jp> : Artinya \"Karena konbini dekat dari rumah.\"\n• <jp>給料がいいから</jp> : Artinya \"Karena gajinya bagus.\""
 }
