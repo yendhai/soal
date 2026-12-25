@@ -1,5 +1,5 @@
 {
-  "label": ["Musim panas"],
+  "label": ["Natsu.夏"],
   "pertanyaan": { "teks": "のどがかわいたので、冷たい【みず】をのみました。\n【みず】を漢字で書くと、どれですか。" },
   "pilihan": [
     { "teks": "水", "benar": true },
