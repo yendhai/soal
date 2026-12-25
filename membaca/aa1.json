@@ -1,5 +1,5 @@
 {
-  "label": ["Apartemen 1"],
+  "label": "Apartemen 1",
   "bacaan": {
     "jenis": "surat",
     "tanggal": "3月15日",
@@ -8,12 +8,22 @@
     "isi": "お元気ですか。\n今度の土曜日に、新しいアパートに引っ越します。\n午前10時にトラックが来るので、ミラさんも手伝ってくれませんか。\n9時に新しいアパートの前に来てください。",
     "dari": "リーより"
   },
-  "pertanyaan": { "teks": "ミラさんは土曜日にどうしますか。" },
+  "pertanyaan": {
+    "teks": "ミラさんは土曜日にどうしますか。"
+  },
   "pilihan": [
     { "teks": "9時半に新しいアパートの前に行く", "benar": false },
     { "teks": "9時に新しいアパートの前に行く", "benar": true },
     { "teks": "10時に古い部屋に行く", "benar": false },
     { "teks": "9時に駅へトラックを迎えに行く", "benar": false }
   ],
-  "penjelasan": "Di surat tertulis <jp>9時に新しいアパートの前に来てください</jp>. Artinya Mira diminta datang ke depan apartemen baru jam 9, bukan jam 10 saat truk datang."
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "15 Maret",
+    "kepada": "Untuk Mira",
+    "judul": "Tentang Hari Pindahan",
+    "isi": "Apa kabar?\nHari Sabtu ini, saya akan pindah ke apartemen baru.\nKarena truk datang jam 10 pagi, maukah Mira juga membantu?\nTolong datang ke depan apartemen baru jam 9.",
+    "dari": "Dari Lee"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>ミラさんは土曜日にどうしますか。</jp>\nArtinya: \"Apa yang akan dilakukan Mira pada hari Sabtu?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>9時に新しいアパートの前に行く</jp>\nArtinya: \"Pergi ke depan apartemen baru pada jam 9.\"\nDi dalam surat tertulis <jp>9時に新しいアパートの前に来てください。</jp> (\"Tolong datang ke depan apartemen baru jam 9.\"). Jam 10 adalah waktu kedatangan truk (<jp>午前10時にトラックが来る</jp>), sedangkan Mira diminta datang lebih awal pada jam 9 ke depan apartemen baru.\n\nJawaban lain:\n• <jp>9時半に新しいアパートの前に行く</jp> : Artinya \"Pergi ke depan apartemen baru pada jam 9.30.\"\n• <jp>10時に古い部屋に行く</jp> : Artinya \"Pergi ke kamar lama pada jam 10.\"\n• <jp>9時に駅へトラックを迎えに行く</jp> : Artinya \"Pergi ke stasiun untuk menjemput truk pada jam 9.\""
 }
