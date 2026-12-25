@@ -1,5 +1,5 @@
 {
-  "label": ["Gunung 2"],
+  "label": "Gunung 2",
   "bacaan": {
     "jenis": "pengumuman",
     "judul": "ロープウェイ冬ダイヤのお知らせ",
@@ -7,12 +7,21 @@
     "dari": "さくら山ロープウェイ",
     "catatan": ["※65歳以上の方は、往復料金が1割引きになります。", "※4歳以下の子どもは、無料です。"]
   },
-  "pertanyaan": { "teks": "夏のロープウェイは、何時まで運転しますか。" },
+  "pertanyaan": {
+    "teks": "夏のロープウェイは、何時まで運転しますか。"
+  },
   "pilihan": [
     { "teks": "午後4時30分", "benar": false },
     { "teks": "午後5時", "benar": false },
     { "teks": "午後5時30分", "benar": true },
     { "teks": "午後6時", "benar": false }
   ],
-  "penjelasan": "Jadwal musim dingin berakhir pukul 16.30 dan <jp>夏より1時間早く終わります</jp>. Artinya jadwal musim panas berakhir pukul 17.30."
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Jadwal Musim Dingin Kereta Gantung",
+    "isi": "Kereta gantung menuju puncak gunung akan menggunakan jadwal musim dingin mulai 1 November.\nJam operasionalnya dari jam 9 pagi sampai jam 4.30 sore, selesai 1 jam lebih awal dibandingkan musim panas.\nPerjalanan turun terakhir berangkat dari stasiun puncak pada jam 4.15 sore.\nNamun, pada hari berangin kencang atau bersalju, operasional dapat dihentikan. Jika hal itu terjadi, akan diumumkan di papan informasi elektronik stasiun.\nTarif pulang-pergi adalah 2.000 yen untuk dewasa dan 1.000 yen untuk anak-anak. Jika naik sekali jalan saja, 1.200 yen untuk dewasa dan 600 yen untuk anak-anak.\nJika mendaki dengan berjalan kaki dan hanya naik saat turun, dikenakan tarif sekali jalan.\nTempat parkir di stasiun kaki gunung gratis hingga 4 jam bagi penumpang kereta gantung.",
+    "dari": "Kereta Gantung Gunung Sakura",
+    "catatan": ["※Bagi yang berusia 65 tahun ke atas, tarif pulang-pergi mendapat diskon 10%.", "※Anak usia 4 tahun ke bawah gratis."]
+  },
+  "penjelasan": "Kalimat soal:\n<jp>夏のロープウェイは、何時まで運転しますか。</jp>\nArtinya: \"Pada musim panas, kereta gantung beroperasi sampai jam berapa?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>午後5時30分</jp>\nArtinya: \"Jam 5.30 sore.\"\nDi dalam pengumuman tertulis <jp>運転時間は、午前9時から午後4時30分までで、夏より1時間早く終わります。</jp> (\"Jam operasionalnya dari jam 9 pagi sampai jam 4.30 sore, selesai 1 jam lebih awal dibandingkan musim panas.\"). Karena jadwal musim dingin selesai jam 4.30 sore dan 1 jam lebih awal daripada musim panas, berarti pada musim panas kereta gantung beroperasi sampai jam 5.30 sore.\n\nJawaban lain:\n• <jp>午後4時30分</jp> : Artinya \"Jam 4.30 sore.\"\n• <jp>午後5時</jp> : Artinya \"Jam 5 sore.\"\n• <jp>午後6時</jp> : Artinya \"Jam 6 sore.\""
 }
