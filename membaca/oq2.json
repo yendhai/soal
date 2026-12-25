@@ -1,17 +1,25 @@
 {
-  "label": ["Halte"],
+  "label": "Halte",
   "bacaan": {
     "jenis": "surat",
     "tanggal": "10月14日（水）",
     "judul": "バス停でのうれしいできごと",
     "isi": "今日の夕方、仕事の帰りに、いつものバス停でバスを待っていた。\n雨が急に強く降ってきたが、私はかさを会社に忘れてしまった。\nこのバス停には屋根がないので、ぬれながら10分ぐらい待っていた。\nすると、となりに立っていた女の人が、「よかったら、いっしょに入りませんか」と言って、かさに入れてくれた。\n話してみると、その人は私の家の近くにあるパン屋で働いていることがわかった。\nバスが来て、いっしょに乗り、同じ「みどり町」のバス停で降りた。\n降りるとき、その人は「かばんに小さいかさがあるから、これを使ってください」と言って、自分の折りたたみのかさを貸してくれた。\nあしたの朝、パン屋に行って、お礼を言いながらかさを返すつもりだ。"
   },
-  "pertanyaan": { "teks": "「私」は、あしたの朝、何をするつもりですか。" },
+  "pertanyaan": {
+    "teks": "「私」は、あしたの朝、何をするつもりですか。"
+  },
   "pilihan": [
     { "teks": "いつものバス停で、女の人に会ってかさを返す", "benar": false },
     { "teks": "パン屋に行って、借りたかさを返す", "benar": true },
     { "teks": "パン屋で、あたらしい折りたたみのかさを買う", "benar": false },
     { "teks": "「みどり町」のバス停で、忘れたかさをさがす", "benar": false }
   ],
-  "penjelasan": "Di kalimat terakhir buku harian tertulis <jp>あしたの朝、パン屋に行って、お礼を言いながらかさを返すつもりだ</jp>. Payung penulis sendiri tertinggal di kantor, bukan di halte."
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "14 Oktober (Rabu)",
+    "judul": "Kejadian Menyenangkan di Halte Bus",
+    "isi": "Sore hari ini, sepulang kerja, saya sedang menunggu bus di halte seperti biasa.\nHujan tiba-tiba turun deras, tetapi saya lupa membawa payung karena tertinggal di kantor.\nKarena halte bus ini tidak beratap, saya menunggu sekitar 10 menit sambil kehujanan.\nLalu, seorang perempuan yang berdiri di sebelah berkata, \"Kalau berkenan, maukah berbagi payung?\" dan mempersilakan saya masuk ke bawah payungnya.\nSetelah mengobrol, ternyata ia bekerja di toko roti dekat rumah saya.\nBus datang, kami naik bersama, lalu turun di halte yang sama, yaitu \"Midori-cho\".\nSaat turun, ia berkata, \"Di dalam tas ada payung kecil, pakailah ini,\" lalu meminjamkan payung lipatnya.\nBesok pagi, saya berencana pergi ke toko roti untuk mengembalikan payung sambil mengucapkan terima kasih."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「私」は、あしたの朝、何をするつもりですか。</jp>\nArtinya: \"Apa yang direncanakan 'saya' untuk dilakukan besok pagi?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>パン屋に行って、借りたかさを返す</jp>\nArtinya: \"Pergi ke toko roti dan mengembalikan payung yang dipinjam.\"\nDi kalimat terakhir tertulis <jp>あしたの朝、パン屋に行って、お礼を言いながらかさを返すつもりだ。</jp> (\"Besok pagi, saya berencana pergi ke toko roti untuk mengembalikan payung sambil mengucapkan terima kasih.\"). Jadi, besok pagi ia berencana pergi ke toko roti untuk mengembalikan payung yang dipinjam.\n\nJawaban lain:\n• <jp>いつものバス停で、女の人に会ってかさを返す</jp> : Artinya \"Bertemu perempuan itu di halte bus seperti biasa dan mengembalikan payung.\"\n• <jp>パン屋で、あたらしい折りたたみのかさを買う</jp> : Artinya \"Membeli payung lipat baru di toko roti.\"\n• <jp>「みどり町」のバス停で、忘れたかさをさがす</jp> : Artinya \"Mencari payung yang tertinggal di halte bus 'Midori-cho'.\""
 }
