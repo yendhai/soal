@@ -1,16 +1,23 @@
 {
-  "label": ["Stasiun 1"],
+  "label": "Stasiun",
   "bacaan": {
     "jenis": "teks",
     "judul": "駅で道を聞かれた日",
     "isi": "先週の土曜日、私は友達に会うために、大きい駅へ行きました。\nそこで、困っている外国人の男の人を見ました。\n男の人は、地図を見ながら、「空港行きの電車は、どこですか」と聞きました。\n私は、「空港行きは、3番線です。この階段を下りてください」と教えました。\n男の人は、「ありがとうございます」と言って、笑いました。\n私は、うれしかったです。\nでも、そのせいで、友達との約束の時間に、10分遅れてしまいました。\n次は、遅れないように、もっと早く家を出るつもりです。"
   },
-  "pertanyaan": { "teks": "「私」は、なぜ約束の時間に遅れましたか。" },
+  "pertanyaan": {
+    "teks": "「私」は、なぜ約束の時間に遅れましたか。"
+  },
   "pilihan": [
     { "teks": "外国人の男の人に道を教えたから", "benar": true },
     { "teks": "電車が止まったから", "benar": false },
     { "teks": "駅で道に迷ったから", "benar": false },
     { "teks": "男の人を空港まで送ったから", "benar": false }
   ],
-  "penjelasan": "Setelah menolong pria asing, tertulis <jp>そのせいで、友達との約束の時間に、10分遅れてしまいました</jp>. Jadi keterlambatan itu karena ia menunjukkan jalan."
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Hari Ketika Ditanya Arah di Stasiun",
+    "isi": "Sabtu minggu lalu, saya pergi ke stasiun besar untuk bertemu teman.\nDi sana, saya melihat seorang pria asing yang terlihat kebingungan.\nSambil melihat peta, pria itu bertanya, \"Kereta tujuan bandara di mana, ya?\"\nSaya memberi tahu, \"Tujuan bandara ada di jalur 3. Silakan turun lewat tangga ini.\"\nPria itu berkata, \"Terima kasih banyak,\" lalu tersenyum.\nSaya merasa senang.\nNamun, karena hal itu, saya terlambat 10 menit dari waktu janji dengan teman.\nLain kali, agar tidak terlambat, saya berencana berangkat dari rumah lebih awal."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「私」は、なぜ約束の時間に遅れましたか。</jp>\nArtinya: \"Mengapa 'saya' terlambat dari waktu janji?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>外国人の男の人に道を教えたから</jp>\nArtinya: \"Karena menunjukkan jalan kepada pria asing.\"\nSetelah menolong pria asing tersebut menunjukkan peron kereta tujuan bandara, di dalam teks tertulis <jp>でも、そのせいで、友達との約束の時間に、10分遅れてしまいました。</jp> (\"Namun, karena hal itu, saya terlambat 10 menit dari waktu janji dengan teman.\"). Jadi, keterlambatan itu disebabkan karena ia menunjukkan jalan kepada pria asing tersebut.\n\nJawaban lain:\n• <jp>電車が止まったから</jp> : Artinya \"Karena keretanya berhenti.\"\n• <jp>駅で道に迷ったから</jp> : Artinya \"Karena tersesat di stasiun.\"\n• <jp>男の人を空港まで送ったから</jp> : Artinya \"Karena mengantar pria itu sampai ke bandara.\""
 }
