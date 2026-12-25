@@ -1,5 +1,5 @@
 {
-  "label": ["Musim panas"],
+  "label": ["Natsu.夏"],
   "pertanyaan": { "teks": "学校は【なつやすみ】になりました。\n【なつやすみ】の漢字はどれですか。" },
   "pilihan": [
     { "teks": "夏休み", "benar": true },
