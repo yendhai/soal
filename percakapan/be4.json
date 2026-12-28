@@ -1,0 +1,11 @@
+{
+  "label": "Gunung",
+  "pertanyaan": "山の上は、天気が急に（　　）ことがありますから、レインコートを持って行ってください。",
+  "pilihan": [
+    { "teks": "変わって", "gambar": "", "benar": false },
+    { "teks": "変わる", "gambar": "", "benar": true },
+    { "teks": "変わり", "gambar": "", "benar": false },
+    { "teks": "変わろう", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>山の上は、天気が急に（　　）ことがありますから、レインコートを持って行ってください。</jp>\nArtinya: \"Karena di atas gunung cuaca kadang-kadang (...) mendadak, tolong bawa jas hujan.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>山の上は、天気が急に（変わる）ことがありますから、レインコートを持って行ってください。</jp>\nArtinya: \"Karena di atas gunung cuaca kadang-kadang (berubah) mendadak, tolong bawa jas hujan.\"\nArti pilihan: <jp>変わる</jp> berarti \"berubah\". Untuk menyatakan sesuatu yang kadang-kadang terjadi, pola yang benar adalah [kata kerja bentuk kamus] + <jp>ことがあります</jp>.\n\nJawaban lain (sama-sama perubahan bentuk dari kata kerja <jp>変わる</jp>):\n• <jp>変わって</jp>: Artinya \"berubah lalu...\". Bentuk <jp>て</jp> tidak dapat disambungkan secara langsung ke <jp>ことがあります</jp>.\n• <jp>変わり</jp>: Artinya \"berubah\" (akar bentuk <jp>ます</jp>). Bentuk ini tidak dapat diletakkan langsung di depan <jp>ことがあります</jp>.\n• <jp>変わろう</jp>: Artinya \"mari/ingin berubah\". Bentuk kehendak tidak dapat disambungkan ke <jp>ことがあります</jp>."
+}

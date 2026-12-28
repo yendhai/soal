@@ -1,0 +1,11 @@
+{
+  "label": "Barang kelupaan",
+  "pertanyaan": "パスポートを（　　）、かばんの中のポケットに入れました。",
+  "pilihan": [
+    { "teks": "なくさないように", "gambar": "", "benar": true },
+    { "teks": "なくすように", "gambar": "", "benar": false },
+    { "teks": "なくしたので", "gambar": "", "benar": false },
+    { "teks": "なくしたのに", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>パスポートを（　　）、かばんの中のポケットに入れました。</jp>\nArtinya: \"(...) paspor, saya memasukkannya ke saku di dalam tas.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>パスポートを（なくさないように）、かばんの中のポケットに入れました。</jp>\nArtinya: \"(Agar tidak menghilangkan) paspor, saya memasukkannya ke saku di dalam tas.\"\nArti pilihan: <jp>なくさないように</jp> berarti \"agar tidak menghilangkan\". Pola [kata kerja bentuk <jp>ない</jp>] + <jp>ように</jp> digunakan untuk menyatakan tujuan pencegahan agar hal yang tidak diinginkan tidak terjadi.\n\nJawaban lain (sama-sama kata kerja <jp>なくす</jp> dengan kata hubung klausa):\n• <jp>なくすように</jp>: Artinya \"agar menghilangkan\". Bentuk positif ini bertentangan dengan tujuan menyimpan paspor di tempat aman.\n• <jp>なくしたので</jp>: Artinya \"karena sudah menghilangkan\". Jika paspor sudah hilang, mustahil bisa dimasukkan ke saku tas.\n• <jp>なくしたのに</jp>: Artinya \"padahal sudah menghilangkan\". Sama-sama tidak logis karena paspor tidak mungkin dimasukkan jika sudah hilang."
+}

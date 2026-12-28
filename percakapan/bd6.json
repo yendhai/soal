@@ -1,0 +1,12 @@
+{
+  "label": "Barang kelupaan",
+  "situasi": "電車の中に黒いリュックを忘れてしまいました。駅員に届いているかどうか聞きたいです。駅員に何と言いますか。",
+  "pertanyaan": "何と言いますか。",
+  "pilihan": [
+    { "teks": "すみません、電車に黒いリュックを忘れたんですが、届けてもいいですか。", "gambar": "", "benar": false },
+    { "teks": "すみません、電車に黒いリュックを忘れたんですが、届いていませんか。", "gambar": "", "benar": true },
+    { "teks": "すみません、電車に黒いリュックを忘れたんですが、忘れてはいけませんか。", "gambar": "", "benar": false },
+    { "teks": "すみません、電車に黒いリュックを忘れたんですが、届かないでください。", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>電車の中に黒いリュックを忘れてしまいました。駅員に届いているかどうか聞きたいです。駅員に何と言いますか。</jp>\nArtinya: \"Ransel hitam Anda tertinggal di dalam kereta. Anda ingin bertanya kepada petugas stasiun apakah barang itu sudah diserahkan ke sana. Apa yang akan Anda katakan kepada petugas stasiun?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>すみません、電車に黒いリュックを忘れたんですが、届いていませんか。</jp>\nArtinya: \"Permisi, ransel hitam saya tertinggal di kereta, (apakah ada yang menyerahkannya ke sini)?\"\nArti pilihan: <jp>すみません、電車に黒いリュックを忘れたんですが、届いていませんか。</jp> berarti \"Permisi, saya meninggalkan ransel hitam di kereta, apakah belum sampai/diterima?\". Pola [penjelasan situasi] + <jp>んですが</jp> dilanjutkan pertanyaan negatif halus <jp>届いていませんか</jp> sangat tepat untuk menanyakan barang temuan kepada petugas.\n\nJawaban lain (sama-sama kalimat pembuka laporan kehilangan dengan akhiran berbeda):\n• <jp>すみません、電車に黒いリュックを忘れたんですが、届けてもいいですか。</jp>: Artinya \"...bolehkah saya menyerahkannya?\". Pola <jp>届けてもいいですか</jp> berarti meminta izin menyerahkan barang, bukan menanyakan barang hilang.\n• <jp>すみません、電車に黒いリュックを忘れたんですが、忘れてはいけませんか。</jp>: Artinya \"...tidak bolehkah saya melupakannya?\". Menanyakan larangan, tidak sesuai untuk mencari barang.\n• <jp>すみません、電車に黒いリュックを忘れたんですが、届かないでください。</jp>: Artinya \"...tolong jangan sampai/diterima.\". Kalimat larangan ini berlawanan dengan harapan agar barang ditemukan."
+}

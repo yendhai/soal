@@ -1,0 +1,11 @@
+{
+  "label": "Gunung",
+  "pertanyaan": "あした山へ登るので、今のうちに地図や水を（　　）。",
+  "pilihan": [
+    { "teks": "用意してしまいます", "gambar": "", "benar": false },
+    { "teks": "用意してみます", "gambar": "", "benar": false },
+    { "teks": "用意してあります", "gambar": "", "benar": false },
+    { "teks": "用意しておきます", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>あした山へ登るので、今のうちに地図や水を（　　）。</jp>\nArtinya: \"Karena besok akan mendaki gunung, selagi sekarang saya (...) peta dan air.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>あした山へ登るので、今のうちに地図や水を（用意しておきます）。</jp>\nArtinya: \"Karena besok akan mendaki gunung, selagi sekarang saya akan (menyiapkan terlebih dahulu) peta dan air.\"\nArti pilihan: <jp>用意しておきます</jp> berarti \"menyiapkan terlebih dahulu sebagai persiapan\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>おく</jp> tepat digunakan untuk tindakan persiapan sebelum kegiatan besok.\n\nJawaban lain (sama-sama kata kerja bantu setelah <jp>用意して</jp>):\n• <jp>用意してしまいます</jp>: Artinya \"akan terlanjur/tuntas menyiapkan\". Tidak menonjolkan makna persiapan untuk keperluan besok.\n• <jp>用意してみます</jp>: Artinya \"mencoba menyiapkan\". Kurang tepat karena menyiapkan air dan peta adalah persiapan wajib, bukan percobaan.\n• <jp>用意してあります</jp>: Artinya \"dalam keadaan sudah disiapkan\". Pola + <jp>ある</jp> memakai partikel <jp>が</jp> untuk hasil yang sudah ada, tidak cocok dengan partikel <jp>を</jp> dan <jp>今のうちに</jp>."
+}

@@ -1,0 +1,11 @@
+{
+  "label": "Gunung",
+  "pertanyaan": "天気がいい日に山の上へ（　　）、きれいな海が見えます。",
+  "pilihan": [
+    { "teks": "登ると", "gambar": "", "benar": true },
+    { "teks": "登るのに", "gambar": "", "benar": false },
+    { "teks": "登るまえに", "gambar": "", "benar": false },
+    { "teks": "登るために", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>天気がいい日に山の上へ（　　）、きれいな海が見えます。</jp>\nArtinya: \"(...) ke atas gunung pada hari yang cerah, laut yang indah terlihat.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>天気がいい日に山の上へ（登ると）、きれいな海が見えます。</jp>\nArtinya: \"(Kalau mendaki) ke atas gunung pada hari yang cerah, laut yang indah akan terlihat.\"\nArti pilihan: <jp>登ると</jp> berarti \"kalau/ketika mendaki\". Pola [kata kerja bentuk kamus] + <jp>と</jp> digunakan untuk menyatakan hasil yang pasti atau alami terjadi setiap kali syaratnya dilakukan.\n\nJawaban lain (sama-sama kata kerja <jp>登る</jp> dengan kata hubung klausa):\n• <jp>登るのに</jp>: Artinya \"padahal mendaki\". Menyatakan pertentangan, tidak cocok karena melihat laut indah adalah hasil yang diharapkan.\n• <jp>登るまえに</jp>: Artinya \"sebelum mendaki\". Tidak sesuai konteks karena pemandangan laut dilihat dari atas gunung.\n• <jp>登るために</jp>: Artinya \"demi mendaki\". Menyatakan tujuan untuk suatu usaha, tidak cocok diikuti hasil otomatis <jp>海が見えます</jp>."
+}

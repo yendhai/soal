@@ -1,0 +1,11 @@
+{
+  "label": "Gunung",
+  "pertanyaan": "山登りは少し（　　）、山の上の景色を見ると元気になります。",
+  "pilihan": [
+    { "teks": "疲れるので", "gambar": "", "benar": false },
+    { "teks": "疲れるために", "gambar": "", "benar": false },
+    { "teks": "疲れても", "gambar": "", "benar": true },
+    { "teks": "疲れるまえに", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>山登りは少し（　　）、山の上の景色を見ると元気になります。</jp>\nArtinya: \"Mendaki gunung sedikit (...), kalau melihat pemandangan dari atas gunung akan menjadi bersemangat.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>山登りは少し（疲れても）、山の上の景色を見ると元気になります。</jp>\nArtinya: \"(Meskipun) mendaki gunung sedikit (melelahkan), saat melihat pemandangan dari atas gunung saya menjadi bersemangat lagi.\"\nArti pilihan: <jp>疲れても</jp> berarti \"meskipun lelah\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>も</jp> digunakan untuk menyatakan syarat konsesif yang tidak menghalangi hasil positif di klausa berikutnya.\n\nJawaban lain (sama-sama kata kerja <jp>疲れる</jp> dengan kata hubung klausa):\n• <jp>疲れるので</jp>: Artinya \"karena lelah\". Menyatakan sebab-akibat, tidak masuk akal jika rasa lelah menjadi penyebab menjadi bersemangat.\n• <jp>疲れるために</jp>: Artinya \"demi lelah\". Menyatakan tujuan yang tidak masuk akal dalam konteks menikmati pemandangan.\n• <jp>疲れるまえに</jp>: Artinya \"sebelum lelah\". Tidak sesuai dengan konteks rasa lelah mendaki yang terbayar di puncak gunung."
+}

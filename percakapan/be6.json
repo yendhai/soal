@@ -1,0 +1,12 @@
+{
+  "label": "Gunung",
+  "situasi": "友達と一緒に山を登っています。少し疲れたので、ここで少し休みたいです。友達に何と言いますか。",
+  "pertanyaan": "何と言いますか。",
+  "pilihan": [
+    { "teks": "ちょっと疲れたから、ここで少し休まない？", "gambar": "", "benar": true },
+    { "teks": "ちょっと疲れたから、ここで少し休まないで。", "gambar": "", "benar": false },
+    { "teks": "ちょっと疲れたから、ここで少し休まなくてもいいよ。", "gambar": "", "benar": false },
+    { "teks": "ちょっと疲れたから、ここで少し休んであげるよ。", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>友達と一緒に山を登っています。少し疲れたので、ここで少し休みたいです。友達に何と言いますか。</jp>\nArtinya: \"Anda sedang mendaki gunung bersama teman. Karena agak lelah, Anda ingin beristirahat sebentar di sini. Apa yang akan Anda katakan kepada teman?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>ちょっと疲れたから、ここで少し休まない？</jp>\nArtinya: \"Karena agak lelah, (bagaimana kalau kita istirahat) sebentar di sini?\"\nArti pilihan: <jp>ちょっと疲れたから、ここで少し休まない？</jp> berarti \"Karena agak lelah, tidakkah kita istirahat sebentar di sini?\". Pola [kata kerja bentuk <jp>ない</jp>] + <jp>？</jp> adalah bentuk akrab dari <jp>～ませんか</jp> yang sangat alami untuk mengajak teman.\n\nJawaban lain (sama-sama kalimat kasual dengan kata kerja <jp>休む</jp>):\n• <jp>ちょっと疲れたから、ここで少し休まないで。</jp>: Artinya \"Karena agak lelah, jangan istirahat sebentar di sini.\". Pola [bentuk <jp>ない</jp>] + <jp>で</jp> adalah larangan, berlawanan dengan keinginan beristirahat.\n• <jp>ちょっと疲れたから、ここで少し休まなくてもいいよ。</jp>: Artinya \"Karena agak lelah, tidak perlu istirahat sebentar di sini, kok.\". Pola <jp>なくてもいい</jp> menyatakan tidak perlu, tidak sesuai situasi.\n• <jp>ちょっと疲れたから、ここで少し休んであげるよ。</jp>: Artinya \"Karena agak lelah, aku istirahat sebentar di sini untukmu, ya.\". Pola + <jp>あげる</jp> menyatakan melakukan sesuatu untuk orang lain, tidak wajar dipakai untuk beristirahat."
+}

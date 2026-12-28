@@ -1,0 +1,11 @@
+{
+  "label": "Barang kelupaan",
+  "pertanyaan": "電車に荷物を忘れてしまいました。降りるまえに、もっとよく（　　）。",
+  "pilihan": [
+    { "teks": "見なければよかったです", "gambar": "", "benar": false },
+    { "teks": "見てもいいです", "gambar": "", "benar": false },
+    { "teks": "見なくてもいいです", "gambar": "", "benar": false },
+    { "teks": "見ればよかったです", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>電車に荷物を忘れてしまいました。降りるまえに、もっとよく（　　）。</jp>\nArtinya: \"Barang bawaan saya tertinggal di kereta. Sebelum turun, (...) lebih teliti.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>電車に荷物を忘れてしまいました。降りるまえに、もっとよく（見ればよかったです）。</jp>\nArtinya: \"Barang bawaan saya tertinggal di kereta. Sebelum turun, (seharusnya saya melihat) dengan lebih teliti.\"\nArti pilihan: <jp>見ればよかったです</jp> berarti \"seharusnya melihat\". Pola [kata kerja bentuk <jp>ば</jp>] + <jp>よかったです</jp> digunakan untuk mengungkapkan penyesalan atas sesuatu yang tidak dilakukan sebelumnya.\n\nJawaban lain (sama-sama pola evaluasi dan izin dengan kata kerja <jp>見る</jp>):\n• <jp>見なければよかったです</jp>: Artinya \"seharusnya tidak melihat\". Bentuk negatif ini berlawanan dengan konteks penyesalan karena kurang teliti.\n• <jp>見てもいいです</jp>: Artinya \"boleh melihat\". Pola [bentuk <jp>て</jp>] + <jp>もいいです</jp> menyatakan izin, bukan penyesalan.\n• <jp>見なくてもいいです</jp>: Artinya \"tidak perlu melihat\". Menyatakan tidak ada keharusan, tidak cocok dengan konteks menyesal."
+}

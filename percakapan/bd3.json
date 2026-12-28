@@ -1,0 +1,11 @@
+{
+  "label": "Barang kelupaan",
+  "pertanyaan": "部屋の中をぜんぶ探した（　　）、車の鍵が見つかりません。",
+  "pilihan": [
+    { "teks": "ので", "gambar": "", "benar": false },
+    { "teks": "ために", "gambar": "", "benar": false },
+    { "teks": "のに", "gambar": "", "benar": true },
+    { "teks": "なら", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>部屋の中をぜんぶ探した（　　）、車の鍵が見つかりません。</jp>\nArtinya: \"(...) sudah mencari seluruh isi kamar, kunci mobil tidak ditemukan.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>部屋の中をぜんぶ探した（のに）、車の鍵が見つかりません。</jp>\nArtinya: \"(Padahal) saya sudah mencari ke seluruh isi kamar, kunci mobil tetap tidak ditemukan.\"\nArti pilihan: <jp>のに</jp> berarti \"padahal/meskipun\". Pola [bentuk biasa] + <jp>のに</jp> digunakan untuk menyatakan hasil yang mengecewakan atau bertentangan dengan usaha yang sudah dilakukan.\n\nJawaban lain (sama-sama kata hubung antarklausa):\n• <jp>ので</jp>: Artinya \"karena\". Menyatakan hubungan sebab-akibat, tidak logis jika mencari ke seluruh kamar menyebabkan kunci tidak ketemu.\n• <jp>ために</jp>: Artinya \"demi/untuk\". Menyatakan tujuan, tidak cocok setelah bentuk lampau <jp>探した</jp> dalam konteks kontras ini.\n• <jp>なら</jp>: Artinya \"kalau/jika\". Menyatakan pengandaian, bukan fakta pertentangan yang sedang dialami."
+}

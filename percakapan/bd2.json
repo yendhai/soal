@@ -1,0 +1,11 @@
+{
+  "label": "Barang kelupaan",
+  "pertanyaan": "かさがありません。さっき乗った電車の中に（　　）。",
+  "pilihan": [
+    { "teks": "忘れたかもしれません", "gambar": "", "benar": true },
+    { "teks": "忘れるつもりです", "gambar": "", "benar": false },
+    { "teks": "忘れなければなりません", "gambar": "", "benar": false },
+    { "teks": "忘れることにしました", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>かさがありません。さっき乗った電車の中に（　　）。</jp>\nArtinya: \"Payung saya tidak ada. Di dalam kereta yang baru saja saya naiki (...).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>かさがありません。さっき乗った電車の中に（忘れたかもしれません）。</jp>\nArtinya: \"Payung saya tidak ada. (Mungkin tertinggal) di dalam kereta yang baru saja saya naiki.\"\nArti pilihan: <jp>忘れたかもしれません</jp> berarti \"mungkin telah melupakan/meninggalkan\". Pola [kata kerja bentuk <jp>た</jp>] + <jp>かもしれません</jp> digunakan untuk menyatakan dugaan kemungkinan atas kejadian yang sudah berlalu.\n\nJawaban lain (sama-sama pola kalimat dengan kata kerja <jp>忘れる</jp>):\n• <jp>忘れるつもりです</jp>: Artinya \"bermaksud meninggalkan\". Pola <jp>つもりです</jp> menyatakan niat sengaja, tidak masuk akal untuk barang yang hilang.\n• <jp>忘れなければなりません</jp>: Artinya \"harus meninggalkan\". Menyatakan kewajiban, bertentangan dengan situasi kehilangan payung.\n• <jp>忘れることにしました</jp>: Artinya \"memutuskan untuk meninggalkan\". Menyatakan keputusan pribadi yang disengaja, tidak sesuai konteks."
+}

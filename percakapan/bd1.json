@@ -1,0 +1,11 @@
+{
+  "label": "Barang kelupaan",
+  "pertanyaan": "駅の近くで、大事な財布を（　　）。",
+  "pilihan": [
+    { "teks": "落としておきました", "gambar": "", "benar": false },
+    { "teks": "落としてしまいました", "gambar": "", "benar": true },
+    { "teks": "落としてみました", "gambar": "", "benar": false },
+    { "teks": "落としてありました", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>駅の近くで、大事な財布を（　　）。</jp>\nArtinya: \"Di dekat stasiun, saya (...) menjatuhkan dompet penting.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>駅の近くで、大事な財布を（落としてしまいました）。</jp>\nArtinya: \"Di dekat stasiun, saya (tidak sengaja menjatuhkan) dompet penting.\"\nArti pilihan: <jp>落としてしまいました</jp> berarti \"terlanjur/tidak sengaja menjatuhkan\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>しまう</jp> (bentuk lampau sopan: <jp>しまいました</jp>) digunakan untuk menyatakan penyesalan atas kejadian tidak sengaja seperti menjatuhkan dompet.\n\nJawaban lain (sama-sama kata kerja bantu setelah <jp>落として</jp>):\n• <jp>落としておきました</jp>: Artinya \"sudah menjatuhkan sebagai persiapan\". Pola [bentuk <jp>て</jp>] + <jp>おく</jp> menyatakan persiapan yang disengaja, tidak masuk akal untuk dompet penting.\n• <jp>落としてみました</jp>: Artinya \"mencoba menjatuhkan\". Pola [bentuk <jp>て</jp>] + <jp>みる</jp> menyatakan percobaan, tidak sesuai dengan konteks kehilangan dompet.\n• <jp>落としてありました</jp>: Artinya \"dalam keadaan sudah dijatuhkan\". Pola [bentuk <jp>て</jp>] + <jp>ある</jp> umumnya memakai partikel <jp>が</jp> untuk hasil tindakan sengaja, bukan kecelakaan."
+}

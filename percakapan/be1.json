@@ -1,0 +1,11 @@
+{
+  "label": "Gunung",
+  "pertanyaan": "この靴はとても軽くて、山道でも（　　）。",
+  "pilihan": [
+    { "teks": "歩きにくいです", "gambar": "", "benar": false },
+    { "teks": "歩きすぎます", "gambar": "", "benar": false },
+    { "teks": "歩きやすいです", "gambar": "", "benar": true },
+    { "teks": "歩きたいです", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>この靴はとても軽くて、山道でも（　　）。</jp>\nArtinya: \"Sepatu ini sangat ringan, dan di jalan gunung pun (...).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>この靴はとても軽くて、山道でも（歩きやすいです）。</jp>\nArtinya: \"Sepatu ini sangat ringan sehingga (mudah dipakai berjalan) bahkan di jalan gunung.\"\nArti pilihan: <jp>歩きやすいです</jp> berarti \"mudah dipakai berjalan\". Pola [kata kerja bentuk <jp>ます</jp> tanpa <jp>ます</jp>] + <jp>やすい</jp> menyatakan kemudahan saat digunakan, selaras dengan sifat positif <jp>とても軽くて</jp>.\n\nJawaban lain (sama-sama pola akhiran setelah bentuk <jp>ます</jp> dari <jp>歩く</jp>):\n• <jp>歩きにくいです</jp>: Artinya \"sulit dipakai berjalan\". Pola + <jp>にくい</jp> bertentangan dengan kelebihan sepatu yang ringan.\n• <jp>歩きすぎます</jp>: Artinya \"terlalu banyak berjalan\". Tidak cocok untuk menjelaskan kualitas benda <jp>この靴</jp>.\n• <jp>歩きたいです</jp>: Artinya \"ingin berjalan\". Pola + <jp>たい</jp> menyatakan keinginan manusia, bukan sifat sepatu."
+}
