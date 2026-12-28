@@ -1,0 +1,27 @@
+{
+  "label": "Perpustakaan",
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "4月15日（火）",
+    "kepada": "リン様",
+    "judul": "ご予約の本がご用意できました",
+    "isi": "いつもみどり市立図書館をご利用いただき、ありがとうございます。\nご予約いただいていた本「やさしい日本の歴史」がご用意できました。\n取り置き期限は、本日から7日後の4月22日（火）までとなっております。\n期限を過ぎますと、予約は自動的にキャンセルされますのでご注意ください。\nお受け取りの際は、利用者カードをお持ちのうえ、1階の予約本カウンターへお越しください。\n開館時間は、火曜日から金曜日は9時30分から19時まで、土曜日と日曜日は9時30分から17時までです。\nただし、毎週月曜日は休館日ですので、お気をつけください。\nご来館をお待ちしております。",
+    "dari": "みどり市立図書館"
+  },
+  "pertanyaan": { "teks": "リンさんが予約した本を取りに行くことができないのは、いつですか。" },
+  "pilihan": [
+    { "teks": "4月16日（水）の18時", "benar": false },
+    { "teks": "4月19日（土）の15時", "benar": false },
+    { "teks": "4月21日（月）の14時", "benar": true },
+    { "teks": "4月22日（火）の10時", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "15 April (Selasa)",
+    "kepada": "Yth. Sdr. Lin",
+    "judul": "Buku Pesanan Anda Telah Siap",
+    "isi": "Terima kasih selalu menggunakan Perpustakaan Kota Midori.\nBuku yang Anda pesan berjudul \"Sejarah Jepang Mudah\" telah siap diambil.\nBatas waktu penyimpanan adalah 7 hari sejak hari ini, yaitu hingga 22 April (Selasa).\nHarap diperhatikan bahwa jika melewati batas waktu, pesanan akan dibatalkan secara otomatis.\nSaat mengambil, harap membawa kartu anggota dan datang ke loket buku pesanan di lantai 1.\nJam buka adalah pukul 09.30 hingga 19.00 pada hari Selasa hingga Jumat, serta pukul 09.30 hingga 17.00 pada hari Sabtu dan Minggu.\nNamun, harap berhati-hati karena setiap hari Senin adalah hari tutup.\nKami menantikan kedatangan Anda.",
+    "dari": "Perpustakaan Kota Midori"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>リンさんが予約した本を取りに行くことができないのは、いつですか。</jp>\nArtinya: \"Kapankah Lin tidak bisa pergi mengambil buku yang dipesannya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>4月21日（月）の14時</jp>\nArtinya: \"Hari Senin, 21 April pukul 14.00.\"\nDi dalam surat tertulis <jp>ただし、毎週月曜日は休館日ですので、お気をつけください。</jp> (\"Namun, harap berhati-hati karena setiap hari Senin adalah hari tutup.\"). Jadi pada hari Senin, 21 April perpustakaan tutup.\n\nJawaban lain:\n• <jp>4月16日（水）の18時</jp> : Artinya \"Hari Rabu, 16 April pukul 18.00.\"\n• <jp>4月19日（土）の15時</jp> : Artinya \"Hari Sabtu, 19 April pukul 15.00.\"\n• <jp>4月22日（火）の10時</jp> : Artinya \"Hari Selasa, 22 April pukul 10.00.\""
+}

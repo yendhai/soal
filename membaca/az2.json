@@ -1,0 +1,41 @@
+{
+  "label": "Perpustakaan",
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "市立図書館 貸出ルール一覧",
+    "tabel": {
+      "kepala": ["資料の種類", "借りられる数", "貸出期間", "延長の可否"],
+      "baris": [
+        ["本・雑誌（最新号以外）", "10冊まで", "2週間", "1回のみ可（＋1週間）"],
+        ["新刊（新しい本）", "3冊まで", "1週間", "不可"],
+        ["CD・DVD", "3点まで", "1週間", "不可"],
+        ["漫画・絵本", "5冊まで", "1週間", "1回のみ可（＋1週間）"]
+      ]
+    },
+    "catatan": "※雑誌の最新号は、館内で読むだけで、借りることはできません。\n※次に予約している人がいる資料は、延長できません。",
+    "isi": "図書館のカードを持っている方が借りられる資料の数と期間です。資料の種類によって、延長できるかどうかが違います。"
+  },
+  "pertanyaan": { "teks": "次に予約している人がいないとき、延長して合計3週間借りられるのはどれですか。" },
+  "pilihan": [
+    { "teks": "本・雑誌（最新号以外）", "benar": true },
+    { "teks": "雑誌の最新号", "benar": false },
+    { "teks": "新刊（新しい本）", "benar": false },
+    { "teks": "漫画・絵本", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Daftar Aturan Peminjaman Perpustakaan Kota",
+    "tabel": {
+      "kepala": ["Jenis Koleksi", "Jumlah Maksimal", "Masa Pinjam", "Perpanjangan"],
+      "baris": [
+        ["Buku & Majalah (selain edisi terbaru)", "Hingga 10 buku", "2 minggu", "Boleh 1 kali (+1 minggu)"],
+        ["Buku Baru (Terbitan Baru)", "Hingga 3 buku", "1 minggu", "Tidak boleh"],
+        ["CD & DVD", "Hingga 3 buah", "1 minggu", "Tidak boleh"],
+        ["Komik & Buku Bergambar", "Hingga 5 buku", "1 minggu", "Boleh 1 kali (+1 minggu)"]
+      ]
+    },
+    "catatan": "※Majalah edisi terbaru hanya untuk dibaca di dalam gedung dan tidak dapat dipinjam.\n※Koleksi yang sudah dipesan oleh peminjam berikutnya tidak dapat diperpanjang.",
+    "isi": "Ini adalah jumlah dan masa pinjam koleksi bagi pemegang kartu perpustakaan. Tergantung jenis koleksinya, ada yang dapat diperpanjang dan ada yang tidak."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>次に予約している人がいないとき、延長して合計3週間借りられるのはどれですか。</jp>\nArtinya: \"Jika tidak ada orang berikutnya yang memesan, koleksi manakah yang bisa dipinjam total 3 minggu dengan perpanjangan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>本・雑誌（最新号以外）</jp>\nArtinya: \"Buku dan majalah (selain edisi terbaru).\"\nPada tabel, <jp>本・雑誌（最新号以外）</jp> memiliki masa pinjam <jp>2週間</jp> dan bisa diperpanjang <jp>1回のみ可（＋1週間）</jp>, sehingga totalnya 2 minggu + 1 minggu = 3 minggu. Sementara <jp>漫画・絵本</jp> total maksimalnya hanya 2 minggu (1 + 1 minggu).\n\nJawaban lain:\n• <jp>雑誌の最新号</jp> : Artinya \"Majalah edisi terbaru.\"\n• <jp>新刊（新しい本）</jp> : Artinya \"Buku baru (terbitan baru).\"\n• <jp>漫画・絵本</jp> : Artinya \"Komik dan buku bergambar.\""
+}

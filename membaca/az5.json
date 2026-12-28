@@ -1,0 +1,21 @@
+{
+  "label": "Perpustakaan",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "休日の図書館での勉強",
+    "isi": "私は日本語の試験に合格するために、毎週末、市内の図書館へ行って勉強しています。\n家だとついスマートフォンを見たり、テレビをつけたりしてしまって、なかなか集中できないからです。\n図書館の2階にある学習室はとても静かで、周りの人もみんな一生懸命勉強しているので、やる気が出ます。\nわからない言葉があったときも、すぐそばの棚から辞書や参考書を借りて調べられるのが便利です。\nただ、試験の時期や日曜日の午後は席がすぐいっぱいになってしまうので、私はいつも朝早く行くようにしています。\n学習室では食べ物を食べることは禁止されていますが、ふたが閉まるペットボトルや水筒の飲み物は持ち込めます。\n冷房や暖房もきいていて快適なのに、無料で使えるのは本当にありがたいと思います。\nこれからも図書館を上手に利用して、次の試験に合格したいです。"
+  },
+  "pertanyaan": { "teks": "書いた人は、なぜ休日に朝早く図書館へ行くようにしていますか。" },
+  "pilihan": [
+    { "teks": "日曜日の午後は図書館が閉まってしまうから", "benar": false },
+    { "teks": "試験の時期や日曜日の午後は席がすぐいっぱいになるから", "benar": true },
+    { "teks": "朝早く行くと辞書や参考書を無料でもらえるから", "benar": false },
+    { "teks": "朝の方が学習室で食べ物を食べやすいから", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Belajar di Perpustakaan pada Hari Libur",
+    "isi": "Agar lulus ujian bahasa Jepang, setiap akhir pekan saya pergi ke perpustakaan kota untuk belajar.\nHal itu karena jika di rumah saya tanpa sadar melihat ponsel pintar atau menyalakan televisi sehingga sulit berkonsentrasi.\nRuang belajar di lantai 2 perpustakaan sangat tenang, dan orang-orang di sekitar pun semuanya belajar dengan tekun sehingga saya menjadi bersemangat.\nKetika ada kata yang tidak dipahami pun, sangat praktis karena bisa langsung meminjam kamus atau buku referensi dari rak di dekat situ untuk mencarinya.\nHanya saja, karena saat musim ujian atau Minggu sore kursi cepat sekali penuh, saya selalu berusaha pergi pagi-pagi sekali.\nDi ruang belajar dilarang makan makanan, tetapi minuman dalam botol plastik atau termos yang tutupnya bisa ditutup rapat boleh dibawa masuk.\nSaya merasa sangat bersyukur karena tempatnya nyaman dengan pendingin dan pemanas ruangan, padahal bisa digunakan secara gratis.\nKe depannya saya ingin terus memanfaatkan perpustakaan dengan baik agar lulus ujian berikutnya."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>書いた人は、なぜ休日に朝早く図書館へ行くようにしていますか。</jp>\nArtinya: \"Mengapa penulis berusaha pergi ke perpustakaan pagi-pagi sekali pada hari libur?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>試験の時期や日曜日の午後は席がすぐいっぱいになるから</jp>\nArtinya: \"Karena saat musim ujian atau Minggu sore kursi cepat sekali penuh.\"\nDi dalam teks tertulis <jp>ただ、試験の時期や日曜日の午後は席がすぐいっぱいになってしまうので、私はいつも朝早く行くようにしています。</jp> (\"Hanya saja, karena saat musim ujian atau Minggu sore kursi cepat sekali penuh, saya selalu berusaha pergi pagi-pagi sekali.\").\n\nJawaban lain:\n• <jp>日曜日の午後は図書館が閉まってしまうから</jp> : Artinya \"Karena pada Minggu sore perpustakaan tutup.\"\n• <jp>朝早く行くと辞書や参考書を無料でもらえるから</jp> : Artinya \"Karena jika pergi pagi-pagi bisa mendapat kamus dan buku referensi gratis.\"\n• <jp>朝の方が学習室で食べ物を食べやすいから</jp> : Artinya \"Karena pagi hari lebih mudah makan di ruang belajar.\""
+}

@@ -1,0 +1,41 @@
+{
+  "label": "Salon",
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "ヘアサロン「ルミエール」料金表",
+    "tabel": {
+      "kepala": ["メニュー", "所要時間", "一般料金", "学生料金"],
+      "baris": [
+        ["カット（シャンプー込み）", "60分", "4,500円", "3,500円"],
+        ["カラー", "90分", "6,000円", "5,000円"],
+        ["パーマ", "120分", "7,500円", "6,500円"],
+        ["ヘッドスパ", "30分", "2,000円", "1,500円"]
+      ]
+    },
+    "catatan": "※初めてご利用の方は、どのメニューも合計金額から1,000円引きになります（ただし、ヘッドスパのみの場合は使えません）。\n※学生料金を使うには、会計のときに学生証を見せる必要があります。",
+    "isi": "当サロンの主なメニューの所要時間と料金です。カット以外のメニューにも、追加のシャンプー代はかかりません。"
+  },
+  "pertanyaan": { "teks": "初めてこのサロンを利用する学生が、学生証を見せて「カット」と「ヘッドスパ」を一緒に受けると、料金は全部でいくらですか。" },
+  "pilihan": [
+    { "teks": "3,500円", "benar": false },
+    { "teks": "4,000円", "benar": true },
+    { "teks": "5,000円", "benar": false },
+    { "teks": "5,500円", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Daftar Harga Salon Rambut \"Lumiere\"",
+    "tabel": {
+      "kepala": ["Menu", "Durasi", "Tarif Umum", "Tarif Pelajar"],
+      "baris": [
+        ["Potong Rambut (termasuk keramas)", "60 menit", "4.500 yen", "3.500 yen"],
+        ["Pewarnaan", "90 menit", "6.000 yen", "5.000 yen"],
+        ["Pengeritingan", "120 menit", "7.500 yen", "6.500 yen"],
+        ["Head Spa", "30 menit", "2.000 yen", "1.500 yen"]
+      ]
+    },
+    "catatan": "※Bagi pelanggan pertama kali, mendapat potongan 1.000 yen dari total harga untuk menu apa pun (namun tidak berlaku jika hanya head spa saja).\n※Untuk menggunakan tarif pelajar, perlu menunjukkan kartu pelajar saat pembayaran.",
+    "isi": "Ini adalah durasi dan tarif menu utama salon kami. Untuk menu selain potong rambut pun tidak dikenakan biaya keramas tambahan."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>初めてこのサロンを利用する学生が、学生証を見せて「カット」と「ヘッドスパ」を一緒に受けると、料金は全部でいくらですか。</jp>\nArtinya: \"Jika pelajar yang pertama kali menggunakan salon ini menunjukkan kartu pelajar dan mengambil layanan 'Potong Rambut' bersama 'Head Spa', berapa total biayanya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>4,000円</jp>\nArtinya: \"4.000 yen.\"\nTarif pelajar untuk <jp>カット</jp> adalah <jp>3,500円</jp> dan <jp>ヘッドスパ</jp> adalah <jp>1,500円</jp>, sehingga jumlahnya 5.000 yen. Karena pertama kali datang dan tidak hanya mengambil head spa, berlaku catatan <jp>初めてご利用の方は、どのメニューも合計金額から1,000円引きになります</jp>. Total akhirnya 5.000 yen - 1.000 yen = 4.000 yen.\n\nJawaban lain:\n• <jp>3,500円</jp> : Artinya \"3.500 yen.\"\n• <jp>5,000円</jp> : Artinya \"5.000 yen.\"\n• <jp>5,500円</jp> : Artinya \"5.500 yen.\""
+}

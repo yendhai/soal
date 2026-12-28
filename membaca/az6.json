@@ -1,0 +1,25 @@
+{
+  "label": "Perpustakaan",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "初夏の古本市（リサイクルフェア）のお知らせ",
+    "isi": "あおば市立図書館では、5月24日（土）の10時から15時まで、3階ホールで「古本市」を開きます。\n図書館で使わなくなった本や雑誌を、みなさまに無料でお分けします。\n小説、料理の本、子ども向けの絵本など、約2,000冊の本をご用意しています。\nお持ち帰りできるのは、お一人様10冊までとさせていただきます。\n事前の申し込みは必要ありませんので、当日そのまま会場へお越しください。\n会場には袋を用意していませんので、本を入れるエコバッグをお持ちください。\n本がなくなり次第、15時より早く終了する場合があります。",
+    "dari": "あおば市立図書館 イベント係",
+    "catatan": "※10時から11時までは、市内にお住まいの方のみ入場できます。11時からは市外の方もどなたでも入れます。"
+  },
+  "pertanyaan": { "teks": "市外に住んでいる人が、この古本市で本をもらいたいとき、何時から会場に入れますか。" },
+  "pilihan": [
+    { "teks": "9時30分から", "benar": false },
+    { "teks": "10時から", "benar": false },
+    { "teks": "11時から", "benar": true },
+    { "teks": "15時から", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Bazar Buku Bekas (Pameran Daur Ulang) Awal Musim Panas",
+    "isi": "Di Perpustakaan Kota Aoba, pada hari Sabtu, 24 Mei pukul 10.00 hingga 15.00, akan diadakan \"Bazar Buku Bekas\" di aula lantai 3.\nBuku dan majalah yang sudah tidak digunakan lagi di perpustakaan akan kami bagikan secara gratis kepada Anda semua.\nKami menyiapkan sekitar 2.000 buku seperti novel, buku masakan, dan buku bergambar untuk anak-anak.\nJumlah yang boleh dibawa pulang dibatasi maksimal 10 buku per orang.\nKarena tidak diperlukan pendaftaran sebelumnya, silakan langsung datang ke lokasi pada hari-H.\nKarena kantong tidak disediakan di lokasi, harap membawa tas belanja sendiri untuk memasukkan buku.\nApabila buku sudah habis, acara dapat berakhir lebih awal dari pukul 15.00.",
+    "dari": "Bagian Acara, Perpustakaan Kota Aoba",
+    "catatan": "※Dari pukul 10.00 hingga 11.00, hanya warga yang tinggal di dalam kota yang dapat masuk. Mulai pukul 11.00, warga luar kota maupun siapa saja dapat masuk."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>市外に住んでいる人が、この古本市で本をもらいたいとき、何時から会場に入れますか。</jp>\nArtinya: \"Jika orang yang tinggal di luar kota ingin mendapatkan buku di bazar buku bekas ini, mulai pukul berapa dapat masuk ke lokasi?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>11時から</jp>\nArtinya: \"Mulai pukul 11.00.\"\nMeskipun acara dibuka pukul 10.00, pada catatan tertulis <jp>10時から11時までは、市内にお住まいの方のみ入場できます。11時からは市外の方もどなたでも入れます。</jp> (\"Pukul 10.00–11.00 hanya untuk warga dalam kota; mulai pukul 11.00 warga luar kota maupun siapa saja boleh masuk.\").\n\nJawaban lain:\n• <jp>9時30分から</jp> : Artinya \"Mulai pukul 09.30.\"\n• <jp>10時から</jp> : Artinya \"Mulai pukul 10.00.\"\n• <jp>15時から</jp> : Artinya \"Mulai pukul 15.00.\""
+}

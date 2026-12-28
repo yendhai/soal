@@ -1,0 +1,21 @@
+{
+  "label": "Perpustakaan",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "自動貸出機の使い方",
+    "isi": "図書館では、カウンターに並ばずに、自分で本を借りられる自動貸出機があります。\nまず、画面の「借りる」というボタンにタッチしてください。\n次に、自分の利用者カードのバーコードを、機械の読み取り部分に当てます。\nそれから、借りたい本を読み取り台の上に置きます。一度に5冊まで重ねて置くことができます。\n画面に本の冊数とタイトルが表示されたら、間違いがないか確認して「完了」のボタンを押してください。\n最後に、返却日が書かれたレシートが出ますので、返却日を忘れないように必ず受け取ってください。\nただし、CDやDVDが付いている本は、自動貸出機では借りられないので、カウンターへ持って行ってください。\n機械の操作がわからないときは、近くにいる図書館のスタッフに声をかけてください。"
+  },
+  "pertanyaan": { "teks": "自動貸出機で借りることができないものは、どれですか。" },
+  "pilihan": [
+    { "teks": "一度に5冊まとめて借りる普通の本", "benar": false },
+    { "teks": "CDやDVDが付いている本", "benar": true },
+    { "teks": "利用者カードを使って借りる小説", "benar": false },
+    { "teks": "バーコードが付いている雑誌", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Cara Menggunakan Mesin Peminjaman Otomatis",
+    "isi": "Di perpustakaan tersedia mesin peminjaman otomatis agar Anda bisa meminjam buku sendiri tanpa mengantre di loket.\nPertama, sentuh tombol \"Pinjam\" pada layar.\nBerikutnya, arahkan kode batang kartu anggota Anda pada bagian pemindai mesin.\nSetelah itu, letakkan buku yang ingin dipinjam di atas meja pemindai. Anda dapat menumpuk hingga 5 buku sekaligus.\nSetelah jumlah buku dan judulnya muncul di layar, periksa apakah tidak ada kesalahan lalu tekan tombol \"Selesai\".\nTerakhir, struk bertuliskan tanggal pengembalian akan keluar, jadi pastikan mengambilnya agar tidak lupa tanggal pengembalian.\nNamun, buku yang disertai CD atau DVD tidak dapat dipinjam di mesin peminjaman otomatis, jadi bawalah ke loket.\nJika tidak mengerti cara mengoperasikan mesin, silakan panggil staf perpustakaan yang berada di dekat situ."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>自動貸出機で借りることができないものは、どれですか。</jp>\nArtinya: \"Manakah yang tidak dapat dipinjam menggunakan mesin peminjaman otomatis?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>CDやDVDが付いている本</jp>\nArtinya: \"Buku yang disertai CD atau DVD.\"\nDi dalam teks tertulis <jp>ただし、CDやDVDが付いている本は、自動貸出機では借りられないので、カウンターへ持って行ってください。</jp> (\"Namun, buku yang disertai CD atau DVD tidak dapat dipinjam di mesin peminjaman otomatis, jadi bawalah ke loket.\").\n\nJawaban lain:\n• <jp>一度に5冊まとめて借りる普通の本</jp> : Artinya \"Buku biasa yang dipinjam 5 buku sekaligus.\"\n• <jp>利用者カードを使って借りる小説</jp> : Artinya \"Novel yang dipinjam menggunakan kartu anggota.\"\n• <jp>バーコードが付いている雑誌</jp> : Artinya \"Majalah yang memiliki kode batang.\""
+}

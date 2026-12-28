@@ -1,0 +1,25 @@
+{
+  "label": "Perpustakaan",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "蔵書点検にともなう休館のお知らせ",
+    "isi": "中央市立図書館では、本の整理と確認（蔵書点検）のため、2月10日（火）から2月16日（月）まで休館します。\nこの7日間は、館内に入って本を読んだり借りたりすることはできません。\nすでに借りている本を返したい場合は、入り口の横にある「返却ポスト」に入れてください。\n返却ポストは休館中も24時間利用できます。\nただし、CDやDVD、他の図書館から取り寄せた本は、壊れやすいため返却ポストに入れないでください。\nこれらは、2月17日（火）以降に図書館が開いてから、カウンターへ直接お返しください。\nご不便をおかけしますが、ご協力をお願いいたします。",
+    "dari": "中央市立図書館",
+    "catatan": "※休館中も、インターネットでの本の予約や貸出期間の延長は利用できます。"
+  },
+  "pertanyaan": { "teks": "2月12日（木）に、図書館で借りたDVDを返したい人は、どうすればいいですか。" },
+  "pilihan": [
+    { "teks": "入り口の横にある返却ポストに入れる", "benar": false },
+    { "teks": "2月12日にカウンターへ直接持って行く", "benar": false },
+    { "teks": "2月17日（火）以降にカウンターへ直接返す", "benar": true },
+    { "teks": "インターネットで返却の手続きをする", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Tutup Sementara Sehubungan dengan Pemeriksaan Koleksi Buku",
+    "isi": "Di Perpustakaan Kota Pusat, untuk penataan dan pemeriksaan buku, gedung akan tutup mulai 10 Februari (Selasa) hingga 16 Februari (Senin).\nSelama 7 hari ini, pengunjung tidak dapat masuk ke dalam gedung untuk membaca atau meminjam buku.\nJika ingin mengembalikan buku yang sudah dipinjam, silakan masukkan ke dalam \"Kotak Pengembalian\" yang ada di samping pintu masuk.\nKotak pengembalian dapat digunakan 24 jam selama masa tutup pun.\nNamun, CD, DVD, serta buku yang didatangkan dari perpustakaan lain mudah rusak, jadi jangan dimasukkan ke kotak pengembalian.\nBarang-barang tersebut harap dikembalikan langsung ke loket setelah perpustakaan buka kembali mulai 17 Februari (Selasa).\nKami mohon maaf atas ketidaknyamanannya, dan terima kasih atas kerja sama Anda.",
+    "dari": "Perpustakaan Kota Pusat",
+    "catatan": "※Selama masa tutup pun, pemesanan buku dan perpanjangan masa pinjam melalui internet tetap dapat digunakan."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>2月12日（木）に、図書館で借りたDVDを返したい人は、どうすればいいですか。</jp>\nArtinya: \"Apa yang harus dilakukan orang yang ingin mengembalikan DVD pinjaman perpustakaan pada hari Kamis, 12 Februari?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>2月17日（火）以降にカウンターへ直接返す</jp>\nArtinya: \"Mengembalikan langsung ke loket mulai hari Selasa, 17 Februari ke atas.\"\nTanggal 12 Februari termasuk masa tutup (<jp>2月10日（火）から2月16日（月）まで休館</jp>), dan untuk DVD tertulis <jp>CDやDVD、他の図書館から取り寄せた本は、壊れやすいため返却ポストに入れないでください。これらは、2月17日（火）以降に図書館が開いてから、カウンターへ直接お返しください。</jp>.\n\nJawaban lain:\n• <jp>入り口の横にある返却ポストに入れる</jp> : Artinya \"Memasukkannya ke kotak pengembalian di samping pintu masuk.\"\n• <jp>2月12日にカウンターへ直接持って行く</jp> : Artinya \"Membawanya langsung ke loket pada 12 Februari.\"\n• <jp>インターネットで返却の手続きをする</jp> : Artinya \"Melakukan prosedur pengembalian melalui internet.\""
+}

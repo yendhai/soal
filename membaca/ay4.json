@@ -1,0 +1,21 @@
+{
+  "label": "Salon",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "日本の美容院を予約するときのポイント",
+    "isi": "日本の美容院は完全予約制の店が多いため、行く数日前にインターネットや電話で予約するのが一般的です。\n予約するときは、カットやカラーなどのメニューを選び、希望の日時を指定します。\nこのとき、特定の美容師（スタイリスト）を指名することもできます。\nただし、スタイリストを指名する場合は、500円くらいの指名料がかかる店が多いので、事前に確認しておきましょう。\nもし当日に予約の時間より15分以上遅れてしまうと、自動的にキャンセルになることがあるので気をつけてください。\n予定が変わってキャンセルや時間変更をしたいときは、遅くとも前日までに店へ連絡するのがマナーです。\n当日は、シャンプーやカットがしやすいように、首元が厚いパーカーやタートルネックは避けた方がいいです。\n少しのポイントを知っておけば、日本の美容院でも安心して利用できます。"
+  },
+  "pertanyaan": { "teks": "この文章によると、美容院でスタイリストを指名するとき、何を確認しておいた方がいいですか。" },
+  "pilihan": [
+    { "teks": "当日にメニューを変更できるかどうか", "benar": false },
+    { "teks": "指名料がかかるかどうか", "benar": true },
+    { "teks": "シャンプーが料金に含まれているかどうか", "benar": false },
+    { "teks": "15分遅れても大丈夫かどうか", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Poin Penting Saat Melakukan Reservasi Salon Rambut di Jepang",
+    "isi": "Karena banyak salon rambut di Jepang yang menerapkan sistem reservasi penuh, umumnya orang memesan melalui internet atau telepon beberapa hari sebelum pergi.\nSaat memesan, pilih menu seperti potong atau pewarnaan rambut, lalu tentukan tanggal dan jam yang diinginkan.\nPada saat ini, Anda juga bisa menunjuk penata rambut (stylist) tertentu.\nNamun, jika menunjuk stylist, banyak salon yang mengenakan biaya penunjukan sekitar 500 yen, jadi pastikan terlebih dahulu sebelumnya.\nHarap berhati-hati karena jika pada hari-H terlambat lebih dari 15 menit dari jam reservasi, reservasi dapat dibatalkan secara otomatis.\nJika jadwal berubah dan ingin membatalkan atau mengubah jam, tata kramanya adalah menghubungi salon paling lambat sehari sebelumnya.\nPada hari-H, agar mudah saat keramas dan potong rambut, sebaiknya hindari memakai hoodie atau baju berkerah tinggi yang tebal di bagian leher.\nJika mengetahui beberapa poin sederhana ini, Anda bisa menggunakan salon rambut di Jepang dengan tenang."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>この文章によると、美容院でスタイリストを指名するとき、何を確認しておいた方がいいですか。</jp>\nArtinya: \"Menurut teks ini, saat menunjuk stylist di salon rambut, apa yang sebaiknya dipastikan terlebih dahulu?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>指名料がかかるかどうか</jp>\nArtinya: \"Apakah dikenakan biaya penunjukan atau tidak.\"\nDi dalam teks tertulis <jp>ただし、スタイリストを指名する場合は、500円くらいの指名料がかかる店が多いので、事前に確認しておきましょう。</jp> (\"Namun, jika menunjuk stylist, banyak salon yang mengenakan biaya penunjukan sekitar 500 yen, jadi pastikan terlebih dahulu sebelumnya.\").\n\nJawaban lain:\n• <jp>当日にメニューを変更できるかどうか</jp> : Artinya \"Apakah bisa mengubah menu pada hari-H atau tidak.\"\n• <jp>シャンプーが料金に含まれているかどうか</jp> : Artinya \"Apakah keramas sudah termasuk dalam tarif atau tidak.\"\n• <jp>15分遅れても大丈夫かどうか</jp> : Artinya \"Apakah tidak masalah jika terlambat 15 menit.\""
+}

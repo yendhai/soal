@@ -1,0 +1,25 @@
+{
+  "label": "Salon",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "平日限定！リフレッシュキャンペーンのお知らせ",
+    "isi": "ビューティーサロンはなでは、6月1日から6月30日まで、平日限定のキャンペーンを行います。\n平日の10時から15時までの間に「カット（4,000円）」をご注文いただいたお客様に、通常1,500円の「トリートメント」を無料でサービスいたします。\n梅雨の時期に広がりやすい髪も、しっとりまとまります。\nさらに、当サロンの公式アプリから予約していただくと、お会計が10％引きになります。\n当サロンは毎週火曜日が定休日ですので、ご注意ください。\nお電話でも予約できますが、24時間使えるアプリ予約が便利です。\nみなさまのご予約をお待ちしております。",
+    "dari": "ビューティーサロン はな",
+    "catatan": "※アプリ予約の10％引きと、平日限定のトリートメント無料サービスは一緒に使えます。"
+  },
+  "pertanyaan": { "teks": "6月11日（水）の13時に、アプリから予約して「カット」と「トリートメント」を受けると、料金はいくらですか。" },
+  "pilihan": [
+    { "teks": "3,600円", "benar": true },
+    { "teks": "4,000円", "benar": false },
+    { "teks": "4,950円", "benar": false },
+    { "teks": "5,500円", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Kampanye Penyegaran Khusus Hari Kerja!",
+    "isi": "Di Beauty Salon Hana, mulai 1 Juni hingga 30 Juni, kami mengadakan kampanye khusus hari kerja.\nBagi pelanggan yang memesan \"Potong Rambut (4.000 yen)\" pada hari kerja antara pukul 10.00 hingga 15.00, kami memberikan layanan \"Perawatan Rambut (Treatment)\" yang biasanya seharga 1.500 yen secara gratis.\nRambut yang mudah mengembang pada musim hujan pun menjadi lembut dan rapi.\nLebih lanjut, jika Anda melakukan reservasi melalui aplikasi resmi salon kami, pembayaran mendapat potongan 10%.\nHarap diperhatikan bahwa salon kami tutup setiap hari Selasa.\nReservasi juga bisa melalui telepon, tetapi reservasi aplikasi yang aktif 24 jam lebih praktis.\nKami menantikan reservasi Anda semua.",
+    "dari": "Beauty Salon Hana",
+    "catatan": "※Potongan 10% reservasi aplikasi dan layanan perawatan rambut gratis khusus hari kerja dapat digunakan bersamaan."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>6月11日（水）の13時に、アプリから予約して「カット」と「トリートメント」を受けると、料金はいくらですか。</jp>\nArtinya: \"Jika melakukan reservasi lewat aplikasi untuk hari Rabu, 11 Juni pukul 13.00 dan mengambil 'Potong Rambut' serta 'Treatment', berapa biayanya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>3,600円</jp>\nArtinya: \"3.600 yen.\"\nRabu pukul 13.00 masuk dalam syarat <jp>平日の10時から15時まで</jp> sehingga <jp>トリートメント</jp> gratis (0 yen), dan hanya membayar <jp>カット（4,000円）</jp>. Karena reservasi lewat aplikasi dan sesuai catatan kedua promo bisa digabung, 4.000 yen didiskon <jp>10％引き</jp> (potongan 400 yen) menjadi 3.600 yen.\n\nJawaban lain:\n• <jp>4,000円</jp> : Artinya \"4.000 yen.\"\n• <jp>4,950円</jp> : Artinya \"4.950 yen.\"\n• <jp>5,500円</jp> : Artinya \"5.500 yen.\""
+}

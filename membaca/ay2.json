@@ -1,0 +1,23 @@
+{
+  "label": "Salon",
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "5月10日（土）",
+    "judul": "日本の美容院へ行った日記",
+    "isi": "今日は、日本に来てから初めて美容院で髪を切った。\n日本語で希望の髪型をうまく説明できるか少し不安だったので、スマートフォンに希望の髪型の写真を何枚か用意しておいた。\n店に入ると、スタッフの方が笑顔で迎えてくれて、最初に温かいお湯で丁寧にシャンプーをしてくれた。\nそのあと、美容師さんに写真を見せながら相談すると、前髪の長さも鏡を見ながら確認してくれた。\n髪を切っている間、日本の食べ物や季節の話で盛り上がって、とても楽しかった。\n最後に肩のマッサージもしてくれて、ドライヤーできれいに仕上げてもらった。\n写真と同じすてきな髪型になって、大満足だった。\n次は夏休み前に、またこの店でカラーもお願いしようと思う。"
+  },
+  "pertanyaan": { "teks": "「私」は、希望の髪型を美容師に伝えるために、何を準備しましたか。" },
+  "pilihan": [
+    { "teks": "髪型の名前をノートに書いておいた", "benar": false },
+    { "teks": "スマートフォンに希望の髪型の写真を用意しておいた", "benar": true },
+    { "teks": "雑誌を家から持って行った", "benar": false },
+    { "teks": "友達に一緒に行って説明してもらった", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "10 Mei (Sabtu)",
+    "judul": "Buku Harian Pergi ke Salon Rambut di Jepang",
+    "isi": "Hari ini, untuk pertama kalinya sejak datang ke Jepang saya memotong rambut di salon.\nKarena sedikit cemas apakah bisa menjelaskan model rambut yang diinginkan dengan baik dalam bahasa Jepang, saya menyiapkan beberapa foto gaya rambut yang diinginkan di ponsel pintar.\nSaat masuk toko, staf menyambut dengan senyuman dan pertama-tama mengeramas rambut saya dengan teliti menggunakan air hangat.\nSetelah itu, saat saya berkonsultasi sambil menunjukkan foto kepada penata rambut, beliau juga memastikan panjang poni sambil melihat cermin.\nSelama memotong rambut, obrolan tentang makanan Jepang dan musim sangat seru dan menyenangkan.\nDi akhir, bahu saya juga dipijat dan rambut dirapikan dengan pengering rambut.\nHasilnya menjadi gaya rambut yang bagus sama seperti di foto, sehingga saya sangat puas.\nLain kali sebelum libur musim panas, saya berniat meminta pewarnaan rambut juga di salon ini."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「私」は、希望の髪型を美容師に伝えるために、何を準備しましたか。</jp>\nArtinya: \"Apa yang disiapkan 'saya' untuk menyampaikan gaya rambut yang diinginkan kepada penata rambut?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>スマートフォンに希望の髪型の写真を用意しておいた</jp>\nArtinya: \"Menyiapkan foto gaya rambut yang diinginkan di ponsel pintar.\"\nDi dalam buku harian tertulis <jp>日本語で希望の髪型をうまく説明できるか少し不安だったので、スマートフォンに希望の髪型の写真を何枚か用意しておいた。</jp> (\"Karena sedikit cemas apakah bisa menjelaskan model rambut yang diinginkan dalam bahasa Jepang, saya menyiapkan beberapa foto gaya rambut di ponsel pintar.\").\n\nJawaban lain:\n• <jp>髪型の名前をノートに書いておいた</jp> : Artinya \"Menuliskan nama gaya rambut di buku catatan.\"\n• <jp>雑誌を家から持って行った</jp> : Artinya \"Membawa majalah dari rumah.\"\n• <jp>友達に一緒に行って説明してもらった</jp> : Artinya \"Meminta teman ikut pergi untuk menjelaskan.\""
+}
