@@ -1,0 +1,39 @@
+{
+  "label": "Pemandian Umum",
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "スーパー銭湯「ゆらり」入浴料金表",
+    "tabel": {
+      "kepala": ["区分", "平日", "土日祝", "サウナ追加料金"],
+      "baris": [
+        ["大人（中学生以上）", "850円", "950円", "＋300円"],
+        ["小学生", "400円", "450円", "利用不可"],
+        ["小学生未満", "無料", "無料", "利用不可"]
+      ]
+    },
+    "catatan": "※タオルセット（バスタオル・フェイスタオル）のレンタルは250円です（自分のタオルを持って来れば無料）。\n※毎月26日（「風呂の日」）は、平日でも土日祝でも大人の入浴料が700円になります。",
+    "isi": "いろいろなお風呂を楽しめるスーパー銭湯の料金表です。シャンプーとボディソープはお風呂場に置いてあります。"
+  },
+  "pertanyaan": { "teks": "10月26日（日）に、大人1人が自分のタオルを持って来て、お風呂とサウナを利用すると、全部でいくらですか。" },
+  "pilihan": [
+    { "teks": "700円", "benar": false },
+    { "teks": "1,000円", "benar": true },
+    { "teks": "1,250円", "benar": false },
+    { "teks": "1,500円", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Daftar Tarif Pemandian Umum Modern \"Yurari\"",
+    "tabel": {
+      "kepala": ["Kategori", "Hari Kerja", "Sabtu/Minggu/Libur", "Tambahan Sauna"],
+      "baris": [
+        ["Dewasa (SMP ke atas)", "850 yen", "950 yen", "+300 yen"],
+        ["SD", "400 yen", "450 yen", "Tidak tersedia"],
+        ["Di bawah usia SD", "Gratis", "Gratis", "Tidak tersedia"]
+      ]
+    },
+    "catatan": "※Sewa set handuk (handuk mandi & handuk wajah) 250 yen (gratis jika membawa handuk sendiri).\n※Setiap tanggal 26 (\"Hari Pemandian\"), baik hari kerja maupun Sabtu/Minggu/libur, tarif masuk dewasa menjadi 700 yen.",
+    "isi": "Ini adalah daftar tarif pemandian umum modern dengan berbagai jenis bak mandi. Sampo dan sabun mandi sudah disediakan di ruang mandi."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>10月26日（日）に、大人1人が自分のタオルを持って来て、お風呂とサウナを利用すると、全部でいくらですか。</jp>\nArtinya: \"Jika pada hari Minggu, 26 Oktober, 1 orang dewasa membawa handuk sendiri dan menggunakan pemandian serta sauna, berapa total biayanya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>1,000円</jp>\nArtinya: \"1.000 yen.\"\nKarena tanggal 26, berlaku catatan <jp>毎月26日（「風呂の日」）は、平日でも土日祝でも大人の入浴料が700円になります。</jp>. Handuk bawa sendiri (0 yen), lalu ditambah <jp>サウナ追加料金</jp> sebesar <jp>＋300円</jp>, sehingga totalnya 700 yen + 300 yen = 1.000 yen.\n\nJawaban lain:\n• <jp>700円</jp> : Artinya \"700 yen.\"\n• <jp>1,250円</jp> : Artinya \"1.250 yen.\"\n• <jp>1,500円</jp> : Artinya \"1.500 yen.\""
+}

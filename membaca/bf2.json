@@ -1,0 +1,21 @@
+{
+  "label": "Pemandian Umum",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "日本の銭湯での正しい入り方",
+    "isi": "日本の銭湯や温泉には、みんなで気持ちよく利用するための大切なマナーがあります。\nまず、入り口でくつをぬいで下駄箱に入れ、受付で入浴料を払います。\n次に、脱衣所で服を全部ぬいでロッカーに入れます。日本の銭湯では水着を着てはいけません。\nお風呂場に入ったら、いきなり湯船に入らず、まずは洗い場で石けんを使って体をきれいに洗いましょう。\n髪が長い人は、お湯に髪がつかないようにゴムなどで結んでおくのがマナーです。\n小さなタオルはお風呂場に持って入れますが、絶対に湯船のお湯の中に入れてはいけません。\n湯船につかっている間は、タオルを頭の上に乗せるか、湯船のふちに置いておきます。\n最後に、脱衣所の床をぬらさないように、お風呂場を出る前にタオルで体の水をよくふいてから戻りましょう。"
+  },
+  "pertanyaan": { "teks": "日本の銭湯で、湯船（お風呂）に入るときのマナーとして正しいものはどれですか。" },
+  "pilihan": [
+    { "teks": "水着を着たまま湯船に入る", "benar": false },
+    { "teks": "体を洗ってから入り、タオルは湯船の中に入れない", "benar": true },
+    { "teks": "タオルを湯船のお湯につけて体をふく", "benar": false },
+    { "teks": "体をぬらしたまま脱衣所へ戻る", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Cara Mandi yang Benar di Pemandian Umum Jepang",
+    "isi": "Di pemandian umum (sento) dan pemandian air panas Jepang, ada tata krama penting agar semua orang dapat menggunakannya dengan nyaman.\nPertama, lepas sepatu di pintu masuk dan simpan di rak sepatu, lalu bayar biaya masuk di resepsionis.\nBerikutnya, di ruang ganti lepas semua pakaian dan simpan di loker. Di pemandian umum Jepang tidak boleh memakai baju renang.\nSetelah masuk ruang mandi, jangan langsung masuk ke bak air panas, melainkan cucilah tubuh hingga bersih menggunakan sabun di tempat cuci badan terlebih dahulu.\nBagi yang berambut panjang, tata kramanya adalah mengikat rambut dengan karet agar tidak menyentuh air.\nHanduk kecil boleh dibawa masuk ke ruang mandi, tetapi sama sekali tidak boleh dimasukkan ke dalam air di bak.\nSelama berendam di bak, letakkan handuk di atas kepala atau di tepi bak.\nTerakhir, agar tidak membasahi lantai ruang ganti, lap air di tubuh dengan baik memakai handuk sebelum keluar dari ruang mandi."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>日本の銭湯で、湯船（お風呂）に入るときのマナーとして正しいものはどれですか。</jp>\nArtinya: \"Manakah tata krama yang benar saat masuk ke bak air panas di pemandian umum Jepang?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>体を洗ってから入り、タオルは湯船の中に入れない</jp>\nArtinya: \"Mencuci badan dulu sebelum masuk, dan tidak memasukkan handuk ke dalam bak air panas.\"\nDi dalam teks tertulis <jp>まずは洗い場で石けんを使って体をきれいに洗いましょう。</jp> dan <jp>小さなタオルはお風呂場に持って入れますが、絶対に湯船のお湯の中に入れてはいけません。</jp>.\n\nJawaban lain:\n• <jp>水着を着たまま湯船に入る</jp> : Artinya \"Masuk ke bak air panas sambil memakai baju renang.\"\n• <jp>タオルを湯船のお湯につけて体をふく</jp> : Artinya \"Mencelupkan handuk ke air bak untuk mengelap badan.\"\n• <jp>体をぬらしたまま脱衣所へ戻る</jp> : Artinya \"Kembali ke ruang ganti dalam keadaan badan masih basah.\""
+}

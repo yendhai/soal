@@ -1,0 +1,25 @@
+{
+  "label": "Pemandian Umum",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "冬至の「ゆず湯」と年末年始のご案内",
+    "isi": "いつも松の湯をご利用いただき、ありがとうございます。\n12月22日（月）の冬至の日には、いい香りのゆずをたくさん浮かべた「ゆず湯」を行います。\n営業時間は通常通り15時から23時まで（最終受付は22時30分）です。\n12月22日は特別に、小学生以下のお子さまは入浴料が無料になります。\nまた、当日17時までにご来店いただいた大人の方に、次回使える100円割引券をプレゼントします。\nなお、毎週木曜日は定休日ですが、1月1日（木・元日）は朝8時から14時まで「朝湯」として特別営業します。\n温かいお風呂で、寒い冬を元気に乗り切りましょう。",
+    "dari": "松の湯（銭湯）",
+    "catatan": "※100円割引券は、1月4日（日）から1月31日（土）まで使えます（12月22日当日には使えません）。"
+  },
+  "pertanyaan": { "teks": "12月22日（月）の16時に「松の湯」へ行った大人がもらえる100円割引券は、いつ使えますか。" },
+  "pilihan": [
+    { "teks": "12月22日の当日だけ", "benar": false },
+    { "teks": "1月1日の朝湯のとき", "benar": false },
+    { "teks": "1月4日から1月31日まで", "benar": true },
+    { "teks": "期限はなくいつでも使える", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Informasi \"Mandi Yuzu\" Titik Balik Musim Dingin dan Akhir/Awal Tahun",
+    "isi": "Terima kasih selalu mengunjungi Matsunoyu.\nPada hari titik balik musim dingin tanggal 22 Desember (Senin), kami akan mengadakan \"Mandi Yuzu\" dengan banyak buah jeruk yuzu harum yang diapungkan.\nJam buka seperti biasa pukul 15.00 hingga 23.00 (pendaftaran terakhir pukul 22.30).\nKhusus 22 Desember, anak-anak usia SD ke bawah mendapat tarif masuk gratis.\nSelain itu, bagi pengunjung dewasa yang datang sebelum pukul 17.00 pada hari tersebut, kami hadiahkan kupon diskon 100 yen untuk kunjungan berikutnya.\nSebagai informasi, setiap hari Kamis adalah hari tutup tetap, namun pada 1 Januari (Kamis, Hari Tahun Baru) kami buka khusus sebagai \"Mandi Pagi\" pukul 08.00 hingga 14.00.\nMari melewati musim dingin dengan bugar melalui pemandian yang hangat.",
+    "dari": "Matsunoyu (Pemandian Umum)",
+    "catatan": "※Kupon diskon 100 yen dapat digunakan mulai 4 Januari (Minggu) hingga 31 Januari (Sabtu) (tidak dapat digunakan pada hari 22 Desember itu sendiri)."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>12月22日（月）の16時に「松の湯」へ行った大人がもらえる100円割引券は、いつ使えますか。</jp>\nArtinya: \"Kapan kupon diskon 100 yen yang diterima orang dewasa yang datang ke 'Matsunoyu' pada Senin, 22 Desember pukul 16.00 dapat digunakan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>1月4日から1月31日まで</jp>\nArtinya: \"Dari 4 Januari sampai 31 Januari.\"\nPada bagian catatan tertulis <jp>100円割引券は、1月4日（日）から1月31日（土）まで使えます（12月22日当日には使えません）。</jp>.\n\nJawaban lain:\n• <jp>12月22日の当日だけ</jp> : Artinya \"Hanya pada hari 22 Desember itu saja.\"\n• <jp>1月1日の朝湯のとき</jp> : Artinya \"Saat mandi pagi tanggal 1 Januari.\"\n• <jp>期限はなくいつでも使える</jp> : Artinya \"Tidak ada batas waktu dan bisa dipakai kapan saja.\""
+}

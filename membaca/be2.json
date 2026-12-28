@@ -1,0 +1,41 @@
+{
+  "label": "Topan",
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "台風による市内施設の開館・運行予定（9月14日）",
+    "tabel": {
+      "kepala": ["施設・交通", "午前の予定", "午後の予定", "再開の目安"],
+      "baris": [
+        ["市営バス", "通常運行", "14時から運休", "15日の始発から"],
+        ["市民図書館", "9:30〜12:00", "休館", "15日の9:30から"],
+        ["市役所窓口", "通常通り", "15時まで営業", "15日の8:30から"],
+        ["市民体育館", "終日休館", "終日休館", "15日の13:00から"]
+      ]
+    },
+    "catatan": "※台風の進み方によっては、市営バスは14時より前に運休になることがあります。\n※市役所では、14日の16時から体育館を避難所として開放します。",
+    "isi": "9月14日（日）に台風が近づくため、市内の施設やバスの予定が変更になります。"
+  },
+  "pertanyaan": { "teks": "9月14日の14時30分に開いていて利用できるのは、どれですか。" },
+  "pilihan": [
+    { "teks": "市営バス", "benar": false },
+    { "teks": "市民図書館", "benar": false },
+    { "teks": "市役所窓口", "benar": true },
+    { "teks": "市民体育館", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Jadwal Operasional Fasilitas & Transportasi Kota Akibat Topan (14 September)",
+    "tabel": {
+      "kepala": ["Fasilitas / Transportasi", "Jadwal Pagi", "Jadwal Siang", "Perkiraan Buka Kembali"],
+      "baris": [
+        ["Bus Kota", "Beroperasi normal", "Berhenti mulai 14.00", "Mulai jadwal pertama tanggal 15"],
+        ["Perpustakaan Warga", "09.30–12.00", "Tutup", "Mulai 09.30 tanggal 15"],
+        ["Loket Balai Kota", "Seperti biasa", "Buka hingga 15.00", "Mulai 08.30 tanggal 15"],
+        ["Gedung Olahraga Warga", "Tutup seharian", "Tutup seharian", "Mulai 13.00 tanggal 15"]
+      ]
+    },
+    "catatan": "※Tergantung pergerakan topan, bus kota dapat berhenti beroperasi lebih awal dari pukul 14.00.\n※Balai kota membuka gedung olahraga sebagai tempat pengungsian mulai pukul 16.00 tanggal 14.",
+    "isi": "Karena topan mendekat pada Minggu, 14 September, jadwal fasilitas dan bus di dalam kota mengalami perubahan."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>9月14日の14時30分に開いていて利用できるのは、どれですか。</jp>\nArtinya: \"Manakah yang buka dan dapat digunakan pada 14 September pukul 14.30?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>市役所窓口</jp>\nArtinya: \"Loket Balai Kota.\"\nPada tabel, <jp>市役所窓口</jp> buka <jp>15時まで営業</jp>, sehingga pukul 14.30 masih buka. Sementara bus berhenti mulai 14.00, perpustakaan tutup siang, dan gedung olahraga tutup seharian (baru jadi tempat pengungsian pukul 16.00).\n\nJawaban lain:\n• <jp>市営バス</jp> : Artinya \"Bus kota.\"\n• <jp>市民図書館</jp> : Artinya \"Perpustakaan warga.\"\n• <jp>市民体育館</jp> : Artinya \"Gedung olahraga warga.\""
+}

@@ -1,0 +1,21 @@
+{
+  "label": "Pemandian Umum",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "日本の「銭湯」と「スーパー銭湯」の違い",
+    "isi": "日本では今でも公衆浴場がよく利用されており、大きく分けて「銭湯」と「スーパー銭湯」の2種類があります。\n昔ながらの「銭湯」は住宅街にあることが多く、都道府県ごとに料金が決められているため、500円前後と安めです。\n銭湯は普段のお風呂として気軽に利用する人が多く、石けんやシャンプーは自分で持って行くか、受付で買うことが一般的です。\n一方、「スーパー銭湯」は建物がとても広く、露天風呂やサウナなどいろいろな種類のお風呂がそろっています。\nまた、館内にレストランや広い休憩室、漫画コーナーなどがあり、休日に半日や1日ゆっくり過ごせます。\nスーパー銭湯の料金は800円から1,200円くらいと少し高めですが、シャンプーやボディソープは無料で置かれている店が多いです。\n平日の夜にさっと温まりたいときは銭湯、休日に家族や友達とのんびりしたいときはスーパー銭湯というように使い分ける人も増えています。\nどちらも日本の身近なお風呂文化を体験できる場所です。"
+  },
+  "pertanyaan": { "teks": "この文章によると、昔ながらの「銭湯」の特徴として合っているものはどれですか。" },
+  "pilihan": [
+    { "teks": "料金が安めで、石けんやシャンプーを自分で持って行くことが多い", "benar": true },
+    { "teks": "レストランや漫画コーナーがあって1日中過ごせる", "benar": false },
+    { "teks": "料金が1,200円くらいで、必ず露天風呂が付いている", "benar": false },
+    { "teks": "どの店でもシャンプーやタオルがすべて無料で使える", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Perbedaan \"Sento\" dan \"Super Sento\" di Jepang",
+    "isi": "Di Jepang sampai sekarang pun pemandian umum masih sering digunakan, dan secara garis besar ada 2 jenis yaitu \"Sento\" dan \"Super Sento\".\n\"Sento\" tradisional banyak berada di kawasan perumahan, dan karena tarifnya ditetapkan oleh masing-masing prefektur, harganya cukup murah sekitar 500 yen.\nBanyak orang menggunakan sento secara santai sebagai tempat mandi sehari-hari, dan umumnya membawa sabun serta sampo sendiri atau membelinya di resepsionis.\nSebaliknya, \"Super Sento\" bangunannya sangat luas dan memiliki berbagai jenis bak seperti pemandian terbuka dan sauna.\nSelain itu, di dalam gedung terdapat restoran, ruang istirahat luas, sudut komik, dan lainnya sehingga bisa bersantai setengah hari atau seharian pada hari libur.\nTarif Super Sento sedikit lebih mahal sekitar 800 hingga 1.200 yen, tetapi di banyak tempat sampo dan sabun mandi disediakan gratis.\nMakin banyak juga orang yang membedakannya: ke sento saat ingin cepat menghangatkan badan pada malam hari kerja, dan ke super sento saat ingin bersantai bersama keluarga atau teman pada hari libur.\nKeduanya adalah tempat untuk merasakan budaya mandi yang dekat dengan kehidupan sehari-hari Jepang."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>この文章によると、昔ながらの「銭湯」の特徴として合っているものはどれですか。</jp>\nArtinya: \"Menurut teks ini, manakah yang sesuai sebagai ciri khas 'Sento' tradisional?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>料金が安めで、石けんやシャンプーを自分で持って行くことが多い</jp>\nArtinya: \"Tarifnya cukup murah, dan sering kali membawa sabun serta sampo sendiri.\"\nDi dalam teks tertulis <jp>500円前後と安めです</jp> dan <jp>石けんやシャンプーは自分で持って行くか、受付で買うことが一般的です。</jp>. Adapun restoran, sudut komik, dan tarif 800–1.200 yen adalah ciri <jp>スーパー銭湯</jp>.\n\nJawaban lain:\n• <jp>レストランや漫画コーナーがあって1日中過ごせる</jp> : Artinya \"Ada restoran dan sudut komik sehingga bisa menghabiskan seharian.\"\n• <jp>料金が1,200円くらいで、必ず露天風呂が付いている</jp> : Artinya \"Tarifnya sekitar 1.200 yen dan selalu memiliki pemandian terbuka.\"\n• <jp>どの店でもシャンプーやタオルがすべて無料で使える</jp> : Artinya \"Di semua tempat, sampo dan handuk semuanya bisa dipakai gratis.\""
+}

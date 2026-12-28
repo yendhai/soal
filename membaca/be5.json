@@ -1,0 +1,21 @@
+{
+  "label": "Topan",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "日本で初めて体験した台風",
+    "isi": "去年の10月、日本に来て初めて大きな台風を体験しました。\n2日前からテレビのニュースで注意するように言っていましたが、私はそんなにひどくならないだろうと思っていました。\nところが、台風の前の日の夕方にスーパーへ行くと、パンやカップ麺、ペットボトルの水の棚がほとんど空になっていて驚きました。\nなんとか残っていたおにぎりと飲み物を買って帰り、その夜は家でおとなしく過ごしました。\n夜中になると、強い風と雨が窓をたたく大きな音がして、怖くてなかなか眠れませんでした。\n次の日の朝は午前10時まで電車が止まっていましたが、外を見ると雲一つない真っ青な空が広がっていてびっくりしました。\n会社の先輩から、台風が過ぎたあとにすごく晴れることを「台風一過」と言うと教えてもらいました。\nこの経験から、台風の予報が出たら2、3日前には食料を買っておくようにしています。"
+  },
+  "pertanyaan": { "teks": "書いた人が、台風の前の日の夕方にスーパーへ行って驚いたことは何ですか。" },
+  "pilihan": [
+    { "teks": "スーパーが台風のためもう閉まっていたこと", "benar": false },
+    { "teks": "パンやカップ麺、水の棚がほとんど空になっていたこと", "benar": true },
+    { "teks": "台風一過で外がとても晴れていたこと", "benar": false },
+    { "teks": "スーパーの食べ物の値段が高くなっていたこと", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Topan Pertama yang Saya Alami di Jepang",
+    "isi": "Bulan Oktober tahun lalu, saya mengalami topan besar untuk pertama kalinya sejak datang ke Jepang.\nSejak 2 hari sebelumnya berita TV sudah mengingatkan untuk berhati-hati, tetapi saya mengira tidak akan separah itu.\nNamun, ketika pergi ke supermarket sore hari sehari sebelum topan, saya terkejut karena rak roti, mi gelas, dan air botol plastik hampir seluruhnya kosong.\nSaya berhasil membeli onigiri dan minuman yang tersisa lalu pulang, dan malam itu saya tinggal dengan tenang di rumah.\nSaat tengah malam, suara keras angin kencang dan hujan yang menghantam jendela membuat saya takut sehingga sulit tidur.\nKeesokan paginya kereta berhenti sampai pukul 10.00 pagi, tetapi saat melihat keluar saya terkejut melihat langit biru cerah tanpa satu awan pun.\nSenior di kantor memberi tahu saya bahwa cuaca sangat cerah setelah topan berlalu disebut \"Taifu Ikka\".\nDari pengalaman ini, jika muncul prakiraan topan, saya membiasakan diri membeli makanan sejak 2 atau 3 hari sebelumnya."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>書いた人が、台風の前の日の夕方にスーパーへ行って驚いたことは何ですか。</jp>\nArtinya: \"Hal apa yang membuat penulis terkejut saat pergi ke supermarket sore hari sehari sebelum topan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>パンやカップ麺、水の棚がほとんど空になっていたこと</jp>\nArtinya: \"Rak roti, mi gelas, dan air hampir seluruhnya kosong.\"\nDi dalam teks tertulis <jp>台風の前の日の夕方にスーパーへ行くと、パンやカップ麺、ペットボトルの水の棚がほとんど空になっていて驚きました。</jp> (\"Ketika pergi ke supermarket sore hari sehari sebelum topan, saya terkejut karena rak roti, mi gelas, dan air botol plastik hampir seluruhnya kosong.\").\n\nJawaban lain:\n• <jp>スーパーが台風のためもう閉まっていたこと</jp> : Artinya \"Supermarket sudah tutup karena topan.\"\n• <jp>台風一過で外がとても晴れていたこと</jp> : Artinya \"Di luar sangat cerah karena cuaca cerah setelah topan.\"\n• <jp>スーパーの食べ物の値段が高くなっていたこと</jp> : Artinya \"Harga makanan di supermarket menjadi mahal.\""
+}

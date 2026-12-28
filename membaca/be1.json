@@ -1,0 +1,25 @@
+{
+  "label": "Topan",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "台風接近にともなう出勤ルールのお知らせ",
+    "isi": "明日、強い台風10号が近づく予報が出ています。\n安全のため、明日の出勤ルールを以下の通り決めます。\n午前7時の時点で、会社がある地域に「暴風警報」が出ている場合は、会社へ来ずに自宅待機としてください。\nその後、午前11時までに警報が解除された場合は、13時から出勤してください。\n午前11時を過ぎても警報が出続けている場合は、1日休みとします。\nなお、警報が解除されても、普段使っている電車が止まっているときは、必ず上司に連絡してから行動してください。\n無理をせず、安全を第一に行動しましょう。",
+    "dari": "総務部",
+    "catatan": "※在宅勤務ができる社員は、警報が出ている間も自宅で仕事をしてください。"
+  },
+  "pertanyaan": { "teks": "午前7時に暴風警報が出ていて、午前10時に警報が解除された場合、在宅勤務ができない社員はどうしますか（電車は動いています）。" },
+  "pilihan": [
+    { "teks": "すぐ会社へ出勤する", "benar": false },
+    { "teks": "13時から出勤する", "benar": true },
+    { "teks": "1日休みになる", "benar": false },
+    { "teks": "自宅で仕事をする", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Aturan Masuk Kerja Sehubungan dengan Mendekatnya Topan",
+    "isi": "Ada prakiraan bahwa Topan kuat No. 10 akan mendekat besok.\nDemi keselamatan, aturan masuk kerja besok ditetapkan sebagai berikut.\nJika pada pukul 07.00 pagi masih berlaku \"Peringatan Badai\" di wilayah kantor, harap tunggu di rumah tanpa datang ke kantor.\nSetelah itu, jika peringatan dicabut sebelum pukul 11.00 pagi, silakan masuk kerja mulai pukul 13.00.\nJika peringatan masih terus berlaku melewati pukul 11.00 pagi, diliburkan seharian.\nSebagai informasi, meskipun peringatan telah dicabut, apabila kereta yang biasa digunakan berhenti, pastikan menghubungi atasan terlebih dahulu sebelum bertindak.\nJangan memaksakan diri dan utamakan keselamatan.",
+    "dari": "Bagian Umum",
+    "catatan": "※Karyawan yang dapat bekerja dari rumah tetap bekerja di rumah selama peringatan berlaku."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>午前7時に暴風警報が出ていて、午前10時に警報が解除された場合、在宅勤務ができない社員はどうしますか（電車は動いています）。</jp>\nArtinya: \"Jika pada pukul 07.00 pagi berlaku peringatan badai lalu dicabut pada pukul 10.00 pagi, apa yang dilakukan karyawan yang tidak bisa bekerja dari rumah (kereta beroperasi)?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>13時から出勤する</jp>\nArtinya: \"Masuk kerja mulai pukul 13.00.\"\nPeringatan dicabut pukul 10.00 (sebelum pukul 11.00), sehingga berlaku aturan <jp>午前11時までに警報が解除された場合は、13時から出勤してください。</jp>.\n\nJawaban lain:\n• <jp>すぐ会社へ出勤する</jp> : Artinya \"Langsung masuk ke kantor saat itu juga.\"\n• <jp>1日休みになる</jp> : Artinya \"Menjadi libur seharian.\"\n• <jp>自宅で仕事をする</jp> : Artinya \"Bekerja di rumah.\""
+}

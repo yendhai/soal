@@ -1,0 +1,23 @@
+{
+  "label": "Pemandian Umum",
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "11月8日（土）",
+    "judul": "初めて町の銭湯へ行った日記",
+    "isi": "今日、日本人の友達に誘われて、家の近くにある昔ながらの銭湯へ初めて行った。\n最初は知らない人と一緒にお風呂に入るのが少しはずかしかったが、入ってみるとみんな自分のペースでリラックスしていた。\nお風呂場の壁には大きな富士山の絵が描かれていて、とても印象的だった。\n体を洗ってから広い湯船に入ると、お湯は少し熱めだったけれど、仕事の疲れがすっと消えていく感じがした。\nあわが出るジェットバスもあって、肩に当てるととても気持ちよかった。\nお風呂から出たあと、友達が休憩場所の冷蔵庫から冷たいビン牛乳を買っておごってくれた。\n体が温まったあとに飲む冷たい牛乳は、家で買う牛乳よりずっとおいしく感じた。\n料金も500円と安いので、また疲れた日に来ようと思う。"
+  },
+  "pertanyaan": { "teks": "「私」が銭湯に入ったあと、休憩場所で飲んだものは何ですか。" },
+  "pilihan": [
+    { "teks": "温かい緑茶", "benar": false },
+    { "teks": "冷たいビン牛乳", "benar": true },
+    { "teks": "冷たい麦茶", "benar": false },
+    { "teks": "オレンジジュース", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "8 November (Sabtu)",
+    "judul": "Buku Harian Pertama Kali Pergi ke Pemandian Umum Kota",
+    "isi": "Hari ini diajak teman orang Jepang, saya pergi untuk pertama kalinya ke pemandian umum tradisional di dekat rumah.\nAwalnya saya agak malu mandi bersama orang yang tidak dikenal, tetapi begitu masuk semua orang bersantai dengan ritme masing-masing.\nDi dinding ruang mandi tergambar lukisan besar Gunung Fuji yang sangat berkesan.\nSetelah mencuci badan lalu masuk ke bak air panas yang luas, airnya agak panas tetapi lelah bekerja terasa langsung hilang.\nAda juga bak jet bath yang mengeluarkan gelembung, dan terasa sangat nyaman saat diarahkan ke bahu.\nSetelah keluar dari pemandian, teman saya membelikan dan mentraktir susu botol kaca dingin dari kulkas di tempat istirahat.\nSusu dingin yang diminum setelah tubuh hangat terasa jauh lebih enak daripada susu yang dibeli di rumah.\nKarena biayanya juga murah yaitu 500 yen, saya berniat datang lagi di hari saat lelah."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「私」が銭湯に入ったあと、休憩場所で飲んだものは何ですか。</jp>\nArtinya: \"Apa yang diminum 'saya' di tempat istirahat setelah mandi di pemandian umum?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>冷たいビン牛乳</jp>\nArtinya: \"Susu botol kaca dingin.\"\nDi dalam buku harian tertulis <jp>お風呂から出たあと、友達が休憩場所の冷蔵庫から冷たいビン牛乳を買っておごってくれた。</jp> (\"Setelah keluar dari pemandian, teman saya membelikan dan mentraktir susu botol kaca dingin dari kulkas di tempat istirahat.\").\n\nJawaban lain:\n• <jp>温かい緑茶</jp> : Artinya \"Teh hijau hangat.\"\n• <jp>冷たい麦茶</jp> : Artinya \"Teh jelai (mugicha) dingin.\"\n• <jp>オレンジジュース</jp> : Artinya \"Jus jeruk.\""
+}

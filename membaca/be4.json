@@ -1,0 +1,21 @@
+{
+  "label": "Topan",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "台風が来る前に準備しておくこと",
+    "isi": "日本では夏から秋にかけて台風が多く来るため、事前の準備がとても大切です。\nまず、火や電気を使わずに食べられるパンや缶詰、そして飲み水を最低3日分用意しておきましょう。\n次に、断水したときにトイレを流せるように、お風呂に水をためておくと役に立ちます。\nまた、停電しても連絡が取れるように、スマートフォンやモバイルバッテリーを満タンに充電しておきます。\nさらに、市のハザードマップを見て、家の近くにある避難所の場所と安全な道を確認しておいてください。\n台風が近づいている間は、不要な外出は避けて家の中で過ごすのが基本です。\n特に、水が増えた川や波が高い海の様子を見に行くのは非常に危険ですので、絶対にやめてください。\n前の日までに準備を終わらせておけば、台風の日も落ち着いて行動できます。"
+  },
+  "pertanyaan": { "teks": "台風が来る前に、お風呂に水をためておくのは何のためですか。" },
+  "pilihan": [
+    { "teks": "停電しても温かいお風呂に入るため", "benar": false },
+    { "teks": "断水したときにトイレを流すため", "benar": true },
+    { "teks": "飲み水が足りなくなったときに飲むため", "benar": false },
+    { "teks": "台風が終わったあとベランダを洗うため", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Hal yang Perlu Disiapkan Sebelum Topan Datang",
+    "isi": "Karena di Jepang banyak topan datang dari musim panas hingga musim gugur, persiapan sebelumnya sangat penting.\nPertama, siapkan air minum dan makanan yang bisa dimakan tanpa api atau listrik seperti roti dan makanan kaleng minimal untuk 3 hari.\nBerikutnya, mengisi bak mandi dengan air akan berguna agar dapat menyiram toilet ketika aliran air terputus.\nSelain itu, isi daya ponsel pintar dan power bank hingga penuh agar tetap bisa berkomunikasi meskipun listrik padam.\nLebih lanjut, lihatlah peta bahaya (hazard map) dari kota untuk memastikan lokasi tempat pengungsian terdekat dan rute yang aman.\nSelama topan mendekat, pada dasarnya hindari keluar rumah yang tidak perlu dan tetaplah berada di dalam rumah.\nTerutama pergi melihat kondisi sungai yang airnya naik atau laut berombak tinggi sangat berbahaya, jadi sama sekali jangan dilakukan.\nJika menyelesaikan persiapan paling lambat sehari sebelumnya, Anda dapat bertindak dengan tenang pada hari topan."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>台風が来る前に、お風呂に水をためておくのは何のためですか。</jp>\nArtinya: \"Untuk apakah menampung air di bak mandi sebelum topan datang?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>断水したときにトイレを流すため</jp>\nArtinya: \"Untuk menyiram toilet ketika aliran air terputus.\"\nDi dalam teks tertulis <jp>次に、断水したときにトイレを流せるように、お風呂に水をためておくと役に立ちます。</jp> (\"Berikutnya, mengisi bak mandi dengan air akan berguna agar dapat menyiram toilet ketika aliran air terputus.\").\n\nJawaban lain:\n• <jp>停電しても温かいお風呂に入るため</jp> : Artinya \"Agar tetap bisa mandi air hangat meskipun listrik padam.\"\n• <jp>飲み水が足りなくなったときに飲むため</jp> : Artinya \"Untuk diminum ketika air minum kurang.\"\n• <jp>台風が終わったあとベランダを洗うため</jp> : Artinya \"Untuk mencuci balkon setelah topan selesai.\""
+}

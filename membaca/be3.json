@@ -1,0 +1,27 @@
+{
+  "label": "Topan",
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "9月2日（火）",
+    "kepada": "入居者のみなさま",
+    "judul": "台風接近に伴うお願い",
+    "isi": "天気予報によると、明日の夜（9月3日）に大型の台風がこの地域に近づく見込みです。\n強い風による事故を防ぐため、入居者のみなさまにお願いがあります。\nまず、ベランダに置いてある物干し竿、植木鉢、サンダルなどは、飛ばされないように必ず室内に入れてください。\nまた、雨が吹き込まないよう、窓の鍵をしっかり閉めて、カーテンも閉めておくと安心です。\n停電に備えて、懐中電灯やスマートフォンの充電を早めにすませておいてください。\nなお、明後日9月4日（木）朝のゴミ収集は今のところ通常通りの予定です。\nただし、風の強い3日の夜には、ゴミ置き場へゴミを出さないでください。\n雨漏りなどのトラブルがあった場合は、1階掲示板の緊急連絡先へお電話ください。",
+    "dari": "さくらマンション 管理人"
+  },
+  "pertanyaan": { "teks": "台風が来る前に、ベランダにある物はどうしなければなりませんか。" },
+  "pilihan": [
+    { "teks": "飛ばされないように室内に入れる", "benar": true },
+    { "teks": "ベランダのすみにかためて置く", "benar": false },
+    { "teks": "1階のゴミ置き場へ持って行く", "benar": false },
+    { "teks": "ひもで窓にしっかり結んでおく", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "2 September (Selasa)",
+    "kepada": "Para Penghuni yang Terhormat",
+    "judul": "Permohonan Sehubungan dengan Mendekatnya Topan",
+    "isi": "Menurut prakiraan cuaca, topan berukuran besar diperkirakan akan mendekati wilayah ini besok malam (3 September).\nUntuk mencegah kecelakaan akibat angin kencang, ada beberapa permohonan kepada seluruh penghuni.\nPertama, pastikan memasukkan tiang jemuran, pot tanaman, sandal, dan barang lain yang ada di balkon ke dalam ruangan agar tidak terbang.\nSelain itu, agar hujan tidak masuk, kuncilah jendela dengan rapat dan tutup tirai supaya lebih aman.\nSebagai persiapan pemadaman listrik, siapkan senter dan isi penuh daya ponsel pintar lebih awal.\nSebagai informasi, pengangkutan sampah lusa pagi tanggal 4 September (Kamis) sejauh ini dijadwalkan seperti biasa.\nNamun, jangan mengeluarkan sampah ke tempat sampah pada malam tanggal 3 saat angin kencang.\nJika terjadi masalah seperti kebocoran air hujan, silakan hubungi nomor darurat di papan pengumuman lantai 1.",
+    "dari": "Pengelola Apartemen Sakura"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>台風が来る前に、ベランダにある物はどうしなければなりませんか。</jp>\nArtinya: \"Sebelum topan datang, harus diapakan barang-barang yang ada di balkon?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>飛ばされないように室内に入れる</jp>\nArtinya: \"Dimasukkan ke dalam ruangan agar tidak terbang.\"\nDi dalam surat tertulis <jp>まず、ベランダに置いてある物干し竿、植木鉢、サンダルなどは、飛ばされないように必ず室内に入れてください。</jp> (\"Pertama, pastikan memasukkan tiang jemuran, pot tanaman, sandal, dan barang lain di balkon ke dalam ruangan agar tidak terbang.\").\n\nJawaban lain:\n• <jp>ベランダのすみにかためて置く</jp> : Artinya \"Dikumpulkan di sudut balkon.\"\n• <jp>1階のゴミ置き場へ持って行く</jp> : Artinya \"Dibawa ke tempat sampah lantai 1.\"\n• <jp>ひもで窓にしっかり結んでおく</jp> : Artinya \"Diikat erat ke jendela dengan tali.\""
+}
