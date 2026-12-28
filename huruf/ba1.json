@@ -1,6 +1,6 @@
 {
   "label": ["Gempa"],
-  "situasi": { "gambar": "be_gempa" },
+  "situasi": { "gambar": "ba_gempa" },
   "pertanyaan": { "teks": "絵を見て、正しい文を選びなさい。" },
   "pilihan": [
     { "teks": "じしんが来たので、おかあさんと子どもたちはテーブルの下に入っています。", "benar": true },
