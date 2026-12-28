@@ -1,0 +1,21 @@
+{
+  "label": "Supermarket",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "スーパーのセルフレジの使い方",
+    "isi": "最近のスーパーマーケットでは、お客さんが自分でバーコードを読み取るセルフレジが増えています。\nまず、買い物かごを機械の左側の台に置いて、画面の「スタート」を押してください。\n次に、かごから商品を1つずつ取り出してバーコードをスキャンし、右側の袋詰め台の上に置きます。\n右側の台は商品の重さをはかっているため、会計が終わるまで商品を台から持ち上げないようにしてください。\nりんごや玉ねぎなど、バーコードが付いていない野菜や果物は、画面の「バーコードのない商品」を押して、絵から商品名と数を選びます。\nマイバッグを持って来た人は、最初に右側の台に自分の袋を広げておくと便利です。\nすべての商品を読み取ったら、「お会計」のボタンを押して、現金やカードなどで支払います。\nもし操作を間違えたときは、画面の「店員呼び出し」を押せばすぐ係の人が来てくれます。"
+  },
+  "pertanyaan": { "teks": "セルフレジでバーコードが付いていない野菜や果物を買うとき、どうしますか。" },
+  "pilihan": [
+    { "teks": "通常のレジに並び直して会計する", "benar": false },
+    { "teks": "画面の「バーコードのない商品」を押して、絵から商品名と数を選ぶ", "benar": true },
+    { "teks": "スキャンせずにそのまま右側の袋詰め台に置く", "benar": false },
+    { "teks": "野菜コーナーへ戻ってバーコードのシールを貼る", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Cara Menggunakan Kasir Mandiri di Supermarket",
+    "isi": "Di supermarket akhir-akhir ini, makin banyak kasir mandiri di mana pelanggan memindai sendiri kode batang barang.\nPertama, letakkan keranjang belanja di meja sebelah kiri mesin, lalu tekan \"Mulai\" pada layar.\nBerikutnya, ambil barang satu per satu dari keranjang untuk dipindai kode batangnya, lalu letakkan di atas meja pembungkus sebelah kanan.\nKarena meja sebelah kanan menimbang berat barang, jangan mengangkat barang dari meja sampai pembayaran selesai.\nUntuk sayur atau buah yang tidak memiliki kode batang seperti apel atau bawang bombai, tekan \"Produk Tanpa Barcode\" di layar, lalu pilih nama barang dan jumlahnya dari gambar.\nBagi yang membawa tas belanja sendiri, praktis jika sejak awal membentangkan tas sendiri di meja sebelah kanan.\nSetelah semua barang dipindai, tekan tombol \"Bayar\" lalu bayar dengan uang tunai, kartu, atau lainnya.\nJika salah mengoperasikan, cukup tekan \"Panggil Staf\" di layar maka petugas akan segera datang."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>セルフレジでバーコードが付いていない野菜や果物を買うとき、どうしますか。</jp>\nArtinya: \"Saat membeli sayur atau buah tanpa kode batang di kasir mandiri, apa yang harus dilakukan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>画面の「バーコードのない商品」を押して、絵から商品名と数を選ぶ</jp>\nArtinya: \"Menekan 'Produk Tanpa Barcode' di layar, lalu memilih nama barang dan jumlahnya dari gambar.\"\nDi dalam teks tertulis <jp>バーコードが付いていない野菜や果物は、画面の「バーコードのない商品」を押して、絵から商品名と数を選びます。</jp>.\n\nJawaban lain:\n• <jp>通常のレジに並び直して会計する</jp> : Artinya \"Mengantre ulang di kasir biasa untuk membayar.\"\n• <jp>スキャンせずにそのまま右側の袋詰め台に置く</jp> : Artinya \"Langsung meletakkannya di meja sebelah kanan tanpa memindai.\"\n• <jp>野菜コーナーへ戻ってバーコードのシールを貼る</jp> : Artinya \"Kembali ke bagian sayuran untuk menempel stiker barcode.\""
+}

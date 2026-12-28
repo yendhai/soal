@@ -1,0 +1,25 @@
+{
+  "label": "Restoran",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "営業時間変更と定休日のお知らせ",
+    "isi": "いつもラーメン富士をご利用いただき、ありがとうございます。\n来月5月1日（金）より、営業時間と定休日を変更させていただきます。\nこれまで11時から22時まで続けて営業していましたが、5月からは昼と夜の2部制になります。\n昼の営業は11時30分から14時30分まで、夜の営業は17時30分から21時30分までです。\nなお、ラストオーダーはそれぞれ閉店時間の30分前となります。\n定休日は、これまでの水曜日から毎週月曜日に変わります。\nただし、月曜日が祝日の場合は営業し、翌日の火曜日を休みとします。",
+    "dari": "ラーメン富士 店主",
+    "catatan": "※スープがなくなり次第、21時30分より早く閉店することがあります。"
+  },
+  "pertanyaan": { "teks": "5月から、このレストランで夜ごはんを食べたいとき、何時までに注文しなければなりませんか。" },
+  "pilihan": [
+    { "teks": "20時30分まで", "benar": false },
+    { "teks": "21時まで", "benar": true },
+    { "teks": "21時30分まで", "benar": false },
+    { "teks": "22時まで", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Perubahan Jam Buka dan Hari Tutup Tetap",
+    "isi": "Terima kasih selalu mengunjungi Ramen Fuji.\nMulai bulan depan tanggal 1 Mei (Jumat), kami akan mengubah jam buka dan hari tutup tetap.\nSebelumnya kami buka terus dari pukul 11.00 hingga 22.00, namun mulai bulan Mei menjadi sistem 2 sesi yaitu siang dan malam.\nJam buka siang adalah pukul 11.30 hingga 14.30, dan jam buka malam adalah pukul 17.30 hingga 21.30.\nSebagai informasi, pemesanan terakhir (last order) masing-masing adalah 30 menit sebelum waktu tutup.\nHari tutup tetap berubah dari sebelumnya hari Rabu menjadi setiap hari Senin.\nNamun, jika hari Senin bertepatan dengan hari libur nasional, kami tetap buka dan hari Selasa berikutnya menjadi hari tutup.",
+    "dari": "Pemilik Ramen Fuji",
+    "catatan": "※Apabila kuah sudah habis, restoran dapat tutup lebih awal dari pukul 21.30."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>5月から、このレストランで夜ごはんを食べたいとき、何時までに注文しなければなりませんか。</jp>\nArtinya: \"Mulai bulan Mei, jika ingin makan malam di restoran ini, paling lambat pukul berapa harus memesan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>21時まで</jp>\nArtinya: \"Paling lambat pukul 21.00.\"\nPada pengumuman tertulis jam buka malam adalah <jp>17時30分から21時30分まで</jp> dan <jp>ラストオーダーはそれぞれ閉店時間の30分前となります。</jp>. Jadi, 30 menit sebelum pukul 21.30 adalah pukul 21.00.\n\nJawaban lain:\n• <jp>20時30分まで</jp> : Artinya \"Paling lambat pukul 20.30.\"\n• <jp>21時30分まで</jp> : Artinya \"Paling lambat pukul 21.30.\"\n• <jp>22時まで</jp> : Artinya \"Paling lambat pukul 22.00.\""
+}

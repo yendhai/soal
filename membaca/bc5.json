@@ -1,0 +1,21 @@
+{
+  "label": "Restoran",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "配膳ロボットがいるレストランに行って",
+    "isi": "昨日、家の近くにあるファミリーレストランへ行ったら、料理を運ぶ配膳ロボットが導入されていて驚きました。\n注文してから10分ほどすると、明るい音楽を流しながらロボットが私たちのテーブルの前まで来ました。\nロボットには3つの段があり、自分たちの料理が乗っている段のランプが光るので、間違いなく取ることができます。\n料理を取ったあと、ロボットの画面にある「完了」ボタンを押すと、ロボットは自分でキッチンへ戻って行きました。\n隣のテーブルの小さな子どもたちも、ロボットを見てとてもうれしそうにしていました。\nただ、熱いスープや重い鉄板料理だけは、こぼれると危ないため店員さんが直接テーブルまで運んでくれました。\nロボットがいると少し冷たい感じになるかと思っていましたが、店員さんも笑顔で親切に対応してくれて安心しました。\n人手不足の時代に、人とロボットが協力して働く様子を見て、日本の技術はすごいなと思いました。"
+  },
+  "pertanyaan": { "teks": "このレストランで、熱いスープや重い鉄板料理は誰が運びましたか。" },
+  "pilihan": [
+    { "teks": "配膳ロボット", "benar": false },
+    { "teks": "店員さん", "benar": true },
+    { "teks": "お客さん自身", "benar": false },
+    { "teks": "隣のテーブルの人", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Pergi ke Restoran yang Memiliki Robot Pengantar Makanan",
+    "isi": "Kemarin saat pergi ke restoran keluarga dekat rumah, saya terkejut karena sudah digunakan robot pengantar makanan.\nSekitar 10 menit setelah memesan, robot datang sampai ke depan meja kami sambil memutar musik ceria.\nRobot memiliki 3 tingkat rak, dan lampu pada tingkat tempat makanan kami diletakkan akan menyala sehingga bisa diambil tanpa salah.\nSetelah mengambil makanan, ketika menekan tombol \"Selesai\" di layar robot, robot itu kembali sendiri ke dapur.\nAnak-anak kecil di meja sebelah pun tampak sangat gembira melihat robot tersebut.\nHanya saja, khusus sup panas dan hidangan wajan besi yang berat diantarkan langsung oleh staf sampai ke meja karena berbahaya jika tumpah.\nSaya sempat mengira adanya robot akan terasa sedikit dingin, tetapi staf juga melayani dengan senyum dan ramah sehingga saya merasa tenang.\nMelihat manusia dan robot bekerja sama di era kekurangan tenaga kerja, saya merasa teknologi Jepang luar biasa."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>このレストランで、熱いスープや重い鉄板料理は誰が運びましたか。</jp>\nArtinya: \"Di restoran ini, siapa yang mengantarkan sup panas dan hidangan wajan besi yang berat?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>店員さん</jp>\nArtinya: \"Staf restoran.\"\nDi dalam teks tertulis <jp>ただ、熱いスープや重い鉄板料理だけは、こぼれると危ないため店員さんが直接テーブルまで運んでくれました。</jp> (\"Hanya saja, khusus sup panas dan hidangan wajan besi yang berat diantarkan langsung oleh staf sampai ke meja karena berbahaya jika tumpah.\").\n\nJawaban lain:\n• <jp>配膳ロボット</jp> : Artinya \"Robot pengantar makanan.\"\n• <jp>お客さん自身</jp> : Artinya \"Pelanggan sendiri.\"\n• <jp>隣のテーブルの人</jp> : Artinya \"Orang di meja sebelah.\""
+}

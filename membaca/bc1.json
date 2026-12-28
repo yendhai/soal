@@ -1,0 +1,41 @@
+{
+  "label": "Restoran",
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "レストラン「ひまわり」平日ランチメニュー",
+    "tabel": {
+      "kepala": ["メニュー", "内容", "通常価格", "大盛り"],
+      "baris": [
+        ["ハンバーグランチ", "ご飯・スープ・サラダ付き", "1,100円", "＋150円"],
+        ["パスタランチ", "パン・サラダ付き", "980円", "＋150円"],
+        ["カレーランチ", "サラダ付き", "900円", "＋100円"],
+        ["日替わり定食", "ご飯・みそ汁・小鉢付き", "1,000円", "無料"]
+      ]
+    },
+    "catatan": "※ランチを注文した方は、ドリンクバーを200円で追加できます（通常は400円）。\n※11時から12時までに入店すると、どのランチも100円引きになります。",
+    "isi": "平日の11時から14時30分まで注文できるランチメニューです。土曜日・日曜日・祝日はランチメニューがありません。"
+  },
+  "pertanyaan": { "teks": "平日の11時30分に入店して、「ハンバーグランチ」を大盛りにして、ドリンクバーも追加すると、全部でいくらですか。" },
+  "pilihan": [
+    { "teks": "1,200円", "benar": false },
+    { "teks": "1,350円", "benar": true },
+    { "teks": "1,450円", "benar": false },
+    { "teks": "1,550円", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Menu Makan Siang Hari Kerja Restoran \"Himawari\"",
+    "tabel": {
+      "kepala": ["Menu", "Isi", "Harga Normal", "Porsi Besar"],
+      "baris": [
+        ["Lunch Hamburg", "Dengan nasi, sup, dan salad", "1.100 yen", "+150 yen"],
+        ["Lunch Pasta", "Dengan roti dan salad", "980 yen", "+150 yen"],
+        ["Lunch Kari", "Dengan salad", "900 yen", "+100 yen"],
+        ["Paket Harian", "Dengan nasi, sup miso, dan lauk kecil", "1.000 yen", "Gratis"]
+      ]
+    },
+    "catatan": "※Bagi yang memesan menu makan siang, dapat menambah drink bar seharga 200 yen (normalnya 400 yen).\n※Jika masuk restoran antara pukul 11.00 hingga 12.00, semua menu makan siang mendapat potongan 100 yen.",
+    "isi": "Ini adalah menu makan siang yang dapat dipesan pada hari kerja pukul 11.00 hingga 14.30. Pada hari Sabtu, Minggu, dan hari libur nasional tidak tersedia menu makan siang."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>平日の11時30分に入店して、「ハンバーグランチ」を大盛りにして、ドリンクバーも追加すると、全部でいくらですか。</jp>\nArtinya: \"Jika masuk restoran pada hari kerja pukul 11.30, memesan 'Lunch Hamburg' porsi besar, dan menambah drink bar, berapa total harganya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>1,350円</jp>\nArtinya: \"1.350 yen.\"\nHarga <jp>ハンバーグランチ</jp> adalah <jp>1,100円</jp>, tambah <jp>大盛り</jp> sebesar <jp>＋150円</jp>, dan tambah <jp>ドリンクバー</jp> sebesar <jp>200円</jp> sehingga berjumlah 1.450 yen. Karena masuk pukul 11.30 (<jp>11時から12時までに入店</jp>), mendapat <jp>100円引き</jp> menjadi 1.450 yen - 100 yen = 1.350 yen.\n\nJawaban lain:\n• <jp>1,200円</jp> : Artinya \"1.200 yen.\"\n• <jp>1,450円</jp> : Artinya \"1.450 yen.\"\n• <jp>1,550円</jp> : Artinya \"1.550 yen.\""
+}

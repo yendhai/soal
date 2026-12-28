@@ -1,0 +1,25 @@
+{
+  "label": "Supermarket",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "お買い上げ商品 当日お届けサービスのご案内",
+    "isi": "スーパーさくらでは、お米や飲み物の箱など重い買い物をされた方のために、当日お届けサービスを行っています。\n1回のお買い上げ金額が合計3,000円以上の方がご利用いただけます。\n配達料金は1回300円ですが、シニア会員・マタニティ会員の方は無料でご利用になれます。\nお会計のあと、14時までに店内のサービスカウンターでお申し込みください。\nお預かりした商品は、当日の16時から19時の間にご自宅へお届けします。\nただし、アイスクリームなどの冷凍食品や、傷みやすい生魚・刺身はお届けできません。\n重い荷物を持たずに、楽にお買い物をお楽しみください。",
+    "dari": "スーパーさくら サービスカウンター",
+    "catatan": "※配達エリアは、お店から半径3km以内に限ります。"
+  },
+  "pertanyaan": { "teks": "この当日お届けサービスで、家まで運んでもらうことができないものはどれですか。" },
+  "pilihan": [
+    { "teks": "お米やペットボトルの飲み物", "benar": false },
+    { "teks": "アイスクリームや生魚", "benar": true },
+    { "teks": "3,000円以上買った食料品", "benar": false },
+    { "teks": "お店から2km離れた家への荷物", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Informasi Layanan Pengantaran Hari yang Sama untuk Barang Belanjaan",
+    "isi": "Di Supermarket Sakura, bagi pelanggan yang berbelanja barang berat seperti beras atau dus minuman, kami menyediakan layanan pengantaran hari yang sama.\nLayanan ini dapat digunakan bagi yang total belanjanya 3.000 yen atau lebih dalam 1 kali transaksi.\nBiaya pengantaran adalah 300 yen per kali, tetapi gratis bagi anggota senior dan anggota ibu hamil.\nSetelah membayar, silakan mendaftar di meja layanan di dalam toko paling lambat pukul 14.00.\nBarang yang dititipkan akan diantarkan ke rumah Anda pada hari yang sama antara pukul 16.00 hingga 19.00.\nNamun, makanan beku seperti es krim serta ikan mentah dan sashimi yang mudah rusak tidak dapat diantarkan.\nSilakan nikmati belanja dengan nyaman tanpa membawa barang berat.",
+    "dari": "Meja Layanan Supermarket Sakura",
+    "catatan": "※Area pengantaran terbatas dalam radius 3 km dari toko."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>この当日お届けサービスで、家まで運んでもらうことができないものはどれですか。</jp>\nArtinya: \"Manakah barang yang tidak dapat diantarkan ke rumah melalui layanan pengantaran hari yang sama ini?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>アイスクリームや生魚</jp>\nArtinya: \"Es krim dan ikan mentah.\"\nDi dalam pengumuman tertulis <jp>ただし、アイスクリームなどの冷凍食品や、傷みやすい生魚・刺身はお届けできません。</jp> (\"Namun, makanan beku seperti es krim serta ikan mentah dan sashimi yang mudah rusak tidak dapat diantarkan.\").\n\nJawaban lain:\n• <jp>お米やペットボトルの飲み物</jp> : Artinya \"Beras dan minuman botol plastik.\"\n• <jp>3,000円以上買った食料品</jp> : Artinya \"Bahan makanan yang dibeli seharga 3.000 yen atau lebih.\"\n• <jp>お店から2km離れた家への荷物</jp> : Artinya \"Barang menuju rumah berjarak 2 km dari toko.\""
+}

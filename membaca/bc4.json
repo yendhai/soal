@@ -1,0 +1,21 @@
+{
+  "label": "Restoran",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "レストランのタッチパネルでの注文方法",
+    "isi": "日本のファミリーレストランや回転寿司では、席にあるタッチパネルで料理を注文する店が増えています。\nまず、日本語がわかりにくいときは、画面の右上にある言語ボタンから英語や中国語などに切り替えることができます。\n次に、メイン料理やドリンクなどのジャンルを選び、食べたい料理の写真にタッチします。\nそれから、数やご飯の量を選んで「カートに入れる」を押してください。\nただし、この段階ではまだキッチンへ注文は送られていません。\n最後に、画面の下にある「注文リスト」を開いて内容を確認し、「注文を確定する」のボタンを押すと注文が完了します。\nお水はセルフサービスの店が多いので、ドリンクコーナーから自分で持って来ましょう。\n取り皿がほしいときや質問があるときは、画面の「店員呼び出し」ボタンを押せばスタッフが来てくれます。"
+  },
+  "pertanyaan": { "teks": "タッチパネルで料理を選んで「カートに入れる」を押したあと、次に何をすればキッチンへ注文が送られますか。" },
+  "pilihan": [
+    { "teks": "右上の言語ボタンを押す", "benar": false },
+    { "teks": "「注文リスト」を確認して「注文を確定する」を押す", "benar": true },
+    { "teks": "「店員呼び出し」のボタンを押して待つ", "benar": false },
+    { "teks": "ドリンクコーナーへ水を取りに行く", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Cara Memesan Menggunakan Layar Sentuh di Restoran",
+    "isi": "Di restoran keluarga dan sushi berputar di Jepang, makin banyak tempat yang menggunakan layar sentuh di meja untuk memesan makanan.\nPertama, jika bahasa Jepang sulit dipahami, Anda dapat menggantinya ke bahasa Inggris, Mandarin, dan lainnya melalui tombol bahasa di kanan atas layar.\nBerikutnya, pilih kategori seperti hidangan utama atau minuman, lalu sentuh foto makanan yang ingin dimakan.\nSetelah itu, pilih jumlah dan porsi nasi lalu tekan \"Masukkan ke Keranjang\".\nNamun, pada tahap ini pesanan masih belum dikirim ke dapur.\nTerakhir, buka \"Daftar Pesanan\" di bagian bawah layar untuk memeriksa isinya, lalu tekan tombol \"Konfirmasi Pesanan\" agar pemesanan selesai.\nKarena banyak restoran yang menerapkan layanan mandiri untuk air minum, ambillah sendiri dari sudut minuman.\nJika ingin piring tambahan atau ada pertanyaan, cukup tekan tombol \"Panggil Staf\" di layar maka staf akan datang."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>タッチパネルで料理を選んで「カートに入れる」を押したあと、次に何をすればキッチンへ注文が送られますか。</jp>\nArtinya: \"Setelah memilih makanan di layar sentuh dan menekan 'Masukkan ke Keranjang', apa yang harus dilakukan selanjutnya agar pesanan terkirim ke dapur?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>「注文リスト」を確認して「注文を確定する」を押す</jp>\nArtinya: \"Memeriksa 'Daftar Pesanan' lalu menekan 'Konfirmasi Pesanan'.\"\nDi dalam teks tertulis <jp>最後に、画面の下にある「注文リスト」を開いて内容を確認し、「注文を確定する」のボタンを押すと注文が完了します。</jp> (\"Terakhir, buka 'Daftar Pesanan' di bagian bawah layar untuk memeriksa isinya, lalu tekan tombol 'Konfirmasi Pesanan' agar pemesanan selesai.\").\n\nJawaban lain:\n• <jp>右上の言語ボタンを押す</jp> : Artinya \"Menekan tombol bahasa di kanan atas.\"\n• <jp>「店員呼び出し」のボタンを押して待つ</jp> : Artinya \"Menekan tombol 'Panggil Staf' lalu menunggu.\"\n• <jp>ドリンクコーナーへ水を取りに行く</jp> : Artinya \"Pergi mengambil air di sudut minuman.\""
+}

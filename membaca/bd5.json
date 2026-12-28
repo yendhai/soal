@@ -1,0 +1,21 @@
+{
+  "label": "Supermarket",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "スーパーの入り口にある回収ボックス",
+    "isi": "日本の多くのスーパーマーケットでは、入り口の近くにリサイクル用の回収ボックスが置かれています。\nここでは、牛乳パックやペットボトル、お肉やお魚が入っていた食品トレイなどを無料で回収しています。\n集められた資源は、トイレットペーパーや新しい食品トレイなどに生まれ変わります。\nただし、回収ボックスに入れる前には、それぞれ決まった準備が必要です。\n牛乳パックは、中を水でよく洗ってから、はさみで開いてしっかり乾かしてから入れます。\n食品トレイもきれいに洗って乾かす必要があり、油汚れが落ちないものや色が濃いトレイは入れられない店もあります。\nペットボトルを入れるときは、キャップとラベルを外して、中を軽くすすいでください。\n普段の買い物のついでに資源を持って行くことで、家庭のゴミを減らすことができます。"
+  },
+  "pertanyaan": { "teks": "スーパーの回収ボックスに牛乳パックを入れる前に、しなければならないことは何ですか。" },
+  "pilihan": [
+    { "teks": "洗わずにそのまま小さくつぶす", "benar": false },
+    { "teks": "中を水で洗って、はさみで開いて乾かす", "benar": true },
+    { "teks": "キャップとラベルだけを外して入れる", "benar": false },
+    { "teks": "サービスカウンターの店員に渡す", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Kotak Pengumpulan Daur Ulang di Pintu Masuk Supermarket",
+    "isi": "Di banyak supermarket di Jepang, diletakkan kotak pengumpulan untuk daur ulang di dekat pintu masuk.\nDi sini dikumpulkan secara gratis karton susu, botol plastik, serta nampan makanan bekas wadah daging atau ikan.\nSumber daya yang terkumpul akan didaur ulang menjadi kertas tisu toilet atau nampan makanan baru.\nNamun, sebelum memasukkannya ke kotak pengumpulan, diperlukan persiapan khusus untuk masing-masing barang.\nKarton susu harus dicuci bagian dalamnya dengan air sampai bersih, lalu dibuka dengan gunting dan dikeringkan dengan baik sebelum dimasukkan.\nNampan makanan juga perlu dicuci bersih dan dikeringkan, dan di beberapa toko nampan yang noda minyaknya tidak hilang atau berwarna gelap tidak boleh dimasukkan.\nSaat memasukkan botol plastik, lepaskan tutup dan labelnya lalu bilas bagian dalamnya.\nDengan membawa barang daur ulang sekalian saat berbelanja sehari-hari, kita dapat mengurangi sampah rumah tangga."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>スーパーの回収ボックスに牛乳パックを入れる前に、しなければならないことは何ですか。</jp>\nArtinya: \"Apa yang harus dilakukan sebelum memasukkan karton susu ke kotak pengumpulan supermarket?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>中を水で洗って、はさみで開いて乾かす</jp>\nArtinya: \"Mencuci bagian dalamnya dengan air, membukanya dengan gunting, lalu mengeringkannya.\"\nDi dalam teks tertulis <jp>牛乳パックは、中を水でよく洗ってから、はさみで開いてしっかり乾かしてから入れます。</jp> (\"Karton susu harus dicuci bagian dalamnya dengan air sampai bersih, lalu dibuka dengan gunting dan dikeringkan dengan baik sebelum dimasukkan.\").\n\nJawaban lain:\n• <jp>洗わずにそのまま小さくつぶす</jp> : Artinya \"Langsung memipihkannya hingga kecil tanpa dicuci.\"\n• <jp>キャップとラベルだけを外して入れる</jp> : Artinya \"Hanya melepas tutup dan label lalu memasukkannya.\"\n• <jp>サービスカウンターの店員に渡す</jp> : Artinya \"Menyerahkannya kepada staf di meja layanan.\""
+}

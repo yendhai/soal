@@ -1,0 +1,43 @@
+{
+  "label": "Supermarket",
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "スーパーみどり 週間お得カレンダー",
+    "tabel": {
+      "kepala": ["曜日", "対象コーナー", "割引・特典"],
+      "baris": [
+        ["月曜日", "野菜・果物コーナー", "表示価格から10％引き"],
+        ["火曜日", "お肉・お魚コーナー", "表示価格から15％引き"],
+        ["水曜日", "冷凍食品コーナー", "表示価格から20％引き"],
+        ["木曜日", "店内全品", "ポイント3倍"],
+        ["金曜日", "お惣菜コーナー", "18時から20％引き"]
+      ]
+    },
+    "catatan": "※どの曜日の割引も、赤色の特売シールが貼ってある商品は対象外です。\n※65歳以上の方は、毎月15日にシニアカードを見せると全品5％引きになります。",
+    "isi": "スーパーみどりでは、月曜日から金曜日まで、毎日決まった食品コーナーがお得になるサービスを行っています。"
+  },
+  "pertanyaan": { "teks": "月曜日に、表示価格300円のトマト（赤色の特売シールなし）と、表示価格200円のレタス（赤色の特売シールあり）を買うと、全部でいくらですか。" },
+  "pilihan": [
+    { "teks": "450円", "benar": false },
+    { "teks": "470円", "benar": true },
+    { "teks": "480円", "benar": false },
+    { "teks": "500円", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Kalender Hemat Mingguan Supermarket Midori",
+    "tabel": {
+      "kepala": ["Hari", "Bagian Produk", "Diskon / Keuntungan"],
+      "baris": [
+        ["Senin", "Bagian Sayur & Buah", "Diskon 10% dari harga label"],
+        ["Selasa", "Bagian Daging & Ikan", "Diskon 15% dari harga label"],
+        ["Rabu", "Bagian Makanan Beku", "Diskon 20% dari harga label"],
+        ["Kamis", "Semua Produk di Toko", "Poin 3 kali lipat"],
+        ["Jumat", "Bagian Lauk Siap Saji", "Mulai pukul 18.00 diskon 20%"]
+      ]
+    },
+    "catatan": "※Untuk diskon hari apa pun, produk yang ditempeli stiker obral merah tidak termasuk target diskon.\n※Bagi yang berusia 65 tahun ke atas, setiap tanggal 15 mendapat diskon 5% untuk semua produk dengan menunjukkan kartu senior.",
+    "isi": "Di Supermarket Midori, dari Senin hingga Jumat diadakan layanan hemat setiap hari untuk bagian bahan makanan tertentu."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>月曜日に、表示価格300円のトマト（赤色の特売シールなし）と、表示価格200円のレタス（赤色の特売シールあり）を買うと、全部でいくらですか。</jp>\nArtinya: \"Jika pada hari Senin membeli tomat berharga label 300 yen (tanpa stiker obral merah) dan selada berharga label 200 yen (dengan stiker obral merah), berapa total harganya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>470円</jp>\nArtinya: \"470 yen.\"\nHari Senin adalah diskon <jp>野菜・果物コーナー</jp> sebesar <jp>10％引き</jp>, sehingga tomat 300 yen mendapat potongan 30 yen menjadi 270 yen. Sementara selada 200 yen ditempeli stiker obral merah sehingga sesuai catatan <jp>赤色の特売シールが貼ってある商品は対象外です。</jp> harganya tetap 200 yen. Totalnya 270 yen + 200 yen = 470 yen.\n\nJawaban lain:\n• <jp>450円</jp> : Artinya \"450 yen.\"\n• <jp>480円</jp> : Artinya \"480 yen.\"\n• <jp>500円</jp> : Artinya \"500 yen.\""
+}

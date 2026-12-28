@@ -1,0 +1,23 @@
+{
+  "label": "Supermarket",
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "11月22日（土）",
+    "judul": "週末のスーパーでの買い物日記",
+    "isi": "今日は夕方から自転車に乗って、家の近くにある大きなスーパーへ1週間分の食材を買いに行った。\n買い物メモと大きなエコバッグを2つ持って出かけた。\n野菜コーナーでは、にんじんとブロッコリーが特売で安かったので、すぐにかごに入れた。\nお魚コーナーで鮭を買ったあと、お惣菜コーナーを通ったら、19時を過ぎていて半額シールが貼られていた。\nちょうどおなかが空いていたので、今夜の夕飯用にから揚げとポテトサラダも買った。\nレジで会計をすませたあと、サッカー台で自分のエコバッグに荷物を詰めた。\n野菜やから揚げがつぶれないように、牛乳やじゃがいもなどの重いものは一番下に入れた。\nスーパーで食材を買って自炊すると、外食よりずっと節約できるので助かっている。"
+  },
+  "pertanyaan": { "teks": "「私」がサッカー台で荷物をエコバッグに詰めるとき、一番下に入れたものは何ですか。" },
+  "pilihan": [
+    { "teks": "半額シールが貼ってあったから揚げ", "benar": false },
+    { "teks": "牛乳やじゃがいもなどの重いもの", "benar": true },
+    { "teks": "特売で買ったブロッコリーとにんじん", "benar": false },
+    { "teks": "お魚コーナーで買った鮭", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "22 November (Sabtu)",
+    "judul": "Buku Harian Belanja Akhir Pekan di Supermarket",
+    "isi": "Hari ini mulai sore saya naik sepeda pergi ke supermarket besar dekat rumah untuk membeli bahan makanan selama 1 minggu.\nSaya berangkat membawa catatan belanja dan 2 tas belanja kain besar.\nDi bagian sayuran, karena wortel dan brokoli sedang obral murah, saya langsung memasukkannya ke keranjang.\nSetelah membeli salmon di bagian ikan, saat melewati bagian lauk siap saji ternyata sudah lewat pukul 19.00 dan sudah ditempeli stiker setengah harga.\nKebetulan saya sedang lapar, jadi saya juga membeli ayam goreng karaage dan salad kentang untuk makan malam hari ini.\nSetelah menyelesaikan pembayaran di kasir, saya memasukkan barang belanjaan ke tas belanja sendiri di meja pembungkus.\nSupaya sayuran dan ayam goreng tidak penyok, benda berat seperti susu dan kentang saya taruh di bagian paling bawah.\nMembeli bahan makanan di supermarket dan memasak sendiri sangat membantu karena jauh lebih hemat daripada makan di luar."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「私」がサッカー台で荷物をエコバッグに詰めるとき、一番下に入れたものは何ですか。</jp>\nArtinya: \"Saat 'saya' memasukkan belanjaan ke tas belanja di meja pembungkus, apa yang ditaruh di bagian paling bawah?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>牛乳やじゃがいもなどの重いもの</jp>\nArtinya: \"Benda-benda berat seperti susu dan kentang.\"\nDi dalam buku harian tertulis <jp>野菜やから揚げがつぶれないように、牛乳やじゃがいもなどの重いものは一番下に入れた。</jp> (\"Supaya sayuran dan ayam goreng tidak penyok, benda berat seperti susu dan kentang saya taruh di bagian paling bawah.\").\n\nJawaban lain:\n• <jp>半額シールが貼ってあったから揚げ</jp> : Artinya \"Ayam goreng karaage yang ditempeli stiker setengah harga.\"\n• <jp>特売で買ったブロッコリーとにんじん</jp> : Artinya \"Brokoli dan wortel yang dibeli saat obral.\"\n• <jp>お魚コーナーで買った鮭</jp> : Artinya \"Ikan salmon yang dibeli di bagian ikan.\""
+}

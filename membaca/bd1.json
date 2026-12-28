@@ -1,0 +1,25 @@
+{
+  "label": "Supermarket",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "週末ビッグセール！新鮮食材がお買い得",
+    "isi": "スーパーマーケットあおばでは、10月18日（土）と19日（日）の2日間、週末特売セールを行います。\n目玉商品の「新鮮たまご（10個入り）」は、通常260円のところ、特別価格158円です（お1人様1パック限り）。\nただし、たまごを158円で買うには、たまご以外に合計1,000円以上のお買い物が必要です。\nそのほか、国産鶏もも肉は100gあたり98円、新鮮キャベツは1玉128円で販売します。\n甘くておいしい秋りんご（4個入り1袋）も398円と大変お得です。\nセール期間中は、通常より30分早く朝9時に開店します。\n数に限りがありますので、ぜひお早めにお越しください。",
+    "dari": "スーパーマーケット あおば",
+    "catatan": "※たまご以外の買い物が1,000円未満の場合、たまごは通常価格の260円になります。"
+  },
+  "pertanyaan": { "teks": "10月18日（土）に、このスーパーでたまご1パックとキャベツ1玉だけを買うと、たまごの値段はいくらになりますか。" },
+  "pilihan": [
+    { "teks": "98円", "benar": false },
+    { "teks": "128円", "benar": false },
+    { "teks": "158円", "benar": false },
+    { "teks": "260円", "benar": true }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Obral Besar Akhir Pekan! Bahan Makanan Segar Harga Hemat",
+    "isi": "Di Supermarket Aoba, selama 2 hari pada 18 Oktober (Sabtu) dan 19 Oktober (Minggu), kami mengadakan obral khusus akhir pekan.\nProduk unggulan \"Telur Segar (isi 10 butir)\" yang biasanya 260 yen menjadi harga spesial 158 yen (maksimal 1 pak per orang).\nNamun, untuk membeli telur seharga 158 yen, diperlukan belanja minimal 1.000 yen untuk barang selain telur.\nSelain itu, daging paha ayam lokal dijual 98 yen per 100 g, dan kubis segar 128 yen per buah.\nApel musim gugur yang manis dan lezat (1 kantong isi 4 buah) juga sangat hemat seharga 398 yen.\nSelama masa obral, toko buka 30 menit lebih awal dari biasanya yaitu pukul 09.00 pagi.\nKarena jumlahnya terbatas, silakan datang lebih awal.",
+    "dari": "Supermarket Aoba",
+    "catatan": "※Jika belanja selain telur kurang dari 1.000 yen, telur dikenakan harga normal 260 yen."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>10月18日（土）に、このスーパーでたまご1パックとキャベツ1玉だけを買うと、たまごの値段はいくらになりますか。</jp>\nArtinya: \"Jika pada Sabtu, 18 Oktober hanya membeli 1 pak telur dan 1 buah kubis di supermarket ini, berapa harga telurnya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>260円</jp>\nArtinya: \"260 yen.\"\nBelanja selain telur hanyalah 1 buah kubis (<jp>128円</jp>), yang kurang dari 1.000 yen. Sesuai catatan <jp>たまご以外の買い物が1,000円未満の場合、たまごは通常価格の260円になります。</jp>, harga telurnya adalah 260 yen.\n\nJawaban lain:\n• <jp>98円</jp> : Artinya \"98 yen.\"\n• <jp>128円</jp> : Artinya \"128 yen.\"\n• <jp>158円</jp> : Artinya \"158 yen.\""
+}

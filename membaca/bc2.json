@@ -1,0 +1,27 @@
+{
+  "label": "Restoran",
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "12月5日（金）",
+    "kepada": "鈴木様",
+    "judul": "ご予約の確認（12月12日 19時）",
+    "isi": "このたびは、イタリアンレストラン「ソラ」をご予約いただき、ありがとうございます。\nご予約の内容は、12月12日（金）19時から、大人6名様・個室でのご案内です。\nお料理は、2時間飲み放題付きのディナーコース（お1人様4,000円）を承っております。\n食べ物にアレルギーがある方がいらっしゃる場合は、2日前までにお知らせください。\n個室のご利用時間は2時間30分となっております。\n人数の変更は、前日の18時までにご連絡いただければ無料でお受けいたします。\nただし、当日に人数が減った場合は、お料理代（1人2,500円）のみいただきますのでご了承ください。\nそれでは、当日のお越しをスタッフ一同お待ちしております。",
+    "dari": "イタリアンレストラン「ソラ」"
+  },
+  "pertanyaan": { "teks": "予約当日の12月12日に、急に1人来られなくなって5人になった場合、来られなかった1人分の料金はどうなりますか。" },
+  "pilihan": [
+    { "teks": "コース料金の4,000円を全部払う", "benar": false },
+    { "teks": "料理代の2,500円だけ払う", "benar": true },
+    { "teks": "キャンセル料はかからない", "benar": false },
+    { "teks": "飲み放題の料金だけ払う", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "5 Desember (Jumat)",
+    "kepada": "Yth. Sdr. Suzuki",
+    "judul": "Konfirmasi Reservasi (12 Desember pukul 19.00)",
+    "isi": "Terima kasih telah melakukan reservasi di Restoran Italia \"Sora\".\nRincian reservasi Anda adalah ruang privat untuk 6 orang dewasa pada Jumat, 12 Desember mulai pukul 19.00.\nUntuk hidangan, kami telah mencatat paket makan malam termasuk minum sepuasnya 2 jam (4.000 yen per orang).\nApabila ada peserta yang memiliki alergi makanan, mohon beri tahu kami paling lambat 2 hari sebelumnya.\nDurasi penggunaan ruang privat adalah 2 jam 30 menit.\nPerubahan jumlah orang dapat kami terima secara gratis jika Anda menghubungi paling lambat pukul 18.00 sehari sebelumnya.\nNamun, harap maklum bahwa jika jumlah orang berkurang pada hari-H, kami hanya akan mengenakan biaya hidangan (2.500 yen per orang).\nKalau begitu, seluruh staf kami menantikan kedatangan Anda pada hari-H.",
+    "dari": "Restoran Italia \"Sora\""
+  },
+  "penjelasan": "Kalimat soal:\n<jp>予約当日の12月12日に、急に1人来られなくなって5人になった場合、来られなかった1人分の料金はどうなりますか。</jp>\nArtinya: \"Jika pada hari-H reservasi 12 Desember mendadak 1 orang tidak bisa datang sehingga menjadi 5 orang, bagaimana biaya untuk 1 orang yang tidak bisa datang?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>料理代の2,500円だけ払う</jp>\nArtinya: \"Hanya membayar biaya hidangan sebesar 2.500 yen.\"\nDi dalam surat tertulis <jp>ただし、当日に人数が減った場合は、お料理代（1人2,500円）のみいただきますのでご了承ください。</jp> (\"Namun, jika jumlah orang berkurang pada hari-H, hanya dikenakan biaya hidangan sebesar 2.500 yen per orang.\").\n\nJawaban lain:\n• <jp>コース料金の4,000円を全部払う</jp> : Artinya \"Membayar penuh biaya paket 4.000 yen.\"\n• <jp>キャンセル料はかからない</jp> : Artinya \"Tidak dikenakan biaya pembatalan.\"\n• <jp>飲み放題の料金だけ払う</jp> : Artinya \"Hanya membayar biaya paket minum sepuasnya.\""
+}
