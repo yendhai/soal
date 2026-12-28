@@ -1,0 +1,25 @@
+{
+  "label": "Fuyu.冬",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "年末年始の営業時間のお知らせ",
+    "isi": "いつもゆきやショッピングセンターをご利用いただき、ありがとうございます。\n年末年始の営業時間を、以下の通り変更いたします。\n12月30日（火）までは通常通り、10時から21時まで営業します。\n12月31日（水）は10時から18時までの短縮営業となります。\n1月1日（木・元日）は全館休業とさせていただきます。\n1月2日（金）は朝9時30分から19時まで営業し、人気の福袋を販売します。\nただし、地下1階のスーパーだけは、12月31日も20時まで営業しています。",
+    "dari": "ゆきやショッピングセンター",
+    "catatan": "※1月1日は、地下1階のスーパーも休みです。1月3日（土）から通常営業（10時〜21時）に戻ります。"
+  },
+  "pertanyaan": { "teks": "12月31日の19時に開いているのはどこですか。" },
+  "pilihan": [
+    { "teks": "地下1階のスーパー", "benar": true },
+    { "teks": "ショッピングセンターのすべての店", "benar": false },
+    { "teks": "地下1階以外の店", "benar": false },
+    { "teks": "どの店も開いていない", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Jam Operasional Akhir dan Awal Tahun",
+    "isi": "Terima kasih selalu menggunakan Pusat Perbelanjaan Yukiya.\nJam operasional akhir dan awal tahun akan kami ubah sebagai berikut.\nHingga 30 Desember (Selasa) buka seperti biasa dari pukul 10.00 hingga 21.00.\nPada 31 Desember (Rabu) jam operasional dipersingkat menjadi pukul 10.00 hingga 18.00.\nPada 1 Januari (Kamis, Hari Tahun Baru) seluruh gedung tutup.\nPada 2 Januari (Jumat) buka mulai pukul 09.30 pagi hingga 19.00, dan akan menjual tas keberuntungan (fukubukuro) yang populer.\nNamun, khusus supermarket di lantai basement 1 tetap buka hingga pukul 20.00 pada 31 Desember.",
+    "dari": "Pusat Perbelanjaan Yukiya",
+    "catatan": "※Pada 1 Januari, supermarket di lantai basement 1 juga tutup. Mulai 3 Januari (Sabtu) kembali ke jam operasional normal (10.00–21.00)."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>12月31日の19時に開いているのはどこですか。</jp>\nArtinya: \"Di manakah yang buka pada 31 Desember pukul 19.00?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>地下1階のスーパー</jp>\nArtinya: \"Supermarket di lantai basement 1.\"\nPada 31 Desember sebagian besar toko tutup pukul 18.00, tetapi tertulis pengecualian <jp>ただし、地下1階のスーパーだけは、12月31日も20時まで営業しています。</jp> (\"Namun, khusus supermarket di lantai basement 1 tetap buka hingga pukul 20.00 pada 31 Desember.\").\n\nJawaban lain:\n• <jp>ショッピングセンターのすべての店</jp> : Artinya \"Semua toko di pusat perbelanjaan.\"\n• <jp>地下1階以外の店</jp> : Artinya \"Toko selain di lantai basement 1.\"\n• <jp>どの店も開いていない</jp> : Artinya \"Tidak ada toko yang buka.\""
+}

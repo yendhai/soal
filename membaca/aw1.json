@@ -1,0 +1,25 @@
+{
+  "label": "Natsu.夏",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "第30回 みなと花火大会のお知らせ",
+    "isi": "8月2日（土）の19時30分から20時45分まで、みなと海岸で花火大会を開きます。\n海岸の無料観覧エリアには、当日の16時から入ることができます。\n16時より前に場所取りのシートを敷くことは禁止されていますので、ご注意ください。\n会場内では安全のため、ドローンを飛ばしたり、ペットを連れて入ったりすることはできません。\nまた、会場の近くに駐車場はありませんので、電車でお越しください。\n雨や強い風のときは、翌日の8月3日（日）の19時30分に延期します。\n夏の夜の大きな花火を、ぜひみなさまでお楽しみください。",
+    "dari": "みなと花火大会実行委員会",
+    "catatan": "※8月3日（日）も悪天候の場合は、中止となります（それ以降の延期はありません）。"
+  },
+  "pertanyaan": { "teks": "8月2日（土）も8月3日（日）も強い風が吹いた場合、花火大会はどうなりますか。" },
+  "pilihan": [
+    { "teks": "中止になる", "benar": true },
+    { "teks": "8月4日（月）に延期される", "benar": false },
+    { "teks": "時間を短くして行われる", "benar": false },
+    { "teks": "場所を変えて行われる", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Festival Kembang Api Minato ke-30",
+    "isi": "Pada hari Sabtu, 2 Agustus pukul 19.30 hingga 20.45, akan diadakan festival kembang api di Pantai Minato.\nArea menonton gratis di pantai dapat dimasuki mulai pukul 16.00 pada hari tersebut.\nHarap diperhatikan bahwa menggelar tikar untuk memesan tempat sebelum pukul 16.00 dilarang.\nDemi keselamatan, di dalam area acara dilarang menerbangkan drone atau masuk dengan membawa hewan peliharaan.\nSelain itu, tidak ada tempat parkir di dekat lokasi acara, jadi silakan datang menggunakan kereta.\nJika turun hujan atau angin kencang, acara akan ditunda ke keesokan harinya, Minggu 3 Agustus pukul 19.30.\nSilakan nikmati kembang api besar di malam musim panas bersama semuanya.",
+    "dari": "Panitia Pelaksana Festival Kembang Api Minato",
+    "catatan": "※Jika cuaca buruk juga terjadi pada Minggu, 3 Agustus, acara akan dibatalkan (tidak ada penundaan setelah itu)."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>8月2日（土）も8月3日（日）も強い風が吹いた場合、花火大会はどうなりますか。</jp>\nArtinya: \"Jika angin kencang bertiup baik pada Sabtu 2 Agustus maupun Minggu 3 Agustus, bagaimana jadinya festival kembang api?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>中止になる</jp>\nArtinya: \"Dibatalkan.\"\nJika 2 Agustus angin kencang maka ditunda ke 3 Agustus, dan pada catatan tertulis <jp>8月3日（日）も悪天候の場合は、中止となります（それ以降の延期はありません）。</jp> (\"Jika cuaca buruk juga terjadi pada Minggu 3 Agustus, acara dibatalkan dan tidak ada penundaan lagi.\").\n\nJawaban lain:\n• <jp>8月4日（月）に延期される</jp> : Artinya \"Ditunda ke Senin, 4 Agustus.\"\n• <jp>時間を短くして行われる</jp> : Artinya \"Dilaksanakan dengan waktu dipersingkat.\"\n• <jp>場所を変えて行われる</jp> : Artinya \"Dilaksanakan dengan memindahkan lokasi.\""
+}

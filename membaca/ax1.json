@@ -1,0 +1,23 @@
+{
+  "label": "Fuyu.冬",
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "1月18日（日）",
+    "judul": "初めてのスキーの日記",
+    "isi": "今日は、大学の友達とバスに乗って、長野のスキー場へ行った。\n私の国では雪が降らないので、真っ白な山を見たときはとてもうれしかった。\n私はスキーが初めてだったので、午前中は2時間の初心者レッスンを受けた。\n最初は何度も転んでしまったが、昼ごろには止まり方と曲がり方が少しずつわかってきた。\n昼ごはんは、スキー場のレストランで温かいカレーライスを食べた。体が冷えていたので、とてもおいしかった。\n午後は友達と一緒に、やさしいコースを15時30分まで楽しく滑った。\n帰る前にスキー場の近くにある温泉に入ったら、体の疲れがすっかり取れた。\nまた来年の冬も、みんなでスキーに来たいと思う。"
+  },
+  "pertanyaan": { "teks": "「私」は、午前中に何をしましたか。" },
+  "pilihan": [
+    { "teks": "2時間の初心者レッスンを受けた", "benar": true },
+    { "teks": "レストランでカレーライスを食べた", "benar": false },
+    { "teks": "友達と一緒にやさしいコースを滑った", "benar": false },
+    { "teks": "スキー場の近くの温泉に入った", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "18 Januari (Minggu)",
+    "judul": "Buku Harian Bermain Ski Pertama Kali",
+    "isi": "Hari ini saya naik bus bersama teman kampus pergi ke tempat ski di Nagano.\nKarena di negara saya tidak turun salju, saat melihat gunung yang putih bersih saya sangat gembira.\nKarena ini pertama kalinya saya bermain ski, pada pagi hari saya mengikuti kelas pemula selama 2 jam.\nAwalnya saya jatuh berkali-kali, tetapi menjelang siang saya mulai sedikit demi sedikit memahami cara berhenti dan berbelok.\nUntuk makan siang, saya makan nasi kari hangat di restoran tempat ski. Karena tubuh kedinginan, rasanya sangat enak.\nPada sore hari saya meluncur dengan gembira bersama teman di jalur mudah sampai pukul 15.30.\nSebelum pulang, ketika berendam di pemandian air panas dekat tempat ski, rasa lelah tubuh langsung hilang sepenuhnya.\nSaya ingin datang bermain ski lagi bersama semuanya pada musim dingin tahun depan."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「私」は、午前中に何をしましたか。</jp>\nArtinya: \"Apa yang dilakukan 'saya' pada pagi hari?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>2時間の初心者レッスンを受けた</jp>\nArtinya: \"Mengikuti kelas pemula selama 2 jam.\"\nDi dalam buku harian tertulis <jp>私はスキーが初めてだったので、午前中は2時間の初心者レッスンを受けた。</jp> (\"Karena ini pertama kalinya saya bermain ski, pada pagi hari saya mengikuti kelas pemula selama 2 jam.\"). Pilihan lain dilakukan pada siang atau sore hari.\n\nJawaban lain:\n• <jp>レストランでカレーライスを食べた</jp> : Artinya \"Makan nasi kari di restoran.\"\n• <jp>友達と一緒にやさしいコースを滑った</jp> : Artinya \"Meluncur bersama teman di jalur mudah.\"\n• <jp>スキー場の近くの温泉に入った</jp> : Artinya \"Masuk pemandian air panas dekat tempat ski.\""
+}

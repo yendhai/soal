@@ -1,0 +1,25 @@
+{
+  "label": "Natsu.夏",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "夏限定！ひんやりかき氷フェア",
+    "isi": "甘味処すずかぜでは、7月1日から8月31日まで、夏の特別かき氷を販売します。\n「抹茶かき氷」は680円、「いちごかき氷」は620円、「マンゴーかき氷」は700円です。\nお好みで、練乳やバニラアイスのトッピングを1つ100円で追加できます。\n暑い夏を元気に乗り切るキャンペーンとして、その日の最高気温が35度以上の日は、すべてのかき氷が100円引きになります。\n店内の涼しい席で、ふわふわの氷をぜひお召し上がりください。\n営業時間は11時から19時まで（火曜日定休）です。\nみなさまのご来店を心よりお待ちしております。",
+    "dari": "甘味処 すずかぜ",
+    "catatan": "※気温による100円引きは、トッピングの料金には使えません。"
+  },
+  "pertanyaan": { "teks": "最高気温が36度の日に、「抹茶かき氷」を1つ頼んで、練乳のトッピングを1つ追加すると、いくらですか。" },
+  "pilihan": [
+    { "teks": "580円", "benar": false },
+    { "teks": "620円", "benar": false },
+    { "teks": "680円", "benar": true },
+    { "teks": "780円", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Khusus Musim Panas! Festival Es Serut Segar",
+    "isi": "Di Kedai Manisan Suzukaze, mulai 1 Juli hingga 31 Agustus, kami menjual es serut spesial musim panas.\n\"Es Serut Matcha\" seharga 680 yen, \"Es Serut Stroberi\" 620 yen, dan \"Es Serut Mangga\" 700 yen.\nSesuai selera, Anda dapat menambah topping susu kental manis atau es krim vanila seharga 100 yen per item.\nSebagai kampanye melewati musim panas terik dengan bersemangat, pada hari dengan suhu tertinggi 35 derajat atau lebih, semua es serut mendapat potongan 100 yen.\nSilakan nikmati es serut yang lembut di kursi sejuk di dalam kedai.\nJam buka pukul 11.00 hingga 19.00 (tutup setiap hari Selasa).\nKami menantikan kedatangan Anda dengan sepenuh hati.",
+    "dari": "Kedai Manisan Suzukaze",
+    "catatan": "※Potongan 100 yen berdasarkan suhu tidak berlaku untuk biaya topping."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>最高気温が36度の日に、「抹茶かき氷」を1つ頼んで、練乳のトッピングを1つ追加すると、いくらですか。</jp>\nArtinya: \"Pada hari dengan suhu tertinggi 36 derajat, jika memesan 1 'Es Serut Matcha' dan menambah 1 topping susu kental manis, berapa harganya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>680円</jp>\nArtinya: \"680 yen.\"\nHarga <jp>抹茶かき氷</jp> adalah <jp>680円</jp>. Karena suhu tertinggi 36 derajat (<jp>35度以上の日</jp>), es serut mendapat potongan <jp>100円引き</jp> menjadi 580 yen. Kemudian ditambah 1 topping <jp>練乳</jp> seharga <jp>100円</jp> (tidak kena diskon sesuai catatan), sehingga totalnya 580 yen + 100 yen = 680 yen.\n\nJawaban lain:\n• <jp>580円</jp> : Artinya \"580 yen.\"\n• <jp>620円</jp> : Artinya \"620 yen.\"\n• <jp>780円</jp> : Artinya \"780 yen.\""
+}

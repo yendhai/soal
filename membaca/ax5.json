@@ -1,0 +1,21 @@
+{
+  "label": "Fuyu.冬",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "日本の大みそかとお正月",
+    "isi": "日本では、12月31日を「大みそか」と呼び、新しい年を迎える準備をします。\n多くの家庭では年末までに家の大掃除を終わらせ、大みそかの夜に「年越しそば」を食べます。\n細くて長いそばを食べることには、長く健康に生きられるようにという願いがこめられています。\n夜遅くになると、お寺で「除夜の鐘」が108回つかれ、静かに新しい年が始まります。\n1月1日になると、家族や友達と神社やお寺へ行って、1年の幸せをお願いする「初詣」をします。\n初詣では、運勢を占う「おみくじ」を引いたり、新しい「お守り」を買ったりする人が多いです。\nまた、家ではお正月だけの特別な料理である「おせち料理」をみんなで食べます。\n子どもたちにとっては、大人から「お年玉」をもらえるのも、お正月の大きな楽しみです。"
+  },
+  "pertanyaan": { "teks": "日本の大みそかに「年越しそば」を食べるのには、どんな願いがこめられていますか。" },
+  "pilihan": [
+    { "teks": "お年玉がたくさんもらえるようにという願い", "benar": false },
+    { "teks": "長く健康に生きられるようにという願い", "benar": true },
+    { "teks": "大掃除が早く終わるようにという願い", "benar": false },
+    { "teks": "おみくじでいい結果が出るようにという願い", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Malam Tahun Baru dan Tahun Baru di Jepang",
+    "isi": "Di Jepang, tanggal 31 Desember disebut \"Omisoka\", di mana orang-orang bersiap menyambut tahun baru.\nDi banyak keluarga, bersih-bersih besar rumah diselesaikan sebelum akhir tahun, lalu pada malam 31 Desember mereka makan \"Toshikoshi Soba\".\nMemakan mi soba yang tipis dan panjang mengandung harapan agar dapat hidup panjang dan sehat.\nKetika malam semakin larut, \"Lonceng Malam Tahun Baru\" dibunyikan sebanyak 108 kali di kuil Buddha, dan tahun baru dimulai dengan tenang.\nSaat memasuki 1 Januari, orang-orang pergi bersama keluarga atau teman ke kuil Shinto atau Buddha untuk melakukan \"Hatsumode\", yaitu berdoa memohon kebahagiaan selama setahun.\nSaat Hatsumode, banyak orang menarik kertas ramalan nasib \"Omikuji\" atau membeli jimat \"Omamori\" baru.\nSelain itu, di rumah semuanya menyantap \"Osechi Ryori\", yaitu hidangan spesial khusus Tahun Baru.\nBagi anak-anak, bisa menerima uang Tahun Baru \"Otoshidama\" dari orang dewasa juga merupakan kesenangan besar di Tahun Baru."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>日本の大みそかに「年越しそば」を食べるのには、どんな願いがこめられていますか。</jp>\nArtinya: \"Harapan apakah yang terkandung dalam memakan 'Toshikoshi Soba' pada Malam Tahun Baru di Jepang?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>長く健康に生きられるようにという願い</jp>\nArtinya: \"Harapan agar dapat hidup panjang dan sehat.\"\nDi dalam teks tertulis <jp>細くて長いそばを食べることには、長く健康に生きられるようにという願いがこめられています。</jp> (\"Memakan mi soba yang tipis dan panjang mengandung harapan agar dapat hidup panjang dan sehat.\").\n\nJawaban lain:\n• <jp>お年玉がたくさんもらえるようにという願い</jp> : Artinya \"Harapan agar bisa mendapat banyak uang Tahun Baru.\"\n• <jp>大掃除が早く終わるようにという願い</jp> : Artinya \"Harapan agar bersih-bersih besar cepat selesai.\"\n• <jp>おみくじでいい結果が出るようにという願い</jp> : Artinya \"Harapan agar mendapat hasil bagus pada kertas ramalan.\""
+}

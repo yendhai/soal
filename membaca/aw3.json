@@ -1,0 +1,27 @@
+{
+  "label": "Natsu.夏",
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "7月20日（日）",
+    "kepada": "マリアさん",
+    "judul": "来週の夏祭りについて",
+    "isi": "来週の土曜日、7月26日に東神社で夏祭りがあるよ。よかったら一緒に行かない？\nお祭りは17時から21時まで開かれているんだって。\n私は16時30分までアルバイトがあるので、17時30分に神社の入り口で会おうよ。\n私は浴衣を着て行くつもりだけど、マリアさんは普通の服でも浴衣でもどちらでもいいよ。\n会場には、たこ焼きややきそばの屋台や、金魚すくいのお店がたくさん出るみたい。\n屋台は現金しか使えない店が多いから、100円玉などの小銭を用意しておくといいよ。\n夜は少し涼しくなるかもしれないけれど、うちわやタオルがあると便利だと思う。\nもし17時30分に間に合わないときは、金曜日の夜までにメッセージで教えてね。",
+    "dari": "美咲"
+  },
+  "pertanyaan": { "teks": "美咲さんは、なぜ17時30分に会おうと言っていますか。" },
+  "pilihan": [
+    { "teks": "夏祭りが17時30分に始まるから", "benar": false },
+    { "teks": "16時30分までアルバイトがあるから", "benar": true },
+    { "teks": "浴衣を着るのに時間がかかるから", "benar": false },
+    { "teks": "屋台が17時30分に開くから", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "20 Juli (Minggu)",
+    "kepada": "Maria",
+    "judul": "Mengenai Festival Musim Panas Minggu Depan",
+    "isi": "Hari Sabtu minggu depan tanggal 26 Juli ada festival musim panas di Kuil Higashi lho. Kalau boleh, mau pergi bareng?\nKatanya festivalnya buka dari pukul 17.00 sampai 21.00.\nKarena aku ada kerja paruh waktu sampai pukul 16.30, ayo ketemu pukul 17.30 di pintu masuk kuil.\nAku berencana pergi memakai yukata, tapi Maria mau pakai baju biasa atau yukata dua-duanya boleh kok.\nDi lokasi sepertinya bakal banyak kios takoyaki, yakisoba, dan permainan tangkap ikan mas.\nKarena banyak kios yang hanya menerima uang tunai, sebaiknya siapkan uang receh seperti koin 100 yen ya.\nMalam hari mungkin agak sejuk, tapi menurutku akan praktis kalau membawa kipas tangan atau handuk.\nKalau tidak sempat datang pukul 17.30, kabari aku lewat pesan sebelum Jumat malam ya.",
+    "dari": "Misaki"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>美咲さんは、なぜ17時30分に会おうと言っていますか。</jp>\nArtinya: \"Mengapa Misaki mengajak bertemu pada pukul 17.30?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>16時30分までアルバイトがあるから</jp>\nArtinya: \"Karena ada kerja paruh waktu sampai pukul 16.30.\"\nDi dalam surat tertulis <jp>私は16時30分までアルバイトがあるので、17時30分に神社の入り口で会おうよ。</jp> (\"Karena aku ada kerja paruh waktu sampai pukul 16.30, ayo ketemu pukul 17.30 di pintu masuk kuil.\").\n\nJawaban lain:\n• <jp>夏祭りが17時30分に始まるから</jp> : Artinya \"Karena festival musim panas dimulai pukul 17.30.\"\n• <jp>浴衣を着るのに時間がかかるから</jp> : Artinya \"Karena butuh waktu untuk memakai yukata.\"\n• <jp>屋台が17時30分に開くから</jp> : Artinya \"Karena kios makanan buka pukul 17.30.\""
+}

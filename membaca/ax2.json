@@ -1,0 +1,21 @@
+{
+  "label": "Fuyu.冬",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "雪道で転ばないための歩き方",
+    "isi": "日本の冬に雪が積もった道や凍った道を歩くときは、滑って転ばないように注意が必要です。\nまず、靴底に深い溝がある滑りにくい靴をはいて出かけましょう。\n歩くときは、いつもより歩幅を小さくして、かかとからではなく足の裏全体で地面を踏むのがコツです。\nまた、寒いからといってポケットに手を入れて歩いてはいけません。\n手袋をして両手を外に出しておけば、もし滑ったときもバランスを取りやすく、けがを防げます。\n特に、横断歩道の白い線の上や、駅の入り口のぬれた床はとても滑りやすいので気をつけてください。\n雪の日は普段より歩くのに時間がかかるため、いつもより15分くらい早く家を出ると安心です。\n焦って走るととても危険なので、時間に余裕を持ってゆっくり歩きましょう。"
+  },
+  "pertanyaan": { "teks": "雪道を歩くとき、転ばないために気をつけることとして正しいのはどれですか。" },
+  "pilihan": [
+    { "teks": "寒いのでポケットに手を入れて歩く", "benar": false },
+    { "teks": "歩幅を小さくして、足の裏全体で歩く", "benar": true },
+    { "teks": "横断歩道の白い線の上を選んで歩く", "benar": false },
+    { "teks": "遅れないように大きな歩幅で急いで歩く", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Cara Berjalan agar Tidak Terpeleset di Jalan Bersalju",
+    "isi": "Saat berjalan di jalan yang tertutup salju atau membeku pada musim dingin di Jepang, perlu berhati-hati agar tidak terpeleset dan jatuh.\nPertama, keluarlah dengan memakai sepatu anti-selip yang memiliki alur dalam pada solnya.\nSaat berjalan, triknya adalah memperkecil langkah kaki daripada biasanya dan menapakkan seluruh telapak kaki ke tanah, bukan dari tumit dulu.\nSelain itu, jangan berjalan sambil memasukkan tangan ke dalam saku hanya karena dingin.\nJika memakai sarung tangan dan mengeluarkan kedua tangan, saat terpeleset pun mudah menjaga keseimbangan dan mencegah cedera.\nTerutama di atas garis putih penyeberangan jalan dan lantai basah pintu masuk stasiun sangat licin, jadi harap berhati-hati.\nKarena hari bersalju memakan waktu lebih lama untuk berjalan daripada biasanya, keluar rumah sekitar 15 menit lebih awal akan lebih tenang.\nBerlari terburu-buru sangat berbahaya, jadi berjalanlah pelan dengan waktu yang cukup."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>雪道を歩くとき、転ばないために気をつけることとして正しいのはどれですか。</jp>\nArtinya: \"Saat berjalan di jalan bersalju, manakah hal yang benar untuk diperhatikan agar tidak jatuh?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>歩幅を小さくして、足の裏全体で歩く</jp>\nArtinya: \"Memperkecil langkah kaki dan berjalan menapak dengan seluruh telapak kaki.\"\nDi dalam teks tertulis <jp>歩くときは、いつもより歩幅を小さくして、かかとからではなく足の裏全体で地面を踏むのがコツです。</jp> (\"Saat berjalan, triknya adalah memperkecil langkah kaki daripada biasanya dan menapakkan seluruh telapak kaki ke tanah, bukan dari tumit dulu.\").\n\nJawaban lain:\n• <jp>寒いのでポケットに手を入れて歩く</jp> : Artinya \"Berjalan dengan memasukkan tangan ke saku karena dingin.\"\n• <jp>横断歩道の白い線の上を選んで歩く</jp> : Artinya \"Memilih berjalan di atas garis putih penyeberangan jalan.\"\n• <jp>遅れないように大きな歩幅で急いで歩く</jp> : Artinya \"Berjalan terburu-buru dengan langkah besar agar tidak terlambat.\""
+}

@@ -1,0 +1,39 @@
+{
+  "label": "Natsu.夏",
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "市民屋外プール 利用料金表（7月・8月）",
+    "tabel": {
+      "kepala": ["区分", "平日（2時間）", "土日祝（2時間）", "延長（1時間ごと）"],
+      "baris": [
+        ["大人（高校生以上）", "400円", "500円", "200円"],
+        ["中学生・小学生", "200円", "250円", "100円"],
+        ["小学生未満", "無料", "無料", "無料"]
+      ]
+    },
+    "catatan": "※水泳帽をかぶらないと、プールに入れません（受付で100円で借りられます）。\n※17時以降に入場すると、どの区分も最初の2時間の料金が半額になります。",
+    "isi": "夏休み期間中の市民屋外プールの料金表です。営業時間は毎日9時から20時までです。"
+  },
+  "pertanyaan": { "teks": "日曜日の18時に、大人1人が水泳帽を借りて2時間プールを利用すると、全部でいくらですか。" },
+  "pilihan": [
+    { "teks": "250円", "benar": false },
+    { "teks": "300円", "benar": false },
+    { "teks": "350円", "benar": true },
+    { "teks": "600円", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Daftar Tarif Kolam Renang Terbuka Warga (Juli & Agustus)",
+    "tabel": {
+      "kepala": ["Kategori", "Hari Kerja (2 Jam)", "Sabtu/Minggu/Libur (2 Jam)", "Perpanjangan (per 1 Jam)"],
+      "baris": [
+        ["Dewasa (SMA ke atas)", "400 yen", "500 yen", "200 yen"],
+        ["SMP & SD", "200 yen", "250 yen", "100 yen"],
+        ["Di bawah usia SD", "Gratis", "Gratis", "Gratis"]
+      ]
+    },
+    "catatan": "※Jika tidak memakai topi renang, tidak boleh masuk kolam (bisa menyewa di loket seharga 100 yen).\n※Jika masuk mulai pukul 17.00 ke atas, tarif 2 jam pertama untuk semua kategori menjadi setengah harga.",
+    "isi": "Ini adalah daftar tarif kolam renang terbuka warga selama libur musim panas. Jam buka setiap hari mulai pukul 09.00 hingga 20.00."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>日曜日の18時に、大人1人が水泳帽を借りて2時間プールを利用すると、全部でいくらですか。</jp>\nArtinya: \"Jika 1 orang dewasa menyewa topi renang dan menggunakan kolam renang selama 2 jam pada hari Minggu pukul 18.00, berapa total biayanya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>350円</jp>\nArtinya: \"350 yen.\"\nTarif normal dewasa hari Minggu (<jp>土日祝</jp>) untuk 2 jam adalah <jp>500円</jp>. Karena masuk pukul 18.00 (<jp>17時以降に入場</jp>), tarif 2 jam pertama menjadi setengah harga (<jp>半額</jp>) yaitu 250 yen. Ditambah biaya sewa <jp>水泳帽</jp> sebesar <jp>100円</jp>, totalnya 250 yen + 100 yen = 350 yen.\n\nJawaban lain:\n• <jp>250円</jp> : Artinya \"250 yen.\"\n• <jp>300円</jp> : Artinya \"300 yen.\"\n• <jp>600円</jp> : Artinya \"600 yen.\""
+}

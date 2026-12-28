@@ -1,0 +1,21 @@
+{
+  "label": "Natsu.夏",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "初めて見た日本の花火大会",
+    "isi": "去年の8月、会社の同僚と一緒に、初めて日本の花火大会を見に行きました。\nいい場所を取るために始まる2時間前に着きましたが、駅はもう浴衣姿の人でいっぱいでした。\n川岸の草の上にシートを敷いて、屋台で買ったやきそばを食べながら暗くなるのを待ちました。\n19時30分に最初の花火が上がったとき、おなかにひびくような大きな音と美しさにとても感動しました。\nハートや笑顔の形の花火が夜空に広がるたびに、周りから大きな拍手が起こりました。\nただ、花火が終わったあと、人が一度に帰り始めたため、駅に入るまで1時間近くかかってしまい、とても疲れました。\n同僚から、次は終わる少し前に移動するか、近くで食事をしてから帰るといいと教えてもらいました。\n帰りは大変でしたが、忘れられない夏の思い出になったので、今年もまた見に行きたいです。"
+  },
+  "pertanyaan": { "teks": "書いた人が、花火大会で「とても疲れた」と言っている理由は何ですか。" },
+  "pilihan": [
+    { "teks": "2時間前から場所を探して歩き回ったから", "benar": false },
+    { "teks": "屋台の食べ物を買うのに長い時間並んだから", "benar": false },
+    { "teks": "花火が終わったあと、駅に入るまで1時間近くかかったから", "benar": true },
+    { "teks": "浴衣を着て草の上にずっと座っていたから", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Festival Kembang Api Jepang yang Pertama Kali Saya Lihat",
+    "isi": "Bulan Agustus tahun lalu, saya pergi bersama rekan kerja untuk pertama kalinya menonton festival kembang api di Jepang.\nKami tiba 2 jam sebelum dimulai demi mendapat tempat yang bagus, tetapi stasiun sudah dipenuhi orang yang memakai yukata.\nKami menggelar tikar di atas rumput tepi sungai dan menunggu hari menjadi gelap sambil makan yakisoba yang dibeli di kios.\nSaat kembang api pertama meluncur pukul 19.30, saya sangat terharu oleh suara besar yang bergema di perut dan keindahannya.\nSetiap kali kembang api berbentuk hati atau wajah tersenyum mekar di langit malam, terdengar tepuk tangan meriah dari sekitar.\nHanya saja, setelah kembang api selesai, karena semua orang mulai pulang bersamaan, butuh waktu hampir 1 jam sampai bisa masuk ke stasiun sehingga saya sangat lelah.\nRekan kerja memberi tahu saya bahwa lain kali sebaiknya berpindah sedikit sebelum selesai atau makan dulu di dekat situ baru pulang.\nMeskipun perjalanan pulangnya berat, itu menjadi kenangan musim panas yang tak terlupakan, jadi tahun ini saya ingin pergi menonton lagi."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>書いた人が、花火大会で「とても疲れた」と言っている理由は何ですか。</jp>\nArtinya: \"Apa alasan penulis mengatakan 'sangat lelah' pada festival kembang api?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>花火が終わったあと、駅に入るまで1時間近くかかったから</jp>\nArtinya: \"Karena setelah kembang api selesai, butuh waktu hampir 1 jam sampai bisa masuk ke stasiun.\"\nDi dalam teks tertulis <jp>ただ、花火が終わったあと、人が一度に帰り始めたため、駅に入るまで1時間近くかかってしまい、とても疲れました。</jp> (\"Hanya saja, setelah kembang api selesai, karena semua orang mulai pulang bersamaan, butuh waktu hampir 1 jam sampai bisa masuk ke stasiun sehingga saya sangat lelah.\").\n\nJawaban lain:\n• <jp>2時間前から場所を探して歩き回ったから</jp> : Artinya \"Karena berkeliling mencari tempat sejak 2 jam sebelumnya.\"\n• <jp>屋台の食べ物を買うのに長い時間並んだから</jp> : Artinya \"Karena mengantre lama untuk membeli makanan di kios.\"\n• <jp>浴衣を着て草の上にずっと座っていたから</jp> : Artinya \"Karena terus duduk di atas rumput sambil memakai yukata.\""
+}

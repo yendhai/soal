@@ -1,0 +1,41 @@
+{
+  "label": "Fuyu.冬",
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "白銀スキー場 レンタル料金表（大人）",
+    "tabel": {
+      "kepala": ["レンタル品", "半日（4時間）", "1日", "2日間"],
+      "baris": [
+        ["スキーセット（板・靴・ストック）", "3,500円", "5,000円", "8,500円"],
+        ["スノーボードセット（板・靴）", "3,500円", "5,000円", "8,500円"],
+        ["ウェア上下", "2,500円", "3,500円", "6,000円"],
+        ["小物セット（帽子・手袋・ゴーグル）", "1,000円", "1,500円", "2,500円"]
+      ]
+    },
+    "catatan": "※スキーセット（またはスノーボードセット）とウェア上下を一緒に借りると、合計から500円引きになります。\n※事前にインターネットで予約しておくと、さらに1人につき300円引きになります。",
+    "isi": "スキー場内のレンタルショップの料金です。手ぶらで来ても、必要な道具をすべて借りることができます。"
+  },
+  "pertanyaan": { "teks": "大人が1人で、事前にインターネットで予約して、「スキーセット」と「ウェア上下」を1日借りると、料金は全部でいくらですか。" },
+  "pilihan": [
+    { "teks": "7,700円", "benar": true },
+    { "teks": "8,000円", "benar": false },
+    { "teks": "8,200円", "benar": false },
+    { "teks": "8,500円", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Daftar Tarif Sewa Tempat Ski Hakugin (Dewasa)",
+    "tabel": {
+      "kepala": ["Barang Sewaan", "Setengah Hari (4 Jam)", "1 Hari", "2 Hari"],
+      "baris": [
+        ["Set Ski (Papan, Sepatu, Tongkat)", "3.500 yen", "5.000 yen", "8.500 yen"],
+        ["Set Snowboard (Papan, Sepatu)", "3.500 yen", "5.000 yen", "8.500 yen"],
+        ["Pakaian Ski Atas-Bawah", "2.500 yen", "3.500 yen", "6.000 yen"],
+        ["Set Aksesori (Topi, Sarung Tangan, Kacamata)", "1.000 yen", "1.500 yen", "2.500 yen"]
+      ]
+    },
+    "catatan": "※Jika menyewa Set Ski (atau Set Snowboard) bersama Pakaian Ski Atas-Bawah, mendapat potongan 500 yen dari total harga.\n※Jika melakukan reservasi terlebih dahulu lewat internet, mendapat potongan tambahan lagi 300 yen per orang.",
+    "isi": "Ini adalah tarif toko penyewaan di dalam tempat ski. Meskipun datang dengan tangan kosong, Anda dapat menyewa semua perlengkapan yang diperlukan."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>大人が1人で、事前にインターネットで予約して、「スキーセット」と「ウェア上下」を1日借りると、料金は全部でいくらですか。</jp>\nArtinya: \"Jika 1 orang dewasa melakukan reservasi lewat internet sebelumnya dan menyewa 'Set Ski' serta 'Pakaian Ski Atas-Bawah' selama 1 hari, berapa total biayanya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>7,700円</jp>\nArtinya: \"7.700 yen.\"\nTarif 1 hari <jp>スキーセット</jp> adalah <jp>5,000円</jp> dan <jp>ウェア上下</jp> adalah <jp>3,500円</jp>, sehingga jumlah awalnya 8.500 yen. Sesuai catatan, karena disewa bersamaan mendapat <jp>500円引き</jp> dan karena reservasi internet sebelumnya mendapat <jp>さらに1人につき300円引き</jp>. Totalnya 8.500 yen - 500 yen - 300 yen = 7.700 yen.\n\nJawaban lain:\n• <jp>8,000円</jp> : Artinya \"8.000 yen.\"\n• <jp>8,200円</jp> : Artinya \"8.200 yen.\"\n• <jp>8,500円</jp> : Artinya \"8.500 yen.\""
+}

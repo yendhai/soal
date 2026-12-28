@@ -1,0 +1,21 @@
+{
+  "label": "Natsu.夏",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "日本の夏と熱中症対策",
+    "isi": "日本の夏は気温が高いだけでなく湿度も高いため、毎年多くの人が熱中症になります。\n熱中症を防ぐために一番大切なのは、のどが渇く前に、こまめに水分を取ることです。\nたくさん汗をかくと体の中の塩分も減るので、スポーツドリンクや塩あめを取るのも効果的です。\nなお、コーヒーやカフェインが多いお茶には体の水分を外に出す働きがあるため、水分補給には水や麦茶がおすすめです。\nまた、家の中にいても熱中症になることがあるので、我慢せずにエアコンや扇風機を使いましょう。\n外へ出るときは、帽子や日傘を使って、強い日差しを直接あびないように気をつけてください。\n服装も、風通しがよくて汗を吸いやすい素材を選ぶと涼しく過ごせます。\nもしめまいや吐き気を感じたら、すぐに涼しい場所で休んで、体を冷やすようにしてください。"
+  },
+  "pertanyaan": { "teks": "この文章によると、水分補給のために飲むものとしておすすめされているのはどれですか。" },
+  "pilihan": [
+    { "teks": "冷たいコーヒー", "benar": false },
+    { "teks": "カフェインが多いお茶", "benar": false },
+    { "teks": "水や麦茶", "benar": true },
+    { "teks": "甘い牛乳", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Musim Panas di Jepang dan Pencegahan Sengatan Panas",
+    "isi": "Karena musim panas di Jepang tidak hanya bersuhu tinggi tetapi juga kelembapannya tinggi, setiap tahun banyak orang terkena sengatan panas (heatstroke).\nHal terpenting untuk mencegah sengatan panas adalah rajin minum air sedikit demi sedikit sebelum merasa haus.\nKarena berkeringat banyak juga mengurangi kadar garam dalam tubuh, mengonsumsi minuman olahraga atau permen garam juga efektif.\nSebagai informasi, karena kopi dan teh yang tinggi kafein memiliki efek mengeluarkan cairan tubuh, untuk mengganti cairan disarankan minum air putih atau teh jelai (mugicha).\nSelain itu, karena sengatan panas bisa terjadi meskipun di dalam rumah, gunakanlah AC atau kipas angin tanpa menahan diri.\nSaat keluar rumah, gunakan topi atau payung matahari agar tidak terkena sinar matahari terik secara langsung.\nUntuk pakaian pun, memilih bahan yang sejuk dan mudah menyerap keringat akan membuat Anda merasa lebih nyaman.\nJika merasa pusing atau mual, segera beristirahat di tempat sejuk dan dinginkan tubuh Anda."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>この文章によると、水分補給のために飲むものとしておすすめされているのはどれですか。</jp>\nArtinya: \"Menurut teks ini, manakah minuman yang disarankan untuk mengganti cairan tubuh?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>水や麦茶</jp>\nArtinya: \"Air putih atau teh jelai (mugicha).\"\nDi dalam teks tertulis <jp>コーヒーやカフェインが多いお茶には体の水分を外に出す働きがあるため、水分補給には水や麦茶がおすすめです。</jp> (\"Karena kopi dan teh tinggi kafein mengeluarkan cairan tubuh, untuk mengganti cairan disarankan air putih atau mugicha.\").\n\nJawaban lain:\n• <jp>冷たいコーヒー</jp> : Artinya \"Kopi dingin.\"\n• <jp>カフェインが多いお茶</jp> : Artinya \"Teh yang mengandung banyak kafein.\"\n• <jp>甘い牛乳</jp> : Artinya \"Susu manis.\""
+}

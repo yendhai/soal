@@ -1,0 +1,25 @@
+{
+  "label": "Fuyu.冬",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "冬物クリアランスセール！最大50％OFF",
+    "isi": "ファッションショップふゆのでは、1月10日から1月25日まで、冬物の大セールを行います。\n暖かいコートとダウンジャケットは、すべて表示価格から30％引きです。\nセーター、マフラー、手袋などの冬小物は、表示価格からなんと50％引きになります。\nさらに、セール品を2点以上お買い上げのお客様は、割引後の合計金額から500円引きになります。\n人気の色やサイズは早く売り切れてしまいますので、お早めにお越しください。\n営業時間は10時から20時までです。\nこの機会に、ぜひ暖かい冬服をお得にお求めください。",
+    "dari": "ファッションショップ ふゆの",
+    "catatan": "※セール品は、購入後の返品や交換ができませんのでご了承ください。"
+  },
+  "pertanyaan": { "teks": "表示価格が10,000円のコート1着と、表示価格が4,000円のセーター1着を一緒に買うと、全部でいくらですか。" },
+  "pilihan": [
+    { "teks": "6,500円", "benar": false },
+    { "teks": "8,500円", "benar": true },
+    { "teks": "9,000円", "benar": false },
+    { "teks": "9,300円", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Obral Cuci Gudang Pakaian Musim Dingin! Diskon Hingga 50%",
+    "isi": "Di Fashion Shop Fuyuno, mulai 10 Januari hingga 25 Januari, kami mengadakan obral besar pakaian musim dingin.\nSemua mantel hangat dan jaket bulu angsa mendapat diskon 30% dari harga label.\nSweter, syal, sarung tangan, dan aksesori musim dingin lainnya mendapat diskon hingga 50% dari harga label.\nLebih lanjut, pelanggan yang membeli 2 barang obral atau lebih mendapat potongan 500 yen dari total harga setelah diskon.\nKarena warna dan ukuran populer cepat habis terjual, silakan datang lebih awal.\nJam buka pukul 10.00 hingga 20.00.\nPada kesempatan ini, silakan dapatkan pakaian musim dingin yang hangat dengan harga hemat.",
+    "dari": "Fashion Shop Fuyuno",
+    "catatan": "※Harap maklum bahwa barang obral tidak dapat dikembalikan atau ditukar setelah dibeli."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>表示価格が10,000円のコート1着と、表示価格が4,000円のセーター1着を一緒に買うと、全部でいくらですか。</jp>\nArtinya: \"Jika membeli bersamaan 1 mantel dengan harga label 10.000 yen dan 1 sweter dengan harga label 4.000 yen, berapa total harganya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>8,500円</jp>\nArtinya: \"8.500 yen.\"\nMantel (<jp>コート</jp>) mendapat diskon <jp>30％引き</jp>, sehingga 10.000 yen menjadi 7.000 yen. Sweter (<jp>セーター</jp>) mendapat diskon <jp>50％引き</jp>, sehingga 4.000 yen menjadi 2.000 yen. Jumlah setelah diskon 9.000 yen, lalu karena membeli 2 barang berlaku <jp>2点以上お買い上げのお客様は、割引後の合計金額から500円引き</jp>, sehingga total akhirnya 9.000 yen - 500 yen = 8.500 yen.\n\nJawaban lain:\n• <jp>6,500円</jp> : Artinya \"6.500 yen.\"\n• <jp>9,000円</jp> : Artinya \"9.000 yen.\"\n• <jp>9,300円</jp> : Artinya \"9.300 yen.\""
+}
