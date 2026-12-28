@@ -1,0 +1,11 @@
+{
+  "label": "Sekolah",
+  "pertanyaan": "来月のテストに（　　）、毎日復習しています。",
+  "pilihan": [
+    { "teks": "合格するのに", "gambar": "", "benar": false },
+    { "teks": "合格したので", "gambar": "", "benar": false },
+    { "teks": "合格したあとで", "gambar": "", "benar": false },
+    { "teks": "合格するために", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>来月のテストに（　　）、毎日復習しています。</jp>\nArtinya: \"(...) ujian bulan depan, saya mengulang pelajaran setiap hari.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>来月のテストに（合格するために）、毎日復習しています。</jp>\nArtinya: \"(Demi lulus) ujian bulan depan, saya mengulang pelajaran setiap hari.\"\nArti pilihan: <jp>合格するために</jp> berarti \"demi/untuk lulus\". Pola [kata kerja bentuk kamus] + <jp>ために</jp> digunakan untuk menyatakan tujuan dari usaha yang dilakukan secara sengaja.\n\nJawaban lain (sama-sama kata kerja <jp>合格する</jp> dengan kata hubung klausa):\n• <jp>合格するのに</jp>: Artinya \"padahal lulus\". Menyatakan pertentangan, tidak cocok dengan konteks belajar demi ujian.\n• <jp>合格したので</jp>: Artinya \"karena sudah lulus\". Bentuk lampau ini bertentangan dengan keterangan <jp>来月のテスト</jp>.\n• <jp>合格したあとで</jp>: Artinya \"setelah lulus\". Urutan waktunya tidak logis karena ujian baru akan berlangsung bulan depan."
+}

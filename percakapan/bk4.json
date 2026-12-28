@@ -1,0 +1,11 @@
+{
+  "label": "Sekolah",
+  "pertanyaan": "田中先生の説明は丁寧で、とても（　　）。",
+  "pilihan": [
+    { "teks": "分かりにくいです", "gambar": "", "benar": false },
+    { "teks": "分かりたいです", "gambar": "", "benar": false },
+    { "teks": "分かりやすいです", "gambar": "", "benar": true },
+    { "teks": "分かりすぎます", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>田中先生の説明は丁寧で、とても（　　）。</jp>\nArtinya: \"Penjelasan Pak/Bu Guru Tanaka rinci dan sopan, serta sangat (...).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>田中先生の説明は丁寧で、とても（分かりやすいです）。</jp>\nArtinya: \"Penjelasan Pak/Bu Guru Tanaka sangat rinci sehingga sangat (mudah dipahami).\"\nArti pilihan: <jp>分かりやすいです</jp> berarti \"mudah dipahami\". Pola [kata kerja bentuk <jp>ます</jp> tanpa <jp>ます</jp>] + <jp>やすい</jp> menyatakan kemudahan, selaras dengan pujian <jp>丁寧で</jp>.\n\nJawaban lain (sama-sama pola akhiran setelah bentuk <jp>ます</jp> dari <jp>分かる</jp>):\n• <jp>分かりにくいです</jp>: Artinya \"sulit dipahami\". Pola + <jp>にくい</jp> bertentangan dengan sifat penjelasan yang rinci.\n• <jp>分かりたいです</jp>: Artinya \"ingin memahami\". Pola + <jp>たい</jp> menyatakan keinginan pelaku, tidak cocok dengan topik <jp>説明は</jp>.\n• <jp>分かりすぎます</jp>: Artinya \"terlalu memahami\". Tidak alami untuk mendeskripsikan kejelasan penjelasan guru."
+}

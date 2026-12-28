@@ -1,0 +1,11 @@
+{
+  "label": "Sekolah",
+  "pertanyaan": "分からない問題があったので、授業のあとで先生に（　　）。",
+  "pilihan": [
+    { "teks": "教えてもらいました", "gambar": "", "benar": true },
+    { "teks": "教えてあげました", "gambar": "", "benar": false },
+    { "teks": "教えてくれました", "gambar": "", "benar": false },
+    { "teks": "教えておきました", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>分からない問題があったので、授業のあとで先生に（　　）。</jp>\nArtinya: \"Karena ada soal yang tidak saya pahami, setelah pelajaran saya (...) oleh guru.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>分からない問題があったので、授業のあとで先生に（教えてもらいました）。</jp>\nArtinya: \"Karena ada soal yang tidak saya pahami, setelah pelajaran saya (dibantu diajari) oleh guru.\"\nArti pilihan: <jp>教えてもらいました</jp> berarti \"menerima bantuan diajari\". Pola [pemberi bantuan] + <jp>に</jp> + [kata kerja bentuk <jp>て</jp>] + <jp>もらう</jp> tepat digunakan karena pemberi bantuan ditandai dengan partikel <jp>先生に</jp>.\n\nJawaban lain (sama-sama kata kerja bantu setelah <jp>教えて</jp>):\n• <jp>教えてあげました</jp>: Artinya \"mengajari untuk orang lain\". Arah tindakannya terbalik karena siswa yang tidak paham, bukan yang mengajari guru.\n• <jp>教えてくれました</jp>: Artinya \"berbaik hati mengajari saya\". Secara tata bahasa salah karena pola <jp>てくれる</jp> mengharuskan pemberi bantuan memakai partikel <jp>が</jp> atau <jp>は</jp>, bukan <jp>先生に</jp>.\n• <jp>教えておきました</jp>: Artinya \"mengajari terlebih dahulu sebagai persiapan\". Arah tindakan dan maknanya tidak sesuai konteks."
+}

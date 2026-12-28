@@ -1,0 +1,11 @@
+{
+  "label": "Taman",
+  "pertanyaan": "この公園には、きれいな花がたくさん（　　）。",
+  "pilihan": [
+    { "teks": "植えてみます", "gambar": "", "benar": false },
+    { "teks": "植えておきます", "gambar": "", "benar": false },
+    { "teks": "植えてしまいます", "gambar": "", "benar": false },
+    { "teks": "植えてあります", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>この公園には、きれいな花がたくさん（　　）。</jp>\nArtinya: \"Di taman ini, banyak bunga indah (...).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>この公園には、きれいな花がたくさん（植えてあります）。</jp>\nArtinya: \"Di taman ini, banyak bunga indah yang (sudah ditanam).\"\nArti pilihan: <jp>植えてあります</jp> berarti \"dalam keadaan sudah ditanam\". Pola [kata benda] + <jp>が</jp> + [kata kerja transitif bentuk <jp>て</jp>] + <jp>あります</jp> digunakan untuk menggambarkan keadaan benda hasil tindakan sengaja seseorang.\n\nJawaban lain (sama-sama kata kerja bantu setelah <jp>植えて</jp>):\n• <jp>植えてみます</jp>: Artinya \"mencoba menanam\". Tidak cocok dengan partikel <jp>が</jp> pada objek <jp>花</jp> maupun kalimat deskripsi taman.\n• <jp>植えておきます</jp>: Artinya \"menanam terlebih dahulu sebagai persiapan\". Tidak cocok secara struktur dengan partikel <jp>が</jp> pada <jp>花が</jp>.\n• <jp>植えてしまいます</jp>: Artinya \"terlanjur/selesai menanam\". Tidak cocok dengan partikel <jp>が</jp> untuk menyatakan keadaan taman."
+}

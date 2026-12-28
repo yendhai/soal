@@ -1,0 +1,11 @@
+{
+  "label": "Taman",
+  "pertanyaan": "この公園は広い（　　）、緑も多いので、よく散歩に来ます。",
+  "pilihan": [
+    { "teks": "のに", "gambar": "", "benar": false },
+    { "teks": "し", "gambar": "", "benar": true },
+    { "teks": "けれど", "gambar": "", "benar": false },
+    { "teks": "なら", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>この公園は広い（　　）、緑も多いので、よく散歩に来ます。</jp>\nArtinya: \"Taman ini luas (...) pepohonan hijaunya juga banyak, jadi saya sering datang berjalan-jalan.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>この公園は広い（し）、緑も多いので、よく散歩に来ます。</jp>\nArtinya: \"Karena taman ini (selain) luas (juga) banyak pepohonan hijau, saya sering datang berjalan-jalan.\"\nArti pilihan: <jp>し</jp> berarti \"selain... juga...\". Pola [bentuk biasa] + <jp>し</jp> digunakan untuk menjajarkan lebih dari satu alasan atau keunggulan yang saling mendukung.\n\nJawaban lain (sama-sama kata hubung antarklausa):\n• <jp>のに</jp>: Artinya \"padahal\". Menyatakan pertentangan, tidak cocok karena kedua klausa sama-sama berisi keunggulan taman.\n• <jp>けれど</jp>: Artinya \"tetapi\". Menyatakan pertentangan, bukan penjumlahan alasan positif.\n• <jp>なら</jp>: Artinya \"kalau/jika\". Menyatakan pengandaian, bukan daftar alasan."
+}

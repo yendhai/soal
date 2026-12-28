@@ -1,0 +1,11 @@
+{
+  "label": "Sekolah",
+  "pertanyaan": "しまった！家に教科書を（　　）。",
+  "pilihan": [
+    { "teks": "忘れておきました", "gambar": "", "benar": false },
+    { "teks": "忘れてしまいました", "gambar": "", "benar": true },
+    { "teks": "忘れてみました", "gambar": "", "benar": false },
+    { "teks": "忘れてありました", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>しまった！家に教科書を（　　）。</jp>\nArtinya: \"Aduh, gawat! Saya (...) buku pelajaran di rumah.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>しまった！家に教科書を（忘れてしまいました）。</jp>\nArtinya: \"Aduh, gawat! Saya (tidak sengaja meninggalkan) buku pelajaran di rumah.\"\nArti pilihan: <jp>忘れてしまいました</jp> berarti \"terlanjur/tidak sengaja melupakan\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>しまう</jp> digunakan untuk menyatakan penyesalan atas ketidaksengajaan, sangat cocok dengan seruan <jp>しまった！</jp>.\n\nJawaban lain (sama-sama kata kerja bantu setelah <jp>忘れて</jp>):\n• <jp>忘れておきました</jp>: Artinya \"sudah melupakan sebagai persiapan\". Tidak masuk akal untuk kejadian lupa membawa buku.\n• <jp>忘れてみました</jp>: Artinya \"mencoba melupakan\". Bertentangan dengan seruan penyesalan <jp>しまった！</jp>.\n• <jp>忘れてありました</jp>: Artinya \"dalam keadaan sudah dilupakan\". Pola + <jp>ある</jp> umumnya memakai partikel <jp>が</jp> untuk hasil tindakan sengaja, bukan kecelakaan."
+}

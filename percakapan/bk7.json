@@ -1,0 +1,12 @@
+{
+  "label": "Sekolah",
+  "situasi": "学校の授業中におなかが痛くなりました。少し休みたいです。先生に何と言いますか。",
+  "pertanyaan": "何と言いますか。",
+  "pilihan": [
+    { "teks": "先生、おなかが痛いので、少し休まなくてもいいですか。", "gambar": "", "benar": false },
+    { "teks": "先生、おなかが痛いので、少し休んでもいいですか。", "gambar": "", "benar": true },
+    { "teks": "先生、おなかが痛いので、少し休んでください。", "gambar": "", "benar": false },
+    { "teks": "先生、おなかが痛いので、少し休まないでください。", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>学校の授業中におなかが痛くなりました。少し休みたいです。先生に何と言いますか。</jp>\nArtinya: \"Perut Anda sakit saat pelajaran di sekolah. Anda ingin beristirahat sebentar. Apa yang akan Anda katakan kepada guru?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>先生、おなかが痛いので、少し休んでもいいですか。</jp>\nArtinya: \"Bu/Pak Guru, karena perut saya sakit, (bolehkah saya beristirahat) sebentar?\"\nArti pilihan: <jp>先生、おなかが痛いので、少し休んでもいいですか。</jp> berarti \"Guru, karena perut sakit, bolehkah beristirahat sebentar?\". Pola [alasan] + <jp>ので</jp> dilanjutkan [bentuk <jp>て</jp>] + <jp>もいいですか</jp> sangat sopan dan tepat untuk meminta izin kepada guru.\n\nJawaban lain (sama-sama kalimat sopan dengan kata kerja <jp>休む</jp>):\n• <jp>先生、おなかが痛いので、少し休まなくてもいいですか。</jp>: Artinya \"Guru, karena perut sakit, bolehkah saya tidak beristirahat sebentar?\". Berlawanan dengan keinginan beristirahat.\n• <jp>先生、おなかが痛いので、少し休んでください。</jp>: Artinya \"Guru, karena perut sakit, silakan Anda beristirahat sebentar.\". Menyuruh guru yang beristirahat, bukan meminta izin untuk diri sendiri.\n• <jp>先生、おなかが痛いので、少し休まないでください。</jp>: Artinya \"Guru, karena perut sakit, tolong jangan beristirahat sebentar.\". Larangan yang tidak masuk akal."
+}

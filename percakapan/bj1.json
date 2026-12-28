@@ -1,0 +1,11 @@
+{
+  "label": "Taman",
+  "pertanyaan": "休みの日は公園で犬と（　　）、ベンチで本を読んだりします。",
+  "pilihan": [
+    { "teks": "散歩して", "gambar": "", "benar": false },
+    { "teks": "散歩したり", "gambar": "", "benar": true },
+    { "teks": "散歩すると", "gambar": "", "benar": false },
+    { "teks": "散歩すれば", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>休みの日は公園で犬と（　　）、ベンチで本を読んだりします。</jp>\nArtinya: \"Pada hari libur di taman, saya (...) bersama anjing, membaca buku di bangku, dan sebagainya.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>休みの日は公園で犬と（散歩したり）、ベンチで本を読んだりします。</jp>\nArtinya: \"Pada hari libur di taman, saya (berjalan-jalan) bersama anjing, membaca buku di bangku, dan kegiatan lainnya.\"\nArti pilihan: <jp>散歩したり</jp> berarti \"berjalan-jalan (di antara kegiatan lain)\". Pola [kata kerja bentuk <jp>た</jp>] + <jp>り</jp> berpasangan dengan <jp>読んだりします</jp> untuk menyebutkan beberapa contoh kegiatan secara setara.\n\nJawaban lain (sama-sama bentuk penghubung dari kata kerja <jp>散歩する</jp>):\n• <jp>散歩して</jp>: Artinya \"berjalan-jalan lalu...\". Bentuk <jp>て</jp> menyatakan urutan, tidak dapat dipasangkan dengan pola <jp>～たりします</jp>.\n• <jp>散歩すると</jp>: Artinya \"kalau berjalan-jalan\". Bentuk syarat <jp>と</jp> tidak sesuai dengan struktur <jp>～たりします</jp>.\n• <jp>散歩すれば</jp>: Artinya \"jika berjalan-jalan\". Bentuk pengandaian <jp>ば</jp> tidak cocok dipasangkan dengan <jp>～たりします</jp>."
+}

@@ -1,0 +1,11 @@
+{
+  "label": "Taman",
+  "pertanyaan": "鳥の体に悪いので、この公園の鳥に食べ物を（　　）。",
+  "pilihan": [
+    { "teks": "あげなくてもいいです", "gambar": "", "benar": false },
+    { "teks": "あげてもいいです", "gambar": "", "benar": false },
+    { "teks": "あげてはいけません", "gambar": "", "benar": true },
+    { "teks": "あげなければなりません", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>鳥の体に悪いので、この公園の鳥に食べ物を（　　）。</jp>\nArtinya: \"Karena buruk bagi kesehatan burung, (...) makanan kepada burung di taman ini.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>鳥の体に悪いので、この公園の鳥に食べ物を（あげてはいけません）。</jp>\nArtinya: \"Karena buruk bagi kesehatan burung, kita (tidak boleh memberi) makanan kepada burung di taman ini.\"\nArti pilihan: <jp>あげてはいけません</jp> berarti \"tidak boleh memberi\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>はいけません</jp> digunakan untuk menyatakan larangan, tepat dengan alasan <jp>鳥の体に悪いので</jp>.\n\nJawaban lain (sama-sama pola aturan dan izin dengan kata kerja <jp>あげる</jp>):\n• <jp>あげなくてもいいです</jp>: Artinya \"tidak perlu memberi\". Maknanya terlalu ringan karena hanya menyatakan tidak wajib, bukan melarang.\n• <jp>あげてもいいです</jp>: Artinya \"boleh memberi\". Menyatakan izin, bertentangan dengan alasan buruk bagi burung.\n• <jp>あげなければなりません</jp>: Artinya \"harus memberi\". Menyatakan kewajiban, berlawanan dengan alasan kesehatan burung."
+}

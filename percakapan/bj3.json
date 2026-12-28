@@ -1,0 +1,11 @@
+{
+  "label": "Taman",
+  "pertanyaan": "毎朝、公園で音楽を（　　）ジョギングをしています。",
+  "pilihan": [
+    { "teks": "聞きながら", "gambar": "", "benar": true },
+    { "teks": "聞くまえに", "gambar": "", "benar": false },
+    { "teks": "聞いたのに", "gambar": "", "benar": false },
+    { "teks": "聞くために", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>毎朝、公園で音楽を（　　）ジョギングをしています。</jp>\nArtinya: \"Setiap pagi, di taman saya joging (...) musik.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>毎朝、公園で音楽を（聞きながら）ジョギングをしています。</jp>\nArtinya: \"Setiap pagi, saya joging di taman (sambil mendengarkan) musik.\"\nArti pilihan: <jp>聞きながら</jp> berarti \"sambil mendengarkan\". Pola [kata kerja bentuk <jp>ます</jp> tanpa <jp>ます</jp>] + <jp>ながら</jp> digunakan untuk menyatakan dua aktivitas yang dilakukan bersamaan oleh subjek yang sama.\n\nJawaban lain (sama-sama kata kerja <jp>聞く</jp> dengan kata hubung klausa):\n• <jp>聞くまえに</jp>: Artinya \"sebelum mendengarkan\". Tidak wajar menyatakan joging di taman setiap pagi sebelum mendengarkan musik.\n• <jp>聞いたのに</jp>: Artinya \"padahal sudah mendengarkan\". Menyatakan pertentangan yang tidak cocok dengan rutinitas joging.\n• <jp>聞くために</jp>: Artinya \"demi mendengarkan\". Menyatakan tujuan, tidak masuk akal jika tujuan joging adalah demi mendengarkan musik."
+}

@@ -1,0 +1,12 @@
+{
+  "label": "Taman",
+  "situasi": "公園を歩いて疲れました。ベンチの隣の席が空いているので、そこに座りたいです。先に座っていた人に何と言いますか。",
+  "pertanyaan": "何と言いますか。",
+  "pilihan": [
+    { "teks": "すみません、ここに座らなくてもいいですか。", "gambar": "", "benar": false },
+    { "teks": "すみません、ここに座ってください。", "gambar": "", "benar": false },
+    { "teks": "すみません、ここに座ってもいいですか。", "gambar": "", "benar": true },
+    { "teks": "すみません、ここに座らないでください。", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>公園を歩いて疲れました。ベンチの隣の席が空いているので、そこに座りたいです。先に座っていた人に何と言いますか。</jp>\nArtinya: \"Anda lelah setelah berjalan di taman. Karena tempat di sebelah bangku kosong, Anda ingin duduk di sana. Apa yang akan Anda katakan kepada orang yang sudah duduk lebih dulu?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>すみません、ここに座ってもいいですか。</jp>\nArtinya: \"Permisi, (bolehkah saya duduk) di sini?\"\nArti pilihan: <jp>すみません、ここに座ってもいいですか。</jp> berarti \"Permisi, bolehkah duduk di sini?\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>もいいですか</jp> adalah ungkapan sopan yang tepat untuk meminta izin duduk di sebelah orang lain.\n\nJawaban lain (sama-sama kalimat sopan dengan kata kerja <jp>座る</jp>):\n• <jp>すみません、ここに座らなくてもいいですか。</jp>: Artinya \"Permisi, bolehkah saya tidak duduk di sini?\". Pola <jp>なくてもいいですか</jp> berlawanan dengan keinginan untuk duduk.\n• <jp>すみません、ここに座ってください。</jp>: Artinya \"Permisi, silakan Anda duduk di sini.\". Ungkapan menyuruh lawan bicara duduk, bukan meminta izin.\n• <jp>すみません、ここに座らないでください。</jp>: Artinya \"Permisi, tolong jangan duduk di sini.\". Kalimat larangan yang tidak sesuai konteks."
+}

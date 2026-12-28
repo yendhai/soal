@@ -1,0 +1,11 @@
+{
+  "label": "Sekolah",
+  "pertanyaan": "毎日学校で練習したので、難しい漢字が（　　）。",
+  "pilihan": [
+    { "teks": "読めるようになりました", "gambar": "", "benar": true },
+    { "teks": "読むことにしました", "gambar": "", "benar": false },
+    { "teks": "読まなければなりません", "gambar": "", "benar": false },
+    { "teks": "読んではいけません", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>毎日学校で練習したので、難しい漢字が（　　）。</jp>\nArtinya: \"Karena berlatih setiap hari di sekolah, kanji yang sulit (...).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>毎日学校で練習したので、難しい漢字が（読めるようになりました）。</jp>\nArtinya: \"Karena berlatih setiap hari di sekolah, saya (menjadi bisa membaca) kanji yang sulit.\"\nArti pilihan: <jp>読めるようになりました</jp> berarti \"menjadi bisa membaca\". Pola [kata kerja bentuk potensial] + <jp>ようになる</jp> tepat digunakan untuk menyatakan perubahan kemampuan setelah berlatih, serta selaras dengan partikel <jp>が</jp> pada objek potensial.\n\nJawaban lain (sama-sama pola tata bahasa dengan kata kerja <jp>読む</jp>):\n• <jp>読むことにしました</jp>: Artinya \"memutuskan untuk membaca\". Menyatakan keputusan pribadi dan tidak cocok dengan partikel <jp>が</jp> pada <jp>漢字が</jp>.\n• <jp>読まなければなりません</jp>: Artinya \"harus membaca\". Menyatakan kewajiban dan tidak cocok dengan partikel <jp>が</jp>.\n• <jp>読んではいけません</jp>: Artinya \"tidak boleh membaca\". Menyatakan larangan yang bertentangan dengan hasil latihan."
+}

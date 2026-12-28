@@ -1,0 +1,11 @@
+{
+  "label": "Sekolah",
+  "pertanyaan": "この宿題は、今週の金曜日（　　）先生に出してください。",
+  "pilihan": [
+    { "teks": "まで", "gambar": "", "benar": false },
+    { "teks": "から", "gambar": "", "benar": false },
+    { "teks": "より", "gambar": "", "benar": false },
+    { "teks": "までに", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>この宿題は、今週の金曜日（　　）先生に出してください。</jp>\nArtinya: \"Tolong kumpulkan PR ini kepada guru (...) hari Jumat minggu ini.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>この宿題は、今週の金曜日（までに）先生に出してください。</jp>\nArtinya: \"Tolong kumpulkan PR ini kepada guru (paling lambat) hari Jumat minggu ini.\"\nArti pilihan: <jp>までに</jp> berarti \"paling lambat sebelum\". Partikel <jp>までに</jp> digunakan untuk menunjukkan batas waktu akhir dari tindakan sekali selesai seperti mengumpulkan tugas (<jp>出す</jp>).\n\nJawaban lain (sama-sama partikel penanda waktu atau perbandingan):\n• <jp>まで</jp>: Artinya \"sampai (terus-menerus)\". Dipakai untuk kegiatan yang berlangsung terus-menerus hingga batas waktu, bukan tenggat pengumpulan.\n• <jp>から</jp>: Artinya \"mulai dari\". Menunjukkan titik awal waktu, bukan batas akhir.\n• <jp>より</jp>: Artinya \"daripada\". Digunakan dalam perbandingan, bukan tenggat waktu."
+}
