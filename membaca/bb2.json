@@ -1,0 +1,43 @@
+{
+  "label": "Bioskop",
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "スターシネマ 映画料金表",
+    "tabel": {
+      "kepala": ["区分・割引", "条件", "料金"],
+      "baris": [
+        ["一般", "大学生以外の大人", "2,000円"],
+        ["大学生", "学生証の提示が必要", "1,500円"],
+        ["高校生以下", "3歳〜高校生", "1,000円"],
+        ["サービスデー", "毎月1日・毎週水曜日（全員対象）", "1,300円"],
+        ["レイトショー", "20時以降に始まる回（全員対象）", "1,500円"]
+      ]
+    },
+    "catatan": "※3D映画を見る場合は、どの料金にもプラス400円がかかります（3Dメガネをお持ちの方はプラス300円）。\n※割引は1つしか使えません（一番安い料金が適用されます）。",
+    "isi": "スターシネマのチケット料金です。曜日や時間によって、一般の方もお得に見ることができます。"
+  },
+  "pertanyaan": { "teks": "3Dメガネを持っていない大人（一般）1人が、水曜日の19時から始まる3D映画を見ると、料金はいくらですか。" },
+  "pilihan": [
+    { "teks": "1,600円", "benar": false },
+    { "teks": "1,700円", "benar": true },
+    { "teks": "1,900円", "benar": false },
+    { "teks": "2,400円", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Daftar Harga Tiket Film Star Cinema",
+    "tabel": {
+      "kepala": ["Kategori / Diskon", "Syarat", "Tarif"],
+      "baris": [
+        ["Umum", "Dewasa selain mahasiswa", "2.000 yen"],
+        ["Mahasiswa", "Wajib menunjukkan kartu mahasiswa", "1.500 yen"],
+        ["SMA ke bawah", "Usia 3 tahun–SMA", "1.000 yen"],
+        ["Hari Diskon (Service Day)", "Setiap tanggal 1 & setiap Rabu (semua orang)", "1.300 yen"],
+        ["Pertunjukan Malam (Late Show)", "Tayang mulai pukul 20.00 ke atas (semua orang)", "1.500 yen"]
+      ]
+    },
+    "catatan": "※Untuk menonton film 3D, semua tarif dikenakan tambahan 400 yen (bagi yang membawa kacamata 3D tambahan 300 yen).\n※Hanya 1 diskon yang dapat digunakan (tarif termurah yang berlaku).",
+    "isi": "Ini adalah daftar harga tiket Star Cinema. Tergantung hari dan jam, pengunjung umum pun dapat menonton dengan harga lebih hemat."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>3Dメガネを持っていない大人（一般）1人が、水曜日の19時から始まる3D映画を見ると、料金はいくらですか。</jp>\nArtinya: \"Jika 1 orang dewasa (umum) yang tidak memiliki kacamata 3D menonton film 3D yang mulai pukul 19.00 pada hari Rabu, berapa tarifnya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>1,700円</jp>\nArtinya: \"1.700 yen.\"\nHari Rabu masuk kategori <jp>サービスデー</jp> sehingga tarif dasarnya <jp>1,300円</jp>. Karena menonton film 3D tanpa membawa kacamata 3D, sesuai catatan <jp>3D映画を見る場合は、どの料金にもプラス400円がかかります</jp>, totalnya 1.300 yen + 400 yen = 1.700 yen.\n\nJawaban lain:\n• <jp>1,600円</jp> : Artinya \"1.600 yen.\"\n• <jp>1,900円</jp> : Artinya \"1.900 yen.\"\n• <jp>2,400円</jp> : Artinya \"2.400 yen.\""
+}

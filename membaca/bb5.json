@@ -1,0 +1,21 @@
+{
+  "label": "Bioskop",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "映画館で見るか、家で見るか",
+    "isi": "最近は、動画配信サービスを使って家で映画を見る人が増えています。\n家で見れば料金が安いですし、途中でトイレに行きたくなってもいつでも一時停止できて便利です。\n私も平日の夜は、家でドラマや昔の映画をのんびり見ることがよくあります。\nでも、アクション映画や美しい自然の景色が出る映画は、やっぱり映画館で見たいと思います。\n映画館の大きなスクリーンと迫力のある音のおかげで、まるで映画の世界に入ったような気持ちになれるからです。\nそれに、暗い部屋でスマートフォンを消して見るので、最初から最後まで物語に集中できます。\nただ、最近は映画館のチケット代が高くなってきたので、私はいつも安い水曜日やレイトショーを選んで見に行っています。\n作品に合わせて家と映画館を使い分けるのが、私の一番好きな映画の楽しみ方です。"
+  },
+  "pertanyaan": { "teks": "書いた人は、映画館のチケット代が高くなってきたことに対して、どうしていますか。" },
+  "pilihan": [
+    { "teks": "映画館へ行くのをやめて、家だけで見ている", "benar": false },
+    { "teks": "安い水曜日やレイトショーを選んで見に行っている", "benar": true },
+    { "teks": "アクション映画だけは家で見るようにしている", "benar": false },
+    { "teks": "平日の夜に映画館へ行く回数を増やしている", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Menonton di Bioskop atau Menonton di Rumah",
+    "isi": "Akhir-akhir ini, semakin banyak orang yang menonton film di rumah menggunakan layanan streaming video.\nJika menonton di rumah biayanya murah, dan praktis karena bisa dijeda kapan saja meskipun ingin ke toilet di tengah film.\nSaya pun pada malam hari kerja sering menonton drama atau film lama dengan santai di rumah.\nNamun, untuk film aksi atau film yang menampilkan pemandangan alam indah, saya tetap ingin menontonnya di bioskop.\nHal itu karena berkat layar besar dan suara menggelegar di bioskop, saya bisa merasa seolah-olah masuk ke dalam dunia film.\nSelain itu, karena menonton di ruangan gelap dengan ponsel dimatikan, saya dapat fokus pada cerita dari awal sampai akhir.\nHanya saja, karena akhir-akhir ini harga tiket bioskop makin mahal, saya selalu memilih pergi menonton pada hari Rabu yang murah atau jadwal late show.\nMembedakan menonton di rumah dan di bioskop sesuai jenis filmnya adalah cara menikmati film yang paling saya sukai."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>書いた人は、映画館のチケット代が高くなってきたことに対して、どうしていますか。</jp>\nArtinya: \"Apa yang dilakukan penulis menyikapi harga tiket bioskop yang makin mahal?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>安い水曜日やレイトショーを選んで見に行っている</jp>\nArtinya: \"Memilih pergi menonton pada hari Rabu yang murah atau jadwal late show.\"\nDi dalam teks tertulis <jp>ただ、最近は映画館のチケット代が高くなってきたので、私はいつも安い水曜日やレイトショーを選んで見に行っています。</jp> (\"Hanya saja, karena akhir-akhir ini harga tiket bioskop makin mahal, saya selalu memilih pergi menonton pada hari Rabu yang murah atau jadwal late show.\").\n\nJawaban lain:\n• <jp>映画館へ行くのをやめて、家だけで見ている</jp> : Artinya \"Berhenti pergi ke bioskop dan hanya menonton di rumah.\"\n• <jp>アクション映画だけは家で見るようにしている</jp> : Artinya \"Khusus film aksi diusahakan menonton di rumah.\"\n• <jp>平日の夜に映画館へ行く回数を増やしている</jp> : Artinya \"Menambah frekuensi pergi ke bioskop pada malam hari kerja.\""
+}

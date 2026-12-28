@@ -1,0 +1,21 @@
+{
+  "label": "Galeri Seni",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "美術館で気持ちよく鑑賞するためのマナー",
+    "isi": "美術館には大切な作品がたくさん展示されているため、守るべきマナーがあります。\nまず、大きなリュックサックや長い傘は作品にぶつかる危険があるので、展示室に入る前にコインロッカーへ預けましょう。\n展示室の中では、スマートフォンの電源を切るかマナーモードにして、通話や大きな声での会話はひかえてください。\nまた、どれほど近くで見たくても、絶対に作品に触ったり、床の線より前へ出たりしてはいけません。\n写真撮影が禁止されている場所ではカメラを使わず、撮影できる場所でもフラッシュは消しましょう。\n作品を見ながらメモを取りたいときは、インクが作品につくのを防ぐため、ボールペンや万年筆は使えない美術館が多いです。\nそのため、メモには鉛筆を使うのが基本で、入り口で鉛筆を貸してくれるところもあります。\nマナーを守って、静かにアートの世界を楽しみましょう。"
+  },
+  "pertanyaan": { "teks": "美術館の展示室でメモを取りたいとき、よく使われる筆記用具はどれですか。" },
+  "pilihan": [
+    { "teks": "ボールペン", "benar": false },
+    { "teks": "万年筆", "benar": false },
+    { "teks": "鉛筆", "benar": true },
+    { "teks": "インクが出るペン", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Tata Krama Menikmati Pameran dengan Nyaman di Museum Seni",
+    "isi": "Karena banyak karya berharga yang dipamerkan di museum seni, ada tata krama yang harus dipatuhi.\nPertama, karena ransel besar dan payung panjang berisiko membentur karya, simpanlah di loker koin sebelum masuk ruang pameran.\nDi dalam ruang pameran, matikan ponsel atau aktifkan mode senyap, serta hindari menelepon atau bercakap dengan suara keras.\nSelain itu, seberapa pun ingin melihat dari dekat, sama sekali tidak boleh menyentuh karya atau melewati garis di lantai.\nDi tempat yang melarang pemotretan jangan gunakan kamera, dan di tempat yang memperbolehkan foto pun matikan lampu kilat.\nSaat ingin mencatat sambil melihat karya, untuk mencegah tinta mengenai karya, banyak museum seni yang melarang penggunaan bolpoin atau pena tinta.\nOleh karena itu, pada dasarnya digunakan pensil untuk mencatat, dan ada juga tempat yang meminjamkan pensil di pintu masuk.\nMari patuhi tata krama dan nikmati dunia seni dengan tenang."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>美術館の展示室でメモを取りたいとき、よく使われる筆記用具はどれですか。</jp>\nArtinya: \"Saat ingin mencatat di ruang pameran museum seni, alat tulis manakah yang biasa digunakan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>鉛筆</jp>\nArtinya: \"Pensil.\"\nDi dalam teks tertulis <jp>インクが作品につくのを防ぐため、ボールペンや万年筆は使えない美術館が多いです。そのため、メモには鉛筆を使うのが基本で</jp> (\"Untuk mencegah tinta mengenai karya, bolpoin dan pena tinta sering tidak boleh dipakai, sehingga dasarnya menggunakan pensil.\").\n\nJawaban lain:\n• <jp>ボールペン</jp> : Artinya \"Bolpoin.\"\n• <jp>万年筆</jp> : Artinya \"Pena tinta (fountain pen).\"\n• <jp>インクが出るペン</jp> : Artinya \"Pena yang mengeluarkan tinta.\""
+}

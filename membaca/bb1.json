@@ -1,0 +1,27 @@
+{
+  "label": "Bioskop",
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "8月20日（水）",
+    "kepada": "健太さん",
+    "judul": "土曜日の映画について",
+    "isi": "今度の土曜日、8月23日にさくら映画館へ新作のアクション映画を見に行く約束、楽しみだね。\n上映時間を調べたら、13時30分から字幕版、14時15分から吹き替え版があるよ。\n私は俳優の本当の声を聞きたいので、13時30分の字幕版にしない？\nチケットは明日の朝からインターネットで買えるから、よかったら私が2人分まとめて買っておくよ。\n席は真ん中より少し後ろの方が見やすいと思うけど、健太さんの希望はある？\n当日はポップコーンと飲み物を買う時間もあるから、13時に映画館の4階ロビーで待ち合わせよう。\n映画は15時40分ごろに終わるから、そのあと駅の近くでラーメンを食べようか。\n都合がいいかどうか、木曜日の夜9時までに返信してね。",
+    "dari": "アリ"
+  },
+  "pertanyaan": { "teks": "アリさんは、なぜ13時30分の回を見たいと言っていますか。" },
+  "pilihan": [
+    { "teks": "13時30分の回の方がチケットが安いから", "benar": false },
+    { "teks": "字幕版で俳優の本当の声を聞きたいから", "benar": true },
+    { "teks": "14時15分の回はもう席がいっぱいだから", "benar": false },
+    { "teks": "日本語の吹き替え版が見たいから", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "20 Agustus (Rabu)",
+    "kepada": "Kenta",
+    "judul": "Mengenai Film Hari Sabtu",
+    "isi": "Aku tidak sabar dengan janji kita menonton film aksi baru di Bioskop Sakura hari Sabtu nanti tanggal 23 Agustus.\nSetelah aku cek jam tayangnya, ada versi subtitle pukul 13.30 dan versi sulih suara pukul 14.15.\nKarena aku ingin mendengar suara asli aktornya, bagaimana kalau kita pilih versi subtitle pukul 13.30?\nKarena tiket bisa dibeli lewat internet mulai besok pagi, kalau kamu setuju biar aku yang belikan untuk 2 orang sekaligus.\nMenurutku kursi agak di belakang bagian tengah lebih enak ditonton, tapi apakah Kenta punya permintaan khusus?\nPada hari-H karena ada waktu beli popcorn dan minuman juga, ayo bertemu pukul 13.00 di lobi lantai 4 bioskop.\nFilm selesai sekitar pukul 15.40, setelah itu mau makan ramen di dekat stasiun?\nTolong balas sebelum Kamis malam pukul 21.00 apakah waktunya cocok ya.",
+    "dari": "Ali"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>アリさんは、なぜ13時30分の回を見たいと言っていますか。</jp>\nArtinya: \"Mengapa Ali mengatakan ingin menonton jadwal pukul 13.30?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>字幕版で俳優の本当の声を聞きたいから</jp>\nArtinya: \"Karena ingin mendengar suara asli aktor pada versi subtitle.\"\nDi dalam surat tertulis <jp>13時30分から字幕版、14時15分から吹き替え版があるよ。私は俳優の本当の声を聞きたいので、13時30分の字幕版にしない？</jp> (\"Pukul 13.30 versi subtitle dan 14.15 versi sulih suara. Karena aku ingin mendengar suara asli aktornya, bagaimana kalau pilih versi subtitle pukul 13.30?\").\n\nJawaban lain:\n• <jp>13時30分の回の方がチケットが安いから</jp> : Artinya \"Karena tiket jadwal pukul 13.30 lebih murah.\"\n• <jp>14時15分の回はもう席がいっぱいだから</jp> : Artinya \"Karena jadwal pukul 14.15 kursinya sudah penuh.\"\n• <jp>日本語の吹き替え版が見たいから</jp> : Artinya \"Karena ingin menonton versi sulih suara bahasa Jepang.\""
+}

@@ -1,0 +1,21 @@
+{
+  "label": "Galeri Seni",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "美術館で音声ガイドを借りてみて",
+    "isi": "私は美術館へ行くのが好きですが、これまでは音声ガイドを借りたことがありませんでした。\n料金が600円くらいかかるし、壁に貼ってある説明文を読むだけで十分だと思っていたからです。\nしかし先週、有名な画家の展覧会へ行ったとき、人が多くて壁の説明文が読みにくかったので、初めて音声ガイドを借りてみました。\n絵の横に書かれた番号を押すだけで操作が簡単で、少し離れた場所から絵を見ながら説明を聞けました。\n画家の人生や絵に隠された意味を、音楽と一緒にわかりやすく教えてくれて、とても面白かったです。\nただ見るだけより作品への理解が深まり、2時間があっという間に過ぎました。\nただ、説明をじっくり聞いていると普段より時間がかかるので、時間に余裕があるときに借りるのがおすすめです。\nこれからは、特に興味のある展覧会ではまた音声ガイドを利用したいと思います。"
+  },
+  "pertanyaan": { "teks": "書いた人が、先週初めて音声ガイドを借りたきっかけは何ですか。" },
+  "pilihan": [
+    { "teks": "音声ガイドの料金が無料だったから", "benar": false },
+    { "teks": "人が多くて、壁の説明文が読みにくかったから", "benar": true },
+    { "teks": "絵の横に説明文が書いてなかったから", "benar": false },
+    { "teks": "友達に借りた方がいいとすすめられたから", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Pengalaman Menyewa Panduan Audio di Museum Seni",
+    "isi": "Saya suka pergi ke museum seni, tetapi selama ini belum pernah menyewa panduan audio.\nHal itu karena biayanya sekitar 600 yen dan saya pikir cukup dengan membaca teks penjelasan yang ditempel di dinding.\nNamun minggu lalu, ketika pergi ke pameran pelukis terkenal, karena pengunjung ramai sehingga teks penjelasan di dinding sulit dibaca, saya mencoba menyewa panduan audio untuk pertama kalinya.\nPengoperasiannya mudah cukup dengan menekan nomor yang tertulis di samping lukisan, dan saya bisa mendengar penjelasan sambil melihat lukisan dari tempat agak jauh.\nKehidupan pelukis dan makna tersembunyi pada lukisan dijelaskan dengan mudah dipahami disertai musik, sehingga sangat menarik.\nPemahaman saya terhadap karya menjadi lebih dalam daripada sekadar melihat, dan 2 jam berlalu begitu cepat.\nHanya saja, karena mendengarkan penjelasan dengan saksama memakan waktu lebih lama daripada biasanya, disarankan menyewanya saat memiliki waktu luang.\nMulai sekarang, pada pameran yang sangat saya minati, saya ingin menggunakan panduan audio lagi."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>書いた人が、先週初めて音声ガイドを借りたきっかけは何ですか。</jp>\nArtinya: \"Apa yang menjadi pemicu penulis menyewa panduan audio untuk pertama kalinya minggu lalu?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>人が多くて、壁の説明文が読みにくかったから</jp>\nArtinya: \"Karena pengunjung ramai sehingga teks penjelasan di dinding sulit dibaca.\"\nDi dalam teks tertulis <jp>先週、有名な画家の展覧会へ行ったとき、人が多くて壁の説明文が読みにくかったので、初めて音声ガイドを借りてみました。</jp> (\"Minggu lalu saat pergi ke pameran pelukis terkenal, karena pengunjung ramai sehingga teks penjelasan di dinding sulit dibaca, saya mencoba menyewa panduan audio untuk pertama kalinya.\").\n\nJawaban lain:\n• <jp>音声ガイドの料金が無料だったから</jp> : Artinya \"Karena biaya panduan audio gratis.\"\n• <jp>絵の横に説明文が書いてなかったから</jp> : Artinya \"Karena tidak tertulis teks penjelasan di samping lukisan.\"\n• <jp>友達に借りた方がいいとすすめられたから</jp> : Artinya \"Karena disarankan teman sebaiknya menyewa.\""
+}

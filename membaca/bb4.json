@@ -1,0 +1,25 @@
+{
+  "label": "Bioskop",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "週末限定！ポップコーン＆ドリンクお得セット",
+    "isi": "スターシネマの売店では、毎週土曜日と日曜日に限定のお得なセットを販売しています。\nポップコーンMサイズ（単品500円）とドリンクMサイズ（単品400円）の「Mサイズセット」は750円です。\n2人で分けられる「ペアセット」（ポップコーンLサイズ1個＋ドリンクMサイズ2個）は1,200円でご用意しています。\nポップコーンの味は、塩味とキャラメル味の2種類から同じ料金でお選びいただけます。\nさらに、会員カードをお持ちの方は、セット購入時にカードを見せると、ドリンクのMサイズを無料でLサイズに変更できます。\n映画のお供に、できたてのポップコーンをぜひどうぞ。\n売店は上映開始の直前はこみ合いますので、お早めにお買い求めください。",
+    "dari": "スターシネマ 売店",
+    "catatan": "※外部からの飲食物の持ち込みはご遠慮ください（当館の売店で買ったもののみ持ち込めます）。"
+  },
+  "pertanyaan": { "teks": "会員カードを持っている人が、土曜日に「Mサイズセット」を買うと、どんなサービスが受けられますか。" },
+  "pilihan": [
+    { "teks": "ポップコーンを無料でLサイズに変更できる", "benar": false },
+    { "teks": "ドリンクを無料でLサイズに変更できる", "benar": true },
+    { "teks": "セットの料金が200円安くなる", "benar": false },
+    { "teks": "外で買った飲み物をシアターへ持ち込める", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Khusus Akhir Pekan! Paket Hemat Popcorn & Minuman",
+    "isi": "Di konter makanan Star Cinema, setiap hari Sabtu dan Minggu kami menjual paket hemat edisi terbatas.\n\"Paket Ukuran M\" berisi popcorn ukuran M (satuan 500 yen) dan minuman ukuran M (satuan 400 yen) seharga 750 yen.\nTersedia juga \"Paket Berdua\" yang bisa dibagi 2 orang (1 popcorn ukuran L + 2 minuman ukuran M) seharga 1.200 yen.\nRasa popcorn dapat dipilih dari 2 jenis yaitu rasa asin dan rasa karamel dengan harga yang sama.\nLebih lanjut, bagi pemegang kartu anggota yang menunjukkan kartu saat membeli paket, minuman ukuran M dapat diubah menjadi ukuran L secara gratis.\nSebagai teman menonton film, silakan nikmati popcorn yang baru dibuat.\nKarena konter makanan ramai sesaat sebelum film dimulai, silakan beli lebih awal.",
+    "dari": "Konter Makanan Star Cinema",
+    "catatan": "※Mohon tidak membawa masuk makanan dan minuman dari luar (hanya barang yang dibeli di konter bioskop kami yang boleh dibawa masuk)."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>会員カードを持っている人が、土曜日に「Mサイズセット」を買うと、どんなサービスが受けられますか。</jp>\nArtinya: \"Jika pemegang kartu anggota membeli 'Paket Ukuran M' pada hari Sabtu, layanan apa yang bisa diterima?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>ドリンクを無料でLサイズに変更できる</jp>\nArtinya: \"Dapat mengubah minuman menjadi ukuran L secara gratis.\"\nDi dalam pengumuman tertulis <jp>会員カードをお持ちの方は、セット購入時にカードを見せると、ドリンクのMサイズを無料でLサイズに変更できます。</jp> (\"Bagi pemegang kartu anggota yang menunjukkan kartu saat membeli paket, minuman ukuran M dapat diubah menjadi ukuran L secara gratis.\").\n\nJawaban lain:\n• <jp>ポップコーンを無料でLサイズに変更できる</jp> : Artinya \"Dapat mengubah popcorn menjadi ukuran L secara gratis.\"\n• <jp>セットの料金が200円安くなる</jp> : Artinya \"Harga paket menjadi lebih murah 200 yen.\"\n• <jp>外で買った飲み物をシアターへ持ち込める</jp> : Artinya \"Bisa membawa masuk minuman yang dibeli di luar ke ruang teater.\""
+}

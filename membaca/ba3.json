@@ -1,0 +1,23 @@
+{
+  "label": "Galeri Seni",
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "6月15日（日）",
+    "judul": "雨の日に美術館へ行った日記",
+    "isi": "今日は友達と公園へ行く予定だったが、朝から大雨が降ったので予定を変えて、駅の近くにある近代美術館へ行った。\nこの美術館へ行くのは初めてで、建物がガラス張りでとても明るいことに驚いた。\n2階の展示室には、色鮮やかな油絵や現代の写真作品がたくさん並んでいた。\nフラッシュを使わなければ写真撮影ができる作品もあって、気に入った絵の写真を撮った。\n2時間ほどゆっくり鑑賞したあと、1階のカフェでコーヒーとケーキを食べながら、好きな作品について話した。\n帰る前にミュージアムショップで、国にいる家族へ送るためのポストカードを2枚買った。\n外はずっと雨だったが、館内は静かでとても落ち着いた時間を過ごせた。\n雨の休日は、美術館で過ごすのもいいなと思った。"
+  },
+  "pertanyaan": { "teks": "「私」たちは、なぜ今日美術館へ行きましたか。" },
+  "pilihan": [
+    { "teks": "朝から大雨が降って、公園へ行く予定を変えたから", "benar": true },
+    { "teks": "前から1階のカフェでケーキを食べたかったから", "benar": false },
+    { "teks": "家族に送るポストカードを買いたかったから", "benar": false },
+    { "teks": "雨の日は美術館の入場料が安くなるから", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "15 Juni (Minggu)",
+    "judul": "Buku Harian Pergi ke Museum Seni pada Hari Hujan",
+    "isi": "Hari ini saya berencana pergi ke taman bersama teman, tetapi karena turun hujan deras sejak pagi, kami mengubah rencana dan pergi ke Museum Seni Modern di dekat stasiun.\nIni pertama kalinya saya pergi ke museum seni ini, dan saya terkejut melihat bangunannya yang berdinding kaca dan sangat terang.\nDi ruang pameran lantai 2, berjajar banyak lukisan cat minyak berwarna cerah dan karya foto modern.\nAda juga karya yang boleh difoto asalkan tidak menggunakan lampu kilat, jadi saya memotret lukisan yang saya sukai.\nSetelah menikmati pameran dengan santai sekitar 2 jam, kami berbincang tentang karya favorit sambil minum kopi dan makan kue di kafe lantai 1.\nSebelum pulang, di toko museum saya membeli 2 kartu pos untuk dikirim ke keluarga di negara asal.\nDi luar terus hujan, tetapi di dalam gedung tenang dan kami bisa menghabiskan waktu yang sangat nyaman.\nSaya berpikir bahwa pada hari libur yang hujan, menghabiskan waktu di museum seni juga menyenangkan."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「私」たちは、なぜ今日美術館へ行きましたか。</jp>\nArtinya: \"Mengapa 'kami' pergi ke museum seni hari ini?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>朝から大雨が降って、公園へ行く予定を変えたから</jp>\nArtinya: \"Karena turun hujan deras sejak pagi sehingga mengubah rencana pergi ke taman.\"\nDi dalam buku harian tertulis <jp>今日は友達と公園へ行く予定だったが、朝から大雨が降ったので予定を変えて、駅の近くにある近代美術館へ行った。</jp> (\"Hari ini berencana pergi ke taman bersama teman, tetapi karena turun hujan deras sejak pagi kami mengubah rencana dan pergi ke Museum Seni Modern dekat stasiun.\").\n\nJawaban lain:\n• <jp>前から1階のカフェでケーキを食べたかったから</jp> : Artinya \"Karena sejak dulu ingin makan kue di kafe lantai 1.\"\n• <jp>家族に送るポストカードを買いたかったから</jp> : Artinya \"Karena ingin membeli kartu pos untuk dikirim ke keluarga.\"\n• <jp>雨の日は美術館の入場料が安くなるから</jp> : Artinya \"Karena pada hari hujan biaya masuk museum seni menjadi lebih murah.\""
+}

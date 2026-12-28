@@ -1,0 +1,21 @@
+{
+  "label": "Bioskop",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "インターネット予約後のチケット発券方法",
+    "isi": "インターネットで映画のチケットを予約したあと、映画館でチケットを受け取る方法を説明します。\n予約と支払いが終わると、登録したメールアドレスに予約番号とQRコードが届きます。\n当日は上映時間の15分前までに映画館へ行き、ロビーにある自動発券機を使ってください。\nまず、画面の「チケットを発券する」というボタンにタッチします。\n次に、メールのQRコードを機械にかざすか、予約番号と電話番号の下4桁を入力してください。\n画面に映画のタイトル、時間、席の番号が表示されたら、間違いがないか確認して「発券」ボタンを押します。\n出てきた紙のチケットを持って、入場口のスタッフに見せてから中へ入ります。\nなお、シアター内への入場は、上映開始の10分前から始まります。"
+  },
+  "pertanyaan": { "teks": "自動発券機でQRコードを使わずにチケットを出すとき、入力するものは何ですか。" },
+  "pilihan": [
+    { "teks": "メールアドレスとパスワード", "benar": false },
+    { "teks": "予約番号と電話番号の下4桁", "benar": true },
+    { "teks": "映画のタイトルと席の番号", "benar": false },
+    { "teks": "クレジットカードの番号と生年月日", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Cara Mencetak Tiket Setelah Reservasi Internet",
+    "isi": "Saya akan menjelaskan cara mengambil tiket di bioskop setelah memesan tiket film melalui internet.\nSetelah reservasi dan pembayaran selesai, nomor reservasi dan kode QR akan dikirim ke alamat email yang terdaftar.\nPada hari-H, datanglah ke bioskop paling lambat 15 menit sebelum jam tayang dan gunakan mesin tiket otomatis di lobi.\nPertama, sentuh tombol \"Cetak Tiket\" pada layar.\nBerikutnya, arahkan kode QR dari email ke mesin, atau masukkan nomor reservasi dan 4 digit terakhir nomor telepon Anda.\nSetelah judul film, jam, dan nomor kursi tampil di layar, periksa apakah tidak ada kesalahan lalu tekan tombol \"Cetak\".\nBawa tiket kertas yang keluar dan tunjukkan kepada staf di pintu masuk sebelum masuk ke dalam.\nSebagai informasi, akses masuk ke dalam ruang teater dimulai 10 menit sebelum film tayang."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>自動発券機でQRコードを使わずにチケットを出すとき、入力するものは何ですか。</jp>\nArtinya: \"Saat mencetak tiket di mesin tiket otomatis tanpa menggunakan kode QR, apa yang harus dimasukkan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>予約番号と電話番号の下4桁</jp>\nArtinya: \"Nomor reservasi dan 4 digit terakhir nomor telepon.\"\nDi dalam teks tertulis <jp>メールのQRコードを機械にかざすか、予約番号と電話番号の下4桁を入力してください。</jp> (\"Arahkan kode QR dari email ke mesin, atau masukkan nomor reservasi dan 4 digit terakhir nomor telepon.\").\n\nJawaban lain:\n• <jp>メールアドレスとパスワード</jp> : Artinya \"Alamat email dan kata sandi.\"\n• <jp>映画のタイトルと席の番号</jp> : Artinya \"Judul film dan nomor kursi.\"\n• <jp>クレジットカードの番号と生年月日</jp> : Artinya \"Nomor kartu kredit dan tanggal lahir.\""
+}

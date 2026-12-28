@@ -1,0 +1,39 @@
+{
+  "label": "Galeri Seni",
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "さくら美術館 入館料のご案内",
+    "tabel": {
+      "kepala": ["区分", "常設展", "特別展", "音声ガイド"],
+      "baris": [
+        ["大人", "600円", "1,400円", "500円"],
+        ["大学生・高校生", "400円", "1,000円", "500円"],
+        ["中学生・小学生", "無料", "500円", "300円"]
+      ]
+    },
+    "catatan": "※特別展のチケットを買うと、同じ日に常設展も無料で見ることができます。\n※毎月第3日曜日は、常設展のみ大人も無料になります（特別展は通常の料金です）。",
+    "isi": "さくら美術館の入館料と音声ガイドの料金です。開館時間は9時30分から17時まで（毎週月曜日休館）です。"
+  },
+  "pertanyaan": { "teks": "大学生1人が、特別展と常設展の両方を見て、音声ガイドも1台借りると、料金は全部でいくらですか。" },
+  "pilihan": [
+    { "teks": "1,000円", "benar": false },
+    { "teks": "1,400円", "benar": false },
+    { "teks": "1,500円", "benar": true },
+    { "teks": "1,900円", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Informasi Biaya Masuk Museum Seni Sakura",
+    "tabel": {
+      "kepala": ["Kategori", "Pameran Tetap", "Pameran Khusus", "Panduan Audio"],
+      "baris": [
+        ["Dewasa", "600 yen", "1.400 yen", "500 yen"],
+        ["Mahasiswa & SMA", "400 yen", "1.000 yen", "500 yen"],
+        ["SMP & SD", "Gratis", "500 yen", "300 yen"]
+      ]
+    },
+    "catatan": "※Jika membeli tiket pameran khusus, pada hari yang sama Anda juga dapat melihat pameran tetap secara gratis.\n※Setiap hari Minggu ke-3 tiap bulan, khusus pameran tetap orang dewasa juga gratis (pameran khusus berlaku tarif normal).",
+    "isi": "Ini adalah biaya masuk dan tarif panduan audio Museum Seni Sakura. Jam buka pukul 09.30 hingga 17.00 (tutup setiap hari Senin)."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>大学生1人が、特別展と常設展の両方を見て、音声ガイドも1台借りると、料金は全部でいくらですか。</jp>\nArtinya: \"Jika 1 mahasiswa melihat pameran khusus dan pameran tetap sekaligus, lalu menyewa 1 alat panduan audio, berapa total biayanya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>1,500円</jp>\nArtinya: \"1.500 yen.\"\nTiket <jp>特別展</jp> untuk mahasiswa adalah <jp>1,000円</jp>, dan sesuai catatan <jp>特別展のチケットを買うと、同じ日に常設展も無料で見ることができます。</jp> sehingga pameran tetap gratis. Ditambah biaya <jp>音声ガイド</jp> sebesar <jp>500円</jp>, totalnya 1.000 yen + 500 yen = 1.500 yen.\n\nJawaban lain:\n• <jp>1,000円</jp> : Artinya \"1.000 yen.\"\n• <jp>1,400円</jp> : Artinya \"1.400 yen.\"\n• <jp>1,900円</jp> : Artinya \"1.900 yen.\""
+}

@@ -1,0 +1,25 @@
+{
+  "label": "Galeri Seni",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "特別展「日本の風景画」開催のお知らせ",
+    "isi": "みどり市立美術館では、10月5日（日）から11月23日（日）まで、特別展「日本の風景画」を開催します。\n開館時間は10時から18時までです（最終入館は17時30分）。\n毎週金曜日は夜間開館を行い、20時までご覧いただけます（最終入館は19時30分）。\n休館日は毎週月曜日です。\nただし、10月13日（月・祝日）は開館し、翌日の10月14日（火）を休館とします。\nチケットは美術館の窓口、または公式ホームページで購入できます。\n秋にぴったりの美しい風景画を、ぜひお楽しみください。",
+    "dari": "みどり市立美術館",
+    "catatan": "※混雑を防ぐため、土曜日・日曜日・祝日は事前の日時指定予約が必要です。"
+  },
+  "pertanyaan": { "teks": "この特別展について、正しいものはどれですか。" },
+  "pilihan": [
+    { "teks": "10月13日（月・祝日）は休みで入ることができない", "benar": false },
+    { "teks": "10月14日（火）は10時から18時まで開いている", "benar": false },
+    { "teks": "金曜日は19時30分までに入館すれば20時まで見られる", "benar": true },
+    { "teks": "日曜日でも予約なしでいつでも入館できる", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Penyelenggaraan Pameran Khusus \"Lukisan Pemandangan Jepang\"",
+    "isi": "Di Museum Seni Kota Midori, mulai 5 Oktober (Minggu) hingga 23 November (Minggu), akan diselenggarakan pameran khusus \"Lukisan Pemandangan Jepang\".\nJam buka pukul 10.00 hingga 18.00 (masuk terakhir pukul 17.30).\nSetiap hari Jumat diadakan jam buka malam hari sehingga dapat dilihat hingga pukul 20.00 (masuk terakhir pukul 19.30).\nHari tutup adalah setiap hari Senin.\nNamun, pada 13 Oktober (Senin, hari libur nasional) museum buka, dan keesokan harinya 14 Oktober (Selasa) menjadi hari tutup.\nTiket dapat dibeli di loket museum seni atau di situs web resmi.\nSilakan nikmati lukisan pemandangan indah yang sangat cocok dengan musim gugur.",
+    "dari": "Museum Seni Kota Midori",
+    "catatan": "※Untuk mencegah kepadatan, pada hari Sabtu, Minggu, dan hari libur nasional diperlukan reservasi tanggal dan jam sebelumnya."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>この特別展について、正しいものはどれですか。</jp>\nArtinya: \"Mengenai pameran khusus ini, manakah pernyataan yang benar?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>金曜日は19時30分までに入館すれば20時まで見られる</jp>\nArtinya: \"Pada hari Jumat, jika masuk sebelum pukul 19.30, bisa melihat pameran hingga pukul 20.00.\"\nDi dalam pengumuman tertulis <jp>毎週金曜日は夜間開館を行い、20時までご覧いただけます（最終入館は19時30分）。</jp>. Sementara itu, 13 Oktober buka dan 14 Oktober tutup, serta hari Minggu memerlukan reservasi.\n\nJawaban lain:\n• <jp>10月13日（月・祝日）は休みで入ることができない</jp> : Artinya \"Senin, 13 Oktober (hari libur) tutup dan tidak bisa masuk.\"\n• <jp>10月14日（火）は10時から18時まで開いている</jp> : Artinya \"Selasa, 14 Oktober buka pukul 10.00 hingga 18.00.\"\n• <jp>日曜日でも予約なしでいつでも入館できる</jp> : Artinya \"Hari Minggu pun bisa masuk kapan saja tanpa reservasi.\""
+}
