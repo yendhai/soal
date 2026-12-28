@@ -1,0 +1,11 @@
+{
+  "label": "Rumah sakit",
+  "pertanyaan": "きのうからせきが止まらないので、病院で先生に（　　）。",
+  "pilihan": [
+    { "teks": "見てあげました", "gambar": "", "benar": false },
+    { "teks": "見てくれました", "gambar": "", "benar": false },
+    { "teks": "見ておきました", "gambar": "", "benar": false },
+    { "teks": "見てもらいました", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>きのうからせきが止まらないので、病院で先生に（　　）。</jp>\nArtinya: \"Karena batuk tidak berhenti sejak kemarin, saya (...) oleh dokter di rumah sakit.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>きのうからせきが止まらないので、病院で先生に（見てもらいました）。</jp>\nArtinya: \"Karena batuk tidak berhenti sejak kemarin, saya (minta diperiksa) oleh dokter di rumah sakit.\"\nArti pilihan: <jp>見てもらいました</jp> berarti \"menerima tindakan diperiksa\". Pola [pemberi tindakan] + <jp>に</jp> + [kata kerja bentuk <jp>て</jp>] + <jp>もらう</jp> tepat digunakan karena dokter sebagai pemeriksa ditandai partikel <jp>先生に</jp>.\n\nJawaban lain (sama-sama kata kerja bantu setelah <jp>見て</jp>):\n• <jp>見てあげました</jp>: Artinya \"memeriksa untuk dokter\". Arah tindakannya terbalik karena pasien yang diperiksa, bukan memeriksa dokter.\n• <jp>見てくれました</jp>: Artinya \"berbaik hati memeriksa saya\". Secara tata bahasa salah karena pola <jp>てくれる</jp> mengharuskan pemberi tindakan memakai partikel <jp>が</jp> atau <jp>は</jp>, bukan <jp>先生に</jp>.\n• <jp>見ておきました</jp>: Artinya \"memeriksa terlebih dahulu sebagai persiapan\". Tidak cocok dengan partikel <jp>先生に</jp> dan peran pasien."
+}

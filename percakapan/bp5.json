@@ -1,0 +1,11 @@
+{
+  "label": "Bioskop",
+  "pertanyaan": "きのう映画館で見た映画は（　　）、泣いてしまいました。",
+  "pilihan": [
+    { "teks": "悲しすぎて", "gambar": "", "benar": true },
+    { "teks": "悲しくなくて", "gambar": "", "benar": false },
+    { "teks": "悲しくても", "gambar": "", "benar": false },
+    { "teks": "悲しそうで", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>きのう映画館で見た映画は（　　）、泣いてしまいました。</jp>\nArtinya: \"Film yang saya tonton di bioskop kemarin (...), saya sampai menangis.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>きのう映画館で見た映画は（悲しすぎて）、泣いてしまいました。</jp>\nArtinya: \"Film yang saya tonton di bioskop kemarin (terlalu sedih sehingga) saya sampai menangis.\"\nArti pilihan: <jp>悲しすぎて</jp> berarti \"terlalu sedih sehingga\". Pola [kata sifat <jp>い</jp> tanpa <jp>い</jp>] + <jp>すぎる</jp> (bentuk <jp>て</jp>: <jp>すぎて</jp>) menyatakan tingkat kesedihan yang berlebihan sehingga memicu tangisan.\n\nJawaban lain (sama-sama perubahan bentuk dari kata sifat <jp>悲しい</jp>):\n• <jp>悲しくなくて</jp>: Artinya \"tidak sedih lalu\". Bertentangan dengan akibat <jp>泣いてしまいました</jp>.\n• <jp>悲しくても</jp>: Artinya \"meskipun sedih\". Menyatakan pertentangan konsesif, bukan sebab menangis.\n• <jp>悲しそうで</jp>: Artinya \"kelihatannya sedih lalu\". Hanya kesan dari luar, tidak cocok untuk film yang sudah benar-benar ditonton kemarin."
+}

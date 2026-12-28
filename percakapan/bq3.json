@@ -1,0 +1,11 @@
+{
+  "label": "Rumah sakit",
+  "pertanyaan": "熱が高いですから、早く病院へ（　　）。",
+  "pilihan": [
+    { "teks": "行ったほうがいいですよ", "gambar": "", "benar": true },
+    { "teks": "行かないほうがいいですよ", "gambar": "", "benar": false },
+    { "teks": "行ったことがありますよ", "gambar": "", "benar": false },
+    { "teks": "行ったばかりですよ", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>熱が高いですから、早く病院へ（　　）。</jp>\nArtinya: \"Karena demamnya tinggi, (...) segera ke rumah sakit.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>熱が高いですから、早く病院へ（行ったほうがいいですよ）。</jp>\nArtinya: \"Karena demamnya tinggi, (sebaiknya) segera (pergi) ke rumah sakit.\"\nArti pilihan: <jp>行ったほうがいいですよ</jp> berarti \"sebaiknya pergi\". Pola [kata kerja bentuk <jp>た</jp>] + <jp>ほうがいいです</jp> digunakan untuk memberikan saran yang baik kepada lawan bicara.\n\nJawaban lain (sama-sama pola kalimat dengan kata kerja <jp>行く</jp>):\n• <jp>行かないほうがいいですよ</jp>: Artinya \"sebaiknya tidak pergi\". Saran negatif ini bertentangan dengan kondisi demam tinggi.\n• <jp>行ったことがありますよ</jp>: Artinya \"pernah pergi\". Menyatakan pengalaman masa lalu, tidak cocok dengan saran <jp>早く</jp>.\n• <jp>行ったばかりですよ</jp>: Artinya \"baru saja pergi\". Tidak cocok dengan kata anjuran <jp>早く</jp>."
+}

@@ -1,0 +1,11 @@
+{
+  "label": "Bioskop",
+  "pertanyaan": "この映画はとても人気があるので、インターネットでチケットを（　　）。",
+  "pilihan": [
+    { "teks": "予約してみます", "gambar": "", "benar": false },
+    { "teks": "予約してしまいます", "gambar": "", "benar": false },
+    { "teks": "予約しておきます", "gambar": "", "benar": true },
+    { "teks": "予約してあります", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>この映画はとても人気があるので、インターネットでチケットを（　　）。</jp>\nArtinya: \"Karena film ini sangat populer, saya (...) tiket lewat internet.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>この映画はとても人気があるので、インターネットでチケットを（予約しておきます）。</jp>\nArtinya: \"Karena film ini sangat populer, saya akan (memesan terlebih dahulu) tiketnya lewat internet.\"\nArti pilihan: <jp>予約しておきます</jp> berarti \"memesan terlebih dahulu sebagai persiapan\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>おく</jp> tepat digunakan untuk tindakan persiapan agar tidak kehabisan tiket.\n\nJawaban lain (sama-sama kata kerja bantu setelah <jp>予約して</jp>):\n• <jp>予約してみます</jp>: Artinya \"mencoba memesan\". Tidak menonjolkan makna persiapan lebih awal karena film sangat populer.\n• <jp>予約してしまいます</jp>: Artinya \"terlanjur/selesai memesan\". Tidak sesuai dengan fokus persiapan sebelum menonton.\n• <jp>予約してあります</jp>: Artinya \"dalam keadaan sudah dipesan\". Pola + <jp>ある</jp> umumnya memakai partikel <jp>が</jp> untuk hasil, tidak cocok dengan partikel <jp>を</jp> pada <jp>チケットを</jp>."
+}

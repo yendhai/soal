@@ -1,0 +1,11 @@
+{
+  "label": "Bioskop",
+  "pertanyaan": "映画館でポップコーンを（　　）映画を見るのが好きです。",
+  "pilihan": [
+    { "teks": "食べるまえに", "gambar": "", "benar": false },
+    { "teks": "食べたのに", "gambar": "", "benar": false },
+    { "teks": "食べるために", "gambar": "", "benar": false },
+    { "teks": "食べながら", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>映画館でポップコーンを（　　）映画を見るのが好きです。</jp>\nArtinya: \"Saya suka menonton film di bioskop (...) berondong jagung.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>映画館でポップコーンを（食べながら）映画を見るのが好きです。</jp>\nArtinya: \"Saya suka menonton film di bioskop (sambil makan) berondong jagung.\"\nArti pilihan: <jp>食べながら</jp> berarti \"sambil makan\". Pola [kata kerja bentuk <jp>ます</jp> tanpa <jp>ます</jp>] + <jp>ながら</jp> digunakan untuk menyatakan dua kegiatan yang dilakukan bersamaan.\n\nJawaban lain (sama-sama kata kerja <jp>食べる</jp> dengan kata hubung klausa):\n• <jp>食べるまえに</jp>: Artinya \"sebelum makan\". Tidak alami untuk kebiasaan menikmati camilan saat menonton film.\n• <jp>食べたのに</jp>: Artinya \"padahal sudah makan\". Menyatakan pertentangan yang tidak sesuai konteks.\n• <jp>食べるために</jp>: Artinya \"demi makan\". Tidak masuk akal jika menonton film bertujuan demi makan berondong jagung."
+}

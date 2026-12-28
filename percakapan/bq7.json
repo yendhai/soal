@@ -1,0 +1,12 @@
+{
+  "label": "Rumah sakit",
+  "situasi": "初めてこの病院に来ました。受付で診察をお願いしたいです。受付の人に何と言いますか。",
+  "pertanyaan": "何と言いますか。",
+  "pilihan": [
+    { "teks": "すみません、初めてなんですが、診察をお願いします。", "gambar": "", "benar": true },
+    { "teks": "すみません、初めてなんですが、診察をどうぞ。", "gambar": "", "benar": false },
+    { "teks": "すみません、初めてなんですが、診察しなくてもいいですか。", "gambar": "", "benar": false },
+    { "teks": "すみません、初めてなんですが、診察しないでください。", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>初めてこの病院に来ました。受付で診察をお願いしたいです。受付の人に何と言いますか。</jp>\nArtinya: \"Anda baru pertama kali datang ke rumah sakit ini. Anda ingin mendaftar pemeriksaan di meja resepsionis. Apa yang akan Anda katakan kepada petugas resepsionis?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>すみません、初めてなんですが、診察をお願いします。</jp>\nArtinya: \"Permisi, ini pertama kalinya saya ke sini, (saya mohon pemeriksaan dokter).\"\nArti pilihan: <jp>すみません、初めてなんですが、診察をお願いします。</jp> berarti \"Permisi, karena pertama kali, mohon pemeriksaannya.\". Pola [keterangan latar] + <jp>んですが</jp> dilanjutkan <jp>をお願いします</jp> adalah ungkapan sopan yang tepat di resepsionis rumah sakit.\n\nJawaban lain (sama-sama kalimat pembuka di resepsionis dengan akhiran berbeda):\n• <jp>すみません、初めてなんですが、診察をどうぞ。</jp>: Artinya \"...silakan pemeriksaannya.\". <jp>どうぞ</jp> dipakai untuk mempersilakan lawan bicara, bukan meminta layanan.\n• <jp>すみません、初めてなんですが、診察しなくてもいいですか。</jp>: Artinya \"...bolehkah tidak diperiksa?\". Berlawanan dengan tujuan datang untuk berobat.\n• <jp>すみません、初めてなんですが、診察しないでください。</jp>: Artinya \"...tolong jangan periksa.\". Kalimat larangan yang bertentangan dengan tujuan pendaftaran."
+}

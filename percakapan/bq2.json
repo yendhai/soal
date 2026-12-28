@@ -1,0 +1,11 @@
+{
+  "label": "Rumah sakit",
+  "pertanyaan": "この薬は、ごはんを（　　）飲んでください。",
+  "pilihan": [
+    { "teks": "食べながら", "gambar": "", "benar": false },
+    { "teks": "食べたのに", "gambar": "", "benar": false },
+    { "teks": "食べるために", "gambar": "", "benar": false },
+    { "teks": "食べてから", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>この薬は、ごはんを（　　）飲んでください。</jp>\nArtinya: \"Obat ini, tolong diminum (...) makan.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>この薬は、ごはんを（食べてから）飲んでください。</jp>\nArtinya: \"Tolong minum obat ini (setelah makan).\"\nArti pilihan: <jp>食べてから</jp> berarti \"setelah makan\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>から</jp> tepat digunakan untuk menyatakan urutan aturan minum obat sesudah makan.\n\nJawaban lain (sama-sama kata kerja <jp>食べる</jp> dengan kata hubung klausa):\n• <jp>食べながら</jp>: Artinya \"sambil makan\". Tidak wajar minum obat bersamaan saat sedang makan.\n• <jp>食べたのに</jp>: Artinya \"padahal sudah makan\". Menyatakan pertentangan, tidak cocok dengan instruksi minum obat.\n• <jp>食べるために</jp>: Artinya \"demi makan\". Tidak masuk akal jika instruksinya minum obat demi bisa makan."
+}

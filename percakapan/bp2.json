@@ -1,0 +1,11 @@
+{
+  "label": "Bioskop",
+  "pertanyaan": "映画館の中で、映画をスマホで（　　）。",
+  "pilihan": [
+    { "teks": "撮ってはいけません", "gambar": "", "benar": true },
+    { "teks": "撮らなくてもいいです", "gambar": "", "benar": false },
+    { "teks": "撮ってもいいです", "gambar": "", "benar": false },
+    { "teks": "撮らなければなりません", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>映画館の中で、映画をスマホで（　　）。</jp>\nArtinya: \"Di dalam bioskop, (...) film dengan ponsel pintar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>映画館の中で、映画をスマホで（撮ってはいけません）。</jp>\nArtinya: \"Di dalam bioskop, kita (tidak boleh merekam) film dengan ponsel pintar.\"\nArti pilihan: <jp>撮ってはいけません</jp> berarti \"tidak boleh memotret/merekam\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>はいけません</jp> digunakan untuk menyatakan larangan tegas yang berlaku di dalam bioskop.\n\nJawaban lain (sama-sama pola aturan dan izin dengan kata kerja <jp>撮る</jp>):\n• <jp>撮らなくてもいいです</jp>: Artinya \"tidak perlu merekam\". Maknanya hanya tidak wajib, bukan larangan.\n• <jp>撮ってもいいです</jp>: Artinya \"boleh merekam\". Bertentangan dengan aturan hak cipta di bioskop.\n• <jp>撮らなければなりません</jp>: Artinya \"harus merekam\". Berlawanan dengan aturan bioskop."
+}

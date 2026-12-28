@@ -1,0 +1,11 @@
+{
+  "label": "Bioskop",
+  "pertanyaan": "映画が始まる（　　）、携帯電話の電源を切ってください。",
+  "pilihan": [
+    { "teks": "あとで", "gambar": "", "benar": false },
+    { "teks": "まえに", "gambar": "", "benar": true },
+    { "teks": "ながら", "gambar": "", "benar": false },
+    { "teks": "ばかり", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>映画が始まる（　　）、携帯電話の電源を切ってください。</jp>\nArtinya: \"(...) film dimulai, tolong matikan daya ponsel Anda.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>映画が始まる（まえに）、携帯電話の電源を切ってください。</jp>\nArtinya: \"(Sebelum) film dimulai, tolong matikan daya ponsel Anda.\"\nArti pilihan: <jp>まえに</jp> berarti \"sebelum\". Pola [kata kerja bentuk kamus] + <jp>まえに</jp> tepat digunakan untuk menyatakan tindakan yang harus dilakukan lebih dahulu sebelum pemutaran film dimulai.\n\nJawaban lain (sama-sama kata penanda urutan atau waktu):\n• <jp>あとで</jp>: Artinya \"setelah\". Selain kurang tepat secara etika bioskop, pola <jp>あとで</jp> wajib disambung setelah bentuk <jp>た</jp>, bukan bentuk kamus <jp>始まる</jp>.\n• <jp>ながら</jp>: Artinya \"sambil\". Secara tata bahasa salah karena <jp>ながら</jp> disambung ke bentuk <jp>ます</jp> tanpa <jp>ます</jp>, bukan bentuk kamus.\n• <jp>ばかり</jp>: Artinya \"baru saja\". Pola ini disambung setelah bentuk <jp>た</jp>, bukan bentuk kamus."
+}

@@ -1,0 +1,11 @@
+{
+  "label": "Rumah sakit",
+  "pertanyaan": "まだ熱がありますから、今日はお風呂に（　　）。",
+  "pilihan": [
+    { "teks": "入ってください", "gambar": "", "benar": false },
+    { "teks": "入らないでください", "gambar": "", "benar": true },
+    { "teks": "入ってもいいです", "gambar": "", "benar": false },
+    { "teks": "入らなければなりません", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>まだ熱がありますから、今日はお風呂に（　　）。</jp>\nArtinya: \"Karena masih ada demam, hari ini (...) berendam di bak mandi.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>まだ熱がありますから、今日はお風呂に（入らないでください）。</jp>\nArtinya: \"Karena masih demam, hari ini (tolong jangan) berendam di bak mandi.\"\nArti pilihan: <jp>入らないでください</jp> berarti \"tolong jangan masuk/berendam\". Pola [kata kerja bentuk <jp>ない</jp>] + <jp>でください</jp> digunakan dokter untuk melarang pasien dengan sopan demi pemulihan.\n\nJawaban lain (sama-sama pola permintaan, izin, dan kewajiban dengan <jp>入る</jp>):\n• <jp>入ってください</jp>: Artinya \"tolong masuk/berendam\". Bertentangan dengan anjuran medis saat demam.\n• <jp>入ってもいいです</jp>: Artinya \"boleh berendam\". Tidak cocok dengan alasan <jp>まだ熱がありますから</jp>.\n• <jp>入らなければなりません</jp>: Artinya \"harus berendam\". Berlawanan dengan kondisi pasien yang masih demam."
+}

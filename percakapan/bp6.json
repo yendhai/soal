@@ -1,0 +1,12 @@
+{
+  "label": "Bioskop",
+  "situasi": "映画館の窓口でチケットを買います。午後三時の映画のチケットを二枚買いたいです。係の人に何と言いますか。",
+  "pertanyaan": "何と言いますか。",
+  "pilihan": [
+    { "teks": "午後三時の映画を二枚どうぞ。", "gambar": "", "benar": false },
+    { "teks": "午後三時の映画を二枚お願いします。", "gambar": "", "benar": true },
+    { "teks": "午後三時の映画を二枚あげます。", "gambar": "", "benar": false },
+    { "teks": "午後三時の映画を二枚見ないでください。", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>映画館の窓口でチケットを買います。午後三時の映画のチケットを二枚買いたいです。係の人に何と言いますか。</jp>\nArtinya: \"Anda membeli tiket di loket bioskop. Anda ingin membeli dua lembar tiket untuk film pukul tiga sore. Apa yang akan Anda katakan kepada petugas?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>午後三時の映画を二枚お願いします。</jp>\nArtinya: \"(Saya pesan) dua tiket film pukul tiga sore.\"\nArti pilihan: <jp>午後三時の映画を二枚お願いします。</jp> berarti \"Mohon dua lembar untuk film pukul tiga sore.\". Pola [barang] + <jp>を</jp> + [jumlah] + <jp>お願いします</jp> adalah ungkapan sopan yang paling wajar saat membeli tiket di loket.\n\nJawaban lain (sama-sama kalimat yang menyebut dua tiket film pukul tiga sore):\n• <jp>午後三時の映画を二枚どうぞ。</jp>: Artinya \"Silakan dua lembar film pukul tiga sore.\". <jp>どうぞ</jp> digunakan saat memberikan barang kepada orang lain, bukan saat membeli.\n• <jp>午後三時の映画を二枚あげます。</jp>: Artinya \"Saya berikan dua lembar film pukul tiga sore.\". Berarti memberi kepada petugas, terbalik perannya.\n• <jp>午後三時の映画を二枚見ないでください。</jp>: Artinya \"Tolong jangan menonton dua lembar film pukul tiga sore.\". Kalimat larangan yang tidak masuk akal."
+}

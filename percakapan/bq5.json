@@ -1,0 +1,11 @@
+{
+  "label": "Rumah sakit",
+  "pertanyaan": "病院の薬を飲んだら、夜よく（　　）。",
+  "pilihan": [
+    { "teks": "眠ることにしました", "gambar": "", "benar": false },
+    { "teks": "眠らなければなりません", "gambar": "", "benar": false },
+    { "teks": "眠れるようになりました", "gambar": "", "benar": true },
+    { "teks": "眠ってはいけません", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>病院の薬を飲んだら、夜よく（　　）。</jp>\nArtinya: \"Setelah minum obat dari rumah sakit, malam hari (...) dengan nyenyak.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>病院の薬を飲んだら、夜よく（眠れるようになりました）。</jp>\nArtinya: \"Setelah minum obat dari rumah sakit, saya (menjadi bisa tidur) nyenyak pada malam hari.\"\nArti pilihan: <jp>眠れるようになりました</jp> berarti \"menjadi bisa tidur\". Pola [kata kerja bentuk potensial] + <jp>ようになりました</jp> menyatakan perubahan keadaan dari sebelumnya tidak bisa menjadi bisa setelah minum obat.\n\nJawaban lain (sama-sama pola tata bahasa dengan kata kerja <jp>眠る</jp>):\n• <jp>眠ることにしました</jp>: Artinya \"memutuskan untuk tidur\". Menyatakan keputusan pribadi, bukan hasil pemulihan setelah minum obat.\n• <jp>眠らなければなりません</jp>: Artinya \"harus tidur\". Menyatakan kewajiban, tidak cocok dengan bentuk lampau <jp>飲んだら</jp> yang melaporkan hasil.\n• <jp>眠ってはいけません</jp>: Artinya \"tidak boleh tidur\". Larangan yang bertentangan dengan konteks pemulihan."
+}

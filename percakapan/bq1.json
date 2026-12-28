@@ -1,0 +1,11 @@
+{
+  "label": "Rumah sakit",
+  "pertanyaan": "病院へ行くときは、必ず保険証を（　　）。",
+  "pilihan": [
+    { "teks": "持って行かなくてもいいです", "gambar": "", "benar": false },
+    { "teks": "持って行ってはいけません", "gambar": "", "benar": false },
+    { "teks": "持って行かなければなりません", "gambar": "", "benar": true },
+    { "teks": "持って行かないでください", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>病院へ行くときは、必ず保険証を（　　）。</jp>\nArtinya: \"Saat pergi ke rumah sakit, pastikan selalu (...) kartu asuransi kesehatan.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>病院へ行くときは、必ず保険証を（持って行かなければなりません）。</jp>\nArtinya: \"Saat pergi ke rumah sakit, kita pasti (harus membawa) kartu asuransi kesehatan.\"\nArti pilihan: <jp>持って行かなければなりません</jp> berarti \"harus membawa pergi\". Pola [kata kerja bentuk <jp>ない</jp> tanpa <jp>い</jp>] + <jp>ければなりません</jp> menyatakan keharusan yang selaras dengan penegas <jp>必ず</jp>.\n\nJawaban lain (sama-sama pola aturan dan izin dengan <jp>持って行く</jp>):\n• <jp>持って行かなくてもいいです</jp>: Artinya \"tidak perlu membawa pergi\". Bertentangan dengan kata <jp>必ず</jp>.\n• <jp>持って行ってはいけません</jp>: Artinya \"tidak boleh membawa pergi\". Larangan yang berlawanan dengan prosedur rumah sakit.\n• <jp>持って行かないでください</jp>: Artinya \"tolong jangan membawa pergi\". Permintaan melarang yang bertentangan dengan konteks."
+}
