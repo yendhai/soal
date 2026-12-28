@@ -1,0 +1,25 @@
+{
+  "label": "Aki.秋",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "さくら公園 紅葉ライトアップのお知らせ",
+    "isi": "11月10日（月）から11月30日（日）まで、さくら公園で紅葉のライトアップを行います。\n時間は17時から20時30分までです（最終入場は20時まで）。\n夜の入場料は、大人400円、小学生以下は無料です。\n期間中の土曜日と日曜日の18時からは、池の前でミニコンサートも開かれます。\n園内の道がせまいため、写真を撮るときに三脚を使うことは禁止されています。\nただし、強い雨が降った場合は、安全のためライトアップを中止します。\n美しい秋の夜の景色を、ぜひお楽しみください。",
+    "dari": "さくら公園 管理事務所",
+    "catatan": "※昼間（9時〜16時）に入園した方も、ライトアップを見る場合は、もう一度400円の入場料が必要です。"
+  },
+  "pertanyaan": { "teks": "11月15日（土）の15時に公園に入った大人が、そのまま18時のライトアップも見たいとき、正しいものはどれですか。" },
+  "pilihan": [
+    { "teks": "昼間に入った人は無料でライトアップを見られる", "benar": false },
+    { "teks": "もう一度400円の入場料を払う必要がある", "benar": true },
+    { "teks": "20時30分までに入場すれば見ることができる", "benar": false },
+    { "teks": "池の前で三脚を使って写真を撮ることができる", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Iluminasi Daun Musim Gugur Taman Sakura",
+    "isi": "Mulai 10 November (Senin) hingga 30 November (Minggu), akan diadakan iluminasi daun musim gugur di Taman Sakura.\nWaktunya mulai pukul 17.00 hingga 20.30 (masuk terakhir pukul 20.00).\nBiaya masuk malam hari adalah 400 yen untuk dewasa, dan gratis untuk anak SD ke bawah.\nSetiap hari Sabtu dan Minggu selama periode acara mulai pukul 18.00, juga akan diadakan konser mini di depan kolam.\nKarena jalan di dalam taman sempit, penggunaan tripod saat mengambil foto dilarang.\nNamun, jika turun hujan deras, iluminasi akan dibatalkan demi keselamatan.\nSilakan nikmati pemandangan malam musim gugur yang indah.",
+    "dari": "Kantor Pengelola Taman Sakura",
+    "catatan": "※Pengunjung yang masuk pada siang hari (09.00–16.00) pun tetap perlu membayar biaya masuk 400 yen sekali lagi jika ingin melihat iluminasi."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>11月15日（土）の15時に公園に入った大人が、そのまま18時のライトアップも見たいとき、正しいものはどれですか。</jp>\nArtinya: \"Jika orang dewasa yang masuk taman pada hari Sabtu, 15 November pukul 15.00 ingin sekalian melihat iluminasi pukul 18.00, manakah yang benar?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>もう一度400円の入場料を払う必要がある</jp>\nArtinya: \"Perlu membayar biaya masuk 400 yen sekali lagi.\"\nPada bagian catatan tertulis jelas <jp>昼間（9時〜16時）に入園した方も、ライトアップを見る場合は、もう一度400円の入場料が必要です。</jp> (\"Pengunjung yang masuk siang hari pun tetap perlu membayar biaya masuk 400 yen sekali lagi jika ingin melihat iluminasi.\").\n\nJawaban lain:\n• <jp>昼間に入った人は無料でライトアップを見られる</jp> : Artinya \"Orang yang masuk siang hari bisa melihat iluminasi secara gratis.\"\n• <jp>20時30分までに入場すれば見ることができる</jp> : Artinya \"Bisa melihat asalkan masuk sebelum pukul 20.30.\"\n• <jp>池の前で三脚を使って写真を撮ることができる</jp> : Artinya \"Bisa berfoto menggunakan tripod di depan kolam.\""
+}

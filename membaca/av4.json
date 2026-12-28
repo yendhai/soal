@@ -1,0 +1,25 @@
+{
+  "label": "Haru.春",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "第20回 あおば桜まつり開催のお知らせ",
+    "isi": "3月28日（土）から4月12日（日）まで、あおば川公園で「あおば桜まつり」を開きます。\n川沿いに並ぶ約300本の桜を、どなたでも無料でご覧いただけます。\n期間中の土曜日と日曜日の10時から16時までは、地元の食べ物のお店や音楽のショーがあります。\nまつり期間中は大変こみ合うため、公園の駐車場は一般の方は使えません。\nご来場の際は、電車やバスをご利用ください。\nあおば駅から公園まで、20分ごとに無料バスが出ています。\nただし、無料バスは土曜日と日曜日だけの運行となります。",
+    "dari": "あおば桜まつり実行委員会",
+    "catatan": "※自転車の駐輪場は、公園の北口で毎日無料で使えます。"
+  },
+  "pertanyaan": { "teks": "4月2日（木）に、あおば桜まつりへ行くとき、正しいものはどれですか。" },
+  "pilihan": [
+    { "teks": "公園の駐車場に車を止めることができる", "benar": false },
+    { "teks": "あおば駅から無料バスに乗って行ける", "benar": false },
+    { "teks": "公園の北口に自転車を無料で止められる", "benar": true },
+    { "teks": "10時から音楽のショーを見ることができる", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Penyelenggaraan Festival Sakura Aoba ke-20",
+    "isi": "Mulai 28 Maret (Sabtu) hingga 12 April (Minggu), akan diadakan \"Festival Sakura Aoba\" di Taman Sungai Aoba.\nSiapa saja dapat melihat sekitar 300 pohon sakura yang berjajar di sepanjang sungai secara gratis.\nPada hari Sabtu dan Minggu selama periode acara pukul 10.00 hingga 16.00, terdapat stan makanan lokal dan pertunjukan musik.\nKarena sangat ramai selama periode festival, tempat parkir mobil taman tidak dapat digunakan oleh pengunjung umum.\nSaat berkunjung, silakan menggunakan kereta atau bus.\nDari Stasiun Aoba menuju taman, tersedia bus gratis setiap 20 menit.\nNamun, bus gratis hanya beroperasi pada hari Sabtu dan Minggu saja.",
+    "dari": "Panitia Pelaksana Festival Sakura Aoba",
+    "catatan": "※Tempat parkir sepeda dapat digunakan secara gratis setiap hari di Pintu Utara taman."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>4月2日（木）に、あおば桜まつりへ行くとき、正しいものはどれですか。</jp>\nArtinya: \"Saat pergi ke Festival Sakura Aoba pada hari Kamis, 2 April, manakah pernyataan yang benar?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>公園の北口に自転車を無料で止められる</jp>\nArtinya: \"Bisa memarkir sepeda secara gratis di Pintu Utara taman.\"\nTanggal 2 April adalah hari Kamis (hari kerja). Bus gratis dan pertunjukan musik hanya ada pada <jp>土曜日と日曜日</jp>, dan parkir mobil tidak dapat digunakan. Pada catatan tertulis <jp>自転車の駐輪場は、公園の北口で毎日無料で使えます。</jp> sehingga bisa digunakan pada hari Kamis juga.\n\nJawaban lain:\n• <jp>公園の駐車場に車を止めることができる</jp> : Artinya \"Bisa memarkir mobil di tempat parkir taman.\"\n• <jp>あおば駅から無料バスに乗って行ける</jp> : Artinya \"Bisa naik bus gratis dari Stasiun Aoba.\"\n• <jp>10時から音楽のショーを見ることができる</jp> : Artinya \"Bisa menonton pertunjukan musik mulai pukul 10.00.\""
+}

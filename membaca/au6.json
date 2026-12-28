@@ -1,0 +1,25 @@
+{
+  "label": "Aki.秋",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "秋限定！栗とさつまいものスイーツフェア",
+    "isi": "カフェ・もみじでは、9月15日から10月31日まで、秋だけの特別メニューをご用意しています。\n人気の「栗のモンブラン」は550円、「さつまいもタルト」は480円です。\n温かい「マロンラテ」は1杯450円で、甘いケーキによく合います。\n店内でケーキとマロンラテをセットで注文すると、合計金額から150円引きになります。\nまた、毎週水曜日はポイントカードのポイントが2倍になります。\n数量限定のため、夕方になると売り切れることがあります。\nぜひ、秋のティータイムにお立ち寄りください。",
+    "dari": "カフェ・もみじ 駅前店",
+    "catatan": "※お持ち帰り（テイクアウト）の場合は、セット割引は使えません。"
+  },
+  "pertanyaan": { "teks": "店の中で「栗のモンブラン」1つと「マロンラテ」1つをセットで注文すると、いくらですか。" },
+  "pilihan": [
+    { "teks": "780円", "benar": false },
+    { "teks": "850円", "benar": true },
+    { "teks": "930円", "benar": false },
+    { "teks": "1,000円", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Khusus Musim Gugur! Festival Kue Kastanye dan Ubi Jalar",
+    "isi": "Di Kafe Momiji, mulai 15 September hingga 31 Oktober, kami menyiapkan menu spesial khusus musim gugur.\nMenu populer \"Mont Blanc Kastanye\" seharga 550 yen, dan \"Tart Ubi Jalar\" seharga 480 yen.\n\"Marron Latte\" hangat seharga 450 yen per gelas, sangat cocok dengan kue manis.\nJika memesan paket kue dan Marron Latte untuk dimakan di dalam kafe, mendapat potongan 150 yen dari total harga.\nSelain itu, setiap hari Rabu poin pada kartu poin menjadi 2 kali lipat.\nKarena jumlahnya terbatas, terkadang sudah habis terjual saat sore hari.\nSilakan mampir untuk waktu minum teh musim gugur Anda.",
+    "dari": "Kafe Momiji Cabang Depan Stasiun",
+    "catatan": "※Untuk dibawa pulang (takeaway), diskon paket tidak berlaku."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>店の中で「栗のモンブラン」1つと「マロンラテ」1つをセットで注文すると、いくらですか。</jp>\nArtinya: \"Jika memesan paket 1 'Mont Blanc Kastanye' dan 1 'Marron Latte' di dalam kafe, berapa harganya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>850円</jp>\nArtinya: \"850 yen.\"\nHarga <jp>栗のモンブラン</jp> adalah <jp>550円</jp> dan <jp>マロンラテ</jp> adalah <jp>450円</jp>, sehingga jumlahnya 1.000 yen. Karena dipesan di dalam kafe (<jp>店内で</jp>), berlaku <jp>合計金額から150円引きになります。</jp> sehingga totalnya 1.000 yen - 150 yen = 850 yen.\n\nJawaban lain:\n• <jp>780円</jp> : Artinya \"780 yen.\"\n• <jp>930円</jp> : Artinya \"930 yen.\"\n• <jp>1,000円</jp> : Artinya \"1.000 yen.\""
+}

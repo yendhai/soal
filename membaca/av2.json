@@ -1,0 +1,27 @@
+{
+  "label": "Haru.春",
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "3月25日（火）",
+    "kepada": "サッカー部のみなさん",
+    "judul": "4月5日（土）のお花見について",
+    "isi": "もうすぐ桜が咲く季節ですね。今年もみんなで、みどり公園でお花見をしましょう。\n日時は4月5日（土）の12時から15時までです。\n当日は11時30分にみどり駅の東口に集まって、みんなで歩いて公園へ行きます。\n食べ物と飲み物は、私と鈴木さんが朝にまとめて買っておきますので、持って来なくていいです。\n会費は1人1,500円で、当日に集めます。\nただし、座るためのレジャーシートを持っている人は、ぜひ持って来てください。\nなお、雨が降った場合は公園でのお花見を中止にして、12時から駅前のレストラン「はる」でランチ会をします。\n参加できるかどうか、4月1日（火）までにこのメールに返信してください。",
+    "dari": "キャプテン 山田"
+  },
+  "pertanyaan": { "teks": "4月5日（土）が晴れた場合、参加する人は何時にどこへ集まりますか。" },
+  "pilihan": [
+    { "teks": "11時30分にみどり駅の東口", "benar": true },
+    { "teks": "12時にみどり公園の入り口", "benar": false },
+    { "teks": "12時に駅前のレストラン「はる」", "benar": false },
+    { "teks": "11時30分にみどり駅の西口", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "25 Maret (Selasa)",
+    "kepada": "Anggota Klub Sepak Bola",
+    "judul": "Mengenai Hanami Tanggal 5 April (Sabtu)",
+    "isi": "Sebentar lagi musim bunga sakura mekar, ya. Tahun ini mari kita hanami bersama di Taman Midori.\nWaktunya adalah hari Sabtu, 5 April pukul 12.00 hingga 15.00.\nPada hari-H kita berkumpul pukul 11.30 di Pintu Timur Stasiun Midori, lalu berjalan bersama ke taman.\nMakanan dan minuman akan saya dan Suzuki beli sekaligus di pagi hari, jadi tidak perlu membawanya.\nIuran adalah 1.500 yen per orang dan dikumpulkan pada hari-H.\nNamun, bagi yang memiliki tikar piknik untuk duduk, silakan membawanya.\nSebagai informasi, jika turun hujan maka hanami di taman dibatalkan, dan kita akan makan siang bersama mulai pukul 12.00 di restoran \"Haru\" depan stasiun.\nSilakan balas email ini paling lambat 1 April (Selasa) mengenai apakah Anda bisa ikut atau tidak.",
+    "dari": "Kapten Yamada"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>4月5日（土）が晴れた場合、参加する人は何時にどこへ集まりますか。</jp>\nArtinya: \"Jika hari Sabtu, 5 April cerah, pukul berapa dan di mana para peserta berkumpul?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>11時30分にみどり駅の東口</jp>\nArtinya: \"Pukul 11.30 di Pintu Timur Stasiun Midori.\"\nDi dalam email tertulis <jp>当日は11時30分にみどり駅の東口に集まって、みんなで歩いて公園へ行きます。</jp> (\"Pada hari-H kita berkumpul pukul 11.30 di Pintu Timur Stasiun Midori, lalu berjalan bersama ke taman.\"). Pukul 12.00 di restoran hanya berlaku jika hujan.\n\nJawaban lain:\n• <jp>12時にみどり公園の入り口</jp> : Artinya \"Pukul 12.00 di pintu masuk Taman Midori.\"\n• <jp>12時に駅前のレストラン「はる」</jp> : Artinya \"Pukul 12.00 di restoran 'Haru' depan stasiun.\"\n• <jp>11時30分にみどり駅の西口</jp> : Artinya \"Pukul 11.30 di Pintu Barat Stasiun Midori.\""
+}

@@ -1,0 +1,41 @@
+{
+  "label": "Aki.秋",
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "もみじロープウェイ 運行・料金表",
+    "tabel": {
+      "kepala": ["季節", "始発", "終発", "往復料金（大人）"],
+      "baris": [
+        ["春（4月〜5月）", "9:00", "17:00", "1,400円"],
+        ["夏（6月〜8月）", "8:30", "17:30", "1,400円"],
+        ["秋（9月〜11月）", "8:30", "18:00", "1,600円"],
+        ["冬（12月〜3月）", "9:30", "16:00", "1,200円"]
+      ]
+    },
+    "catatan": "※片道だけ乗る場合は、往復料金の半額より100円高くなります。\n※15人以上のグループは、どの季節も1人につき200円引きになります。",
+    "isi": "山のふもとから山頂まで結ぶロープウェイの運行時間と料金です。紅葉の時期である秋は、他の季節と料金が違います。"
+  },
+  "pertanyaan": { "teks": "10月に大人1人が、片道だけロープウェイに乗ると、料金はいくらですか。" },
+  "pilihan": [
+    { "teks": "700円", "benar": false },
+    { "teks": "800円", "benar": false },
+    { "teks": "900円", "benar": true },
+    { "teks": "1,400円", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Jadwal Operasional & Tarif Kereta Gantung Momiji",
+    "tabel": {
+      "kepala": ["Musim", "Keberangkatan Pertama", "Keberangkatan Terakhir", "Tarif Pulang-Pergi (Dewasa)"],
+      "baris": [
+        ["Semi (April–Mei)", "09.00", "17.00", "1.400 yen"],
+        ["Panas (Juni–Agustus)", "08.30", "17.30", "1.400 yen"],
+        ["Gugur (September–November)", "08.30", "18.00", "1.600 yen"],
+        ["Dingin (Desember–Maret)", "09.30", "16.00", "1.200 yen"]
+      ]
+    },
+    "catatan": "※Jika hanya naik sekali jalan, harganya 100 yen lebih mahal daripada setengah tarif pulang-pergi.\n※Untuk rombongan 15 orang atau lebih, mendapat potongan 200 yen per orang di semua musim.",
+    "isi": "Ini adalah jam operasional dan tarif kereta gantung yang menghubungkan kaki gunung ke puncak. Pada musim gugur saat musim daun berubah warna, tarifnya berbeda dengan musim lain."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>10月に大人1人が、片道だけロープウェイに乗ると、料金はいくらですか。</jp>\nArtinya: \"Jika 1 orang dewasa naik kereta gantung sekali jalan saja pada bulan Oktober, berapa tarifnya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>900円</jp>\nArtinya: \"900 yen.\"\nBulan Oktober masuk baris <jp>秋（9月〜11月）</jp> dengan tarif pulang-pergi <jp>1,600円</jp>. Berdasarkan catatan <jp>片道だけ乗る場合は、往復料金の半額より100円高くなります。</jp>, setengah dari 1.600 yen adalah 800 yen, lalu ditambah 100 yen menjadi 900 yen.\n\nJawaban lain:\n• <jp>700円</jp> : Artinya \"700 yen.\"\n• <jp>800円</jp> : Artinya \"800 yen.\"\n• <jp>1,400円</jp> : Artinya \"1.400 yen.\""
+}

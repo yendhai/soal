@@ -1,0 +1,21 @@
+{
+  "label": "Haru.春",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "お花見をするときのマナー",
+    "isi": "日本の公園でお花見を楽しむときには、いくつか大切なマナーがあります。\nまず、座る場所を取るときは、参加する人数に合った広さだけシートを敷くようにしましょう。\n次に、桜の枝を折ったり、写真を撮るために木をゆすったりしてはいけません。\nまた、桜の木の根元はとても弱いので、根の上に重い荷物を置いたり、くつで踏んだりしないよう気をつけてください。\n食事やお酒を楽しむときも、周りの人の迷惑にならないように、大声でさわぎすぎないことが大切です。\nお花見が終わったら、出たゴミは「燃えるゴミ」と「缶・びん」に分けて、公園のゴミ箱に捨てます。\nただし、公園のゴミ箱がいっぱいのときは、横に置かずに家まで持ち帰ってください。\nみんなが気持ちよく桜を楽しめるように、ルールを守って行動しましょう。"
+  },
+  "pertanyaan": { "teks": "お花見が終わったあと、公園のゴミ箱がいっぱいだったときは、どうしますか。" },
+  "pilihan": [
+    { "teks": "ゴミ箱の横にきれいに並べて置く", "benar": false },
+    { "teks": "ゴミを家まで持ち帰る", "benar": true },
+    { "teks": "燃えるゴミだけゴミ箱の中に入れる", "benar": false },
+    { "teks": "公園の管理事務所に預ける", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Tata Krama Saat Melakukan Hanami",
+    "isi": "Saat menikmati hanami di taman di Jepang, ada beberapa tata krama penting.\nPertama, saat mengambil tempat duduk, bentangkan tikar secukupnya sesuai jumlah peserta yang datang.\nBerikutnya, tidak boleh mematahkan ranting sakura atau menggoyangkan pohon demi mengambil foto.\nSelain itu, karena pangkal akar pohon sakura sangat rapuh, harap berhati-hati agar tidak meletakkan barang berat di atas akar atau menginjaknya dengan sepatu.\nSaat menikmati makanan dan minuman pun, penting untuk tidak membuat keributan dengan suara keras agar tidak mengganggu orang sekitar.\nSetelah hanami selesai, pilahlah sampah menjadi \"sampah mudah terbakar\" dan \"kaleng/botol\", lalu buang ke tempat sampah taman.\nNamun, jika tempat sampah taman sudah penuh, jangan meletakkannya di sampingnya, melainkan bawalah pulang ke rumah.\nAgar semua orang bisa menikmati sakura dengan nyaman, mari bertindak sesuai aturan."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>お花見が終わったあと、公園のゴミ箱がいっぱいだったときは、どうしますか。</jp>\nArtinya: \"Setelah hanami selesai, apa yang harus dilakukan jika tempat sampah taman sudah penuh?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>ゴミを家まで持ち帰る</jp>\nArtinya: \"Membawa pulang sampah sampai ke rumah.\"\nDi dalam teks tertulis <jp>ただし、公園のゴミ箱がいっぱいのときは、横に置かずに家まで持ち帰ってください。</jp> (\"Namun, jika tempat sampah taman sudah penuh, jangan meletakkannya di sampingnya, melainkan bawalah pulang ke rumah.\").\n\nJawaban lain:\n• <jp>ゴミ箱の横にきれいに並べて置く</jp> : Artinya \"Menatanya dengan rapi di samping tempat sampah.\"\n• <jp>燃えるゴミだけゴミ箱の中に入れる</jp> : Artinya \"Memasukkan sampah mudah terbakar saja ke dalam tempat sampah.\"\n• <jp>公園の管理事務所に預ける</jp> : Artinya \"Menitipkannya ke kantor pengelola taman.\""
+}

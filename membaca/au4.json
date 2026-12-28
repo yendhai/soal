@@ -1,0 +1,21 @@
+{
+  "label": "Aki.秋",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "日本の「〇〇の秋」という言葉",
+    "isi": "日本では、秋になると「〇〇の秋」という言葉をよく耳にします。\n暑い夏が終わって涼しくなる秋は、いろいろなことをするのにちょうどいい季節だからです。\nたとえば、新米やさんま、りんご、栗など、おいしい食べ物がたくさん収穫できるので、「食欲の秋」と言われます。\nまた、秋は夜が長くなり、涼しくて集中しやすいので、「読書の秋」とも言われます。\nさらに、暑すぎず体を動かしやすいため、「スポーツの秋」とも呼ばれ、多くの学校で運動会が開かれます。\nこのほかに、美術館の展覧会やコンサートが増えることから、「芸術の秋」という言葉もあります。\n人によって楽しみ方は違いますが、秋は自分の好きなことを見つけるのにぴったりの季節です。\nみなさんは、どんな秋を過ごしたいですか。"
+  },
+  "pertanyaan": { "teks": "この文章によると、なぜ「読書の秋」と言われるのですか。" },
+  "pilihan": [
+    { "teks": "秋に新しい本がたくさん発売されるから", "benar": false },
+    { "teks": "夜が長くなり、涼しくて集中しやすいから", "benar": true },
+    { "teks": "おいしい食べ物がたくさん収穫できるから", "benar": false },
+    { "teks": "美術館の展覧会やコンサートが増えるから", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Ungkapan \"Musim Gugur untuk ...\" di Jepang",
+    "isi": "Di Jepang, ketika musim gugur tiba, kita sering mendengar ungkapan \"Musim Gugur untuk ...\".\nHal itu karena musim gugur yang menjadi sejuk setelah musim panas berakhir merupakan musim yang sangat pas untuk melakukan berbagai hal.\nMisalnya, karena banyak makanan lezat yang dipanen seperti beras baru, ikan sanma, apel, dan kastanye, disebut \"Musim Gugur Selera Makan\".\nSelain itu, karena pada musim gugur malam menjadi lebih panjang serta sejuk sehingga mudah berkonsentrasi, disebut juga \"Musim Gugur Membaca Buku\".\nLebih lanjut, karena tidak terlalu panas dan mudah menggerakkan tubuh, disebut juga \"Musim Gugur Olahraga\", dan banyak sekolah mengadakan festival olahraga.\nSelain itu, karena pameran museum seni dan konser meningkat, ada pula ungkapan \"Musim Gugur Seni\".\nMeskipun cara menikmatinya berbeda tiap orang, musim gugur adalah musim yang cocok untuk menemukan hal yang disukai.\nMusim gugur seperti apa yang ingin Anda jalani?"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>この文章によると、なぜ「読書の秋」と言われるのですか。</jp>\nArtinya: \"Menurut teks ini, mengapa disebut 'Musim Gugur Membaca Buku'?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>夜が長くなり、涼しくて集中しやすいから</jp>\nArtinya: \"Karena malam menjadi panjang, sejuk, dan mudah berkonsentrasi.\"\nDi dalam teks tertulis <jp>また、秋は夜が長くなり、涼しくて集中しやすいので、「読書の秋」とも言われます。</jp> (\"Selain itu, karena pada musim gugur malam menjadi lebih panjang serta sejuk sehingga mudah berkonsentrasi, disebut juga 'Musim Gugur Membaca Buku'.\").\n\nJawaban lain:\n• <jp>秋に新しい本がたくさん発売されるから</jp> : Artinya \"Karena banyak buku baru dirilis pada musim gugur.\"\n• <jp>おいしい食べ物がたくさん収穫できるから</jp> : Artinya \"Karena banyak makanan lezat yang bisa dipanen.\"\n• <jp>美術館の展覧会やコンサートが増えるから</jp> : Artinya \"Karena pameran museum seni dan konser meningkat.\""
+}

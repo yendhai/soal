@@ -1,0 +1,41 @@
+{
+  "label": "Haru.春",
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "市内の人気お花見スポット比較",
+    "tabel": {
+      "kepala": ["場所", "見ごろの時期", "ライトアップ", "屋台"],
+      "baris": [
+        ["中央公園", "3月下旬〜4月上旬", "あり（21:00まで）", "あり"],
+        ["川沿いの道", "4月上旬〜4月中旬", "なし", "なし"],
+        ["城山公園", "4月上旬〜4月中旬", "あり（20:00まで）", "あり"],
+        ["山の展望台", "4月中旬〜4月下旬", "あり（19:30まで）", "なし"]
+      ]
+    },
+    "catatan": "※中央公園と城山公園は、お酒を飲むことができますが、火を使うバーベキューは禁止です。\n※川沿いの道は、シートを敷いて座る場所がありません（歩きながら見るだけです）。",
+    "isi": "市内で桜がきれいな4つの場所の案内です。場所によって桜が咲く時期や設備が違います。"
+  },
+  "pertanyaan": { "teks": "4月5日の夜20時30分に、ライトアップされた桜を見ながら屋台で食べ物を買いたい人は、どこへ行けばいいですか。" },
+  "pilihan": [
+    { "teks": "中央公園", "benar": true },
+    { "teks": "川沿いの道", "benar": false },
+    { "teks": "城山公園", "benar": false },
+    { "teks": "山の展望台", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Perbandingan Lokasi Hanami Populer di Dalam Kota",
+    "tabel": {
+      "kepala": ["Lokasi", "Waktu Mekar Terbaik", "Iluminasi Malam", "Kios Makanan"],
+      "baris": [
+        ["Taman Pusat", "Akhir Maret–Awal April", "Ada (hingga 21.00)", "Ada"],
+        ["Jalan Tepi Sungai", "Awal April–Pertengahan April", "Tidak ada", "Tidak ada"],
+        ["Taman Shiroyama", "Awal April–Pertengahan April", "Ada (hingga 20.00)", "Ada"],
+        ["Gardu Pandang Gunung", "Pertengahan April–Akhir April", "Ada (hingga 19.30)", "Tidak ada"]
+      ]
+    },
+    "catatan": "※Di Taman Pusat dan Taman Shiroyama diperbolehkan minum alkohol, tetapi barbeku menggunakan api dilarang.\n※Di Jalan Tepi Sungai tidak ada tempat untuk menggelar tikar dan duduk (hanya melihat sambil berjalan).",
+    "isi": "Ini adalah informasi 4 tempat dengan bunga sakura yang indah di dalam kota. Waktu mekarnya sakura dan fasilitasnya berbeda-beda tergantung lokasi."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>4月5日の夜20時30分に、ライトアップされた桜を見ながら屋台で食べ物を買いたい人は、どこへ行けばいいですか。</jp>\nArtinya: \"Ke mana sebaiknya pergi bagi orang yang ingin membeli makanan di kios sambil melihat sakura beriluminasi pada 5 April pukul 20.30 malam?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>中央公園</jp>\nArtinya: \"Taman Pusat.\"\nTanggal 5 April termasuk <jp>4月上旬</jp>, dan satu-satunya tempat yang memiliki <jp>ライトアップ</jp> hingga pukul 20.30 (<jp>21:00まで</jp>) sekaligus <jp>屋台</jp> adalah <jp>中央公園</jp>. Iluminasi di <jp>城山公園</jp> hanya sampai pukul 20.00.\n\nJawaban lain:\n• <jp>川沿いの道</jp> : Artinya \"Jalan Tepi Sungai.\"\n• <jp>城山公園</jp> : Artinya \"Taman Shiroyama.\"\n• <jp>山の展望台</jp> : Artinya \"Gardu Pandang Gunung.\""
+}

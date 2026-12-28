@@ -1,0 +1,21 @@
+{
+  "label": "Aki.秋",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "ぶどう狩りの楽しみ方とルール",
+    "isi": "秋の休日に、農園で「ぶどう狩り」を楽しむ人は多いです。\nまず、農園に着いたら受付で入場料を払い、はさみとかごを受け取ってください。\n次に、園内に入って、色がこくて粒が大きい、おいしそうなぶどうを探します。\nぶどうを取るときは、手で引っ張ると木を傷つけてしまうので、必ずはさみで枝を切ってください。\n切ったぶどうは、60分以内なら園内で好きなだけ食べることができます。\nただし、自分で切ったぶどうは、食べ残さずに全部食べるのがルールです。\nお土産として家へ持って帰りたい分は、受付で重さをはかって別の料金を払います。\n最後に、借りたはさみとかごを受付に返して終了です。"
+  },
+  "pertanyaan": { "teks": "ぶどう狩りで、守らなければならないルールはどれですか。" },
+  "pilihan": [
+    { "teks": "ぶどうを手で引っ張って取ること", "benar": false },
+    { "teks": "はさみとかごを家から持って行くこと", "benar": false },
+    { "teks": "自分で切ったぶどうは残さずに全部食べること", "benar": true },
+    { "teks": "60分以内ならお土産も無料で持って帰れること", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Cara Menikmati dan Aturan Petik Anggur",
+    "isi": "Banyak orang yang menikmati \"petik anggur\" di kebun buah pada hari libur musim gugur.\nPertama, setibanya di kebun, bayar biaya masuk di loket lalu terima gunting dan keranjang.\nBerikutnya, masuk ke area kebun dan cari anggur yang tampak lezat dengan warna pekat dan butiran besar.\nSaat memetik anggur, karena menariknya dengan tangan dapat merusak pohon, pastikan memotong tangkainya dengan gunting.\nAnggur yang sudah dipotong dapat dimakan sepuasnya di dalam kebun dalam waktu 60 menit.\nNamun, aturannya adalah anggur yang dipotong sendiri harus dimakan habis tanpa disisakan.\nUntuk bagian yang ingin dibawa pulang sebagai oleh-oleh, beratnya akan ditimbang di loket dan dikenakan biaya terpisah.\nTerakhir, kembalikan gunting dan keranjang yang dipinjam ke loket dan selesai."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>ぶどう狩りで、守らなければならないルールはどれですか。</jp>\nArtinya: \"Manakah aturan yang harus dipatuhi saat petik anggur?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>自分で切ったぶどうは残さずに全部食べること</jp>\nArtinya: \"Memakan habis semua anggur yang dipotong sendiri tanpa menyisakannya.\"\nDi dalam teks tertulis <jp>ただし、自分で切ったぶどうは、食べ残さずに全部食べるのがルールです。</jp> (\"Namun, aturannya adalah anggur yang dipotong sendiri harus dimakan habis tanpa disisakan.\").\n\nJawaban lain:\n• <jp>ぶどうを手で引っ張って取ること</jp> : Artinya \"Memetik anggur dengan menariknya memakai tangan.\"\n• <jp>はさみとかごを家から持って行くこと</jp> : Artinya \"Membawa gunting dan keranjang dari rumah.\"\n• <jp>60分以内ならお土産も無料で持って帰れること</jp> : Artinya \"Dalam 60 menit, oleh-oleh juga boleh dibawa pulang gratis.\""
+}

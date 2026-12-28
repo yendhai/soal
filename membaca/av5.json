@@ -1,0 +1,21 @@
+{
+  "label": "Haru.春",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "日本の春と新しい生活",
+    "isi": "私の国では新しい学年が9月に始まりますが、日本では桜が咲く4月に新しい学校や会社の生活が始まります。\n去年の4月に初めて日本へ来たとき、新しい制服を着た学生や、スーツ姿の新入社員をたくさん見て、とても新鮮に感じました。\n暖かい日が増えて気持ちよかったのですが、昼と夜の気温の差が大きいことを知らずに、薄い服で出かけてかぜをひいてしまいました。\nまた、日本の春は花粉が多く、くしゃみや目のかゆみで困っている同僚が多いことにも驚きました。\n私も予防のために、外へ出るときはマスクをつけるようになりました。\nそれでも、仕事帰りに川沿いの桜並木を歩く時間は、1日の中で一番の楽しみでした。\nピンク色の花びらが風で舞う景色は、今でも忘れられません。\n今年の春は、夜に羽織る上着をいつも持って、元気に過ごしたいと思っています。"
+  },
+  "pertanyaan": { "teks": "書いた人は、去年の春になぜかぜをひきましたか。" },
+  "pilihan": [
+    { "teks": "花粉がたくさん飛んでいたから", "benar": false },
+    { "teks": "昼と夜の気温の差が大きいのに、薄い服で出かけたから", "benar": true },
+    { "teks": "仕事が忙しくて夜遅くまで働いたから", "benar": false },
+    { "teks": "外へ出るときにマスクをつけなかったから", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Musim Semi di Jepang dan Kehidupan Baru",
+    "isi": "Di negara saya tahun ajaran baru dimulai bulan September, tetapi di Jepang kehidupan sekolah dan perusahaan baru dimulai pada bulan April saat bunga sakura mekar.\nKetika pertama kali datang ke Jepang bulan April tahun lalu, melihat banyak pelajar berseragam baru dan karyawan baru berjas terasa sangat segar bagi saya.\nHari-hari hangat bertambah sehingga terasa nyaman, tetapi karena tidak tahu bahwa perbedaan suhu siang dan malam sangat besar, saya keluar memakai baju tipis hingga akhirnya masuk angin.\nSelain itu, saya juga terkejut melihat banyaknya serbuk sari pada musim semi di Jepang sehingga banyak rekan kerja yang kesulitan karena bersin dan mata gatal.\nUntuk pencegahan, saya pun mulai memakai masker saat keluar rumah.\nMeskipun begitu, waktu berjalan di jalan berjajar pohon sakura di tepi sungai saat pulang kerja adalah kesenangan terbaik dalam sehari.\nPemandangan kelopak bunga merah muda yang beterbangan tertiup angin masih tidak terlupakan hingga sekarang.\nMusim semi tahun ini, saya ingin selalu membawa jaket luar untuk malam hari agar bisa menjalaninya dengan sehat."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>書いた人は、去年の春になぜかぜをひきましたか。</jp>\nArtinya: \"Mengapa penulis masuk angin pada musim semi tahun lalu?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>昼と夜の気温の差が大きいのに、薄い服で出かけたから</jp>\nArtinya: \"Karena keluar memakai baju tipis padahal perbedaan suhu siang dan malam besar.\"\nDi dalam teks tertulis <jp>昼と夜の気温の差が大きいことを知らずに、薄い服で出かけてかぜをひいてしまいました。</jp> (\"Karena tidak tahu bahwa perbedaan suhu siang dan malam sangat besar, saya keluar memakai baju tipis hingga akhirnya masuk angin.\").\n\nJawaban lain:\n• <jp>花粉がたくさん飛んでいたから</jp> : Artinya \"Karena banyak serbuk sari yang beterbangan.\"\n• <jp>仕事が忙しくて夜遅くまで働いたから</jp> : Artinya \"Karena pekerjaan sibuk dan bekerja sampai larut malam.\"\n• <jp>外へ出るときにマスクをつけなかったから</jp> : Artinya \"Karena tidak memakai masker saat keluar rumah.\""
+}

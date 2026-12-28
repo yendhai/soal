@@ -1,0 +1,23 @@
+{
+  "label": "Aki.秋",
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "11月16日（日）",
+    "judul": "高尾山へ紅葉を見に行った日記",
+    "isi": "今日は、友達2人と一緒に、高尾山へ紅葉を見に行った。\n朝の9時に駅で待ち合わせて、山のふもとまで歩いた。\n最初はケーブルカーに乗るつもりだったが、40分待ちの長い列ができていたので、歩いて登ることにした。\n途中の道は少し急だったけれど、赤や黄色に色づいた木がたくさんあって、とてもきれいだった。\n1時間半ほどで山頂に着いて、みんなで温かいそばを食べた。\n秋らしい涼しい風の中で食べるそばは、本当においしかった。\n帰りは足が疲れてしまったので、ケーブルカーに乗って下りた。\n家に帰ったのは18時だったが、とても楽しい1日になった。"
+  },
+  "pertanyaan": { "teks": "「私」たちは、なぜ行きにケーブルカーに乗りませんでしたか。" },
+  "pilihan": [
+    { "teks": "40分も並ばなければならなかったから", "benar": true },
+    { "teks": "ケーブルカーが点検で休みだったから", "benar": false },
+    { "teks": "歩いて登った方が早く山頂に着くから", "benar": false },
+    { "teks": "料金が高くてお金を節約したかったから", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "16 November (Minggu)",
+    "judul": "Buku Harian Pergi Melihat Daun Musim Gugur ke Gunung Takao",
+    "isi": "Hari ini saya pergi bersama 2 orang teman untuk melihat daun musim gugur di Gunung Takao.\nKami bertemu di stasiun pukul 09.00 pagi lalu berjalan ke kaki gunung.\nAwalnya kami berniat naik kereta gantung, tetapi karena ada antrean panjang menunggu 40 menit, kami memutuskan mendaki dengan berjalan kaki.\nJalan di tengah perjalanan agak curam, tetapi ada banyak pohon yang berubah warna menjadi merah dan kuning, sangat indah.\nKami tiba di puncak dalam waktu sekitar satu setengah jam, lalu semuanya makan soba hangat.\nSoba yang dimakan di tengah angin sejuk khas musim gugur rasanya benar-benar enak.\nSaat pulang karena kaki sudah lelah, kami turun dengan naik kereta gantung.\nSaya baru sampai di rumah pukul 18.00, tetapi hari ini menjadi hari yang sangat menyenangkan."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「私」たちは、なぜ行きにケーブルカーに乗りませんでしたか。</jp>\nArtinya: \"Mengapa 'kami' tidak naik kereta gantung saat berangkat?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>40分も並ばなければならなかったから</jp>\nArtinya: \"Karena harus mengantre sampai 40 menit.\"\nDi dalam buku harian tertulis <jp>最初はケーブルカーに乗るつもりだったが、40分待ちの長い列ができていたので、歩いて登ることにした。</jp> (\"Awalnya kami berniat naik kereta gantung, tetapi karena ada antrean panjang menunggu 40 menit, kami memutuskan mendaki dengan berjalan kaki.\").\n\nJawaban lain:\n• <jp>ケーブルカーが点検で休みだったから</jp> : Artinya \"Karena kereta gantung tutup untuk pemeriksaan.\"\n• <jp>歩いて登った方が早く山頂に着くから</jp> : Artinya \"Karena mendaki jalan kaki lebih cepat sampai puncak.\"\n• <jp>料金が高くてお金を節約したかったから</jp> : Artinya \"Karena tarifnya mahal dan ingin menghemat uang.\""
+}

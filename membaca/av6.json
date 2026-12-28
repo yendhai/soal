@@ -1,0 +1,25 @@
+{
+  "label": "Haru.春",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "春限定！さくらパン＆いちごフェア",
+    "isi": "ベーカリーはるかぜでは、3月1日から4月30日まで、春の限定パンを販売します。\n「さくらあんぱん」は240円、「いちごクリームパン」は260円、「抹茶メロンパン」は220円です。\nどのパンも、毎朝8時に焼きたてを並べています。\n春限定パンをどれでも3個買うと、まとめて650円になるお得なセットがあります。\nまた、マイバッグを持ってきてくださったお客様は、合計金額から20円引きになります。\nお花見やピクニックのお供に、ぜひどうぞ。\nみなさまのご来店をお待ちしております。",
+    "dari": "ベーカリーはるかぜ",
+    "catatan": "※マイバッグ割引（20円引き）は、1回の会計につき1回のみです。"
+  },
+  "pertanyaan": { "teks": "マイバッグを持って行って、「さくらあんぱん」を1個と「いちごクリームパン」を2個買うと、全部でいくらですか。" },
+  "pilihan": [
+    { "teks": "590円", "benar": false },
+    { "teks": "630円", "benar": true },
+    { "teks": "650円", "benar": false },
+    { "teks": "740円", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Khusus Musim Semi! Pameran Roti Sakura & Stroberi",
+    "isi": "Di Bakery Harukaze, mulai 1 Maret hingga 30 April, kami menjual roti edisi terbatas musim semi.\n\"Roti Kacang Merah Sakura\" seharga 240 yen, \"Roti Krim Stroberi\" seharga 260 yen, dan \"Roti Melon Matcha\" seharga 220 yen.\nSemua roti ditata dalam keadaan baru matang setiap pagi pukul 08.00.\nTersedia paket hemat: jika membeli 3 buah roti terbatas musim semi jenis apa saja, totalnya menjadi 650 yen.\nSelain itu, pelanggan yang membawa tas belanja sendiri mendapat potongan 20 yen dari total harga.\nSilakan dinikmati sebagai teman hanami atau piknik.\nKami menantikan kedatangan Anda semua.",
+    "dari": "Bakery Harukaze",
+    "catatan": "※Diskon tas belanja sendiri (potongan 20 yen) hanya berlaku 1 kali per transaksi pembayaran."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>マイバッグを持って行って、「さくらあんぱん」を1個と「いちごクリームパン」を2個買うと、全部でいくらですか。</jp>\nArtinya: \"Jika membawa tas belanja sendiri dan membeli 1 'Roti Kacang Merah Sakura' serta 2 'Roti Krim Stroberi', berapa total harganya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>630円</jp>\nArtinya: \"630 yen.\"\nJumlah roti yang dibeli adalah 3 buah roti edisi terbatas musim semi, sehingga berlaku <jp>春限定パンをどれでも3個買うと、まとめて650円になる</jp>. Karena membawa <jp>マイバッグ</jp>, mendapat potongan <jp>20円引き</jp> (1 kali per transaksi), sehingga totalnya 650 yen - 20 yen = 630 yen.\n\nJawaban lain:\n• <jp>590円</jp> : Artinya \"590 yen.\"\n• <jp>650円</jp> : Artinya \"650 yen.\"\n• <jp>740円</jp> : Artinya \"740 yen.\""
+}
