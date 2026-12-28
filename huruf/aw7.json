@@ -1,0 +1,13 @@
+{
+  "label": ["Pantai"],
+  "pertanyaan": {
+    "teks": "海の近くは 【 】 が強くふきます。"
+  },
+  "pilihan": [
+    {"teks": "風", "benar": true},
+    {"teks": "雨", "benar": false},
+    {"teks": "雪", "benar": false},
+    {"teks": "空", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>海の近くは 【 】 が強くふきます。</jp>\nArtinya: \"Di dekat laut, [ ] bertiup kencang.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>風</jp>: Dibaca <jp>かぜ</jp>, artinya angin. Berpasangan secara alami dengan kata kerja <jp>ふきます</jp> (bertiup). Kanji <jp>風</jp> (onyomi: <jp>フウ</jp> / kunyomi: <jp>かぜ</jp>, artinya angin, contoh: <jp>台風</jp> / topan).\n\nJawaban lain (sama-sama kanji alam dan cuaca):\n• <jp>雨</jp>: Dibaca <jp>あめ</jp> (onyomi: <jp>ウ</jp>, artinya hujan). Salah karena hujan berpasangan dengan <jp>ふります</jp> (turun), bukan <jp>ふきます</jp> (bertiup).\n• <jp>雪</jp>: Dibaca <jp>ゆき</jp> (onyomi: <jp>セツ</jp>, artinya salju). Salah karena salju juga menggunakan <jp>ふります</jp> (turun).\n• <jp>空</jp>: Dibaca <jp>そら</jp> (onyomi: <jp>クウ</jp>, artinya langit). Salah karena langit tidak bisa bertiup."
+}

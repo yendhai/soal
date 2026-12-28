@@ -1,0 +1,13 @@
+{
+  "label": ["Galeri seni"],
+  "pertanyaan": {
+    "teks": "ここには 【ゆうめい】 なえがたくさんあります。\n【ゆうめい】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "有名", "benar": true},
+    {"teks": "友名", "benar": false},
+    {"teks": "右名", "benar": false},
+    {"teks": "有明", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>ここには 【ゆうめい】 なえがたくさんあります。</jp>\nArtinya: \"Di sini ada banyak lukisan yang terkenal.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>有名</jp>: Dibaca <jp>ゆうめい</jp>, artinya terkenal. Kanji <jp>有</jp> (onyomi: <jp>ユウ</jp> / kunyomi: <jp>あ.る</jp>, artinya ada/memiliki) dan <jp>名</jp> (onyomi: <jp>メイ</jp> / kunyomi: <jp>な</jp>, artinya nama, contoh: <jp>名前</jp> / nama).\n\nJawaban lain (jebakan bunyi homofon <jp>ユウ</jp> dan <jp>メイ</jp>):\n• <jp>友名</jp>: Bukan kosakata untuk terkenal. Terdiri dari <jp>友</jp> (teman, homofon <jp>ユウ</jp>) dan <jp>名</jp> (nama).\n• <jp>右名</jp>: Bukan kosakata yang valid. Terdiri dari <jp>右</jp> (kanan, dibaca <jp>ウ・みぎ</jp>) dan <jp>名</jp> (nama).\n• <jp>有明</jp>: Berarti fajar atau nama daerah (<jp>ありあけ</jp>), bukan terkenal. Terdiri dari <jp>有</jp> (ada) dan <jp>明</jp> (terang, homofon <jp>メイ</jp>)."
+}

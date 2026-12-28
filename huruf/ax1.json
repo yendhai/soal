@@ -1,0 +1,14 @@
+{
+  "label": ["Toko baju"],
+  "gambar": "ax_jaket",
+  "pertanyaan": {
+    "teks": "男の人は店で黒い 【上着】 を着てみています。\n【上着】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "うわぎ", "benar": true},
+    {"teks": "したぎ", "benar": false},
+    {"teks": "みずぎ", "benar": false},
+    {"teks": "うえき", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>男の人は店で黒い 【上着】 を着てみています。</jp>\nArtinya: \"Pria itu sedang mencoba memakai jaket berwarna hitam di toko.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>うわぎ</jp>: Merupakan cara baca untuk <jp>上着</jp> yang artinya jaket atau pakaian luaran, sesuai dengan gambar pria yang mencoba jaket di depan cermin. Kanji <jp>上</jp> (onyomi: <jp>ジョウ</jp> / kunyomi: <jp>うえ・うわ</jp>, artinya atas) dan <jp>着</jp> (onyomi: <jp>チャク</jp> / kunyomi: <jp>き.る</jp>, artinya memakai, contoh: <jp>着物</jp> / kimono).\n\nJawaban lain:\n• <jp>したぎ</jp>: Berarti pakaian dalam, ditulis <jp>下着</jp>. Salah karena memakai <jp>下</jp> (bawah), bukan <jp>上</jp> (atas).\n• <jp>みずぎ</jp>: Berarti baju renang, ditulis <jp>水着</jp>. Salah karena berbeda kanji pertama dan arti.\n• <jp>うえき</jp>: Berarti tanaman pot atau tanaman taman, ditulis <jp>植木</jp>. Salah karena pengecoh bunyi yang mirip dengan bacaan <jp>うえ</jp> dan <jp>き</jp>."
+}

@@ -1,0 +1,13 @@
+{
+  "label": ["Haru.春"],
+  "pertanyaan": {
+    "teks": "きょうは春らしくて、とても 【暖かい】 です。\n【暖かい】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "あたたかい", "benar": true},
+    {"teks": "すずしい", "benar": false},
+    {"teks": "さむい", "benar": false},
+    {"teks": "つめたい", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>きょうは春らしくて、とても 【暖かい】 です。</jp>\nArtinya: \"Hari ini terasa seperti musim semi dan sangat hangat.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>あたたかい</jp>: Merupakan cara baca kunyomi untuk <jp>暖かい</jp> yang artinya hangat (khususnya untuk cuaca atau udara). Kanji <jp>暖</jp> (onyomi: <jp>ダン</jp> / kunyomi: <jp>あたた.かい</jp>, artinya hangat, contoh: <jp>暖房</jp> / pemanas ruangan).\n\nJawaban lain (sama-sama kata sifat suhu):\n• <jp>すずしい</jp>: Berarti sejuk, ditulis <jp>涼しい</jp>. Salah karena berbeda kanji.\n• <jp>さむい</jp>: Berarti dingin (cuaca), ditulis <jp>寒い</jp>. Salah karena berlawanan makna.\n• <jp>つめたい</jp>: Berarti dingin (benda/air), ditulis <jp>冷たい</jp>. Salah karena bukan cara baca <jp>暖かい</jp>."
+}

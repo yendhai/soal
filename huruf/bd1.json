@@ -1,0 +1,14 @@
+{
+  "label": ["Galeri seni"],
+  "gambar": "bd_galeriseni",
+  "pertanyaan": {
+    "teks": "絵を見て、正しい文を選びなさい。"
+  },
+  "pilihan": [
+    {"teks": "女の人は美術館で、いすにすわってえをかいています。", "benar": true},
+    {"teks": "女の人は美術館で、カメラで写真をとっています。", "benar": false},
+    {"teks": "女の人は美術館のカフェで、コーヒーを飲んでいます。", "benar": false},
+    {"teks": "女の人は美術館で、かべのえをそうじしています。", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>絵を見て、正しい文を選びなさい。</jp>\nArtinya: \"Lihatlah gambar, lalu pilihlah kalimat yang benar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>女の人は美術館で、いすにすわってえをかいています。</jp>: Artinya \"Seorang wanita sedang duduk di kursi dan melukis di galeri seni.\" Sesuai dengan ilustrasi wanita yang sedang menggambar/melukis di dalam galeri seni. Kanji <jp>美術館</jp> dibaca <jp>びじゅつかん</jp> (kanji <jp>美</jp> artinya indah, <jp>術</jp> artinya seni/teknik, <jp>館</jp> artinya gedung, contoh: <jp>美術</jp> / seni rupa).\n\nJawaban lain:\n• <jp>女の人は美術館で、カメラで写真をとっています。</jp>: Artinya \"Wanita itu memotret dengan kamera di galeri seni.\" Salah karena ia sedang melukis, bukan memotret (<jp>写真をとる</jp>).\n• <jp>女の人は美術館のカフェで、コーヒーを飲んでいます。</jp>: Artinya \"Wanita itu minum kopi di kafe galeri seni.\" Salah karena ia melukis di ruang pameran, bukan minum kopi.\n• <jp>女の人は美術館で、かべのえをそうじしています。</jp>: Artinya \"Wanita itu sedang membersihkan lukisan di dinding galeri seni.\" Salah karena ia duduk memegang kuas dan palet sambil melukis di kanvas."
+}

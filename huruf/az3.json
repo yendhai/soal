@@ -1,0 +1,14 @@
+{
+  "label": ["Kapal"],
+  "gambar": "az_pelabuhan",
+  "pertanyaan": {
+    "teks": "絵を見て、正しい文を選びなさい。"
+  },
+  "pilihan": [
+    {"teks": "二人は港で、これから大きな船に乗るところです。", "benar": true},
+    {"teks": "二人は港で、船からおりて家に帰るところです。", "benar": false},
+    {"teks": "二人は港のベンチにすわって、お弁当を食べています。", "benar": false},
+    {"teks": "二人は港で、大きな荷物を一つも持っていません。", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>絵を見て、正しい文を選びなさい。</jp>\nArtinya: \"Lihatlah gambar, lalu pilihlah kalimat yang benar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>二人は港で、これから大きな船に乗るところです。</jp>: Artinya \"Mereka berdua berada di pelabuhan dan hendak naik ke kapal besar.\" Sesuai dengan ilustrasi pasangan yang membawa koper, tas, dan tiket sambil berjalan menuju tangga kapal. Kanji <jp>港</jp> dibaca <jp>みなと</jp> (onyomi: <jp>コウ</jp> / kunyomi: <jp>みなと</jp>, artinya pelabuhan, contoh: <jp>空港</jp> / bandara).\n\nJawaban lain:\n• <jp>二人は港で、船からおりて家に帰るところです。</jp>: Artinya \"Mereka berdua turun dari kapal di pelabuhan dan hendak pulang ke rumah.\" Salah karena mereka berjalan menuju tangga kapal sambil memegang tiket dan menunjuk pintu masuk kapal.\n• <jp>二人は港のベンチにすわって、お弁当を食べています。</jp>: Artinya \"Mereka berdua duduk di bangku pelabuhan sambil makan bekal.\" Salah karena keduanya sedang berjalan dan tidak ada bangku atau bekal (<jp>お弁当</jp>).\n• <jp>二人は港で、大きな荷物を一つも持っていません。</jp>: Artinya \"Mereka berdua tidak membawa satu pun barang bawaan besar di pelabuhan.\" Salah karena keduanya jelas membawa koper beroda, tas jinjing, dan ransel."
+}

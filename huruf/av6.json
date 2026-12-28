@@ -1,0 +1,13 @@
+{
+  "label": ["Fuyu.冬"],
+  "pertanyaan": {
+    "teks": "冬の朝、まどの外に 【しろい】 雪が見えます。\n【しろい】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "白い", "benar": true},
+    {"teks": "黒い", "benar": false},
+    {"teks": "赤い", "benar": false},
+    {"teks": "青い", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>冬の朝、まどの外に 【しろい】 雪が見えます。</jp>\nArtinya: \"Pada pagi musim dingin, terlihat salju putih di luar jendela.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>白い</jp>: Dibaca <jp>しろい</jp>, artinya putih. Kanji <jp>白</jp> (onyomi: <jp>ハク</jp> / kunyomi: <jp>しろ・しろ.い</jp>, artinya putih, contoh: <jp>白鳥</jp> / angsa).\n\nJawaban lain (sama-sama kata sifat warna berakhiran <jp>〜い</jp>):\n• <jp>黒い</jp>: Dibaca <jp>くろい</jp> (kanji <jp>黒</jp>, onyomi: <jp>コク</jp> / kunyomi: <jp>くろ.い</jp>, artinya hitam). Salah karena bukan <jp>しろい</jp>.\n• <jp>赤い</jp>: Dibaca <jp>あかい</jp> (kanji <jp>赤</jp>, onyomi: <jp>セキ</jp> / kunyomi: <jp>あか.い</jp>, artinya merah). Salah karena berbeda kanji dan warna.\n• <jp>青い</jp>: Dibaca <jp>あおい</jp> (kanji <jp>青</jp>, onyomi: <jp>セイ</jp> / kunyomi: <jp>あお.い</jp>, artinya biru). Salah karena berbeda kanji dan warna."
+}

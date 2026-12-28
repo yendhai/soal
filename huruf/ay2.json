@@ -1,0 +1,14 @@
+{
+  "label": ["Stasiun"],
+  "gambar": "ay_barangbawaan",
+  "pertanyaan": {
+    "teks": "絵の女の人は、駅でたくさんの 【荷物】 を持っています。\n【荷物】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "にもつ", "benar": true},
+    {"teks": "たべもの", "benar": false},
+    {"teks": "のみもの", "benar": false},
+    {"teks": "かいもの", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>絵の女の人は、駅でたくさんの 【荷物】 を持っています。</jp>\nArtinya: \"Wanita dalam gambar membawa banyak barang bawaan di stasiun.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>にもつ</jp>: Merupakan cara baca untuk <jp>荷物</jp> yang artinya barang bawaan atau bagasi, sesuai dengan gambar wanita yang membawa koper, tas jinjing, tas selempang, dan ransel. Kanji <jp>荷</jp> (onyomi: <jp>カ</jp> / kunyomi: <jp>に</jp>, artinya muatan/beban) dan <jp>物</jp> (onyomi: <jp>ブツ・モツ</jp> / kunyomi: <jp>もの</jp>, artinya barang, contoh: <jp>手荷物</jp> / bagasi tangan).\n\nJawaban lain (sama-sama kosakata yang memakai kanji <jp>物</jp>):\n• <jp>たべもの</jp>: Berarti makanan, ditulis <jp>食べ物</jp>. Salah karena berbeda kanji pertama dan arti.\n• <jp>のみもの</jp>: Berarti minuman, ditulis <jp>飲み物</jp>. Salah karena bukan barang bawaan.\n• <jp>かいもの</jp>: Berarti berbelanja, ditulis <jp>買い物</jp>. Salah karena berbeda kanji dan makna."
+}

@@ -1,0 +1,13 @@
+{
+  "label": ["Valentine"],
+  "pertanyaan": {
+    "teks": "バレンタインデーは 【二月】 じゅうよっかです。\n【二月】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "にがつ", "benar": true},
+    {"teks": "いちがつ", "benar": false},
+    {"teks": "さんがつ", "benar": false},
+    {"teks": "しがつ", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>バレンタインデーは 【二月】 じゅうよっかです。</jp>\nArtinya: \"Hari Valentine adalah tanggal 14 Februari.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>にがつ</jp>: Merupakan cara baca onyomi untuk <jp>二月</jp> yang artinya bulan Februari. Kanji <jp>二</jp> (onyomi: <jp>ニ</jp>, artinya dua) dan <jp>月</jp> (onyomi: <jp>ガツ・ゲツ</jp> / kunyomi: <jp>つき</jp>, artinya bulan, contoh: <jp>来月</jp> / bulan depan).\n\nJawaban lain (sama-sama nama bulan):\n• <jp>いちがつ</jp>: Bulan Januari, ditulis <jp>一月</jp>. Salah karena berbeda angka bulan.\n• <jp>さんがつ</jp>: Bulan Maret, ditulis <jp>三月</jp>. Salah karena berbeda angka bulan.\n• <jp>しがつ</jp>: Bulan April, ditulis <jp>四月</jp>. Salah karena bukan <jp>二月</jp>."
+}

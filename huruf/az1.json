@@ -1,0 +1,14 @@
+{
+  "label": ["Kapal"],
+  "gambar": "az_pulau",
+  "pertanyaan": {
+    "teks": "おじいさんはとおくの 【島】 をゆびさしています。\n【島】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "しま", "benar": true},
+    {"teks": "やま", "benar": false},
+    {"teks": "かわ", "benar": false},
+    {"teks": "いけ", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>おじいさんはとおくの 【島】 をゆびさしています。</jp>\nArtinya: \"Kakek itu sedang menunjuk ke arah pulau di kejauhan.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>しま</jp>: Merupakan cara baca kunyomi untuk <jp>島</jp> yang artinya pulau, sesuai dengan gambar pria tua di dek kapal yang menunjuk pulau di tengah laut. Kanji <jp>島</jp> (onyomi: <jp>トウ</jp> / kunyomi: <jp>しま</jp>, artinya pulau, contoh: <jp>島国</jp> / negara kepulauan).\n\nJawaban lain (sama-sama kosakata geografis alam):\n• <jp>やま</jp>: Berarti gunung, ditulis <jp>山</jp>. Salah karena berbeda kanji dan arti.\n• <jp>かわ</jp>: Berarti sungai, ditulis <jp>川</jp>. Salah karena tidak sesuai dengan kanji <jp>島</jp>.\n• <jp>いけ</jp>: Berarti kolam, ditulis <jp>池</jp>. Salah karena bukan cara baca <jp>島</jp>."
+}

@@ -1,0 +1,13 @@
+{
+  "label": ["Valentine"],
+  "pertanyaan": {
+    "teks": "チョコレートといっしょに 【てがみ】 をわたしました。\n【てがみ】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "手紙", "benar": true},
+    {"teks": "手神", "benar": false},
+    {"teks": "出紙", "benar": false},
+    {"teks": "手見", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>チョコレートといっしょに 【てがみ】 をわたしました。</jp>\nArtinya: \"(Saya) menyerahkan surat bersama cokelat.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>手紙</jp>: Dibaca <jp>てがみ</jp>, artinya surat. Kanji <jp>手</jp> (onyomi: <jp>シュ</jp> / kunyomi: <jp>て</jp>, artinya tangan) dan <jp>紙</jp> (onyomi: <jp>シ</jp> / kunyomi: <jp>かみ</jp>, artinya kertas, contoh: <jp>折紙</jp> / origami).\n\nJawaban lain (jebakan bunyi homofon <jp>かみ</jp> dan <jp>て</jp>):\n• <jp>手神</jp>: Bukan kosakata yang valid. Terdiri dari <jp>手</jp> (tangan) dan <jp>神</jp> (dewa/Tuhan, homofon <jp>かみ</jp>).\n• <jp>出紙</jp>: Bukan kosakata yang valid. Terdiri dari <jp>出</jp> (keluar, mirip bunyi <jp>で</jp>) dan <jp>紙</jp> (kertas).\n• <jp>手見</jp>: Bukan kosakata untuk surat. Terdiri dari <jp>手</jp> (tangan) dan <jp>見</jp> (melihat)."
+}

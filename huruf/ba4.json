@@ -1,0 +1,13 @@
+{
+  "label": ["Gempa"],
+  "pertanyaan": {
+    "teks": "じしんのとき、エレベーターに乗るのは 【危険】 です。\n【危険】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "きけん", "benar": true},
+    {"teks": "あんぜん", "benar": false},
+    {"teks": "しんぱい", "benar": false},
+    {"teks": "たいへん", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>じしんのとき、エレベーターに乗るのは 【危険】 です。</jp>\nArtinya: \"Naik lift saat terjadi gempa itu berbahaya.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>きけん</jp>: Merupakan cara baca onyomi untuk <jp>危険</jp> yang artinya bahaya atau berbahaya. Kanji <jp>危</jp> (onyomi: <jp>キ</jp> / kunyomi: <jp>あぶ.ない</jp>, artinya bahaya) dan <jp>険</jp> (onyomi: <jp>ケン</jp>, artinya curam/berbahaya, contoh: <jp>危険物</jp> / bahan berbahaya).\n\nJawaban lain (sama-sama kata sifat-na N4):\n• <jp>あんぜん</jp>: Berarti aman, ditulis <jp>安全</jp>. Salah karena berlawanan makna dengan <jp>危険</jp>.\n• <jp>しんぱい</jp>: Berarti khawatir, ditulis <jp>心配</jp>. Salah karena berbeda kanji dan arti.\n• <jp>たいへん</jp>: Berarti berat atau gawat, ditulis <jp>大変</jp>. Salah karena bukan cara baca <jp>危険</jp>."
+}

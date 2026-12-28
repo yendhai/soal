@@ -1,0 +1,13 @@
+{
+  "label": ["Kapal"],
+  "pertanyaan": {
+    "teks": "夏休みに船で島へ 【りょこう】 します。\n【りょこう】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "旅行", "benar": true},
+    {"teks": "旅校", "benar": false},
+    {"teks": "力行", "benar": false},
+    {"teks": "料行", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>夏休みに船で島へ 【りょこう】 します。</jp>\nArtinya: \"Pada liburan musim panas (saya) berwisata ke pulau dengan kapal.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>旅行</jp>: Dibaca <jp>りょこう</jp>, artinya wisata atau perjalanan. Kanji <jp>旅</jp> (onyomi: <jp>リョ</jp> / kunyomi: <jp>たび</jp>, artinya perjalanan) dan <jp>行</jp> (onyomi: <jp>コウ</jp> / kunyomi: <jp>い.く</jp>, artinya pergi, contoh: <jp>旅行会社</jp> / agen perjalanan).\n\nJawaban lain (jebakan bunyi homofon <jp>リョ</jp> dan <jp>コウ</jp>):\n• <jp>旅校</jp>: Bukan kosakata yang valid. Terdiri dari <jp>旅</jp> (perjalanan) dan <jp>校</jp> (sekolah, homofon <jp>コウ</jp>).\n• <jp>力行</jp>: Bukan kosakata untuk wisata. Terdiri dari <jp>力</jp> (tenaga, dibaca <jp>リョク</jp>) dan <jp>行</jp> (pergi).\n• <jp>料行</jp>: Bukan kosakata yang valid. Terdiri dari <jp>料</jp> (biaya/bahan, dibaca <jp>リョウ</jp>) dan <jp>行</jp> (pergi)."
+}

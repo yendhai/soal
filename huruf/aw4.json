@@ -1,0 +1,13 @@
+{
+  "label": ["Pantai"],
+  "pertanyaan": {
+    "teks": "【夏】 は海に行く人が多いです。\n【夏】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "なつ", "benar": true},
+    {"teks": "はる", "benar": false},
+    {"teks": "あき", "benar": false},
+    {"teks": "ふゆ", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>【夏】 は海に行く人が多いです。</jp>\nArtinya: \"Pada musim panas banyak orang yang pergi ke laut.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>なつ</jp>: Merupakan cara baca kunyomi untuk <jp>夏</jp> yang artinya musim panas. Kanji <jp>夏</jp> (onyomi: <jp>カ</jp> / kunyomi: <jp>なつ</jp>, artinya musim panas, contoh: <jp>夏休み</jp> / liburan musim panas).\n\nJawaban lain (sama-sama nama musim):\n• <jp>はる</jp>: Musim semi, ditulis dengan kanji <jp>春</jp> (onyomi: <jp>シュン</jp> / kunyomi: <jp>はる</jp>). Salah karena berbeda kanji dan musim.\n• <jp>あき</jp>: Musim gugur, ditulis dengan kanji <jp>秋</jp> (onyomi: <jp>シュウ</jp> / kunyomi: <jp>あき</jp>). Salah karena berbeda kanji dan musim.\n• <jp>ふゆ</jp>: Musim dingin, ditulis dengan kanji <jp>冬</jp> (onyomi: <jp>トウ</jp> / kunyomi: <jp>ふゆ</jp>). Salah karena tidak cocok dengan konteks pergi ke laut."
+}

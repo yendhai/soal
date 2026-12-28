@@ -1,0 +1,13 @@
+{
+  "label": ["Kapal"],
+  "pertanyaan": {
+    "teks": "雨がひどいので、きょうの船は 【 】 になりました。"
+  },
+  "pilihan": [
+    {"teks": "中止", "benar": true},
+    {"teks": "注意", "benar": false},
+    {"teks": "中心", "benar": false},
+    {"teks": "注文", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>雨がひどいので、きょうの船は 【 】 になりました。</jp>\nArtinya: \"Karena hujan deras, keberangkatan kapal hari ini menjadi [ ].\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>中止</jp>: Dibaca <jp>ちゅうし</jp>, artinya dibatalkan atau dihentikan. Cocok dengan konteks hujan deras (<jp>雨がひどい</jp>) yang membatalkan jadwal kapal. Kanji <jp>中</jp> (onyomi: <jp>チュウ</jp>, artinya tengah) dan <jp>止</jp> (onyomi: <jp>シ</jp>, artinya berhenti, contoh: <jp>雨天中止</jp> / batal jika hujan).\n\nJawaban lain (sama-sama diawali bunyi <jp>ちゅう</jp>):\n• <jp>注意</jp>: Dibaca <jp>ちゅうい</jp> (artinya perhatian atau peringatan). Salah karena tidak cocok dengan pola <jp>〜になりました</jp> untuk pembatalan kapal.\n• <jp>中心</jp>: Dibaca <jp>ちゅうしん</jp> (artinya pusat/tengah). Salah karena merujuk pada lokasi atau inti, bukan pembatalan.\n• <jp>注文</jp>: Dibaca <jp>ちゅうもん</jp> (artinya pesanan). Salah karena digunakan untuk memesan makanan atau barang."
+}

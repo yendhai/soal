@@ -1,0 +1,13 @@
+{
+  "label": ["Toko baju"],
+  "pertanyaan": {
+    "teks": "プレゼントに赤いマフラーを 【かいます】 。\n【かいます】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "買います", "benar": true},
+    {"teks": "使います", "benar": false},
+    {"teks": "洗います", "benar": false},
+    {"teks": "払います", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>プレゼントに赤いマフラーを 【かいます】 。</jp>\nArtinya: \"(Saya) membeli syal merah untuk hadiah.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>買います</jp>: Dibaca <jp>かいます</jp>, artinya membeli. Kanji <jp>買</jp> (onyomi: <jp>バイ</jp> / kunyomi: <jp>か.う</jp>, artinya membeli, contoh: <jp>買い物</jp> / berbelanja).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜います</jp>):\n• <jp>使います</jp>: Dibaca <jp>つかいます</jp> (kanji <jp>使</jp>, onyomi: <jp>シ</jp> / kunyomi: <jp>つか.う</jp>, artinya menggunakan). Salah karena bukan <jp>かいます</jp>.\n• <jp>洗います</jp>: Dibaca <jp>あらいます</jp> (kanji <jp>洗</jp>, onyomi: <jp>セン</jp> / kunyomi: <jp>あら.う</jp>, artinya mencuci). Salah karena maknanya berbeda.\n• <jp>払います</jp>: Dibaca <jp>はらいます</jp> (kanji <jp>払</jp>, onyomi: <jp>フツ</jp> / kunyomi: <jp>はら.う</jp>, artinya membayar). Salah karena tidak sesuai dengan kata <jp>かいます</jp>."
+}

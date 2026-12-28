@@ -1,0 +1,13 @@
+{
+  "label": ["Aki.秋"],
+  "pertanyaan": {
+    "teks": "秋の夜は、空の 【 】 がとてもきれいです。"
+  },
+  "pilihan": [
+    {"teks": "月", "benar": true},
+    {"teks": "雪", "benar": false},
+    {"teks": "花", "benar": false},
+    {"teks": "海", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>秋の夜は、空の 【 】 がとてもきれいです。</jp>\nArtinya: \"Pada malam musim gugur, [ ] di langit sangat indah.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>月</jp>: Dibaca <jp>つき</jp>, artinya bulan. Sangat cocok dengan konteks langit malam musim gugur (<jp>秋の夜</jp>), yang di Jepang terkenal dengan tradisi memandang bulan (<jp>月見</jp>). Kanji <jp>月</jp> (onyomi: <jp>ゲツ・ガツ</jp> / kunyomi: <jp>つき</jp>, artinya bulan, contoh: <jp>満月</jp> / bulan purnama).\n\nJawaban lain (sama-sama kanji alam):\n• <jp>雪</jp>: Dibaca <jp>ゆき</jp> (artinya salju). Salah karena salju identik dengan musim dingin, bukan benda langit malam musim gugur.\n• <jp>花</jp>: Dibaca <jp>はな</jp> (artinya bunga). Salah karena bunga tidak berada di langit (<jp>空</jp>).\n• <jp>海</jp>: Dibaca <jp>うみ</jp> (artinya laut). Salah karena laut tidak berada di langit."
+}

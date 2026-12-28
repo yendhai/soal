@@ -1,0 +1,13 @@
+{
+  "label": ["Stasiun"],
+  "pertanyaan": {
+    "teks": "次の 【でんしゃ】 は1番線から出ます。\n【でんしゃ】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "電車", "benar": true},
+    {"teks": "天車", "benar": false},
+    {"teks": "店車", "benar": false},
+    {"teks": "電社", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>次の 【でんしゃ】 は1番線から出ます。</jp>\nArtinya: \"Kereta berikutnya berangkat dari peron 1.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>電車</jp>: Dibaca <jp>でんしゃ</jp>, artinya kereta listrik. Kanji <jp>電</jp> (onyomi: <jp>デン</jp>, artinya listrik) dan <jp>車</jp> (onyomi: <jp>シャ</jp> / kunyomi: <jp>くるま</jp>, artinya kendaraan, contoh: <jp>地下鉄</jp> / kereta bawah tanah).\n\nJawaban lain (jebakan bunyi dan homofon <jp>シャ</jp>):\n• <jp>天車</jp>: Bukan kosakata yang tepat untuk kereta. Terdiri dari <jp>天</jp> (langit, dibaca <jp>テン</jp>) dan <jp>車</jp> (kendaraan).\n• <jp>店車</jp>: Bukan kosakata yang valid. Terdiri dari <jp>店</jp> (toko, dibaca <jp>テン</jp>) dan <jp>車</jp> (kendaraan).\n• <jp>電社</jp>: Bukan kosakata yang valid. Terdiri dari <jp>電</jp> (listrik) dan <jp>社</jp> (perusahaan/kuil, homofon <jp>シャ</jp>)."
+}

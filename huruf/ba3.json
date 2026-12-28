@@ -1,0 +1,13 @@
+{
+  "label": ["Gempa"],
+  "pertanyaan": {
+    "teks": "きのうの夜、大きな 【じしん】 がありました。\n【じしん】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "地震", "benar": true},
+    {"teks": "地真", "benar": false},
+    {"teks": "池震", "benar": false},
+    {"teks": "時震", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>きのうの夜、大きな 【じしん】 がありました。</jp>\nArtinya: \"Tadi malam terjadi gempa bumi yang besar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>地震</jp>: Dibaca <jp>じしん</jp>, artinya gempa bumi. Kanji <jp>地</jp> (onyomi: <jp>ジ・チ</jp>, artinya tanah/bumi) dan <jp>震</jp> (onyomi: <jp>シン</jp>, artinya bergetar/berguncang, contoh: <jp>震度</jp> / skala intensitas gempa).\n\nJawaban lain (jebakan bentuk radikal dan homofon <jp>ジ・シン</jp>):\n• <jp>地真</jp>: Bukan kosakata yang valid. Terdiri dari <jp>地</jp> (tanah) dan <jp>真</jp> (asli, homofon <jp>シン</jp>).\n• <jp>池震</jp>: Bukan kosakata yang valid. Terdiri dari <jp>池</jp> (kolam, mirip bentuk dengan <jp>地</jp>) dan <jp>震</jp> (getar).\n• <jp>時震</jp>: Bukan kosakata yang valid. Terdiri dari <jp>時</jp> (waktu, homofon <jp>ジ</jp>) dan <jp>震</jp> (getar)."
+}

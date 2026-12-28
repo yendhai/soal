@@ -1,0 +1,13 @@
+{
+  "label": ["Toko baju"],
+  "pertanyaan": {
+    "teks": "サイズがわからないので、 【店員】 に聞きました。\n【店員】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "てんいん", "benar": true},
+    {"teks": "かいしゃいん", "benar": false},
+    {"teks": "えきいん", "benar": false},
+    {"teks": "ぎんこういん", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>サイズがわからないので、 【店員】 に聞きました。</jp>\nArtinya: \"Karena tidak tahu ukurannya, (saya) bertanya kepada pegawai toko.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>てんいん</jp>: Merupakan cara baca onyomi untuk <jp>店員</jp> yang artinya pegawai toko. Kanji <jp>店</jp> (onyomi: <jp>テン</jp> / kunyomi: <jp>みせ</jp>, artinya toko) dan <jp>員</jp> (onyomi: <jp>イン</jp>, artinya anggota/staf, contoh: <jp>売店</jp> / kios).\n\nJawaban lain (sama-sama profesi berakhiran <jp>〜いん</jp>):\n• <jp>かいしゃいん</jp>: Pegawai perusahaan, ditulis <jp>会社員</jp>. Salah karena berbeda kanji di depan <jp>員</jp>.\n• <jp>えきいん</jp>: Petugas stasiun, ditulis <jp>駅員</jp>. Salah karena berbeda kanji dan tempat kerja.\n• <jp>ぎんこういん</jp>: Pegawai bank, ditulis <jp>銀行員</jp>. Salah karena bukan pegawai toko."
+}

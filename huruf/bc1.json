@@ -1,0 +1,14 @@
+{
+  "label": ["Perpustakaan"],
+  "gambar": "bc_meminjam",
+  "pertanyaan": {
+    "teks": "女の人はカウンターでカードを出して、本を 【借りる】 ところです。\n【借りる】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "かりる", "benar": true},
+    {"teks": "おりる", "benar": false},
+    {"teks": "たりる", "benar": false},
+    {"teks": "のぼる", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>女の人はカウンターでカードを出して、本を 【借りる】 ところです。</jp>\nArtinya: \"Wanita itu sedang menyerahkan kartu dan hendak meminjam buku di meja layanan.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>かりる</jp>: Merupakan cara baca kunyomi untuk <jp>借りる</jp> yang artinya meminjam, sesuai dengan gambar wanita yang meminjam buku di perpustakaan. Kanji <jp>借</jp> (onyomi: <jp>シャク</jp> / kunyomi: <jp>か.りる</jp>, artinya meminjam, contoh: <jp>借金</jp> / utang).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜る</jp>):\n• <jp>おりる</jp>: Berarti turun, ditulis <jp>降りる</jp>. Salah karena berbeda kanji dan arti.\n• <jp>たりる</jp>: Berarti cukup, ditulis <jp>足りる</jp>. Salah karena bukan cara baca <jp>借りる</jp>.\n• <jp>のぼる</jp>: Berarti mendaki atau naik, ditulis <jp>登る</jp>. Salah karena maknanya berbeda."
+}

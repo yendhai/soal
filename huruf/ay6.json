@@ -1,0 +1,13 @@
+{
+  "label": ["Stasiun"],
+  "pertanyaan": {
+    "teks": "この電車は10時に 【到着】 します。\n【到着】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "とうちゃく", "benar": true},
+    {"teks": "しゅっぱつ", "benar": false},
+    {"teks": "りょこう", "benar": false},
+    {"teks": "あんない", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>この電車は10時に 【到着】 します。</jp>\nArtinya: \"Kereta ini tiba pada pukul 10.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>とうちゃく</jp>: Merupakan cara baca onyomi untuk <jp>到着</jp> yang artinya kedatangan atau tiba. Kanji <jp>到</jp> (onyomi: <jp>トウ</jp>, artinya mencapai/sampai) dan <jp>着</jp> (onyomi: <jp>チャク</jp> / kunyomi: <jp>つ.く</jp>, artinya tiba, contoh: <jp>到着時間</jp> / waktu kedatangan).\n\nJawaban lain (sama-sama kosakata perjalanan dan stasiun):\n• <jp>しゅっぱつ</jp>: Berarti keberangkatan, ditulis <jp>出発</jp>. Salah karena berlawanan arti dengan <jp>到着</jp>.\n• <jp>りょこう</jp>: Berarti wisata/perjalanan, ditulis <jp>旅行</jp>. Salah karena berbeda kanji dan arti.\n• <jp>あんない</jp>: Berarti panduan/informasi, ditulis <jp>案内</jp>. Salah karena bukan cara baca <jp>到着</jp>."
+}

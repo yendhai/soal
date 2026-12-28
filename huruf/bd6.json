@@ -1,0 +1,13 @@
+{
+  "label": ["Galeri seni"],
+  "pertanyaan": {
+    "teks": "クラスの友だちといっしょに美術館を 【見学】 しました。\n【見学】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "けんがく", "benar": true},
+    {"teks": "だいがく", "benar": false},
+    {"teks": "しょうがく", "benar": false},
+    {"teks": "ちゅうがく", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>クラスの友だちといっしょに美術館を 【見学】 しました。</jp>\nArtinya: \"(Saya) melakukan kunjungan studi ke galeri seni bersama teman sekelas.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>けんがく</jp>: Merupakan cara baca onyomi untuk <jp>見学</jp> yang artinya kunjungan studi atau melihat-lihat untuk belajar. Kanji <jp>見</jp> (onyomi: <jp>ケン</jp> / kunyomi: <jp>み.る</jp>, artinya melihat) dan <jp>学</jp> (onyomi: <jp>ガク</jp>, artinya belajar, contoh: <jp>工場見学</jp> / kunjungan pabrik).\n\nJawaban lain (sama-sama berakhiran <jp>〜がく</jp>):\n• <jp>だいがく</jp>: Universitas, ditulis <jp>大学</jp>. Salah karena berbeda kanji pertama.\n• <jp>しょうがく</jp>: Sekolah dasar (atau jumlah kecil), ditulis <jp>小学</jp>. Salah karena bukan kata kerja kunjungan.\n• <jp>ちゅうがく</jp>: Sekolah menengah pertama, ditulis <jp>中学</jp>. Salah karena berbeda kanji dan arti."
+}

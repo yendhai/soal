@@ -1,0 +1,13 @@
+{
+  "label": ["Aki.秋"],
+  "pertanyaan": {
+    "teks": "秋は 【どくしょ】 のきせつです。\n【どくしょ】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "読書", "benar": true},
+    {"teks": "読所", "benar": false},
+    {"teks": "独書", "benar": false},
+    {"teks": "得書", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>秋は 【どくしょ】 のきせつです。</jp>\nArtinya: \"Musim gugur adalah musim membaca buku.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>読書</jp>: Dibaca <jp>どくしょ</jp>, artinya membaca buku. Kanji <jp>読</jp> (onyomi: <jp>ドク</jp> / kunyomi: <jp>よ.む</jp>, artinya membaca) dan <jp>書</jp> (onyomi: <jp>ショ</jp> / kunyomi: <jp>か.く</jp>, artinya buku/tulisan, contoh: <jp>図書館</jp> / perpustakaan).\n\nJawaban lain (jebakan bunyi homofon <jp>ドク</jp> dan <jp>ショ</jp>):\n• <jp>読所</jp>: Bukan kosakata untuk membaca buku. Terdiri dari <jp>読</jp> (membaca) dan <jp>所</jp> (tempat, homofon <jp>ショ</jp>).\n• <jp>独書</jp>: Bukan kosakata yang tepat. Terdiri dari <jp>独</jp> (sendiri, homofon <jp>ドク</jp>) dan <jp>書</jp> (buku).\n• <jp>得書</jp>: Bukan kosakata yang valid. Terdiri dari <jp>得</jp> (memperoleh, dibaca <jp>トク</jp>) dan <jp>書</jp> (buku)."
+}

@@ -1,0 +1,13 @@
+{
+  "label": ["Aki.秋"],
+  "pertanyaan": {
+    "teks": "秋になると、山が 【あかい】 いろになります。\n【あかい】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "赤い", "benar": true},
+    {"teks": "青い", "benar": false},
+    {"teks": "白い", "benar": false},
+    {"teks": "黒い", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>秋になると、山が 【あかい】 いろになります。</jp>\nArtinya: \"Ketika musim gugur tiba, gunung berubah menjadi warna merah.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>赤い</jp>: Dibaca <jp>あかい</jp>, artinya merah. Kanji <jp>赤</jp> (onyomi: <jp>セキ</jp> / kunyomi: <jp>あか・あか.い</jp>, artinya merah, contoh: <jp>赤ちゃん</jp> / bayi).\n\nJawaban lain (sama-sama kata sifat warna berakhiran <jp>〜い</jp>):\n• <jp>青い</jp>: Dibaca <jp>あおい</jp> (artinya biru). Salah karena bukan <jp>あかい</jp>.\n• <jp>白い</jp>: Dibaca <jp>しろい</jp> (artinya putih). Salah karena berbeda warna.\n• <jp>黒い</jp>: Dibaca <jp>くろい</jp> (artinya hitam). Salah karena berbeda kanji dan arti."
+}

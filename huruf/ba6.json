@@ -1,0 +1,13 @@
+{
+  "label": ["Gempa"],
+  "pertanyaan": {
+    "teks": "じしんで 【電気】 が止まりました。\n【電気】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "でんき", "benar": true},
+    {"teks": "てんき", "benar": false},
+    {"teks": "げんき", "benar": false},
+    {"teks": "くうき", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>じしんで 【電気】 が止まりました。</jp>\nArtinya: \"Listrik padam (terhenti) karena gempa.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>でんき</jp>: Merupakan cara baca onyomi untuk <jp>電気</jp> yang artinya listrik atau lampu. Kanji <jp>電</jp> (onyomi: <jp>デン</jp>, artinya listrik) dan <jp>気</jp> (onyomi: <jp>キ</jp>, artinya energi/udara, contoh: <jp>電話</jp> / telepon).\n\nJawaban lain (sama-sama kosakata berakhiran <jp>〜き</jp>):\n• <jp>てんき</jp>: Berarti cuaca, ditulis <jp>天気</jp>. Pengecoh bunyi sangat mirip, namun <jp>電</jp> dibaca <jp>でん</jp>, bukan <jp>てん</jp>.\n• <jp>げんき</jp>: Berarti sehat atau bersemangat, ditulis <jp>元気</jp>. Salah karena berbeda kanji pertama.\n• <jp>くうき</jp>: Berarti udara, ditulis <jp>空気</jp>. Salah karena bukan cara baca <jp>電気</jp>."
+}

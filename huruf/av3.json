@@ -1,0 +1,14 @@
+{
+  "label": ["Fuyu.冬"],
+  "gambar": "av_danaubeku",
+  "pertanyaan": {
+    "teks": "冬になると、このみずうみは 【こおる】 ので、その上でさかなをつります。\n【こおる】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "凍る", "benar": true},
+    {"teks": "降る", "benar": false},
+    {"teks": "乗る", "benar": false},
+    {"teks": "切る", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>冬になると、このみずうみは 【こおる】 ので、その上でさかなをつります。</jp>\nArtinya: \"Saat musim dingin tiba, danau ini membeku, sehingga (orang) memancing ikan di atasnya.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>凍る</jp>: Dibaca <jp>こおる</jp>, artinya membeku, sesuai dengan gambar pria yang memancing melalui lubang es di danau beku. Kanji <jp>凍</jp> (onyomi: <jp>トウ</jp> / kunyomi: <jp>こお.る</jp>, artinya membeku, contoh: <jp>冷凍</jp> / pembekuan).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜る</jp>):\n• <jp>降る</jp>: Dibaca <jp>ふる</jp> (kanji <jp>降</jp>, onyomi: <jp>コウ</jp> / kunyomi: <jp>ふ.る</jp>, artinya turun untuk hujan atau salju). Salah karena tidak berarti membeku.\n• <jp>乗る</jp>: Dibaca <jp>のる</jp> (kanji <jp>乗</jp>, onyomi: <jp>ジョウ</jp> / kunyomi: <jp>の.る</jp>, artinya naik kendaraan). Salah karena berbeda kanji dan arti.\n• <jp>切る</jp>: Dibaca <jp>きる</jp> (kanji <jp>切</jp>, onyomi: <jp>セツ</jp> / kunyomi: <jp>き.る</jp>, artinya memotong). Salah karena maknanya berbeda."
+}

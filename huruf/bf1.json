@@ -1,0 +1,14 @@
+{
+  "label": ["Haru.春"],
+  "gambar": "bf_bunga",
+  "pertanyaan": {
+    "teks": "女の人はにわで、スコップを使って花を 【植える】 ところです。\n【植える】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "うえる", "benar": true},
+    {"teks": "かえる", "benar": false},
+    {"teks": "ふえる", "benar": false},
+    {"teks": "みえる", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>女の人はにわで、スコップを使って花を 【植える】 ところです。</jp>\nArtinya: \"Wanita itu sedang hendak menanam bunga di kebun menggunakan sekop kecil.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>うえる</jp>: Merupakan cara baca kunyomi untuk <jp>植える</jp> yang artinya menanam, sesuai dengan gambar menanam bunga. Kanji <jp>植</jp> (onyomi: <jp>ショク</jp> / kunyomi: <jp>う.える</jp>, artinya menanam, contoh: <jp>植物</jp> / tumbuhan).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜える</jp>):\n• <jp>かえる</jp>: Bisa ditulis <jp>変える</jp> (mengubah) atau <jp>帰る</jp> (pulang). Salah karena berbeda kanji dan arti.\n• <jp>ふえる</jp>: Berarti bertambah, ditulis <jp>増える</jp>. Salah karena bukan cara baca <jp>植える</jp>.\n• <jp>みえる</jp>: Berarti terlihat, ditulis <jp>見える</jp>. Salah karena maknanya berbeda."
+}

@@ -1,0 +1,13 @@
+{
+  "label": ["Supermarket"],
+  "pertanyaan": {
+    "teks": "スーパーで 【ぎゅうにゅう】 とパンを買いました。\n【ぎゅうにゅう】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "牛乳", "benar": true},
+    {"teks": "牛入", "benar": false},
+    {"teks": "午乳", "benar": false},
+    {"teks": "牛流", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>スーパーで 【ぎゅうにゅう】 とパンを買いました。</jp>\nArtinya: \"(Saya) membeli susu sapi dan roti di supermarket.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>牛乳</jp>: Dibaca <jp>ぎゅうにゅう</jp>, artinya susu sapi. Kanji <jp>牛</jp> (onyomi: <jp>ギュウ</jp> / kunyomi: <jp>うし</jp>, artinya sapi) dan <jp>乳</jp> (onyomi: <jp>ニュウ</jp> / kunyomi: <jp>ちち</jp>, artinya susu, contoh: <jp>牛肉</jp> / daging sapi).\n\nJawaban lain (jebakan bentuk dan bunyi homofon <jp>ニュウ</jp>):\n• <jp>牛入</jp>: Bukan kosakata yang valid. Terdiri dari <jp>牛</jp> (sapi) dan <jp>入</jp> (masuk, homofon <jp>ニュウ</jp>).\n• <jp>午乳</jp>: Bukan kosakata yang valid. Terdiri dari <jp>午</jp> (siang, mirip bentuk dengan <jp>牛</jp>) dan <jp>乳</jp> (susu).\n• <jp>牛流</jp>: Bukan kosakata yang valid. Terdiri dari <jp>牛</jp> (sapi) dan <jp>流</jp> (mengalir, dibaca <jp>リュウ</jp>)."
+}

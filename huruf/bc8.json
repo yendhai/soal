@@ -1,0 +1,13 @@
+{
+  "label": ["Perpustakaan"],
+  "pertanyaan": {
+    "teks": "本をさがすときは、このパソコンで 【 】 ことができます。"
+  },
+  "pilihan": [
+    {"teks": "調べる", "benar": true},
+    {"teks": "食べる", "benar": false},
+    {"teks": "並べる", "benar": false},
+    {"teks": "比べる", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>本をさがすときは、このパソコンで 【 】 ことができます。</jp>\nArtinya: \"Saat mencari buku, Anda bisa [ ] menggunakan komputer ini.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>調べる</jp>: Dibaca <jp>しらべる</jp>, artinya mencari tahu atau memeriksa. Tepat digunakan untuk mencari katalog buku lewat komputer perpustakaan. Kanji <jp>調</jp> (onyomi: <jp>チョウ</jp> / kunyomi: <jp>しら.べる</jp>, artinya memeriksa/menyelidiki, contoh: <jp>調査</jp> / survei).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜べる</jp>):\n• <jp>食べる</jp>: Dibaca <jp>たべる</jp> (artinya makan). Salah karena tidak nyambung dengan komputer pencari buku.\n• <jp>並べる</jp>: Dibaca <jp>ならべる</jp> (artinya menyusun/menjajarkan). Salah karena tidak digunakan untuk mencari data di komputer.\n• <jp>比べる</jp>: Dibaca <jp>くらべる</jp> (artinya membandingkan). Salah karena konteks kalimat adalah mencari buku (<jp>本をさがす</jp>)."
+}

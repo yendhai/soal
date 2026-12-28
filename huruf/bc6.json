@@ -1,0 +1,13 @@
+{
+  "label": ["Perpustakaan"],
+  "pertanyaan": {
+    "teks": "としょかんの中はとても 【静か】 です。\n【静か】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "しずか", "benar": true},
+    {"teks": "にぎやか", "benar": false},
+    {"teks": "べんり", "benar": false},
+    {"teks": "しんせつ", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>としょかんの中はとても 【静か】 です。</jp>\nArtinya: \"Di dalam perpustakaan sangat tenang.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>しずか</jp>: Merupakan cara baca kunyomi untuk <jp>静か</jp> yang artinya tenang atau sunyi. Kanji <jp>静</jp> (onyomi: <jp>セイ・ジョウ</jp> / kunyomi: <jp>しず.か</jp>, artinya tenang, contoh: <jp>静止</jp> / diam tak bergerak).\n\nJawaban lain (sama-sama kata sifat-na):\n• <jp>にぎやか</jp>: Berarti ramai, ditulis <jp>賑やか</jp>. Salah karena berlawanan makna dengan <jp>静か</jp>.\n• <jp>べんり</jp>: Berarti praktis, ditulis <jp>便利</jp>. Salah karena berbeda kanji dan arti.\n• <jp>しんせつ</jp>: Berarti ramah, ditulis <jp>親切</jp>. Salah karena bukan cara baca <jp>静か</jp>."
+}

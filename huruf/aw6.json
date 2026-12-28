@@ -1,0 +1,13 @@
+{
+  "label": ["Pantai"],
+  "pertanyaan": {
+    "teks": "きれいな海の 【しゃしん】 をとりました。\n【しゃしん】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "写真", "benar": true},
+    {"teks": "写新", "benar": false},
+    {"teks": "社真", "benar": false},
+    {"teks": "車真", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>きれいな海の 【しゃしん】 をとりました。</jp>\nArtinya: \"(Saya) memotret foto laut yang indah.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>写真</jp>: Dibaca <jp>しゃしん</jp>, artinya foto. Kanji <jp>写</jp> (onyomi: <jp>シャ</jp> / kunyomi: <jp>うつ.す</jp>, artinya menyalin/memotret) dan <jp>真</jp> (onyomi: <jp>シン</jp> / kunyomi: <jp>ま</jp>, artinya asli/benar, contoh: <jp>写真館</jp> / studio foto).\n\nJawaban lain (jebakan bunyi homofon <jp>シャ</jp> dan <jp>シン</jp>):\n• <jp>写新</jp>: Bukan kosakata yang valid. Terdiri dari <jp>写</jp> (menyalin) dan <jp>新</jp> (baru, homofon <jp>シン</jp>).\n• <jp>社真</jp>: Bukan kosakata yang valid. Terdiri dari <jp>社</jp> (perusahaan/kuil, homofon <jp>シャ</jp>) dan <jp>真</jp> (asli).\n• <jp>車真</jp>: Bukan kosakata yang valid. Terdiri dari <jp>車</jp> (mobil/kendaraan, homofon <jp>シャ</jp>) dan <jp>真</jp> (asli)."
+}

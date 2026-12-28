@@ -1,0 +1,13 @@
+{
+  "label": ["Bank"],
+  "pertanyaan": {
+    "teks": "銀行から 【三千円】 おろしました。\n【三千円】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "さんぜんえん", "benar": true},
+    {"teks": "さんびゃくえん", "benar": false},
+    {"teks": "さんまんえん", "benar": false},
+    {"teks": "さんじゅうえん", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>銀行から 【三千円】 おろしました。</jp>\nArtinya: \"(Saya) menarik 3.000 yen dari bank.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>さんぜんえん</jp>: Merupakan cara baca yang tepat untuk <jp>三千円</jp> (3.000 yen), dengan perubahan bunyi (rendaku) dari <jp>せん</jp> menjadi <jp>ぜん</jp>. Kanji <jp>千</jp> (onyomi: <jp>セン</jp> / kunyomi: <jp>ち</jp>, artinya ribu, contoh: <jp>千円</jp> / 1.000 yen).\n\nJawaban lain (sama-sama nominal mata uang yen):\n• <jp>さんびゃくえん</jp>: Berarti 300 yen (<jp>三百円</jp>). Salah karena memakai <jp>百</jp> (ratus), bukan <jp>千</jp> (ribu).\n• <jp>さんまんえん</jp>: Berarti 30.000 yen (<jp>三万円</jp>). Salah karena memakai <jp>万</jp> (puluh ribu).\n• <jp>さんじゅうえん</jp>: Berarti 30 yen (<jp>三十円</jp>). Salah karena memakai <jp>十</jp> (puluh)."
+}

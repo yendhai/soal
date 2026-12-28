@@ -1,0 +1,13 @@
+{
+  "label": ["Pantai"],
+  "pertanyaan": {
+    "teks": "夏休みに友だちと海で 【およぎます】 。\n【およぎます】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "泳ぎます", "benar": true},
+    {"teks": "急ぎます", "benar": false},
+    {"teks": "脱ぎます", "benar": false},
+    {"teks": "騒ぎます", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>夏休みに友だちと海で 【およぎます】 。</jp>\nArtinya: \"Pada liburan musim panas (saya) berenang di laut bersama teman.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>泳ぎます</jp>: Dibaca <jp>およぎます</jp>, artinya berenang. Kanji <jp>泳</jp> (onyomi: <jp>エイ</jp> / kunyomi: <jp>およ.ぐ</jp>, artinya berenang, contoh: <jp>水泳</jp> / olahraga renang).\n\nJawaban lain (sama-sama berakhiran <jp>〜ぎます</jp>):\n• <jp>急ぎます</jp>: Dibaca <jp>いそぎます</jp> (kanji <jp>急</jp>, onyomi: <jp>キュウ</jp> / kunyomi: <jp>いそ.ぐ</jp>, artinya terburu-buru). Salah karena berbeda kanji dan arti.\n• <jp>脱ぎます</jp>: Dibaca <jp>ぬぎます</jp> (kanji <jp>脱</jp>, onyomi: <jp>ダツ</jp> / kunyomi: <jp>ぬ.ぐ</jp>, artinya melepas pakaian atau sepatu). Salah karena tidak berarti berenang.\n• <jp>騒ぎます</jp>: Dibaca <jp>さわぎます</jp> (kanji <jp>騒</jp>, onyomi: <jp>ソウ</jp> / kunyomi: <jp>さわ.ぐ</jp>, artinya membuat kegaduhan). Salah karena maknanya berbeda."
+}

@@ -1,0 +1,13 @@
+{
+  "label": ["Supermarket"],
+  "pertanyaan": {
+    "teks": "あたらしいりんごを 【えらびます】 。\n【えらびます】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "選びます", "benar": true},
+    {"teks": "運びます", "benar": false},
+    {"teks": "遊びます", "benar": false},
+    {"teks": "並びます", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>あたらしいりんごを 【えらびます】 。</jp>\nArtinya: \"(Saya) memilih apel yang segar/baru.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>選びます</jp>: Dibaca <jp>えらびます</jp>, artinya memilih. Kanji <jp>選</jp> (onyomi: <jp>セン</jp> / kunyomi: <jp>えら.ぶ</jp>, artinya memilih, contoh: <jp>選手</jp> / atlet terpilih).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜びます</jp>):\n• <jp>運びます</jp>: Dibaca <jp>はこびます</jp> (kanji <jp>運</jp>, artinya membawa/mengangkut). Salah karena bukan <jp>えらびます</jp>.\n• <jp>遊びます</jp>: Dibaca <jp>あそびます</jp> (kanji <jp>遊</jp>, artinya bermain). Salah karena berbeda arti.\n• <jp>並びます</jp>: Dibaca <jp>ならびます</jp> (kanji <jp>並</jp>, artinya berbaris/mengantri). Salah karena tidak berarti memilih."
+}

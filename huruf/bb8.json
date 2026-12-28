@@ -1,0 +1,13 @@
+{
+  "label": ["Valentine"],
+  "pertanyaan": {
+    "teks": "レストランでいっしょに 【 】 時間をすごしました。"
+  },
+  "pilihan": [
+    {"teks": "楽しい", "benar": true},
+    {"teks": "悲しい", "benar": false},
+    {"teks": "忙しい", "benar": false},
+    {"teks": "難しい", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>レストランでいっしょに 【 】 時間をすごしました。</jp>\nArtinya: \"(Kami) menghabiskan waktu yang [ ] bersama di restoran.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>楽しい</jp>: Dibaca <jp>たのしい</jp>, artinya menyenangkan. Tepat untuk menggambarkan momen makan malam Valentine yang bahagia bersama orang tersayang (<jp>楽しい時間</jp>). Kanji <jp>楽</jp> (onyomi: <jp>ガク・ラク</jp> / kunyomi: <jp>たの.しい</jp>, artinya senang/musik, contoh: <jp>音楽</jp> / musik).\n\nJawaban lain (sama-sama kata sifat berakhiran <jp>〜しい</jp>):\n• <jp>悲しい</jp>: Dibaca <jp>かなしい</jp> (artinya sedih). Salah karena tidak cocok dengan suasana hangat Valentine.\n• <jp>忙しい</jp>: Dibaca <jp>いそがしい</jp> (artinya sibuk). Salah karena tidak sesuai untuk momen santai di restoran.\n• <jp>難しい</jp>: Dibaca <jp>むずかしい</jp> (artinya sulit). Salah karena tidak tepat menerangkan <jp>時間</jp> (waktu)."
+}

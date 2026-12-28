@@ -1,0 +1,13 @@
+{
+  "label": ["Galeri seni"],
+  "pertanyaan": {
+    "teks": "この 【作品】 は百年前につくられました。\n【作品】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "さくひん", "benar": true},
+    {"teks": "しょうひん", "benar": false},
+    {"teks": "さくぶん", "benar": false},
+    {"teks": "しょくひん", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>この 【作品】 は百年前につくられました。</jp>\nArtinya: \"Karya ini dibuat seratus tahun yang lalu.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>さくひん</jp>: Merupakan cara baca onyomi untuk <jp>作品</jp> yang artinya karya (seni, sastra, atau film). Kanji <jp>作</jp> (onyomi: <jp>サク</jp>, artinya membuat) dan <jp>品</jp> (onyomi: <jp>ヒン</jp> / kunyomi: <jp>しな</jp>, artinya barang/karya, contoh: <jp>美術作品</jp> / karya seni).\n\nJawaban lain (sama-sama kosakata bunyi mirip):\n• <jp>しょうひん</jp>: Barang dagangan, ditulis <jp>商品</jp>. Salah karena berbeda kanji pertama.\n• <jp>さくぶん</jp>: Karangan atau esai, ditulis <jp>作文</jp>. Salah karena kanji keduanya <jp>文</jp>, bukan <jp>品</jp>.\n• <jp>しょくひん</jp>: Bahan makanan, ditulis <jp>食品</jp>. Salah karena berbeda kanji dan arti."
+}

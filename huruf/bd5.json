@@ -1,0 +1,13 @@
+{
+  "label": ["Galeri seni"],
+  "pertanyaan": {
+    "teks": "この美術館には、とても 【ふるい】 えがあります。\n【ふるい】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "古い", "benar": true},
+    {"teks": "高い", "benar": false},
+    {"teks": "広い", "benar": false},
+    {"teks": "強い", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>この美術館には、とても 【ふるい】 えがあります。</jp>\nArtinya: \"Di galeri seni ini terdapat lukisan yang sangat kuno/lama.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>古い</jp>: Dibaca <jp>ふるい</jp>, artinya lama atau kuno (untuk benda/karya). Kanji <jp>古</jp> (onyomi: <jp>コ</jp> / kunyomi: <jp>ふる.い</jp>, artinya tua/kuno, contoh: <jp>中古</jp> / barang bekas).\n\nJawaban lain (sama-sama kata sifat berakhiran <jp>〜い</jp>):\n• <jp>高い</jp>: Dibaca <jp>たかい</jp> (kanji <jp>高</jp>, artinya tinggi atau mahal). Salah karena bukan <jp>ふるい</jp>.\n• <jp>広い</jp>: Dibaca <jp>ひろい</jp> (kanji <jp>広</jp>, artinya luas). Salah karena berbeda arti.\n• <jp>強い</jp>: Dibaca <jp>つよい</jp> (kanji <jp>強</jp>, artinya kuat). Salah karena tidak berarti kuno."
+}

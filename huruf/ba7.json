@@ -1,0 +1,13 @@
+{
+  "label": ["Gempa"],
+  "pertanyaan": {
+    "teks": "じしんのときは、まず 【 】 をまもってください。"
+  },
+  "pilihan": [
+    {"teks": "頭", "benar": true},
+    {"teks": "足", "benar": false},
+    {"teks": "耳", "benar": false},
+    {"teks": "口", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>じしんのときは、まず 【 】 をまもってください。</jp>\nArtinya: \"Saat terjadi gempa, pertama-tama lindungilah [ ].\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>頭</jp>: Dibaca <jp>あたま</jp>, artinya kepala. Dalam prosedur keselamatan gempa, melindungi kepala (<jp>頭を守る</jp>) dari benda jatuh adalah prioritas utama. Kanji <jp>頭</jp> (onyomi: <jp>トウ・ズ</jp> / kunyomi: <jp>あたま</jp>, artinya kepala, contoh: <jp>頭痛</jp> / sakit kepala).\n\nJawaban lain (sama-sama kanji bagian tubuh):\n• <jp>足</jp>: Dibaca <jp>あし</jp> (artinya kaki). Kurang tepat sebagai prioritas utama yang dilindungi pertama kali dengan bantal atau buku.\n• <jp>耳</jp>: Dibaca <jp>みみ</jp> (artinya telinga). Salah karena tidak sesuai dengan aturan keselamatan gempa.\n• <jp>口</jp>: Dibaca <jp>くち</jp> (artinya mulut). Salah karena tidak tepat untuk konteks melindungi diri dari benda jatuh."
+}

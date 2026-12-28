@@ -1,0 +1,14 @@
+{
+  "label": ["Perpustakaan"],
+  "gambar": "bc_belajar",
+  "pertanyaan": {
+    "teks": "絵を見て、正しい文を選びなさい。"
+  },
+  "pilihan": [
+    {"teks": "二人の学生はとしょかんのテーブルで、ノートや本を開いて勉強しています。", "benar": true},
+    {"teks": "二人の学生はとしょかんで、大きな声で歌っています。", "benar": false},
+    {"teks": "二人の学生は公園のベンチで、お弁当を食べています。", "benar": false},
+    {"teks": "一人の学生が一人でパソコンを使って仕事をしています。", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>絵を見て、正しい文を選びなさい。</jp>\nArtinya: \"Lihatlah gambar, lalu pilihlah kalimat yang benar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>二人の学生はとしょかんのテーブルで、ノートや本を開いて勉強しています。</jp>: Artinya \"Dua orang siswa sedang membuka buku catatan dan buku pelajaran untuk belajar di meja perpustakaan.\" Sesuai dengan ilustrasi dua siswa yang belajar bersama di perpustakaan. Kanji <jp>勉強</jp> dibaca <jp>べんきょう</jp> (kanji <jp>勉</jp> onyomi: <jp>ベン</jp> artinya berusaha; kanji <jp>強</jp> onyomi: <jp>キョウ</jp> / kunyomi: <jp>つよ.い</jp> artinya kuat, contoh: <jp>勉強会</jp> / kelompok belajar).\n\nJawaban lain:\n• <jp>二人の学生はとしょかんで、大きな声で歌っています。</jp>: Artinya \"Dua orang siswa sedang bernyanyi dengan suara keras di perpustakaan.\" Salah karena mereka sedang belajar, bukan bernyanyi (<jp>歌う</jp>).\n• <jp>二人の学生は公園のベンチで、お弁当を食べています。</jp>: Artinya \"Dua orang siswa sedang makan bekal di bangku taman.\" Salah karena lokasi di gambar adalah perpustakaan, bukan taman (<jp>公園</jp>).\n• <jp>一人の学生が一人でパソコンを使って仕事をしています。</jp>: Artinya \"Seorang siswa sedang bekerja sendirian menggunakan komputer.\" Salah karena ada dua siswa berseragam yang belajar bersama menggunakan buku dan catatan, tanpa komputer."
+}

@@ -1,0 +1,13 @@
+{
+  "label": ["Kapal"],
+  "pertanyaan": {
+    "teks": "大きな船で広い海を 【わたります】 。\n【わたります】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "渡ります", "benar": true},
+    {"teks": "走ります", "benar": false},
+    {"teks": "作ります", "benar": false},
+    {"teks": "売ります", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>大きな船で広い海を 【わたります】 。</jp>\nArtinya: \"Menyeberangi laut yang luas dengan kapal besar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>渡ります</jp>: Dibaca <jp>わたります</jp>, artinya menyeberang. Kanji <jp>渡</jp> (onyomi: <jp>ト</jp> / kunyomi: <jp>わた.る</jp>, artinya menyeberang, contoh: <jp>渡航</jp> / pelayaran ke luar negeri).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜ります</jp>):\n• <jp>走ります</jp>: Dibaca <jp>はしります</jp> (kanji <jp>走</jp>, artinya berlari). Salah karena bukan <jp>わたります</jp>.\n• <jp>作ります</jp>: Dibaca <jp>つくります</jp> (kanji <jp>作</jp>, artinya membuat). Salah karena berbeda arti.\n• <jp>売ります</jp>: Dibaca <jp>うります</jp> (kanji <jp>売</jp>, artinya menjual). Salah karena tidak berarti menyeberang."
+}

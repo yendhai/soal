@@ -1,0 +1,13 @@
+{
+  "label": ["Supermarket"],
+  "pertanyaan": {
+    "teks": "日曜日、母といっしょにスーパーへ 【買い物】 に行きます。\n【買い物】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "かいもの", "benar": true},
+    {"teks": "たべもの", "benar": false},
+    {"teks": "のみもの", "benar": false},
+    {"teks": "にもつ", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>日曜日、母といっしょにスーパーへ 【買い物】 に行きます。</jp>\nArtinya: \"Hari Minggu, (saya) pergi berbelanja ke supermarket bersama ibu.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>かいもの</jp>: Merupakan cara baca kunyomi untuk <jp>買い物</jp> yang artinya berbelanja. Kanji <jp>買</jp> (onyomi: <jp>バイ</jp> / kunyomi: <jp>か.う</jp>, artinya membeli) dan <jp>物</jp> (onyomi: <jp>ブツ・モツ</jp> / kunyomi: <jp>もの</jp>, artinya barang, contoh: <jp>買い物かご</jp> / keranjang belanja).\n\nJawaban lain (sama-sama memakai kanji <jp>物</jp>):\n• <jp>たべもの</jp>: Makanan, ditulis <jp>食べ物</jp>. Salah karena berbeda kanji pertama.\n• <jp>のみもの</jp>: Minuman, ditulis <jp>飲み物</jp>. Salah karena bukan cara baca <jp>買い物</jp>.\n• <jp>にもつ</jp>: Barang bawaan, ditulis <jp>荷物</jp>. Salah karena berbeda kanji dan arti."
+}

@@ -1,0 +1,14 @@
+{
+  "label": ["Supermarket"],
+  "gambar": "bg_daging",
+  "pertanyaan": {
+    "teks": "女の人はスーパーで 【豚】 の肉を選んでいます。\n【豚】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "ぶた", "benar": true},
+    {"teks": "うし", "benar": false},
+    {"teks": "とり", "benar": false},
+    {"teks": "うま", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>女の人はスーパーで 【豚】 の肉を選んでいます。</jp>\nArtinya: \"Wanita itu sedang memilih daging babi di supermarket.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>ぶた</jp>: Merupakan cara baca kunyomi untuk <jp>豚</jp> yang artinya babi, sesuai dengan gambar wanita yang memilih kemasan daging di bagian <jp>お肉</jp> supermarket. Kanji <jp>豚</jp> (onyomi: <jp>トン</jp> / kunyomi: <jp>ぶた</jp>, artinya babi, contoh: <jp>豚肉</jp> / daging babi).\n\nJawaban lain (sama-sama nama hewan):\n• <jp>うし</jp>: Berarti sapi, ditulis <jp>牛</jp>. Salah karena berbeda kanji dan hewan.\n• <jp>とり</jp>: Berarti ayam atau burung, ditulis <jp>鳥</jp> atau <jp>鶏</jp>. Salah karena bukan cara baca <jp>豚</jp>.\n• <jp>うま</jp>: Berarti kuda, ditulis <jp>馬</jp>. Salah karena berbeda kanji dan arti."
+}

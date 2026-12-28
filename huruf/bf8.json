@@ -1,0 +1,13 @@
+{
+  "label": ["Haru.春"],
+  "pertanyaan": {
+    "teks": "春になると、新しい 【 】 が始まります。"
+  },
+  "pilihan": [
+    {"teks": "生活", "benar": true},
+    {"teks": "生徒", "benar": false},
+    {"teks": "先生", "benar": false},
+    {"teks": "生産", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>春になると、新しい 【 】 が始まります。</jp>\nArtinya: \"Ketika musim semi tiba, [ ] yang baru dimulai.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>生活</jp>: Dibaca <jp>せいかつ</jp>, artinya kehidupan sehari-hari. Ungkapan <jp>新しい生活が始まります</jp> (kehidupan baru dimulai) sangat khas untuk musim semi saat masuk sekolah atau kerja baru. Kanji <jp>生</jp> (onyomi: <jp>セイ</jp> / kunyomi: <jp>い.きる</jp>, artinya hidup) dan <jp>活</jp> (onyomi: <jp>カツ</jp>, artinya aktif/hidup, contoh: <jp>日常生活</jp> / kehidupan sehari-hari).\n\nJawaban lain (sama-sama memakai kanji <jp>生</jp>):\n• <jp>生徒</jp>: Dibaca <jp>せいと</jp> (artinya murid/siswa). Salah karena tidak cocok dengan kata kerja <jp>始まります</jp> (dimulai).\n• <jp>先生</jp>: Dibaca <jp>せんせい</jp> (artinya guru). Salah karena merujuk pada orang, bukan sesuatu yang dimulai.\n• <jp>生産</jp>: Dibaca <jp>せいさん</jp> (artinya produksi). Salah karena tidak sesuai dengan konteks umum musim semi."
+}

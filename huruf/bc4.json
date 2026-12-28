@@ -1,0 +1,13 @@
+{
+  "label": ["Perpustakaan"],
+  "pertanyaan": {
+    "teks": "毎日、学校の 【としょかん】 で本を読みます。\n【としょかん】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "図書館", "benar": true},
+    {"teks": "図書官", "benar": false},
+    {"teks": "図所館", "benar": false},
+    {"teks": "都書館", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>毎日、学校の 【としょかん】 で本を読みます。</jp>\nArtinya: \"Setiap hari (saya) membaca buku di perpustakaan sekolah.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>図書館</jp>: Dibaca <jp>としょかん</jp>, artinya perpustakaan. Kanji <jp>図</jp> (onyomi: <jp>ト・ズ</jp>, artinya gambar/peta), <jp>書</jp> (onyomi: <jp>ショ</jp>, artinya tulisan/buku), dan <jp>館</jp> (onyomi: <jp>カン</jp>, artinya gedung, contoh: <jp>映画館</jp> / bioskop).\n\nJawaban lain (jebakan bunyi homofon <jp>ト・ショ・カン</jp>):\n• <jp>図書官</jp>: Bukan penulisan untuk perpustakaan. Terdiri dari <jp>図書</jp> (buku) dan <jp>官</jp> (pejabat, homofon <jp>カン</jp>).\n• <jp>図所館</jp>: Bukan kosakata yang valid. Terdiri dari <jp>図</jp>, <jp>所</jp> (tempat, homofon <jp>ショ</jp>), dan <jp>館</jp> (gedung).\n• <jp>都書館</jp>: Bukan kosakata yang valid. Terdiri dari <jp>都</jp> (ibu kota, homofon <jp>ト</jp>), <jp>書</jp> (buku), dan <jp>館</jp> (gedung)."
+}

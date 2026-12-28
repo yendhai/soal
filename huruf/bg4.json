@@ -1,0 +1,13 @@
+{
+  "label": ["Supermarket"],
+  "pertanyaan": {
+    "teks": "きょうのばんごはんは、スーパーで買った 【魚】 です。\n【魚】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "さかな", "benar": true},
+    {"teks": "にく", "benar": false},
+    {"teks": "やさい", "benar": false},
+    {"teks": "たまご", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>きょうのばんごはんは、スーパーで買った 【魚】 です。</jp>\nArtinya: \"Makan malam hari ini adalah ikan yang dibeli di supermarket.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>さかな</jp>: Merupakan cara baca kunyomi untuk <jp>魚</jp> yang artinya ikan. Kanji <jp>魚</jp> (onyomi: <jp>ギョ</jp> / kunyomi: <jp>さかな・うお</jp>, artinya ikan, contoh: <jp>焼き魚</jp> / ikan bakar).\n\nJawaban lain (sama-sama bahan makanan):\n• <jp>にく</jp>: Daging, ditulis <jp>肉</jp>. Salah karena berbeda kanji dan arti.\n• <jp>やさい</jp>: Sayuran, ditulis <jp>野菜</jp>. Salah karena bukan cara baca <jp>魚</jp>.\n• <jp>たまご</jp>: Telur, ditulis <jp>卵</jp>. Salah karena berbeda kanji dan arti."
+}

@@ -1,0 +1,13 @@
+{
+  "label": ["Perpustakaan"],
+  "pertanyaan": {
+    "teks": "借りた本をらいしゅうまでに 【かえします】 。\n【かえします】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "返します", "benar": true},
+    {"teks": "貸します", "benar": false},
+    {"teks": "消します", "benar": false},
+    {"teks": "押します", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>借りた本をらいしゅうまでに 【かえします】 。</jp>\nArtinya: \"(Saya) mengembalikan buku yang dipinjam paling lambat minggu depan.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>返します</jp>: Dibaca <jp>かえします</jp>, artinya mengembalikan. Kanji <jp>返</jp> (onyomi: <jp>ヘン</jp> / kunyomi: <jp>かえ.す</jp>, artinya mengembalikan, contoh: <jp>返事</jp> / balasan).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜します</jp>):\n• <jp>貸します</jp>: Dibaca <jp>かします</jp> (kanji <jp>貸</jp>, artinya meminjamkan). Salah karena bukan <jp>かえします</jp>.\n• <jp>消します</jp>: Dibaca <jp>けします</jp> (kanji <jp>消</jp>, artinya mematikan atau menghapus). Salah karena berbeda arti.\n• <jp>押します</jp>: Dibaca <jp>おします</jp> (kanji <jp>押</jp>, artinya menekan). Salah karena tidak berarti mengembalikan."
+}

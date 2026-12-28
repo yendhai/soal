@@ -1,0 +1,13 @@
+{
+  "label": ["Bank"],
+  "pertanyaan": {
+    "teks": "この銀行は午後3時に 【 】 。"
+  },
+  "pilihan": [
+    {"teks": "閉まります", "benar": true},
+    {"teks": "開きます", "benar": false},
+    {"teks": "入ります", "benar": false},
+    {"teks": "出ます", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>この銀行は午後3時に 【 】 。</jp>\nArtinya: \"Bank ini [ ] pada pukul 3 sore.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>閉まります</jp>: Dibaca <jp>しまります</jp>, artinya tutup. Umumnya loket bank di Jepang tutup pada pukul 3 sore (<jp>午後3時</jp>). Kanji <jp>閉</jp> (onyomi: <jp>ヘイ</jp> / kunyomi: <jp>し.まる</jp>, artinya menutup, contoh: <jp>閉店</jp> / tutup toko).\n\nJawaban lain (sama-sama kata kerja aktivitas dan operasional):\n• <jp>開きます</jp>: Dibaca <jp>あきます</jp> atau <jp>ひらきます</jp> (kanji <jp>開</jp>, artinya buka). Kurang tepat untuk jadwal jam 3 sore bank.\n• <jp>入ります</jp>: Dibaca <jp>はいります</jp> (kanji <jp>入</jp>, artinya masuk). Salah karena subjek kalimatnya adalah bank (<jp>銀行は</jp>), bukan orang.\n• <jp>出ます</jp>: Dibaca <jp>でます</jp> (kanji <jp>出</jp>, artinya keluar). Salah karena tidak menyatakan tutupnya operasional bank."
+}

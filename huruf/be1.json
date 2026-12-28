@@ -1,0 +1,14 @@
+{
+  "label": ["Aki.秋"],
+  "gambar": "be_daun",
+  "pertanyaan": {
+    "teks": "公園で風がふいて、木の 【葉】 がたくさん落ちています。\n【葉】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "は", "benar": true},
+    {"teks": "き", "benar": false},
+    {"teks": "ね", "benar": false},
+    {"teks": "み", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>公園で風がふいて、木の 【葉】 がたくさん落ちています。</jp>\nArtinya: \"Angin bertiup di taman, dan banyak daun pohon berguguran.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>は</jp>: Merupakan cara baca kunyomi untuk <jp>葉</jp> yang artinya daun, sesuai dengan gambar daun gugur di musim gugur. Kanji <jp>葉</jp> (onyomi: <jp>ヨウ</jp> / kunyomi: <jp>は</jp>, artinya daun, contoh: <jp>落ち葉</jp> / daun gugur).\n\nJawaban lain (sama-sama bagian tumbuhan 1 suku kata):\n• <jp>き</jp>: Berarti pohon, ditulis <jp>木</jp>. Salah karena berbeda kanji dan arti.\n• <jp>ね</jp>: Berarti akar, ditulis <jp>根</jp>. Salah karena bukan cara baca <jp>葉</jp>.\n• <jp>み</jp>: Berarti buah atau biji, ditulis <jp>実</jp>. Salah karena berbeda kanji dan makna."
+}

@@ -1,0 +1,13 @@
+{
+  "label": ["Aki.秋"],
+  "pertanyaan": {
+    "teks": "【秋】 はすずしくて、すごしやすいです。\n【秋】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "あき", "benar": true},
+    {"teks": "はる", "benar": false},
+    {"teks": "なつ", "benar": false},
+    {"teks": "ふゆ", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>【秋】 はすずしくて、すごしやすいです。</jp>\nArtinya: \"Musim gugur itu sejuk dan nyaman dijalani.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>あき</jp>: Merupakan cara baca kunyomi untuk <jp>秋</jp> yang artinya musim gugur. Kanji <jp>秋</jp> (onyomi: <jp>シュウ</jp> / kunyomi: <jp>あき</jp>, artinya musim gugur, contoh: <jp>秋風</jp> / angin musim gugur).\n\nJawaban lain (sama-sama nama musim):\n• <jp>はる</jp>: Musim semi, ditulis <jp>春</jp>. Salah karena berbeda kanji dan musim.\n• <jp>なつ</jp>: Musim panas, ditulis <jp>夏</jp>. Salah karena bukan musim yang sejuk.\n• <jp>ふゆ</jp>: Musim dingin, ditulis <jp>冬</jp>. Salah karena berbeda kanji dan musim."
+}

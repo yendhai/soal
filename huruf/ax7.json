@@ -1,0 +1,13 @@
+{
+  "label": ["Toko baju"],
+  "pertanyaan": {
+    "teks": "このシャツは少し小さいので、もっと 【 】 サイズはありますか。"
+  },
+  "pilihan": [
+    {"teks": "大きい", "benar": true},
+    {"teks": "重い", "benar": false},
+    {"teks": "早い", "benar": false},
+    {"teks": "遠い", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>このシャツは少し小さいので、もっと 【 】 サイズはありますか。</jp>\nArtinya: \"Karena kemeja ini agak kecil, apakah ada ukuran yang lebih [ ]?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>大きい</jp>: Dibaca <jp>おおきい</jp>, artinya besar. Merupakan lawan kata yang tepat untuk <jp>小さい</jp> (kecil) saat menanyakan ukuran baju (<jp>サイズ</jp>). Kanji <jp>大</jp> (onyomi: <jp>ダイ・タイ</jp> / kunyomi: <jp>おお.きい</jp>, artinya besar, contoh: <jp>大人</jp> / orang dewasa).\n\nJawaban lain (sama-sama kata sifat berakhiran <jp>〜い</jp>):\n• <jp>重い</jp>: Dibaca <jp>おもい</jp> (kanji <jp>重</jp>, artinya berat). Salah karena tidak digunakan untuk ukuran pakaian.\n• <jp>早い</jp>: Dibaca <jp>はやい</jp> (kanji <jp>早</jp>, artinya cepat/awal). Salah karena merujuk pada waktu, bukan ukuran.\n• <jp>遠い</jp>: Dibaca <jp>とおい</jp> (kanji <jp>遠</jp>, artinya jauh). Salah karena merujuk pada jarak."
+}

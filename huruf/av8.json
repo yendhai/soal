@@ -1,0 +1,13 @@
+{
+  "label": ["Fuyu.冬"],
+  "pertanyaan": {
+    "teks": "冬は白い 【 】 でスキーをする人が多いです。"
+  },
+  "pilihan": [
+    {"teks": "山", "benar": true},
+    {"teks": "川", "benar": false},
+    {"teks": "池", "benar": false},
+    {"teks": "海", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>冬は白い 【 】 でスキーをする人が多いです。</jp>\nArtinya: \"Pada musim dingin banyak orang yang bermain ski di [ ] yang putih.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>山</jp>: Dibaca <jp>やま</jp>, artinya gunung. Tepat sebagai lokasi bermain ski (<jp>スキー</jp>) yang tertutup salju putih saat musim dingin. Kanji <jp>山</jp> (onyomi: <jp>サン</jp> / kunyomi: <jp>やま</jp>, artinya gunung, contoh: <jp>雪山</jp> / gunung bersalju).\n\nJawaban lain (sama-sama kanji tempat alam):\n• <jp>川</jp>: Dibaca <jp>かわ</jp> (onyomi: <jp>セン</jp>, artinya sungai). Salah karena sungai bukan tempat bermain ski.\n• <jp>池</jp>: Dibaca <jp>いけ</jp> (onyomi: <jp>チ</jp>, artinya kolam). Salah karena tidak sesuai untuk olahraga ski.\n• <jp>海</jp>: Dibaca <jp>うみ</jp> (onyomi: <jp>カイ</jp>, artinya laut). Salah karena laut bukan tempat bermain ski."
+}

@@ -1,0 +1,13 @@
+{
+  "label": ["Fuyu.冬"],
+  "pertanyaan": {
+    "teks": "【冬休み】 に家族と旅行します。\n【冬休み】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "ふゆやすみ", "benar": true},
+    {"teks": "なつやすみ", "benar": false},
+    {"teks": "はるやすみ", "benar": false},
+    {"teks": "あきやすみ", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>【冬休み】 に家族と旅行します。</jp>\nArtinya: \"(Saya) berwisata bersama keluarga pada liburan musim dingin.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>ふゆやすみ</jp>: Merupakan cara baca kunyomi untuk <jp>冬休み</jp> yang artinya liburan musim dingin. Kanji <jp>冬</jp> (onyomi: <jp>トウ</jp> / kunyomi: <jp>ふゆ</jp>, artinya musim dingin) dan <jp>休</jp> (onyomi: <jp>キュウ</jp> / kunyomi: <jp>やす.む</jp>, artinya istirahat/libur, contoh: <jp>休日</jp> / hari libur).\n\nJawaban lain (sama-sama nama liburan musim):\n• <jp>なつやすみ</jp>: Liburan musim panas, ditulis <jp>夏休み</jp>. Salah karena berbeda kanji musim.\n• <jp>はるやすみ</jp>: Liburan musim semi, ditulis <jp>春休み</jp>. Salah karena berbeda kanji musim.\n• <jp>あきやすみ</jp>: Liburan musim gugur, ditulis <jp>秋休み</jp>. Salah karena berbeda kanji musim."
+}

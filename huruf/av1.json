@@ -1,0 +1,14 @@
+{
+  "label": ["Fuyu.冬"],
+  "gambar": "av_salju",
+  "pertanyaan": {
+    "teks": "【雪】 が降る日、二人は公園のベンチにすわっています。\n【雪】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "ゆき", "benar": true},
+    {"teks": "あめ", "benar": false},
+    {"teks": "かぜ", "benar": false},
+    {"teks": "くも", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>【雪】 が降る日、二人は公園のベンチにすわっています。</jp>\nArtinya: \"Pada hari turun salju, mereka berdua sedang duduk di bangku taman.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>ゆき</jp>: Merupakan cara baca kunyomi untuk <jp>雪</jp> yang artinya salju, sesuai dengan pemandangan taman bersalju di gambar. Kanji <jp>雪</jp> (onyomi: <jp>セツ</jp> / kunyomi: <jp>ゆき</jp>, artinya salju, contoh: <jp>大雪</jp> / salju lebat).\n\nJawaban lain (sama-sama kosakata cuaca dan alam):\n• <jp>あめ</jp>: Berarti hujan, ditulis dengan kanji <jp>雨</jp> (onyomi: <jp>ウ</jp> / kunyomi: <jp>あめ</jp>). Salah karena yang turun di gambar adalah salju, bukan hujan.\n• <jp>かぜ</jp>: Berarti angin, ditulis dengan kanji <jp>風</jp> (onyomi: <jp>フウ</jp> / kunyomi: <jp>かぜ</jp>). Salah karena tidak berpasangan dengan kata kerja <jp>降る</jp> (turun).\n• <jp>くも</jp>: Berarti awan, ditulis dengan kanji <jp>雲</jp> (onyomi: <jp>ウン</jp> / kunyomi: <jp>くも</jp>). Salah karena berbeda kanji dan arti."
+}

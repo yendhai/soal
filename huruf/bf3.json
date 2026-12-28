@@ -1,0 +1,14 @@
+{
+  "label": ["Haru.春"],
+  "gambar": "bf_sakura",
+  "pertanyaan": {
+    "teks": "絵を見て、正しい文を選びなさい。"
+  },
+  "pilihan": [
+    {"teks": "春の公園で、桜の花がちって道に落ちています。", "benar": true},
+    {"teks": "冬の寒い日に、白い雪がたくさん降っています。", "benar": false},
+    {"teks": "夏のあつい日に、海でたくさんの人が泳いでいます。", "benar": false},
+    {"teks": "公園のベンチにたくさんの人がすわって休んでいます。", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>絵を見て、正しい文を選びなさい。</jp>\nArtinya: \"Lihatlah gambar, lalu pilihlah kalimat yang benar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>春の公園で、桜の花がちって道に落ちています。</jp>: Artinya \"Di taman musim semi, kelopak bunga sakura berguguran dan jatuh di jalan.\" Sesuai dengan ilustrasi kelopak bunga sakura yang berguguran di musim semi. Kanji <jp>桜</jp> dibaca <jp>さくら</jp> (onyomi: <jp>オウ</jp> / kunyomi: <jp>さくら</jp>, artinya bunga sakura, contoh: <jp>桜並木</jp> / deretan pohon sakura).\n\nJawaban lain:\n• <jp>冬の寒い日に、白い雪がたくさん降っています。</jp>: Artinya \"Pada hari musim dingin yang dingin, banyak salju putih turun.\" Salah karena gambar menampilkan bunga sakura gugur, bukan salju (<jp>雪</jp>).\n• <jp>夏のあつい日に、海でたくさんの人が泳いでいます。</jp>: Artinya \"Pada hari musim panas yang terik, banyak orang berenang di laut.\" Salah karena tidak ada suasana pantai atau laut.\n• <jp>公園のベンチにたくさんの人がすわって休んでいます。</jp>: Artinya \"Banyak orang duduk beristirahat di bangku taman.\" Salah karena bangku taman (<jp>ベンチ</jp>) di gambar kosong dan pohonnya adalah sakura yang berguguran."
+}

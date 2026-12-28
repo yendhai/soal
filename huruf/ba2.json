@@ -1,0 +1,14 @@
+{
+  "label": ["Gempa"],
+  "gambar": "ba_menelpon",
+  "pertanyaan": {
+    "teks": "じしんのとき、男の人は家族に 【連絡】 しています。\n【連絡】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "れんらく", "benar": true},
+    {"teks": "れんしゅう", "benar": false},
+    {"teks": "けいさつ", "benar": false},
+    {"teks": "しんぱい", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>じしんのとき、男の人は家族に 【連絡】 しています。</jp>\nArtinya: \"Saat terjadi gempa, pria itu sedang menghubungi keluarganya.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>れんらく</jp>: Merupakan cara baca onyomi untuk <jp>連絡</jp> yang artinya menghubungi atau kontak, sesuai dengan gambar pegawai kantor yang menelepon sambil melindungi kepala dengan buku. Kanji <jp>連</jp> (onyomi: <jp>レン</jp>, artinya menghubungkan/berturut-turut) dan <jp>絡</jp> (onyomi: <jp>ラク</jp>, artinya terjalin/terhubung, contoh: <jp>連絡先</jp> / informasi kontak).\n\nJawaban lain:\n• <jp>れんしゅう</jp>: Berarti latihan, ditulis <jp>練習</jp>. Pengecoh bunyi karena sama-sama diawali <jp>れん</jp>.\n• <jp>けいさつ</jp>: Berarti polisi, ditulis <jp>警察</jp>. Salah karena berbeda kanji dan arti.\n• <jp>しんぱい</jp>: Berarti khawatir, ditulis <jp>心配</jp>. Salah karena bukan cara baca <jp>連絡</jp>."
+}

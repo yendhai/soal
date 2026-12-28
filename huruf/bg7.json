@@ -1,0 +1,13 @@
+{
+  "label": ["Supermarket"],
+  "pertanyaan": {
+    "teks": "このスーパーは、くだもののねだんがとても 【 】 です。"
+  },
+  "pilihan": [
+    {"teks": "安い", "benar": true},
+    {"teks": "広い", "benar": false},
+    {"teks": "早い", "benar": false},
+    {"teks": "遠い", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>このスーパーは、くだもののねだんがとても 【 】 です。</jp>\nArtinya: \"Di supermarket ini, harga buah-buahannya sangat [ ].\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>安い</jp>: Dibaca <jp>やすい</jp>, artinya murah. Paling tepat menerangkan kata <jp>ねだん</jp> (harga). Kanji <jp>安</jp> (onyomi: <jp>アン</jp> / kunyomi: <jp>やす.い</jp>, artinya murah/tenang, contoh: <jp>安売り</jp> / obral murah).\n\nJawaban lain (sama-sama kata sifat berakhiran <jp>〜い</jp>):\n• <jp>広い</jp>: Dibaca <jp>ひろい</jp> (artinya luas). Salah karena menerangkan tempat, bukan harga.\n• <jp>早い</jp>: Dibaca <jp>はやい</jp> (artinya cepat/awal). Salah karena menerangkan waktu.\n• <jp>遠い</jp>: Dibaca <jp>とおい</jp> (artinya jauh). Salah karena menerangkan jarak."
+}

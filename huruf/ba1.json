@@ -1,0 +1,14 @@
+{
+  "label": ["Gempa"],
+  "gambar": "be_gempa",
+  "pertanyaan": {
+    "teks": "絵を見て、正しい文を選びなさい。"
+  },
+  "pilihan": [
+    {"teks": "じしんが来たので、おかあさんと子どもたちはテーブルの下に入っています。", "benar": true},
+    {"teks": "じしんが来たので、かぞくはすぐに外へ走ってにげています。", "benar": false},
+    {"teks": "おかあさんと子どもたちは、テーブルの上でいっしょにごはんを食べています。", "benar": false},
+    {"teks": "子どもたちはベッドの上で、まくらを使って遊んでいます。", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>絵を見て、正しい文を選びなさい。</jp>\nArtinya: \"Lihatlah gambar, lalu pilihlah kalimat yang benar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>じしんが来たので、おかあさんと子どもたちはテーブルの下に入っています。</jp>: Artinya \"Karena gempa datang, ibu dan anak-anak berlindung di bawah meja.\" Sesuai dengan gambar lemari dan pintu yang berguncang, sementara ibu dan kedua anaknya bersembunyi di bawah meja (<jp>テーブルの下</jp>). Kanji <jp>下</jp> dibaca <jp>した</jp> (onyomi: <jp>カ・ゲ</jp> / kunyomi: <jp>した</jp>, artinya bawah, contoh: <jp>地下</jp> / bawah tanah).\n\nJawaban lain:\n• <jp>じしんが来たので、かぞくはすぐに外へ走ってにげています。</jp>: Artinya \"Karena gempa datang, keluarga itu segera berlari keluar untuk menyelamatkan diri.\" Salah karena mereka berlindung di dalam ruangan di bawah meja, bukan berlari keluar (<jp>外</jp>).\n• <jp>おかあさんと子どもたちは、テーブルの上でいっしょにごはんを食べています。</jp>: Artinya \"Ibu dan anak-anak sedang makan bersama di atas meja.\" Salah karena tidak ada makanan dan mereka sedang berlindung dari gempa.\n• <jp>子どもたちはベッドの上で、まくらを使って遊んでいます。</jp>: Artinya \"Anak-anak sedang bermain menggunakan bantal di atas tempat tidur.\" Salah karena anak laki-laki memakai bantal untuk melindungi kepalanya di bawah meja."
+}

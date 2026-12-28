@@ -1,0 +1,13 @@
+{
+  "label": ["Bank"],
+  "pertanyaan": {
+    "teks": "ATMであんしょう 【ばんごう】 を入れてください。\n【ばんごう】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "番号", "benar": true},
+    {"teks": "番合", "benar": false},
+    {"teks": "半号", "benar": false},
+    {"teks": "万号", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>ATMであんしょう 【ばんごう】 を入れてください。</jp>\nArtinya: \"Silakan masukkan nomor PIN di ATM.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>番号</jp>: Dibaca <jp>ばんごう</jp>, artinya nomor. Dalam gabungan <jp>暗証番号</jp> berarti nomor PIN. Kanji <jp>番</jp> (onyomi: <jp>バン</jp>, artinya giliran/nomor) dan <jp>号</jp> (onyomi: <jp>ゴウ</jp>, artinya tanda/nomor, contoh: <jp>電話番号</jp> / nomor telepon).\n\nJawaban lain (jebakan bunyi homofon <jp>バン</jp> dan <jp>ゴウ</jp>):\n• <jp>番合</jp>: Bukan kosakata yang tepat. Terdiri dari <jp>番</jp> (nomor) dan <jp>合</jp> (cocok/gabung, homofon <jp>ゴウ</jp>).\n• <jp>半号</jp>: Bukan kosakata yang valid. Terdiri dari <jp>半</jp> (setengah, mirip bunyi <jp>ハン</jp>) dan <jp>号</jp> (nomor).\n• <jp>万号</jp>: Bukan kosakata yang umum/tepat. Terdiri dari <jp>万</jp> (sepuluh ribu, dibaca <jp>マン</jp>) dan <jp>号</jp> (nomor)."
+}

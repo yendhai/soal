@@ -1,0 +1,13 @@
+{
+  "label": ["Valentine"],
+  "pertanyaan": {
+    "teks": "バレンタインに、じぶんでチョコレートを 【つくります】 。\n【つくります】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "作ります", "benar": true},
+    {"teks": "送ります", "benar": false},
+    {"teks": "売ります", "benar": false},
+    {"teks": "取ります", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>バレンタインに、じぶんでチョコレートを 【つくります】 。</jp>\nArtinya: \"Pada Hari Valentine, (saya) membuat cokelat sendiri.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>作ります</jp>: Dibaca <jp>つくります</jp>, artinya membuat. Kanji <jp>作</jp> (onyomi: <jp>サク・サ</jp> / kunyomi: <jp>つく.る</jp>, artinya membuat, contoh: <jp>手作り</jp> / buatan tangan).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜ります</jp>):\n• <jp>送ります</jp>: Dibaca <jp>おくります</jp> (kanji <jp>送</jp>, artinya mengirim). Salah karena bukan <jp>つくります</jp>.\n• <jp>売ります</jp>: Dibaca <jp>うります</jp> (kanji <jp>売</jp>, artinya menjual). Salah karena maknanya berbeda.\n• <jp>取ります</jp>: Dibaca <jp>とります</jp> (kanji <jp>取</jp>, artinya mengambil). Salah karena tidak berarti membuat."
+}

@@ -1,0 +1,13 @@
+{
+  "label": ["Gempa"],
+  "pertanyaan": {
+    "teks": "つなみが来るので、高いところへ 【にげます】 。\n【にげます】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "逃げます", "benar": true},
+    {"teks": "上げます", "benar": false},
+    {"teks": "下げます", "benar": false},
+    {"teks": "投げます", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>つなみが来るので、高いところへ 【にげます】 。</jp>\nArtinya: \"Karena tsunami akan datang, (kita) mengungsi/melarikan diri ke tempat yang tinggi.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>逃げます</jp>: Dibaca <jp>にげます</jp>, artinya melarikan diri atau menyelamatkan diri. Kanji <jp>逃</jp> (onyomi: <jp>トウ</jp> / kunyomi: <jp>に.げる</jp>, artinya melarikan diri, contoh: <jp>逃走</jp> / pelarian).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜げます</jp>):\n• <jp>上げます</jp>: Dibaca <jp>あげます</jp> (kanji <jp>上</jp>, artinya menaikkan atau memberi). Salah karena bukan <jp>にげます</jp>.\n• <jp>下げます</jp>: Dibaca <jp>さげます</jp> (kanji <jp>下</jp>, artinya menurunkan). Salah karena berbeda arti.\n• <jp>投げます</jp>: Dibaca <jp>なげます</jp> (kanji <jp>投</jp>, artinya melempar). Salah karena tidak berarti melarikan diri."
+}

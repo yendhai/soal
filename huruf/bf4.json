@@ -1,0 +1,13 @@
+{
+  "label": ["Haru.春"],
+  "pertanyaan": {
+    "teks": "【春】 になると、あたたかくなります。\n【春】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "はる", "benar": true},
+    {"teks": "なつ", "benar": false},
+    {"teks": "あき", "benar": false},
+    {"teks": "ふゆ", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>【春】 になると、あたたかくなります。</jp>\nArtinya: \"Saat musim semi tiba, udara menjadi hangat.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>はる</jp>: Merupakan cara baca kunyomi untuk <jp>春</jp> yang artinya musim semi. Kanji <jp>春</jp> (onyomi: <jp>シュン</jp> / kunyomi: <jp>はる</jp>, artinya musim semi, contoh: <jp>春休み</jp> / liburan musim semi).\n\nJawaban lain (sama-sama nama musim):\n• <jp>なつ</jp>: Musim panas, ditulis <jp>夏</jp>. Salah karena berbeda kanji dan musim.\n• <jp>あき</jp>: Musim gugur, ditulis <jp>秋</jp>. Salah karena berbeda kanji dan musim.\n• <jp>ふゆ</jp>: Musim dingin, ditulis <jp>冬</jp>. Salah karena tidak menjadi hangat."
+}

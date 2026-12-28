@@ -1,0 +1,13 @@
+{
+  "label": ["Toko baju"],
+  "pertanyaan": {
+    "teks": "このシャツはデザインもよくて、ねだんも 【安い】 です。\n【安い】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "やすい", "benar": true},
+    {"teks": "たかい", "benar": false},
+    {"teks": "ふるい", "benar": false},
+    {"teks": "ながい", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>このシャツはデザインもよくて、ねだんも 【安い】 です。</jp>\nArtinya: \"Kemeja ini desainnya bagus, dan harganya juga murah.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>やすい</jp>: Merupakan cara baca kunyomi untuk <jp>安い</jp> yang artinya murah. Kanji <jp>安</jp> (onyomi: <jp>アン</jp> / kunyomi: <jp>やす.い</jp>, artinya murah/tenang, contoh: <jp>安心</jp> / lega).\n\nJawaban lain:\n• <jp>たかい</jp>: Berarti mahal atau tinggi, ditulis <jp>高い</jp>. Salah karena berlawanan arti dengan <jp>安い</jp>.\n• <jp>ふるい</jp>: Berarti lama atau tua, ditulis <jp>古い</jp>. Salah karena tidak merujuk pada harga (<jp>ねだん</jp>).\n• <jp>ながい</jp>: Berarti panjang, ditulis <jp>長い</jp>. Salah karena berbeda kanji dan arti."
+}

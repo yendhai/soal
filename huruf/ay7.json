@@ -1,0 +1,13 @@
+{
+  "label": ["Stasiun"],
+  "pertanyaan": {
+    "teks": "電車が来るまで、ここで 【 】 。"
+  },
+  "pilihan": [
+    {"teks": "待ちます", "benar": true},
+    {"teks": "持ちます", "benar": false},
+    {"teks": "立ちます", "benar": false},
+    {"teks": "勝ちます", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>電車が来るまで、ここで 【 】 。</jp>\nArtinya: \"(Saya) [ ] di sini sampai kereta datang.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>待ちます</jp>: Dibaca <jp>まちます</jp>, artinya menunggu. Paling tepat berpasangan dengan frasa <jp>電車が来るまで</jp> (sampai kereta datang). Kanji <jp>待</jp> (onyomi: <jp>タイ</jp> / kunyomi: <jp>ま.つ</jp>, artinya menunggu, contoh: <jp>待合室</jp> / ruang tunggu).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜ちます</jp>):\n• <jp>持ちます</jp>: Dibaca <jp>もちます</jp> (kanji <jp>持</jp>, artinya membawa/memegang). Pengecoh bentuk karena mirip komponen kanan <jp>寺</jp>, namun artinya salah.\n• <jp>立ちます</jp>: Dibaca <jp>たちます</jp> (kanji <jp>立</jp>, artinya berdiri). Kurang tepat dibanding <jp>待ちます</jp> untuk konteks menunggu kedatangan kereta.\n• <jp>勝ちます</jp>: Dibaca <jp>かちます</jp> (kanji <jp>勝</jp>, artinya menang). Salah karena tidak nyambung dengan konteks stasiun."
+}

@@ -1,0 +1,13 @@
+{
+  "label": ["Stasiun"],
+  "pertanyaan": {
+    "teks": "東の 【出口】 から外に出てください。\n【出口】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "でぐち", "benar": true},
+    {"teks": "いりぐち", "benar": false},
+    {"teks": "まどぐち", "benar": false},
+    {"teks": "きたぐち", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>東の 【出口】 から外に出てください。</jp>\nArtinya: \"Silakan keluar melalui pintu keluar timur.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>でぐち</jp>: Merupakan cara baca kunyomi untuk <jp>出口</jp> yang artinya pintu keluar. Kanji <jp>出</jp> (onyomi: <jp>シュツ</jp> / kunyomi: <jp>で.る</jp>, artinya keluar) dan <jp>口</jp> (onyomi: <jp>コウ</jp> / kunyomi: <jp>くち</jp>, artinya mulut/pintu, contoh: <jp>非常口</jp> / pintu darurat).\n\nJawaban lain (sama-sama berakhiran <jp>〜ぐち</jp>):\n• <jp>いりぐち</jp>: Pintu masuk, ditulis <jp>入口</jp>. Salah karena berlawanan makna dengan <jp>出口</jp>.\n• <jp>まどぐち</jp>: Loket pelayanan, ditulis <jp>窓口</jp>. Salah karena berbeda kanji pertama.\n• <jp>きたぐち</jp>: Pintu utara, ditulis <jp>北口</jp>. Salah karena berbeda kanji pertama dan arti."
+}

@@ -1,0 +1,13 @@
+{
+  "label": ["Valentine"],
+  "pertanyaan": {
+    "teks": "このチョコレートはとても 【甘い】 です。\n【甘い】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "あまい", "benar": true},
+    {"teks": "からい", "benar": false},
+    {"teks": "にがい", "benar": false},
+    {"teks": "すっぱい", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>このチョコレートはとても 【甘い】 です。</jp>\nArtinya: \"Cokelat ini sangat manis.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>あまい</jp>: Merupakan cara baca kunyomi untuk <jp>甘い</jp> yang artinya manis. Kanji <jp>甘</jp> (onyomi: <jp>カン</jp> / kunyomi: <jp>あま.い</jp>, artinya manis, contoh: <jp>甘口</jp> / rasa manis).\n\nJawaban lain (sama-sama kata sifat rasa):\n• <jp>からい</jp>: Berarti pedas, ditulis <jp>辛い</jp>. Salah karena berbeda rasa dan kanji.\n• <jp>にがい</jp>: Berarti pahit, ditulis <jp>苦い</jp>. Salah karena bukan cara baca <jp>甘い</jp>.\n• <jp>すっぱい</jp>: Berarti asam, ditulis <jp>酸っぱい</jp>. Salah karena berbeda kanji dan arti."
+}

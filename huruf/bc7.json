@@ -1,0 +1,13 @@
+{
+  "label": ["Perpustakaan"],
+  "pertanyaan": {
+    "teks": "週末はとしょかんで新聞を 【よみます】 。\n【よみます】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "読みます", "benar": true},
+    {"teks": "飲みます", "benar": false},
+    {"teks": "休みます", "benar": false},
+    {"teks": "住みます", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>週末はとしょかんで新聞を 【よみます】 。</jp>\nArtinya: \"Pada akhir pekan (saya) membaca koran di perpustakaan.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>読みます</jp>: Dibaca <jp>よみます</jp>, artinya membaca. Kanji <jp>読</jp> (onyomi: <jp>ドク</jp> / kunyomi: <jp>よ.む</jp>, artinya membaca, contoh: <jp>読書</jp> / membaca buku).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜みます</jp>):\n• <jp>飲みます</jp>: Dibaca <jp>のみます</jp> (kanji <jp>飲</jp>, artinya minum). Salah karena berbeda kanji dan arti.\n• <jp>休みます</jp>: Dibaca <jp>やすみます</jp> (kanji <jp>休</jp>, artinya beristirahat atau libur). Salah karena bukan <jp>よみます</jp>.\n• <jp>住みます</jp>: Dibaca <jp>すみます</jp> (kanji <jp>住</jp>, artinya tinggal). Salah karena tidak berarti membaca."
+}

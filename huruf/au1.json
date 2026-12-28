@@ -1,0 +1,14 @@
+{
+  "label": ["Bank"],
+  "gambar": "au_atm",
+  "pertanyaan": {
+    "teks": "ATMのボタンを 【押す】 と、お金が出ます。\n【押す】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "おす", "benar": true},
+    {"teks": "だす", "benar": false},
+    {"teks": "かす", "benar": false},
+    {"teks": "けす", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>ATMのボタンを 【押す】 と、お金が出ます。</jp>\nArtinya: \"Jika menekan tombol ATM, uang akan keluar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>おす</jp>: Merupakan cara baca kunyomi untuk <jp>押す</jp> yang artinya menekan, sesuai dengan gambar pria yang menarik uang dari mesin ATM. Kanji <jp>押</jp> (onyomi: <jp>オウ</jp> / kunyomi: <jp>お.す</jp>, artinya menekan, contoh: <jp>押入れ</jp> / lemari dinding geser).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜す</jp>):\n• <jp>だす</jp>: Ditulis dengan kanji <jp>出す</jp> (onyomi: <jp>シュツ</jp> / kunyomi: <jp>だ.す</jp>, artinya mengeluarkan). Salah karena berbeda kanji dan arti.\n• <jp>かす</jp>: Ditulis dengan kanji <jp>貸す</jp> (onyomi: <jp>タイ</jp> / kunyomi: <jp>か.す</jp>, artinya meminjamkan). Salah karena tidak tepat untuk menekan tombol.\n• <jp>けす</jp>: Ditulis dengan kanji <jp>消す</jp> (onyomi: <jp>ショウ</jp> / kunyomi: <jp>け.す</jp>, artinya menghapus atau mematikan). Salah karena bukan cara baca <jp>押す</jp>."
+}

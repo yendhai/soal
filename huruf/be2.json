@@ -1,0 +1,14 @@
+{
+  "label": ["Aki.秋"],
+  "gambar": "be_buah",
+  "pertanyaan": {
+    "teks": "家族みんなで、木から 【かき】 を取ってかごに入れています。\n【かき】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "柿", "benar": true},
+    {"teks": "桃", "benar": false},
+    {"teks": "梨", "benar": false},
+    {"teks": "栗", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>家族みんなで、木から 【かき】 を取ってかごに入れています。</jp>\nArtinya: \"Seluruh anggota keluarga memetik buah kesemek dari pohon dan memasukkannya ke keranjang.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>柿</jp>: Dibaca <jp>かき</jp>, artinya buah kesemek (buah khas musim gugur di Jepang), sesuai dengan gambar. Kanji <jp>柿</jp> (onyomi: <jp>シ</jp> / kunyomi: <jp>かき</jp>, artinya kesemek, contoh: <jp>干し柿</jp> / kesemek kering).\n\nJawaban lain (sama-sama kanji buah dengan radikal pohon <jp>木</jp>):\n• <jp>桃</jp>: Dibaca <jp>もも</jp> (artinya buah persik). Salah karena bukan kesemek.\n• <jp>梨</jp>: Dibaca <jp>なし</jp> (artinya buah pir). Salah karena berbeda buah dan cara baca.\n• <jp>栗</jp>: Dibaca <jp>くり</jp> (artinya kacang kastanye). Salah karena bukan <jp>かき</jp>."
+}

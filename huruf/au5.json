@@ -1,0 +1,13 @@
+{
+  "label": ["Bank"],
+  "pertanyaan": {
+    "teks": "家を買うために、銀行からお金を 【借ります】 。\n【借ります】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "かります", "benar": true},
+    {"teks": "とります", "benar": false},
+    {"teks": "おります", "benar": false},
+    {"teks": "うります", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>家を買うために、銀行からお金を 【借ります】 。</jp>\nArtinya: \"(Saya) meminjam uang dari bank untuk membeli rumah.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>かります</jp>: Merupakan cara baca kunyomi untuk <jp>借ります</jp> yang artinya meminjam. Kanji <jp>借</jp> (onyomi: <jp>シャク</jp> / kunyomi: <jp>か.りる</jp>, artinya meminjam, contoh: <jp>借金</jp> / utang).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜ります</jp>):\n• <jp>とります</jp>: Ditulis dengan kanji <jp>取ります</jp> (onyomi: <jp>シュ</jp> / kunyomi: <jp>と.る</jp>, artinya mengambil). Salah karena berbeda kanji dan arti.\n• <jp>おります</jp>: Bisa ditulis <jp>降ります</jp> (turun) atau <jp>折ります</jp> (melipat/mematahkan). Salah karena tidak sesuai dengan <jp>借ります</jp>.\n• <jp>うります</jp>: Ditulis dengan kanji <jp>売ります</jp> (onyomi: <jp>バイ</jp> / kunyomi: <jp>う.る</jp>, artinya menjual). Salah karena berbeda kanji dan makna."
+}

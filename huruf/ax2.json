@@ -1,0 +1,14 @@
+{
+  "label": ["Toko baju"],
+  "gambar": "ax_topi",
+  "pertanyaan": {
+    "teks": "絵を見て、正しい文を選びなさい。"
+  },
+  "pilihan": [
+    {"teks": "女の人はかがみの前で、帽子をかぶってみています。", "benar": true},
+    {"teks": "女の人はかがみの前で、あついコートを着ています。", "benar": false},
+    {"teks": "女の人は店のいすにすわって、帽子を選んでいます。", "benar": false},
+    {"teks": "女の人は大きなかばんを持って、店から出るところです。", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>絵を見て、正しい文を選びなさい。</jp>\nArtinya: \"Lihatlah gambar, lalu pilihlah kalimat yang benar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>女の人はかがみの前で、帽子をかぶってみています。</jp>: Artinya \"Wanita itu sedang mencoba memakai topi di depan cermin.\" Sesuai dengan gambar wanita bergaun motif bunga yang berdiri memegang tepi topi di depan cermin besar. Kanji <jp>帽子</jp> dibaca <jp>ぼうし</jp> (kanji <jp>帽</jp> onyomi: <jp>ボウ</jp>, artinya topi/penutup kepala; kanji <jp>子</jp> onyomi: <jp>シ</jp> / kunyomi: <jp>こ</jp>, akhiran benda kecil, contoh: <jp>麦わら帽子</jp> / topi jerami).\n\nJawaban lain:\n• <jp>女の人はかがみの前で、あついコートを着ています。</jp>: Artinya \"Wanita itu sedang memakai mantel tebal di depan cermin.\" Salah karena ia mengenakan gaun musim panas tanpa lengan, bukan mantel tebal (<jp>コート</jp>).\n• <jp>女の人は店のいすにすわって、帽子を選んでいます。</jp>: Artinya \"Wanita itu sedang duduk di kursi toko sambil memilih topi.\" Salah karena ia berdiri di depan cermin, bukan duduk di kursi (<jp>いす</jp>).\n• <jp>女の人は大きなかばんを持って、店から出るところです。</jp>: Artinya \"Wanita itu membawa tas besar dan hendak keluar dari toko.\" Salah karena kedua tangannya memegang topi di dalam toko."
+}

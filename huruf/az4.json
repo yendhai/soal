@@ -1,0 +1,13 @@
+{
+  "label": ["Kapal"],
+  "pertanyaan": {
+    "teks": "船の上から青い 【海】 が見えます。\n【海】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "うみ", "benar": true},
+    {"teks": "そら", "benar": false},
+    {"teks": "いけ", "benar": false},
+    {"teks": "かわ", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>船の上から青い 【海】 が見えます。</jp>\nArtinya: \"Dari atas kapal terlihat laut yang biru.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>うみ</jp>: Merupakan cara baca kunyomi untuk <jp>海</jp> yang artinya laut. Kanji <jp>海</jp> (onyomi: <jp>カイ</jp> / kunyomi: <jp>うみ</jp>, artinya laut, contoh: <jp>海外</jp> / luar negeri).\n\nJawaban lain (sama-sama kosakata alam):\n• <jp>そら</jp>: Berarti langit, ditulis <jp>空</jp>. Salah karena berbeda kanji dan arti.\n• <jp>いけ</jp>: Berarti kolam, ditulis <jp>池</jp>. Salah karena bukan cara baca <jp>海</jp>.\n• <jp>かわ</jp>: Berarti sungai, ditulis <jp>川</jp>. Salah karena berbeda kanji dan makna."
+}

@@ -1,0 +1,13 @@
+{
+  "label": ["Pantai"],
+  "pertanyaan": {
+    "teks": "海の水と空が 【青い】 です。\n【青い】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "あおい", "benar": true},
+    {"teks": "あかい", "benar": false},
+    {"teks": "しろい", "benar": false},
+    {"teks": "くろい", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>海の水と空が 【青い】 です。</jp>\nArtinya: \"Air laut dan langitnya berwarna biru.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>あおい</jp>: Merupakan cara baca kunyomi untuk <jp>青い</jp> yang artinya biru. Kanji <jp>青</jp> (onyomi: <jp>セイ・ショウ</jp> / kunyomi: <jp>あお・あお.い</jp>, artinya biru, contoh: <jp>青空</jp> / langit biru).\n\nJawaban lain (sama-sama kata sifat warna):\n• <jp>あかい</jp>: Berarti merah, ditulis dengan kanji <jp>赤い</jp> (onyomi: <jp>セキ</jp> / kunyomi: <jp>あか.い</jp>). Salah karena berbeda kanji dan warna.\n• <jp>しろい</jp>: Berarti putih, ditulis dengan kanji <jp>白い</jp> (onyomi: <jp>ハク</jp> / kunyomi: <jp>しろ.い</jp>). Salah karena berbeda kanji dan warna.\n• <jp>くろい</jp>: Berarti hitam, ditulis dengan kanji <jp>黒い</jp> (onyomi: <jp>コク</jp> / kunyomi: <jp>くろ.い</jp>). Salah karena berbeda kanji dan warna."
+}

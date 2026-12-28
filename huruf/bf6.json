@@ -1,0 +1,13 @@
+{
+  "label": ["Haru.春"],
+  "pertanyaan": {
+    "teks": "あたたかくなると、公園にきれいな花が 【さきます】 。\n【さきます】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "咲きます", "benar": true},
+    {"teks": "聞きます", "benar": false},
+    {"teks": "書きます", "benar": false},
+    {"teks": "歩きます", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>あたたかくなると、公園にきれいな花が 【さきます】 。</jp>\nArtinya: \"Ketika udara menghangat, bunga-bunga indah bermekaran di taman.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>咲きます</jp>: Dibaca <jp>さきます</jp>, artinya mekar (untuk bunga). Kanji <jp>咲</jp> (kunyomi: <jp>さ.く</jp>, artinya mekar, contoh: <jp>満開に咲く</jp> / mekar penuh).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜きます</jp>):\n• <jp>聞きます</jp>: Dibaca <jp>ききます</jp> (kanji <jp>聞</jp>, artinya mendengar atau bertanya). Salah karena bukan <jp>さきます</jp>.\n• <jp>書きます</jp>: Dibaca <jp>かきます</jp> (kanji <jp>書</jp>, artinya menulis). Salah karena berbeda arti.\n• <jp>歩きます</jp>: Dibaca <jp>あるきます</jp> (kanji <jp>歩</jp>, artinya berjalan kaki). Salah karena tidak berarti mekar."
+}

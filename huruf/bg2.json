@@ -1,0 +1,14 @@
+{
+  "label": ["Supermarket"],
+  "gambar": "bg_bayar",
+  "pertanyaan": {
+    "teks": "女の人はレジでお金を 【払う】 ところです。\n【払う】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "はらう", "benar": true},
+    {"teks": "あらう", "benar": false},
+    {"teks": "もらう", "benar": false},
+    {"teks": "ならう", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>女の人はレジでお金を 【払う】 ところです。</jp>\nArtinya: \"Wanita itu sedang membayar uang di kasir.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>はらう</jp>: Merupakan cara baca kunyomi untuk <jp>払う</jp> yang artinya membayar, sesuai dengan gambar wanita menyerahkan uang di meja kasir (<jp>レジ</jp>). Kanji <jp>払</jp> (onyomi: <jp>フツ</jp> / kunyomi: <jp>はら.う</jp>, artinya membayar, contoh: <jp>支払い</jp> / pembayaran).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜らう</jp>):\n• <jp>あらう</jp>: Berarti mencuci, ditulis <jp>洗う</jp>. Salah karena berbeda kanji dan arti.\n• <jp>もらう</jp>: Berarti menerima, ditulis <jp>貰う</jp>. Salah karena di gambar ia menyerahkan uang untuk membayar.\n• <jp>ならう</jp>: Berarti belajar (dari guru), ditulis <jp>習う</jp>. Salah karena bukan cara baca <jp>払う</jp>."
+}

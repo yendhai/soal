@@ -1,0 +1,14 @@
+{
+  "label": ["Pantai"],
+  "gambar": "aw_kerang",
+  "pertanyaan": {
+    "teks": "絵の二人はバケツを持って、すなはまで 【かい】 をさがしています。\n【かい】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "貝", "benar": true},
+    {"teks": "魚", "benar": false},
+    {"teks": "鳥", "benar": false},
+    {"teks": "石", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>絵の二人はバケツを持って、すなはまで 【かい】 をさがしています。</jp>\nArtinya: \"Dua orang dalam gambar membawa ember dan sedang mencari kerang di pantai berpasir.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>貝</jp>: Dibaca <jp>かい</jp>, artinya kerang, sesuai dengan gambar dua orang yang mengumpulkan kerang ke dalam ember. Kanji <jp>貝</jp> (onyomi: <jp>バイ</jp> / kunyomi: <jp>かい</jp>, artinya kerang, contoh: <jp>貝がら</jp> / cangkang kerang).\n\nJawaban lain (sama-sama kanji benda dan hewan alam):\n• <jp>魚</jp>: Dibaca <jp>さかな</jp> (onyomi: <jp>ギョ</jp> / kunyomi: <jp>さかな・うお</jp>, artinya ikan). Salah karena bukan <jp>かい</jp>.\n• <jp>鳥</jp>: Dibaca <jp>とり</jp> (onyomi: <jp>チョウ</jp> / kunyomi: <jp>とり</jp>, artinya burung). Salah karena tidak sesuai gambar dan cara baca.\n• <jp>石</jp>: Dibaca <jp>いし</jp> (onyomi: <jp>セキ</jp> / kunyomi: <jp>いし</jp>, artinya batu). Salah karena berbeda kanji dan arti."
+}

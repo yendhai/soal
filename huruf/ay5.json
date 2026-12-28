@@ -1,0 +1,13 @@
+{
+  "label": ["Stasiun"],
+  "pertanyaan": {
+    "teks": "毎朝、この駅から電車に 【のります】 。\n【のります】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "乗ります", "benar": true},
+    {"teks": "降ります", "benar": false},
+    {"teks": "帰ります", "benar": false},
+    {"teks": "走ります", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>毎朝、この駅から電車に 【のります】 。</jp>\nArtinya: \"Setiap pagi, (saya) naik kereta dari stasiun ini.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>乗ります</jp>: Dibaca <jp>のります</jp>, artinya naik (kendaraan). Kanji <jp>乗</jp> (onyomi: <jp>ジョウ</jp> / kunyomi: <jp>の.る</jp>, artinya naik, contoh: <jp>乗り場</jp> / tempat naik kendaraan).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜ります</jp>):\n• <jp>降ります</jp>: Dibaca <jp>おります</jp> (kanji <jp>降</jp>, onyomi: <jp>コウ</jp> / kunyomi: <jp>お.りる</jp>, artinya turun kendaraan). Salah karena berlawanan dengan <jp>乗ります</jp>.\n• <jp>帰ります</jp>: Dibaca <jp>かえります</jp> (kanji <jp>帰</jp>, onyomi: <jp>キ</jp> / kunyomi: <jp>かえ.る</jp>, artinya pulang). Salah karena bukan <jp>のります</jp>.\n• <jp>走ります</jp>: Dibaca <jp>はしります</jp> (kanji <jp>走</jp>, onyomi: <jp>ソウ</jp> / kunyomi: <jp>はし.る</jp>, artinya berlari). Salah karena berbeda arti."
+}

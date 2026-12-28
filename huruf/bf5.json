@@ -1,0 +1,13 @@
+{
+  "label": ["Haru.春"],
+  "pertanyaan": {
+    "teks": "四月に新しい学校へ 【にゅうがく】 します。\n【にゅうがく】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "入学", "benar": true},
+    {"teks": "入楽", "benar": false},
+    {"teks": "入額", "benar": false},
+    {"teks": "乳学", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>四月に新しい学校へ 【にゅうがく】 します。</jp>\nArtinya: \"Pada bulan April (saya) masuk ke sekolah baru.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>入学</jp>: Dibaca <jp>にゅうがく</jp>, artinya masuk sekolah atau pendaftaran siswa baru (di Jepang tahun ajaran baru dimulai bulan April saat musim semi). Kanji <jp>入</jp> (onyomi: <jp>ニュウ</jp> / kunyomi: <jp>はい.る</jp>, artinya masuk) dan <jp>学</jp> (onyomi: <jp>ガク</jp>, artinya belajar/sekolah, contoh: <jp>入学式</jp> / upacara masuk sekolah).\n\nJawaban lain (jebakan bunyi homofon <jp>ニュウ</jp> dan <jp>ガク</jp>):\n• <jp>入楽</jp>: Bukan kosakata yang valid. Terdiri dari <jp>入</jp> (masuk) dan <jp>楽</jp> (musik/senang, homofon <jp>ガク</jp>).\n• <jp>入額</jp>: Bukan kosakata untuk masuk sekolah. Terdiri dari <jp>入</jp> (masuk) dan <jp>額</jp> (jumlah uang/bingkai, homofon <jp>ガク</jp>).\n• <jp>乳学</jp>: Bukan kosakata yang valid. Terdiri dari <jp>乳</jp> (susu, homofon <jp>ニュウ</jp>) dan <jp>学</jp> (belajar)."
+}

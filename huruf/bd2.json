@@ -1,0 +1,14 @@
+{
+  "label": ["Galeri seni"],
+  "gambar": "bd_kuda",
+  "pertanyaan": {
+    "teks": "男の人は美術館で、かべの 【馬】 のえを見ています。\n【馬】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "うま", "benar": true},
+    {"teks": "うし", "benar": false},
+    {"teks": "とり", "benar": false},
+    {"teks": "いぬ", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>男の人は美術館で、かべの 【馬】 のえを見ています。</jp>\nArtinya: \"Pria itu sedang melihat lukisan kuda di dinding galeri seni.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>うま</jp>: Merupakan cara baca kunyomi untuk <jp>馬</jp> yang artinya kuda, sesuai dengan gambar pria yang melihat lukisan kuda. Kanji <jp>馬</jp> (onyomi: <jp>バ</jp> / kunyomi: <jp>うま</jp>, artinya kuda, contoh: <jp>乗馬</jp> / berkuda).\n\nJawaban lain (sama-sama nama hewan):\n• <jp>うし</jp>: Berarti sapi, ditulis <jp>牛</jp>. Salah karena berbeda kanji dan hewan.\n• <jp>とり</jp>: Berarti burung, ditulis <jp>鳥</jp>. Salah karena bukan cara baca <jp>馬</jp>.\n• <jp>いぬ</jp>: Berarti anjing, ditulis <jp>犬</jp>. Salah karena berbeda kanji dan arti."
+}

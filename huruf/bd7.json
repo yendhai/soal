@@ -1,0 +1,13 @@
+{
+  "label": ["Galeri seni"],
+  "pertanyaan": {
+    "teks": "この美術館は月曜日が 【 】 なので、火曜日に行きます。"
+  },
+  "pilihan": [
+    {"teks": "休み", "benar": true},
+    {"teks": "仕事", "benar": false},
+    {"teks": "試合", "benar": false},
+    {"teks": "祭り", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>この美術館は月曜日が 【 】 なので、火曜日に行きます。</jp>\nArtinya: \"Karena galeri seni ini hari Senin [ ], (saya) akan pergi pada hari Selasa.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>休み</jp>: Dibaca <jp>やすみ</jp>, artinya libur atau tutup operasional. Cocok sebagai alasan pergi pada hari Selasa (<jp>火曜日に行きます</jp>). Kanji <jp>休</jp> (onyomi: <jp>キュウ</jp> / kunyomi: <jp>やす.む</jp>, artinya istirahat/libur, contoh: <jp>定休日</jp> / hari tutup rutin).\n\nJawaban lain (sama-sama kata benda jadwal/kegiatan):\n• <jp>仕事</jp>: Dibaca <jp>しごと</jp> (artinya pekerjaan). Salah karena subjeknya adalah galeri seni.\n• <jp>試合</jp>: Dibaca <jp>しあい</jp> (artinya pertandingan). Salah karena tidak cocok untuk jadwal tutup galeri seni.\n• <jp>祭り</jp>: Dibaca <jp>まつり</jp> (artinya festival). Salah karena tidak menjadi alasan galeri tutup pada hari Senin."
+}

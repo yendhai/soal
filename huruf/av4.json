@@ -1,0 +1,13 @@
+{
+  "label": ["Fuyu.冬"],
+  "pertanyaan": {
+    "teks": "今日はとても 【寒い】 ので、コートを着ます。\n【寒い】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "さむい", "benar": true},
+    {"teks": "あつい", "benar": false},
+    {"teks": "すずしい", "benar": false},
+    {"teks": "あたたかい", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>今日はとても 【寒い】 ので、コートを着ます。</jp>\nArtinya: \"Karena hari ini sangat dingin, (saya) memakai mantel.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>さむい</jp>: Merupakan cara baca kunyomi untuk <jp>寒い</jp> yang artinya dingin (untuk cuaca atau udara). Kanji <jp>寒</jp> (onyomi: <jp>カン</jp> / kunyomi: <jp>さむ.い</jp>, artinya dingin, contoh: <jp>寒気</jp> / hawa dingin).\n\nJawaban lain (sama-sama kata sifat suhu):\n• <jp>あつい</jp>: Berarti panas, ditulis dengan kanji <jp>暑い</jp> atau <jp>熱い</jp>. Salah karena berlawanan makna dengan <jp>寒い</jp>.\n• <jp>すずしい</jp>: Berarti sejuk, ditulis dengan kanji <jp>涼しい</jp>. Salah karena berbeda kanji dan tingkat suhu.\n• <jp>あたたかい</jp>: Berarti hangat, ditulis dengan kanji <jp>暖かい</jp> atau <jp>温かい</jp>. Salah karena bukan cara baca <jp>寒い</jp>."
+}
