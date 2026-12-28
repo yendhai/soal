@@ -1,0 +1,12 @@
+{
+  "label": "Fuyu.冬",
+  "situasi": "とても寒い冬の日、友達が家に遊びに来ました。温かいお茶を出したいです。友達に何と言いますか。",
+  "pertanyaan": "何と言いますか。",
+  "pilihan": [
+    { "teks": "寒かったでしょう。温かいお茶をください。", "gambar": "", "benar": false },
+    { "teks": "寒かったでしょう。温かいお茶をどうぞ。", "gambar": "", "benar": true },
+    { "teks": "寒かったでしょう。温かいお茶をいただいてもいいですか。", "gambar": "", "benar": false },
+    { "teks": "寒かったでしょう。温かいお茶をごちそうさまでした。", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>とても寒い冬の日、友達が家に遊びに来ました。温かいお茶を出したいです。友達に何と言いますか。</jp>\nArtinya: \"Pada hari musim dingin yang sangat dingin, teman datang bermain ke rumah Anda. Anda ingin menyajikan teh hangat. Apa yang akan Anda katakan kepada teman?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>寒かったでしょう。温かいお茶をどうぞ。</jp>\nArtinya: \"Pasti dingin, ya. (Silakan) teh hangatnya.\"\nArti pilihan: <jp>寒かったでしょう。温かいお茶をどうぞ。</jp> berarti \"Pasti dingin, ya. Silakan teh hangatnya.\". Kata <jp>どうぞ</jp> adalah ungkapan yang tepat untuk mempersilakan atau menyuguhkan makanan dan minuman kepada tamu.\n\nJawaban lain (sama-sama ungkapan sopan yang berkaitan dengan minuman):\n• <jp>寒かったでしょう。温かいお茶をください。</jp>: Artinya \"Pasti dingin, ya. Tolong berikan saya teh hangat.\". Pola <jp>をください</jp> digunakan untuk meminta, bukan menyuguhkan.\n• <jp>寒かったでしょう。温かいお茶をいただいてもいいですか。</jp>: Artinya \"Pasti dingin, ya. Bolehkah saya menerima teh hangat?\". Ungkapan ini dipakai oleh tamu saat meminta izin minum, bukan tuan rumah.\n• <jp>寒かったでしょう。温かいお茶をごちそうさまでした。</jp>: Artinya \"Pasti dingin, ya. Terima kasih atas jamuan teh hangatnya.\". Ungkapan <jp>ごちそうさまでした</jp> diucapkan setelah selesai makan atau minum."
+}

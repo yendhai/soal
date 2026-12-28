@@ -1,0 +1,11 @@
+{
+  "label": "Natsu.夏",
+  "pertanyaan": "冷蔵庫に冷たいスイカが（　　）。みんなで食べましょう。",
+  "pilihan": [
+    { "teks": "入れてみます", "gambar": "", "benar": false },
+    { "teks": "入れてあります", "gambar": "", "benar": true },
+    { "teks": "入れてしまいます", "gambar": "", "benar": false },
+    { "teks": "入れていきます", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>冷蔵庫に冷たいスイカが（　　）。みんなで食べましょう。</jp>\nArtinya: \"Di dalam kulkas, semangka dingin (...). Mari kita makan bersama.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>冷蔵庫に冷たいスイカが（入れてあります）。みんなで食べましょう。</jp>\nArtinya: \"Di dalam kulkas (sudah dimasukkan) semangka dingin. Mari kita makan bersama.\"\nArti pilihan: <jp>入れてあります</jp> berarti \"dalam keadaan sudah dimasukkan\". Pola [kata benda] + <jp>が</jp> + [kata kerja transitif bentuk <jp>て</jp>] + <jp>あります</jp> digunakan untuk menyatakan kondisi benda hasil tindakan sengaja yang sudah disiapkan sebelumnya.\n\nJawaban lain (sama-sama pola bantu setelah <jp>入れて</jp>):\n• <jp>入れてみます</jp>: Artinya \"mencoba memasukkan\". Tidak cocok dengan partikel <jp>が</jp> pada objek <jp>スイカ</jp> dan ajakan langsung untuk makan.\n• <jp>入れてしまいます</jp>: Artinya \"akan terlanjur/selesai memasukkan\". Tidak sesuai dengan struktur partikel <jp>が</jp> dan keadaan semangka yang sudah siap dimakan.\n• <jp>入れていきます</jp>: Artinya \"memasukkan lalu pergi\". Tidak cocok dengan partikel <jp>が</jp> maupun konteks mengajak makan bersama."
+}

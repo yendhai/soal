@@ -1,0 +1,11 @@
+{
+  "label": "Natsu.夏",
+  "pertanyaan": "今年の夏は（　　）、昼間は外を歩けません。",
+  "pilihan": [
+    { "teks": "暑すぎて", "gambar": "", "benar": true },
+    { "teks": "暑くなくて", "gambar": "", "benar": false },
+    { "teks": "暑くても", "gambar": "", "benar": false },
+    { "teks": "暑そうで", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>今年の夏は（　　）、昼間は外を歩けません。</jp>\nArtinya: \"Musim panas tahun ini (...), siang hari tidak bisa berjalan di luar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>今年の夏は（暑すぎて）、昼間は外を歩けません。</jp>\nArtinya: \"Musim panas tahun ini (terlalu panas sehingga) pada siang hari tidak bisa berjalan di luar.\"\nArti pilihan: <jp>暑すぎて</jp> berarti \"terlalu panas sehingga\". Pola [kata sifat <jp>い</jp> tanpa <jp>い</jp>] + <jp>すぎる</jp> (bentuk <jp>て</jp>: <jp>すぎて</jp>) menyatakan kadar yang berlebihan hingga menimbulkan akibat negatif.\n\nJawaban lain (sama-sama perubahan bentuk dari kata sifat <jp>暑い</jp>):\n• <jp>暑くなくて</jp>: Artinya \"tidak panas lalu\". Bentuk negatif ini bertentangan dengan klausa tidak bisa berjalan di luar.\n• <jp>暑くても</jp>: Artinya \"meskipun panas\". Menyatakan pertentangan konsesif, bukan sebab tidak bisa berjalan di luar.\n• <jp>暑そうで</jp>: Artinya \"kelihatannya panas lalu\". Menyatakan kesan visual, bukan tingkat panas ekstrem yang menjadi alasan langsung."
+}

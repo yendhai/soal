@@ -1,0 +1,11 @@
+{
+  "label": "Fuyu.冬",
+  "pertanyaan": "さっきまで雪が降っていましたが、今（　　）。",
+  "pilihan": [
+    { "teks": "やむつもりです", "gambar": "", "benar": false },
+    { "teks": "やむことがあります", "gambar": "", "benar": false },
+    { "teks": "やんだばかりです", "gambar": "", "benar": true },
+    { "teks": "やまないでください", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>さっきまで雪が降っていましたが、今（　　）。</jp>\nArtinya: \"Sampai tadi salju turun, tetapi sekarang (...).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>さっきまで雪が降っていましたが、今（やんだばかりです）。</jp>\nArtinya: \"Sampai tadi salju turun, tetapi sekarang (baru saja berhenti).\"\nArti pilihan: <jp>やんだばかりです</jp> berarti \"baru saja berhenti\". Pola [kata kerja bentuk <jp>た</jp>] + <jp>ばかりです</jp> digunakan untuk menyatakan kejadian yang baru saja berakhir, sangat cocok dengan <jp>さっきまで</jp> dan <jp>今</jp>.\n\nJawaban lain (sama-sama pola kalimat dengan kata kerja <jp>やむ</jp>):\n• <jp>やむつもりです</jp>: Artinya \"bermaksud berhenti\". Pola <jp>つもりです</jp> hanya dipakai untuk niat manusia, bukan fenomena alam seperti salju.\n• <jp>やむことがあります</jp>: Artinya \"kadang-kadang berhenti\". Menyatakan kebiasaan sesekali, tidak cocok dengan keterangan waktu spesifik <jp>今</jp>.\n• <jp>やまないでください</jp>: Artinya \"tolong jangan berhenti\". Kalimat larangan ini tidak logis untuk laporan kondisi cuaca."
+}

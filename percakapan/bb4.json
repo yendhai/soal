@@ -1,0 +1,11 @@
+{
+  "label": "Natsu.夏",
+  "pertanyaan": "今年の夏休みに海へ（　　）、新しい水着を買いました。",
+  "pilihan": [
+    { "teks": "行くのに", "gambar": "", "benar": false },
+    { "teks": "行くと", "gambar": "", "benar": false },
+    { "teks": "行ったので", "gambar": "", "benar": false },
+    { "teks": "行くために", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>今年の夏休みに海へ（　　）、新しい水着を買いました。</jp>\nArtinya: \"(...) ke pantai pada liburan musim panas tahun ini, saya membeli baju renang baru.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>今年の夏休みに海へ（行くために）、新しい水着を買いました。</jp>\nArtinya: \"(Untuk pergi) ke pantai pada liburan musim panas tahun ini, saya membeli baju renang baru.\"\nArti pilihan: <jp>行くために</jp> berarti \"untuk/demi pergi\". Pola [kata kerja bentuk kamus volisional] + <jp>ために</jp> digunakan untuk menyatakan tujuan yang jelas dari tindakan berikutnya.\n\nJawaban lain (sama-sama kata kerja <jp>行く</jp> dengan kata hubung klausa):\n• <jp>行くのに</jp>: Artinya \"padahal pergi\". Menyatakan pertentangan yang tidak terduga, tidak cocok dengan konteks persiapan liburan.\n• <jp>行くと</jp>: Artinya \"kalau pergi\". Pola syarat <jp>と</jp> menyatakan akibat otomatis, padahal membeli baju renang dilakukan sebelum berangkat.\n• <jp>行ったので</jp>: Artinya \"karena sudah pergi\". Bentuk lampau ini tidak logis untuk alasan membeli baju renang baru."
+}

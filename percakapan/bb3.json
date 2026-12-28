@@ -1,0 +1,11 @@
+{
+  "label": "Natsu.夏",
+  "pertanyaan": "日本の夏祭りで、初めて浴衣を着て（　　）。",
+  "pilihan": [
+    { "teks": "ありました", "gambar": "", "benar": false },
+    { "teks": "おきました", "gambar": "", "benar": false },
+    { "teks": "みました", "gambar": "", "benar": true },
+    { "teks": "きました", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>日本の夏祭りで、初めて浴衣を着て（　　）。</jp>\nArtinya: \"Di festival musim panas Jepang, untuk pertama kalinya saya (...) memakai yukata.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>日本の夏祭りで、初めて浴衣を着て（みました）。</jp>\nArtinya: \"Di festival musim panas Jepang, untuk pertama kalinya saya (mencoba) memakai yukata.\"\nArti pilihan: <jp>みました</jp> berarti \"mencoba melakukan\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>みる</jp> (bentuk lampau sopan: <jp>みました</jp>) sangat cocok digunakan dengan kata <jp>初めて</jp> untuk menyatakan pengalaman mencoba sesuatu.\n\nJawaban lain (sama-sama kata kerja bantu setelah bentuk <jp>て</jp>):\n• <jp>ありました</jp>: Artinya \"dalam keadaan sudah dilakukan\". Pola [bentuk <jp>て</jp>] + <jp>ある</jp> umumnya memakai partikel <jp>が</jp> untuk kondisi benda, tidak cocok dengan partikel <jp>を</jp> dan <jp>初めて</jp>.\n• <jp>おきました</jp>: Artinya \"sudah melakukan sebagai persiapan\". Pola [bentuk <jp>て</jp>] + <jp>おく</jp> menyatakan persiapan, bukan pengalaman pertama kali.\n• <jp>きました</jp>: Artinya \"pergi melakukan lalu kembali\". Pola [bentuk <jp>て</jp>] + <jp>くる</jp> menyatakan perpindahan atau perubahan bertahap, tidak sesuai dengan konteks mencoba yukata."
+}

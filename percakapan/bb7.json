@@ -1,0 +1,12 @@
+{
+  "label": "Natsu.夏",
+  "situasi": "夏の日、友達の部屋に遊びに来ました。部屋が少し暑いので、友達にエアコンをつけてほしいです。友達に何と言いますか。",
+  "pertanyaan": "何と言いますか。",
+  "pilihan": [
+    { "teks": "ちょっと暑いから、エアコンをつけてあげる？", "gambar": "", "benar": false },
+    { "teks": "ちょっと暑いから、エアコンをつけないでくれる？", "gambar": "", "benar": false },
+    { "teks": "ちょっと暑いから、エアコンをつけてくれる？", "gambar": "", "benar": true },
+    { "teks": "ちょっと暑いから、エアコンをつけなくてもいいよ。", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>夏の日、友達の部屋に遊びに来ました。部屋が少し暑いので、友達にエアコンをつけてほしいです。友達に何と言いますか。</jp>\nArtinya: \"Pada hari musim panas, Anda datang bermain ke kamar teman. Karena kamar agak panas, Anda ingin teman menyalakan AC. Apa yang akan Anda katakan kepada teman?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>ちょっと暑いから、エアコンをつけてくれる？</jp>\nArtinya: \"Karena agak panas, (maukah kamu menyalakan) AC?\"\nArti pilihan: <jp>ちょっと暑いから、エアコンをつけてくれる？</jp> berarti \"Karena agak panas, maukah kamu menyalakan AC untukku?\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>くれる？</jp> adalah bentuk akrab yang tepat untuk meminta bantuan kepada teman.\n\nJawaban lain (sama-sama kalimat kasual dengan kata kerja <jp>つける</jp>):\n• <jp>ちょっと暑いから、エアコンをつけてあげる？</jp>: Artinya \"Karena agak panas, mau aku nyalakan AC untukmu?\". Pola + <jp>あげる</jp> berarti pembicara yang menawarkan bantuan, bukan meminta teman.\n• <jp>ちょっと暑いから、エアコンをつけないでくれる？</jp>: Artinya \"Karena agak panas, tolong jangan menyalakan AC, ya?\". Bentuk negatif ini berlawanan dengan keinginan agar AC dinyalakan.\n• <jp>ちょっと暑いから、エアコンをつけなくてもいいよ。</jp>: Artinya \"Karena agak panas, kamu tidak perlu menyalakan AC, kok.\". Pola <jp>なくてもいい</jp> menyatakan tidak perlu, berlawanan dengan situasi."
+}

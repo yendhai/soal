@@ -1,0 +1,11 @@
+{
+  "label": "Fuyu.冬",
+  "pertanyaan": "冬の朝は道がこおっているので、とても（　　）。気をつけて歩いてください。",
+  "pilihan": [
+    { "teks": "すべりやすいです", "gambar": "", "benar": true },
+    { "teks": "すべりにくいです", "gambar": "", "benar": false },
+    { "teks": "すべりたいです", "gambar": "", "benar": false },
+    { "teks": "すべってはいけません", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>冬の朝は道がこおっているので、とても（　　）。気をつけて歩いてください。</jp>\nArtinya: \"Pada pagi musim dingin jalanan membeku, jadi sangat (...). Tolong berjalan dengan hati-hati.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>冬の朝は道がこおっているので、とても（すべりやすいです）。気をつけて歩いてください。</jp>\nArtinya: \"Pada pagi musim dingin jalanan membeku, jadi sangat (mudah terpeleset). Tolong berjalan dengan hati-hati.\"\nArti pilihan: <jp>すべりやすいです</jp> berarti \"mudah terpeleset\". Pola [kata kerja bentuk <jp>ます</jp> tanpa <jp>ます</jp>] + <jp>やすい</jp> menyatakan kecenderungan yang mudah terjadi, tepat dipasangkan dengan <jp>とても</jp> dan peringatan berhati-hati.\n\nJawaban lain (sama-sama pola akhiran dari kata kerja <jp>すべる</jp>):\n• <jp>すべりにくいです</jp>: Artinya \"sulit terpeleset\". Pola + <jp>にくい</jp> berlawanan dengan kondisi jalan yang membeku.\n• <jp>すべりたいです</jp>: Artinya \"ingin terpeleset\". Pola + <jp>たい</jp> menyatakan keinginan, tidak masuk akal dalam konteks peringatan.\n• <jp>すべってはいけません</jp>: Artinya \"tidak boleh terpeleset\". Pola larangan tidak dapat diterangkan oleh kata keterangan tingkat <jp>とても</jp>."
+}

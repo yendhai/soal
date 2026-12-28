@@ -1,0 +1,11 @@
+{
+  "label": "Fuyu.冬",
+  "pertanyaan": "部屋でヒーターをつけている（　　）、まだ少し寒いです。",
+  "pilihan": [
+    { "teks": "ので", "gambar": "", "benar": false },
+    { "teks": "のに", "gambar": "", "benar": true },
+    { "teks": "ために", "gambar": "", "benar": false },
+    { "teks": "なら", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>部屋でヒーターをつけている（　　）、まだ少し寒いです。</jp>\nArtinya: \"(...) menyalakan pemanas di kamar, masih agak dingin.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>部屋でヒーターをつけている（のに）、まだ少し寒いです。</jp>\nArtinya: \"(Padahal) pemanas di kamar sudah dinyalakan, masih agak dingin.\"\nArti pilihan: <jp>のに</jp> berarti \"padahal/meskipun\". Pola [bentuk biasa] + <jp>のに</jp> digunakan untuk menyatakan hasil yang bertentangan dengan harapan, cocok dengan rasa dingin walau pemanas sudah menyala.\n\nJawaban lain (sama-sama kata hubung antarklausa):\n• <jp>ので</jp>: Artinya \"karena\". Menyatakan sebab-akibat, tidak masuk akal jika menyalakan pemanas menjadi penyebab kamar dingin.\n• <jp>ために</jp>: Artinya \"demi/untuk\". Menyatakan tujuan, tidak sesuai dengan konteks pertentangan.\n• <jp>なら</jp>: Artinya \"kalau/jika\". Menyatakan syarat atau pengandaian, bukan fakta kontras yang sedang terjadi."
+}

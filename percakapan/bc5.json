@@ -1,0 +1,11 @@
+{
+  "label": "Fuyu.冬",
+  "pertanyaan": "外はとても寒いから、かぜをひかないように温かいコートを着た（　　）。",
+  "pilihan": [
+    { "teks": "ことがありますよ", "gambar": "", "benar": false },
+    { "teks": "つもりですよ", "gambar": "", "benar": false },
+    { "teks": "ばかりですよ", "gambar": "", "benar": false },
+    { "teks": "ほうがいいですよ", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>外はとても寒いから、かぜをひかないように温かいコートを着た（　　）。</jp>\nArtinya: \"Karena di luar sangat dingin, agar tidak masuk angin (...) memakai mantel hangat.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>外はとても寒いから、かぜをひかないように温かいコートを着た（ほうがいいですよ）。</jp>\nArtinya: \"Karena di luar sangat dingin, (sebaiknya) kamu memakai mantel hangat agar tidak masuk angin.\"\nArti pilihan: <jp>ほうがいいですよ</jp> berarti \"sebaiknya\". Pola [kata kerja bentuk <jp>た</jp>] + <jp>ほうがいいです</jp> digunakan untuk memberikan saran atau anjuran yang baik kepada lawan bicara.\n\nJawaban lain (sama-sama pola akhiran kalimat setelah kata kerja):\n• <jp>ことがありますよ</jp>: Artinya \"pernah melakukan\". Menyatakan pengalaman masa lalu, tidak cocok dengan kalimat saran.\n• <jp>つもりですよ</jp>: Artinya \"bermaksud melakukan\". Selain berbeda makna, pola <jp>つもり</jp> tidak dapat disambung setelah bentuk <jp>た</jp>.\n• <jp>ばかりですよ</jp>: Artinya \"baru saja melakukan\". Tidak sesuai dengan konteks memberi anjuran agar tidak masuk angin."
+}

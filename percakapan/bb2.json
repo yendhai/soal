@@ -1,0 +1,11 @@
+{
+  "label": "Natsu.夏",
+  "pertanyaan": "夏はすごくあついので、体に気をつけて水をたくさん飲む（　　）。",
+  "pilihan": [
+    { "teks": "ようにしました", "gambar": "", "benar": false },
+    { "teks": "ようにしてください", "gambar": "", "benar": true },
+    { "teks": "ようになりました", "gambar": "", "benar": false },
+    { "teks": "ようです", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>夏はすごくあついので、体に気をつけて水をたくさん飲む（　　）。</jp>\nArtinya: \"Karena musim panas sangat terik, jagalah kesehatan dan (...) minum banyak air.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>夏はすごくあついので、体に気をつけて水をたくさん飲む（ようにしてください）。</jp>\nArtinya: \"Karena musim panas sangat terik, jagalah kesehatan dan (usahakanlah untuk) minum banyak air.\"\nArti pilihan: <jp>ようにしてください</jp> berarti \"usahakanlah agar/untuk\". Pola [kata kerja bentuk kamus] + <jp>ようにしてください</jp> digunakan untuk memberikan saran atau imbauan kebiasaan kepada lawan bicara, selaras dengan ungkapan <jp>体に気をつけて</jp>.\n\nJawaban lain (sama-sama pola tata bahasa menggunakan <jp>よう</jp>):\n• <jp>ようにしました</jp>: Artinya \"telah berusaha agar\". Bentuk lampau ini menyatakan tindakan pembicara sendiri, tidak cocok dengan imbauan <jp>体に気をつけて</jp>.\n• <jp>ようになりました</jp>: Artinya \"menjadi bisa/terbiasa\". Menyatakan perubahan keadaan yang sudah terjadi, bukan saran.\n• <jp>ようです</jp>: Artinya \"sepertinya\". Menyatakan dugaan pembicara, tidak selaras dengan kalimat imbauan."
+}

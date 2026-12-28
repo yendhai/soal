@@ -1,0 +1,11 @@
+{
+  "label": "Natsu.夏",
+  "pertanyaan": "私はまだ一度も日本の花火大会を（　　）ことがありません。",
+  "pilihan": [
+    { "teks": "見た", "gambar": "", "benar": true },
+    { "teks": "見る", "gambar": "", "benar": false },
+    { "teks": "見ない", "gambar": "", "benar": false },
+    { "teks": "見て", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>私はまだ一度も日本の花火大会を（　　）ことがありません。</jp>\nArtinya: \"Saya masih belum pernah sekali pun (...) festival kembang api Jepang.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>私はまだ一度も日本の花火大会を（見た）ことがありません。</jp>\nArtinya: \"Saya belum pernah sekali pun (menonton) festival kembang api Jepang.\"\nArti pilihan: <jp>見た</jp> berarti \"telah melihat/menonton\". Untuk menyatakan pengalaman (pernah atau belum pernah), pola yang wajib digunakan adalah [kata kerja bentuk <jp>た</jp>] + <jp>ことがあります／ありません</jp>, apalagi disertai penegas <jp>まだ一度も</jp>.\n\nJawaban lain (sama-sama bentuk konjugasi dari kata kerja <jp>見る</jp>):\n• <jp>見る</jp>: Artinya \"melihat\". Bentuk kamus + <jp>ことがある</jp> berarti \"kadang-kadang\", tidak bisa dipasangkan dengan <jp>まだ一度も～ありません</jp>.\n• <jp>見ない</jp>: Artinya \"tidak melihat\". Bentuk negatif tidak dipakai di depan <jp>ことがありません</jp> untuk menyatakan belum pernah.\n• <jp>見て</jp>: Artinya \"melihat lalu...\". Bentuk <jp>て</jp> tidak dapat disambungkan secara langsung ke <jp>ことがありません</jp>."
+}

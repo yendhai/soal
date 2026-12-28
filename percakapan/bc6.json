@@ -1,0 +1,11 @@
+{
+  "label": "Fuyu.冬",
+  "pertanyaan": "空に暗い雲がたくさん出ています。今夜は雪が（　　）。",
+  "pilihan": [
+    { "teks": "降りそうです", "gambar": "", "benar": true },
+    { "teks": "降ったそうです", "gambar": "", "benar": false },
+    { "teks": "降りすぎました", "gambar": "", "benar": false },
+    { "teks": "降り終わりました", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>空に暗い雲がたくさん出ています。今夜は雪が（　　）。</jp>\nArtinya: \"Banyak awan gelap muncul di langit. Malam ini salju (...).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>空に暗い雲がたくさん出ています。今夜は雪が（降りそうです）。</jp>\nArtinya: \"Banyak awan gelap muncul di langit. Malam ini salju (kelihatannya akan turun).\"\nArti pilihan: <jp>降りそうです</jp> berarti \"kelihatannya akan turun\". Pola [kata kerja bentuk <jp>ます</jp> tanpa <jp>ます</jp>] + <jp>そうです</jp> digunakan untuk menyatakan perkiraan berdasarkan pengamatan langsung, yaitu banyaknya awan gelap di langit.\n\nJawaban lain (sama-sama pola kalimat dengan kata kerja <jp>降る</jp>):\n• <jp>降ったそうです</jp>: Artinya \"katanya sudah turun\". Bentuk lampau dan desas-desus ini bertentangan dengan pengamatan langsung serta keterangan waktu <jp>今夜</jp>.\n• <jp>降りすぎました</jp>: Artinya \"sudah turun terlalu banyak\". Bentuk lampau ini tidak cocok dengan perkiraan untuk nanti malam.\n• <jp>降り終わりました</jp>: Artinya \"sudah selesai turun\". Bentuk lampau ini bertentangan dengan tanda awan gelap yang menandakan salju akan turun."
+}

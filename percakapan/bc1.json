@@ -1,0 +1,11 @@
+{
+  "label": "Fuyu.冬",
+  "pertanyaan": "今日は雪が降ってとても寒いので、厚いセーターを（　　）。",
+  "pilihan": [
+    { "teks": "着なくてもいいです", "gambar": "", "benar": false },
+    { "teks": "着てはいけません", "gambar": "", "benar": false },
+    { "teks": "着ないでください", "gambar": "", "benar": false },
+    { "teks": "着なければなりません", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>今日は雪が降ってとても寒いので、厚いセーターを（　　）。</jp>\nArtinya: \"Karena hari ini turun salju dan sangat dingin, (...) sweter tebal.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>今日は雪が降ってとても寒いので、厚いセーターを（着なければなりません）。</jp>\nArtinya: \"Karena hari ini turun salju dan sangat dingin, saya (harus memakai) sweter tebal.\"\nArti pilihan: <jp>着なければなりません</jp> berarti \"harus memakai\". Pola [kata kerja bentuk <jp>ない</jp> tanpa <jp>い</jp>] + <jp>ければなりません</jp> digunakan untuk menyatakan keharusan, cocok dengan kondisi cuaca bersalju yang sangat dingin.\n\nJawaban lain (sama-sama pola aturan/izin dengan kata kerja <jp>着る</jp>):\n• <jp>着なくてもいいです</jp>: Artinya \"tidak perlu memakai\". Menyatakan tidak ada keharusan, bertentangan dengan cuaca sangat dingin.\n• <jp>着てはいけません</jp>: Artinya \"tidak boleh memakai\". Menyatakan larangan, berlawanan dengan konteks.\n• <jp>着ないでください</jp>: Artinya \"tolong jangan memakai\". Kalimat larangan kepada lawan bicara yang bertentangan dengan kebutuhan menghangatkan diri."
+}
