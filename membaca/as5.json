@@ -1,0 +1,21 @@
+{
+  "label": "Hotel",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "初めてカプセルホテルに泊まってみて",
+    "isi": "先週、東京へ出張に行ったとき、駅の近くにあるカプセルホテルに初めて泊まりました。\n泊まる前は、中がとてもせまくてよく眠れないのではないかと心配していました。\nでも、実際に入ってみると、中にコンセントやWi-Fi、小さなテレビもあって、思っていたより快適でした。\nそれに、普通のホテルより宿泊料金がずっと安く、シャワールームもきれいで広かったです。\nただ、寝る場所に鍵がかからないので、大きなスーツケースは別のロッカーに預けなければならず、少し面倒だと感じました。\nまた、夜中に周りの人の音が少し聞こえることもありましたが、フロントで無料の耳栓をもらえたので助かりました。\n次の日も駅まで歩いて3分だったので、朝の移動がとても楽でした。\n安く1泊だけしたいときにはとても便利なので、また利用したいと思います。"
+  },
+  "pertanyaan": { "teks": "書いた人が、カプセルホテルについて「少し面倒だ」と感じたことは何ですか。" },
+  "pilihan": [
+    { "teks": "フロントで耳栓をもらうこと", "benar": false },
+    { "teks": "大きなスーツケースをロッカーに預けること", "benar": true },
+    { "teks": "シャワールームまで歩いて行くこと", "benar": false },
+    { "teks": "カプセルの中でWi-Fiをつなぐこと", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Pengalaman Pertama Menginap di Hotel Kapsul",
+    "isi": "Minggu lalu, saat pergi dinas ke Tokyo, saya menginap untuk pertama kalinya di hotel kapsul dekat stasiun.\nSebelum menginap, saya khawatir bagian dalamnya sangat sempit sehingga tidak bisa tidur nyenyak.\nNamun, setelah benar-benar masuk, di dalamnya ada stopkontak, Wi-Fi, dan TV kecil, sehingga lebih nyaman dari yang saya bayangkan.\nSelain itu, biaya menginapnya jauh lebih murah dibandingkan hotel biasa, dan ruang showernya juga bersih serta luas.\nHanya saja, karena tempat tidur tidak bisa dikunci, koper besar harus dititipkan di loker terpisah, dan saya merasa hal itu sedikit merepotkan.\nSelain itu, terkadang suara orang sekitar sedikit terdengar tengah malam, tetapi saya terbantu karena mendapat penyumbat telinga gratis di resepsionis.\nKeesokan harinya pun hanya 3 menit jalan kaki ke stasiun, jadi perjalanan pagi sangat mudah.\nKarena sangat praktis saat ingin menginap 1 malam dengan murah, saya ingin menggunakannya lagi."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>書いた人が、カプセルホテルについて「少し面倒だ」と感じたことは何ですか。</jp>\nArtinya: \"Hal apa tentang hotel kapsul yang dirasa 'sedikit merepotkan' oleh penulis?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>大きなスーツケースをロッカーに預けること</jp>\nArtinya: \"Menitipkan koper besar di loker.\"\nDi dalam teks tertulis <jp>ただ、寝る場所に鍵がかからないので、大きなスーツケースは別のロッカーに預けなければならず、少し面倒だと感じました。</jp> (\"Hanya saja, karena tempat tidur tidak bisa dikunci, koper besar harus dititipkan di loker terpisah, dan saya merasa hal itu sedikit merepotkan.\").\n\nJawaban lain:\n• <jp>フロントで耳栓をもらうこと</jp> : Artinya \"Meminta penyumbat telinga di resepsionis.\"\n• <jp>シャワールームまで歩いて行くこと</jp> : Artinya \"Berjalan kaki menuju ruang shower.\"\n• <jp>カプセルの中でWi-Fiをつなぐこと</jp> : Artinya \"Menyambungkan Wi-Fi di dalam kapsul.\""
+}

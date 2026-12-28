@@ -1,0 +1,27 @@
+{
+  "label": "Hotel",
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "9月1日（月）",
+    "kepada": "タナカ様",
+    "judul": "ご予約の確認（9月10日チェックイン）",
+    "isi": "このたびは、グランドホテル駅前をご予約いただき、誠にありがとうございます。\nご予約の内容は、9月10日（水）から2泊、シングル・禁煙のお部屋1室です。\nチェックインは15時から、チェックアウトは11時までとなっております。\nもし到着が20時を過ぎる場合は、必ず事前にお電話でご連絡ください。\nご宿泊料金は2泊で合計18,000円です。チェックインの際にフロントでお支払いください。\nキャンセル料は、宿泊の3日前までは無料ですが、2日前から前日までは料金の50％がかかります。\nまた、当日のキャンセルやご連絡がない場合は、料金の100％をいただきます。\nそれでは、当日のお越しを心よりお待ちしております。",
+    "dari": "グランドホテル駅前 予約係"
+  },
+  "pertanyaan": { "teks": "タナカさんが9月8日に予約をキャンセルすると、キャンセル料はいくらですか。" },
+  "pilihan": [
+    { "teks": "無料", "benar": false },
+    { "teks": "4,500円", "benar": false },
+    { "teks": "9,000円", "benar": true },
+    { "teks": "18,000円", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "1 September (Senin)",
+    "kepada": "Yth. Sdr. Tanaka",
+    "judul": "Konfirmasi Reservasi (Check-in 10 September)",
+    "isi": "Terima kasih banyak telah melakukan reservasi di Grand Hotel Depan Stasiun.\nRincian reservasi Anda adalah 1 kamar single bebas rokok untuk 2 malam mulai 10 September (Rabu).\nCheck-in mulai pukul 15.00 dan check-out paling lambat pukul 11.00.\nJika kedatangan Anda melewati pukul 20.00, pastikan untuk menghubungi kami melalui telepon sebelumnya.\nBiaya menginap total untuk 2 malam adalah 18.000 yen. Silakan bayar di resepsionis saat check-in.\nBiaya pembatalan gratis hingga 3 hari sebelum menginap, tetapi mulai 2 hari sebelum hingga 1 hari sebelumnya dikenakan 50% dari tarif.\nSelain itu, untuk pembatalan pada hari-H atau tanpa pemberitahuan, akan dikenakan 100% dari tarif.\nKalau begitu, kami menantikan kedatangan Anda dengan sepenuh hati.",
+    "dari": "Bagian Reservasi, Grand Hotel Depan Stasiun"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>タナカさんが9月8日に予約をキャンセルすると、キャンセル料はいくらですか。</jp>\nArtinya: \"Jika Tanaka membatalkan reservasi pada 8 September, berapa biaya pembatalannya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>9,000円</jp>\nArtinya: \"9.000 yen.\"\nTanggal check-in adalah <jp>9月10日</jp>, sehingga 8 September adalah 2 hari sebelumnya (<jp>2日前</jp>). Sesuai aturan <jp>2日前から前日までは料金の50％がかかります。</jp>, biaya pembatalannya adalah 50% dari <jp>18,000円</jp>, yaitu 9.000 yen.\n\nJawaban lain:\n• <jp>無料</jp> : Artinya \"Gratis.\"\n• <jp>4,500円</jp> : Artinya \"4.500 yen.\"\n• <jp>18,000円</jp> : Artinya \"18.000 yen.\""
+}

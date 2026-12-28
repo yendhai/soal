@@ -1,0 +1,21 @@
+{
+  "label": "Hotel",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "ホテルのカードキーの使い方",
+    "isi": "日本のビジネスホテルでは、鍵の代わりにカードキーを使うところが多いです。\n部屋に入るときは、ドアの読み取り部分にカードキーを当てて、緑色のランプがついたらドアを開けます。\n部屋に入ったら、ドアの横にある差し込み口にカードを入れてください。\nカードを入れると、部屋の電気やエアコン、テレビが使えるようになります。\nただし、冷蔵庫だけは、カードを入れなくてもずっと動いています。\n部屋を出るときにカードを抜くと、約1分後に部屋の電気が自動で消えます。\nドアは閉めると自動で鍵がかかるオートロックなので、少し外に出るときもカードを忘れないようにしてください。\nチェックアウトのとき、追加の支払いがなければ、1階エレベーター横の返却箱にカードを入れるだけで終わります。"
+  },
+  "pertanyaan": { "teks": "カードキーを差し込み口に入れなくても、部屋の中で動くものは何ですか。" },
+  "pilihan": [
+    { "teks": "部屋の電気", "benar": false },
+    { "teks": "エアコン", "benar": false },
+    { "teks": "テレビ", "benar": false },
+    { "teks": "冷蔵庫", "benar": true }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Cara Menggunakan Kartu Kunci Hotel",
+    "isi": "Di hotel bisnis Jepang, banyak tempat yang menggunakan kartu kunci sebagai pengganti kunci biasa.\nSaat masuk kamar, tempelkan kartu kunci pada bagian pemindai di pintu, lalu buka pintu setelah lampu hijau menyala.\nSetelah masuk ke kamar, masukkan kartu ke dalam slot yang ada di samping pintu.\nSetelah kartu dimasukkan, lampu kamar, AC, dan televisi akan dapat digunakan.\nNamun, khusus kulkas tetap menyala terus meskipun kartu tidak dimasukkan.\nSaat keluar kamar dan mencabut kartu, lampu kamar akan padam otomatis sekitar 1 menit kemudian.\nKarena pintu menggunakan kunci otomatis saat ditutup, jangan lupa membawa kartu meskipun hanya keluar sebentar.\nSaat check-out, jika tidak ada pembayaran tambahan, cukup masukkan kartu ke kotak pengembalian di samping lift lantai 1 dan selesai."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>カードキーを差し込み口に入れなくても、部屋の中で動くものは何ですか。</jp>\nArtinya: \"Apa benda di dalam kamar yang tetap menyala meskipun kartu kunci tidak dimasukkan ke dalam slot?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>冷蔵庫</jp>\nArtinya: \"Kulkas.\"\nDi dalam teks tertulis <jp>ただし、冷蔵庫だけは、カードを入れなくてもずっと動いています。</jp> (\"Namun, khusus kulkas tetap menyala terus meskipun kartu tidak dimasukkan.\"). Lampu kamar, AC, dan televisi baru menyala setelah kartu dimasukkan.\n\nJawaban lain:\n• <jp>部屋の電気</jp> : Artinya \"Lampu kamar.\"\n• <jp>エアコン</jp> : Artinya \"AC.\"\n• <jp>テレビ</jp> : Artinya \"Televisi.\""
+}

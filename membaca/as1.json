@@ -1,0 +1,25 @@
+{
+  "label": "Hotel",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "水道工事にともなう断水のお知らせ",
+    "isi": "いつもさくらホテルをご利用いただき、ありがとうございます。\n建物の点検と水道工事のため、7月15日（火）の11時から15時まで、3階から8階の客室の水道が使えません。\nこの時間中は、お部屋のシャワーやトイレ、洗面台の水が出なくなります。\n1階ロビーのトイレは、工事中も通常通りご利用いただけます。\nまた、フロントで無料のペットボトルの水を配っていますので、ご自由にお取りください。\nただし、2階の大浴場は、点検のあとの清掃があるため、16時まで使えません。\nお客様には大変ご迷惑をおかけしますが、ご理解とご協力をお願いいたします。",
+    "dari": "さくらホテル 支配人",
+    "catatan": "※工事の状況によって、終了時間が少し前後する場合があります。"
+  },
+  "pertanyaan": { "teks": "7月15日（火）の15時30分に、このホテルで使えない場所はどこですか。" },
+  "pilihan": [
+    { "teks": "1階ロビーのトイレ", "benar": false },
+    { "teks": "2階の大浴場", "benar": true },
+    { "teks": "3階の客室の水道", "benar": false },
+    { "teks": "8階の客室のシャワー", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Pemadaman Air Sehubungan dengan Perbaikan Pipa Air",
+    "isi": "Terima kasih selalu menggunakan Hotel Sakura.\nKarena pemeriksaan gedung dan perbaikan pipa air, pada hari Selasa, 15 Juli pukul 11.00 hingga 15.00, air di kamar tamu lantai 3 sampai lantai 8 tidak dapat digunakan.\nSelama jam tersebut, air pada shower, toilet, dan wastafel di kamar tidak akan mengalir.\nToilet di lobi lantai 1 tetap dapat digunakan seperti biasa selama perbaikan berlangsung.\nSelain itu, air minum kemasan gratis dibagikan di resepsionis, silakan ambil dengan bebas.\nNamun, pemandian umum di lantai 2 tidak dapat digunakan hingga pukul 16.00 karena ada pembersihan setelah pemeriksaan.\nKami mohon maaf sebesar-besarnya atas ketidaknyamanan ini, dan terima kasih atas pengertian serta kerja sama Anda.",
+    "dari": "Manajer Hotel Sakura",
+    "catatan": "※Tergantung situasi perbaikan, waktu selesai dapat maju atau mundur sedikit."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>7月15日（火）の15時30分に、このホテルで使えない場所はどこですか。</jp>\nArtinya: \"Di manakah tempat di hotel ini yang tidak bisa digunakan pada hari Selasa, 15 Juli pukul 15.30?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>2階の大浴場</jp>\nArtinya: \"Pemandian umum di lantai 2.\"\nPerbaikan pipa air kamar tamu selesai pukul 15.00 (<jp>11時から15時まで</jp>), namun untuk pemandian umum tertulis pengecualian <jp>ただし、2階の大浴場は、点検のあとの清掃があるため、16時まで使えません。</jp> sehingga pada pukul 15.30 masih belum bisa digunakan.\n\nJawaban lain:\n• <jp>1階ロビーのトイレ</jp> : Artinya \"Toilet di lobi lantai 1.\"\n• <jp>3階の客室の水道</jp> : Artinya \"Air kamar tamu lantai 3.\"\n• <jp>8階の客室のシャワー</jp> : Artinya \"Shower kamar tamu lantai 8.\""
+}

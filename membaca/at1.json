@@ -1,0 +1,41 @@
+{
+  "label": "Rumah Sakit",
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "みらい病院 診療時間のご案内",
+    "tabel": {
+      "kepala": ["診療科", "午前（9:00〜12:00）", "午後（14:00〜17:00）", "休診日"],
+      "baris": [
+        ["内科", "月〜土", "月・火・水・金", "日・祝日"],
+        ["小児科", "月〜土", "月・水・金", "日・祝日"],
+        ["皮膚科", "月・火・木・金", "火・木", "水・土・日・祝日"],
+        ["眼科", "月・水・金・土", "月・金", "火・木・日・祝日"]
+      ]
+    },
+    "catatan": "※初めて受診する方（初診）の受付は、午前は11:30まで、午後は16:30までです。\n※土曜日は、すべての科で午後の診療はありません。",
+    "isi": "各診療科の診療時間と休診日です。曜日によって午後の診療がない科があります。"
+  },
+  "pertanyaan": { "teks": "木曜日の15時に受診できる科は、どれですか。" },
+  "pilihan": [
+    { "teks": "内科", "benar": false },
+    { "teks": "小児科", "benar": false },
+    { "teks": "皮膚科", "benar": true },
+    { "teks": "眼科", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Informasi Jam Praktik Rumah Sakit Mirai",
+    "tabel": {
+      "kepala": ["Poliklinik", "Pagi (09.00–12.00)", "Siang (14.00–17.00)", "Hari Tutup"],
+      "baris": [
+        ["Penyakit Dalam", "Senin–Sabtu", "Senin, Selasa, Rabu, Jumat", "Minggu & hari libur"],
+        ["Anak", "Senin–Sabtu", "Senin, Rabu, Jumat", "Minggu & hari libur"],
+        ["Kulit", "Senin, Selasa, Kamis, Jumat", "Selasa, Kamis", "Rabu, Sabtu, Minggu, hari libur"],
+        ["Mata", "Senin, Rabu, Jumat, Sabtu", "Senin, Jumat", "Selasa, Kamis, Minggu, hari libur"]
+      ]
+    },
+    "catatan": "※Pendaftaran bagi pasien baru (kunjungan pertama) dibuka hingga 11.30 untuk pagi dan 16.30 untuk siang.\n※Pada hari Sabtu, tidak ada praktik siang untuk semua poliklinik.",
+    "isi": "Ini adalah jam praktik dan hari tutup masing-masing poliklinik. Tergantung harinya, ada poliklinik yang tidak membuka praktik siang."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>木曜日の15時に受診できる科は、どれですか。</jp>\nArtinya: \"Poliklinik manakah yang dapat dikunjungi untuk berobat pada hari Kamis pukul 15.00?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>皮膚科</jp>\nArtinya: \"Poli Kulit.\"\nPukul 15.00 termasuk jam <jp>午後（14:00〜17:00）</jp>. Pada kolom praktik siang, satu-satunya poliklinik yang buka pada hari Kamis (<jp>木</jp>) adalah <jp>皮膚科</jp> (<jp>火・木</jp>).\n\nJawaban lain:\n• <jp>内科</jp> : Artinya \"Poli Penyakit Dalam.\"\n• <jp>小児科</jp> : Artinya \"Poli Anak.\"\n• <jp>眼科</jp> : Artinya \"Poli Mata.\""
+}

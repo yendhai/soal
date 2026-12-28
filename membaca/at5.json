@@ -1,0 +1,21 @@
+{
+  "label": "Rumah Sakit",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "「お薬手帳」の大切な役割",
+    "isi": "日本の薬局で薬をもらうと、「お薬手帳」という小さなノートに、薬の名前や飲み方が書かれたシールを貼ってくれます。\nこの手帳を持っていれば、これまで自分がどんな薬を飲んできたか、先生や薬剤師にすぐ伝えることができます。\nたとえば、別々の病院に通っているときでも、同じ薬を重ねて出されたり、飲み合わせが悪い薬をもらったりするのを防げます。\nまた、地震などの大きな災害が起きたときも、普段飲んでいる薬がすぐわかるのでとても役に立ちます。\nお薬手帳は薬局で無料でもらうことができ、最近ではスマートフォンのアプリを使う人も増えています。\nなお、薬局へ行くときに手帳を忘れると、薬局での料金が少し高くなることがあります。\n病院ごとに手帳を分けると管理しにくくなるため、1冊にまとめて使うのがおすすめです。\n病院や薬局へ行くときは、健康保険証と一緒に、いつもお薬手帳を持って行くようにしましょう。"
+  },
+  "pertanyaan": { "teks": "薬局へ行くときに「お薬手帳」を忘れると、どうなることがありますか。" },
+  "pilihan": [
+    { "teks": "薬局で薬をもらえなくなる", "benar": false },
+    { "teks": "薬局での料金が少し高くなることがある", "benar": true },
+    { "teks": "新しい手帳をお金を払って買わなければならない", "benar": false },
+    { "teks": "病院で診察を受けられなくなる", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Peran Penting \"Buku Catatan Obat\"",
+    "isi": "Ketika menerima obat di apotek di Jepang, petugas akan menempelkan stiker bertuliskan nama obat dan cara minumnya pada buku kecil bernama \"Buku Catatan Obat\".\nJika memiliki buku ini, Anda dapat langsung memberi tahu dokter dan apoteker obat apa saja yang selama ini pernah diminum.\nMisalnya, meskipun berobat ke beberapa rumah sakit berbeda, hal ini dapat mencegah pemberian obat yang sama secara ganda atau obat yang tidak cocok diminum bersamaan.\nSelain itu, saat terjadi bencana besar seperti gempa bumi, buku ini sangat berguna karena obat yang biasa diminum dapat segera diketahui.\nBuku Catatan Obat bisa didapatkan secara gratis di apotek, dan akhir-akhir ini makin banyak juga orang yang menggunakan aplikasi ponsel pintar.\nSebagai informasi, jika lupa membawa buku ini saat pergi ke apotek, biaya di apotek terkadang menjadi sedikit lebih mahal.\nKarena sulit dikelola jika memisahkan buku untuk setiap rumah sakit, disarankan menggunakan 1 buku saja untuk semuanya.\nSaat pergi ke rumah sakit atau apotek, biasakan selalu membawa Buku Catatan Obat bersama kartu asuransi kesehatan."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>薬局へ行くときに「お薬手帳」を忘れると、どうなることがありますか。</jp>\nArtinya: \"Apa yang bisa terjadi jika lupa membawa 'Buku Catatan Obat' saat pergi ke apotek?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>薬局での料金が少し高くなることがある</jp>\nArtinya: \"Biaya di apotek terkadang menjadi sedikit lebih mahal.\"\nDi dalam teks tertulis <jp>なお、薬局へ行くときに手帳を忘れると、薬局での料金が少し高くなることがあります。</jp> (\"Sebagai informasi, jika lupa membawa buku ini saat pergi ke apotek, biaya di apotek terkadang menjadi sedikit lebih mahal.\").\n\nJawaban lain:\n• <jp>薬局で薬をもらえなくなる</jp> : Artinya \"Tidak bisa mendapatkan obat di apotek.\"\n• <jp>新しい手帳をお金を払って買わなければならない</jp> : Artinya \"Harus membayar uang untuk membeli buku baru.\"\n• <jp>病院で診察を受けられなくなる</jp> : Artinya \"Tidak bisa menerima pemeriksaan di rumah sakit.\""
+}

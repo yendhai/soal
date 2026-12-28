@@ -1,0 +1,41 @@
+{
+  "label": "Hotel",
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "ホテル内施設のご案内",
+    "tabel": {
+      "kepala": ["施設", "利用時間", "宿泊客の料金", "一般の料金"],
+      "baris": [
+        ["朝食レストラン", "6:30〜9:30", "1,200円", "1,800円"],
+        ["大浴場", "15:00〜24:00", "無料", "800円"],
+        ["フィットネスジム", "7:00〜22:00", "500円", "1,500円"],
+        ["駐車場（1泊）", "24時間", "1,000円", "2,000円"]
+      ]
+    },
+    "catatan": "※朝食レストランは、前日の20時までにフロントでチケットを買うと、宿泊客は1,000円になります。\n※小学生以下の子どもは、朝食が半額です（前日割引は使えません）。",
+    "isi": "ホテル内の施設の利用時間と料金です。ホテルに泊まっているお客様は、一般のお客様より安く利用できます。"
+  },
+  "pertanyaan": { "teks": "ホテルに泊まっている大人1人が、前日の18時にフロントで朝食のチケットを買って、当日にジムも1回使うと、料金は全部でいくらですか。" },
+  "pilihan": [
+    { "teks": "1,500円", "benar": true },
+    { "teks": "1,700円", "benar": false },
+    { "teks": "2,300円", "benar": false },
+    { "teks": "2,500円", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Informasi Fasilitas di Dalam Hotel",
+    "tabel": {
+      "kepala": ["Fasilitas", "Jam Operasional", "Tarif Tamu Menginap", "Tarif Umum"],
+      "baris": [
+        ["Restoran Sarapan", "06.30–09.30", "1.200 yen", "1.800 yen"],
+        ["Pemandian Umum", "15.00–24.00", "Gratis", "800 yen"],
+        ["Pusat Kebugaran (Gym)", "07.00–22.00", "500 yen", "1.500 yen"],
+        ["Tempat Parkir (1 malam)", "24 jam", "1.000 yen", "2.000 yen"]
+      ]
+    },
+    "catatan": "※Untuk restoran sarapan, jika membeli tiket di resepsionis sebelum pukul 20.00 sehari sebelumnya, tarif bagi tamu menginap menjadi 1.000 yen.\n※Anak-anak usia SD ke bawah dikenakan setengah harga untuk sarapan (diskon pembelian sehari sebelumnya tidak berlaku).",
+    "isi": "Ini adalah jam operasional dan tarif fasilitas di dalam hotel. Tamu yang menginap di hotel dapat menggunakannya lebih murah dibandingkan pengunjung umum."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>ホテルに泊まっている大人1人が、前日の18時にフロントで朝食のチケットを買って、当日にジムも1回使うと、料金は全部でいくらですか。</jp>\nArtinya: \"Jika 1 orang dewasa yang menginap di hotel membeli tiket sarapan di resepsionis pada pukul 18.00 sehari sebelumnya, lalu menggunakan gym 1 kali pada hari tersebut, berapa total biayanya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>1,500円</jp>\nArtinya: \"1.500 yen.\"\nKarena membeli tiket sarapan pukul 18.00 sehari sebelumnya (sebelum pukul 20.00), sesuai catatan <jp>前日の20時までにフロントでチケットを買うと、宿泊客は1,000円になります。</jp>, harga sarapan menjadi 1.000 yen. Ditambah tarif <jp>フィットネスジム</jp> untuk tamu menginap sebesar <jp>500円</jp>, totalnya 1.000 yen + 500 yen = 1.500 yen.\n\nJawaban lain:\n• <jp>1,700円</jp> : Artinya \"1.700 yen.\"\n• <jp>2,300円</jp> : Artinya \"2.300 yen.\"\n• <jp>2,500円</jp> : Artinya \"2.500 yen.\""
+}

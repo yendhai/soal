@@ -1,0 +1,23 @@
+{
+  "label": "Rumah Sakit",
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "2月18日（水）",
+    "judul": "初めて日本の病院へ行った日記",
+    "isi": "今朝起きたら、のどが痛くて熱が38度2分もあったので、会社に連絡して休むことにした。\n最初は家で寝ていようと思ったが、寮の友達にすすめられて、駅前のクリニックへ行った。\nクリニックは9時に開くので、8時45分に着いたが、もうたくさんの人が並んでいた。\n日本語で自分の症状をうまく説明できるか心配だったので、行く前にスマートフォンのメモに症状を書いておいた。\n先生はそのメモを見ながら、ゆっくりわかりやすい言葉で話してくれて、とても安心した。\n診察が終わったあと、クリニックの隣にある薬局で、5日分の薬をもらった。\n薬局の人から、この薬は毎日3回、食事のあとに飲むように説明された。\nこれから薬を飲んで、今日は1日中ゆっくり休もうと思う。"
+  },
+  "pertanyaan": { "teks": "「私」は、日本語で症状を説明するのが心配だったので、何をしましたか。" },
+  "pilihan": [
+    { "teks": "寮の友達に病院へ一緒に行ってもらった", "benar": false },
+    { "teks": "行く前にスマートフォンのメモに症状を書いておいた", "benar": true },
+    { "teks": "クリニックが開く1時間前に並んだ", "benar": false },
+    { "teks": "薬局の人に先生へ伝えてもらった", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "18 Februari (Rabu)",
+    "judul": "Buku Harian Pertama Kali Pergi ke Rumah Sakit di Jepang",
+    "isi": "Ketika bangun pagi ini, tenggorokan saya sakit dan demam mencapai 38,2 derajat, jadi saya menghubungi perusahaan untuk izin libur.\nAwalnya saya ingin tidur saja di rumah, tetapi atas saran teman asrama, saya pergi ke klinik depan stasiun.\nKarena klinik buka pukul 09.00, saya tiba pukul 08.45, namun sudah banyak orang yang mengantre.\nKarena khawatir apakah bisa menjelaskan gejala saya dengan baik dalam bahasa Jepang, sebelum berangkat saya menuliskan gejala di catatan ponsel pintar.\nDokter berbicara pelan dengan kata-kata yang mudah dipahami sambil melihat catatan itu, sehingga saya merasa sangat lega.\nSetelah pemeriksaan selesai, saya mengambil obat untuk 5 hari di apotek yang berada di sebelah klinik.\nPetugas apotek menjelaskan bahwa obat ini harus diminum 3 kali setiap hari sesudah makan.\nSekarang saya akan minum obat dan berniat beristirahat dengan tenang seharian ini."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「私」は、日本語で症状を説明するのが心配だったので、何をしましたか。</jp>\nArtinya: \"Karena khawatir menjelaskan gejala dalam bahasa Jepang, apa yang dilakukan 'saya'?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>行く前にスマートフォンのメモに症状を書いておいた</jp>\nArtinya: \"Menuliskan gejala di catatan ponsel pintar sebelum berangkat.\"\nDi dalam buku harian tertulis <jp>日本語で自分の症状をうまく説明できるか心配だったので、行く前にスマートフォンのメモに症状を書いておいた。</jp> (\"Karena khawatir apakah bisa menjelaskan gejala saya dengan baik dalam bahasa Jepang, sebelum berangkat saya menuliskan gejala di catatan ponsel pintar.\").\n\nJawaban lain:\n• <jp>寮の友達に病院へ一緒に行ってもらった</jp> : Artinya \"Meminta teman asrama ikut pergi ke rumah sakit bersama.\"\n• <jp>クリニックが開く1時間前に並んだ</jp> : Artinya \"Mengantre 1 jam sebelum klinik buka.\"\n• <jp>薬局の人に先生へ伝えてもらった</jp> : Artinya \"Meminta petugas apotek menyampaikan kepada dokter.\""
+}

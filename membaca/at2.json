@@ -1,0 +1,21 @@
+{
+  "label": "Rumah Sakit",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "初めて病院へ行くときの流れ",
+    "isi": "日本の病院へ初めて行くときの流れを説明します。\nまず、病院に着いたら受付へ行き、健康保険証を出してください。\n他の病院からもらった紹介状がある場合は、保険証と一緒に渡します。\n次に、受付で問診票をもらったら、待合室で自分の症状やアレルギーなどを書いて、受付に戻します。\nそれから、名前か番号が呼ばれるまで待合室で待ち、呼ばれたら診察室に入って先生に診てもらいます。\n診察が終わったら、もう一度待合室で待ち、会計の順番が来たらお金を払います。\n会計のとき、次から使う診察券と、薬をもらうための処方箋を受け取ります。\n処方箋は、診察の日を含めて4日以内に薬局へ持って行かなければならないので気をつけてください。"
+  },
+  "pertanyaan": { "teks": "受付で健康保険証を出したあと、次に何をしますか。" },
+  "pilihan": [
+    { "teks": "診察室に入って先生に診てもらう", "benar": false },
+    { "teks": "問診票をもらって、待合室で書く", "benar": true },
+    { "teks": "会計でお金を払って診察券をもらう", "benar": false },
+    { "teks": "薬局へ処方箋を持って行く", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Alur Saat Pertama Kali Pergi ke Rumah Sakit",
+    "isi": "Saya akan menjelaskan alur saat pertama kali pergi ke rumah sakit di Jepang.\nPertama, setibanya di rumah sakit pergilah ke loket pendaftaran dan serahkan kartu asuransi kesehatan.\nJika memiliki surat rujukan dari rumah sakit lain, serahkan bersama kartu asuransi.\nBerikutnya, setelah menerima formulir kuesioner gejala di loket, tulislah gejala serta alergi Anda di ruang tunggu, lalu kembalikan ke loket.\nSetelah itu, tunggulah di ruang tunggu hingga nama atau nomor Anda dipanggil, lalu masuk ke ruang periksa untuk diperiksa dokter.\nSetelah pemeriksaan selesai, tunggu sekali lagi di ruang tunggu, dan bayarlah ketika giliran kasir tiba.\nSaat pembayaran, Anda akan menerima kartu pasien untuk kunjungan berikutnya dan resep untuk menebus obat.\nHarap perhatikan bahwa resep harus dibawa ke apotek dalam waktu 4 hari termasuk hari pemeriksaan."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>受付で健康保険証を出したあと、次に何をしますか。</jp>\nArtinya: \"Setelah menyerahkan kartu asuransi kesehatan di loket pendaftaran, apa yang dilakukan berikutnya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>問診票をもらって、待合室で書く</jp>\nArtinya: \"Menerima formulir kuesioner gejala, lalu mengisinya di ruang tunggu.\"\nDi dalam teks tertulis urutan langkah: setelah <jp>受付へ行き、健康保険証を出してください。</jp>, langkah berikutnya adalah <jp>次に、受付で問診票をもらったら、待合室で自分の症状やアレルギーなどを書いて、受付に戻します。</jp>.\n\nJawaban lain:\n• <jp>診察室に入って先生に診てもらう</jp> : Artinya \"Masuk ruang periksa dan diperiksa oleh dokter.\"\n• <jp>会計でお金を払って診察券をもらう</jp> : Artinya \"Membayar di kasir dan menerima kartu pasien.\"\n• <jp>薬局へ処方箋を持って行く</jp> : Artinya \"Membawa resep ke apotek.\""
+}

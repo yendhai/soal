@@ -1,0 +1,25 @@
+{
+  "label": "Hotel",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "夏の特別ディナービュッフェのご案内",
+    "isi": "シーサイドホテル10階のレストラン「うみ」では、8月1日から8月31日まで、夏の特別ビュッフェを開催します。\n時間は17時30分から21時までです（最終入店は20時）。\n新鮮な海の幸や夏の野菜を使った料理を、お好きなだけお召し上がりいただけます。\n料金は、大人1人4,500円、小学生は2,200円です。\nホテルにご宿泊のお客様は、大人1人につき500円引きになります。\nソフトドリンクは料金に含まれていますが、お酒の飲み放題は追加で1,500円です。\nご予約は、ホテルのホームページまたはお電話で受け付けております。",
+    "dari": "シーサイドホテル 10階レストラン「うみ」",
+    "catatan": "※金曜日・土曜日・日曜日は、どの料金も1人につき300円高くなります。"
+  },
+  "pertanyaan": { "teks": "ホテルに泊まっている大人1人が、8月9日（土）にこのビュッフェを利用すると（お酒は飲みません）、料金はいくらですか。" },
+  "pilihan": [
+    { "teks": "4,000円", "benar": false },
+    { "teks": "4,300円", "benar": true },
+    { "teks": "4,500円", "benar": false },
+    { "teks": "4,800円", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Informasi Prasmanan Makan Malam Spesial Musim Panas",
+    "isi": "Di Restoran \"Umi\" lantai 10 Hotel Seaside, akan diadakan prasmanan spesial musim panas mulai 1 Agustus hingga 31 Agustus.\nWaktunya mulai pukul 17.30 hingga 21.00 (masuk terakhir pukul 20.00).\nAnda dapat menikmati hidangan berbahan hasil laut segar dan sayuran musim panas sepuasnya.\nTarifnya 4.500 yen per orang dewasa, dan 2.200 yen untuk anak SD.\nBagi tamu yang menginap di hotel, mendapat potongan 500 yen per orang dewasa.\nMinuman ringan sudah termasuk dalam tarif, sedangkan paket minum alkohol sepuasnya dikenakan tambahan 1.500 yen.\nReservasi diterima melalui situs web hotel atau melalui telepon.",
+    "dari": "Restoran \"Umi\" Lantai 10, Hotel Seaside",
+    "catatan": "※Pada hari Jumat, Sabtu, dan Minggu, semua tarif naik 300 yen per orang."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>ホテルに泊まっている大人1人が、8月9日（土）にこのビュッフェを利用すると（お酒は飲みません）、料金はいくらですか。</jp>\nArtinya: \"Jika 1 orang dewasa yang menginap di hotel menggunakan prasmanan ini pada hari Sabtu, 9 Agustus (tidak minum alkohol), berapa biayanya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>4,300円</jp>\nArtinya: \"4.300 yen.\"\nTarif normal dewasa <jp>4,500円</jp> dikurangi diskon tamu menginap <jp>500円引き</jp> menjadi 4.000 yen. Namun, karena tanggal 9 Agustus adalah hari Sabtu (<jp>土曜日</jp>), sesuai catatan <jp>金曜日・土曜日・日曜日は、どの料金も1人につき300円高くなります。</jp> harganya ditambah 300 yen menjadi 4.300 yen.\n\nJawaban lain:\n• <jp>4,000円</jp> : Artinya \"4.000 yen.\"\n• <jp>4,500円</jp> : Artinya \"4.500 yen.\"\n• <jp>4,800円</jp> : Artinya \"4.800 yen.\""
+}

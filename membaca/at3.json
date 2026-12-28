@@ -1,0 +1,25 @@
+{
+  "label": "Rumah Sakit",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "入院患者さまへの面会時間変更のお知らせ",
+    "isi": "インフルエンザの流行を防ぐため、11月1日から面会のルールを変更します。\nこれまで面会時間は13時から20時まででしたが、11月1日からは14時から18時までとなります。\n面会できるのは1回につき2人まで、時間は30分以内とさせていただきます。\n病室に入る前に、ナースステーションで面会カードに名前を書き、必ずマスクをつけてください。\nまた、小学生以下の子どもは、感染を防ぐため病室に入れません。\n熱やせきなど、かぜの症状がある方も面会をご遠慮ください。\n患者さまの安全を守るため、みなさまのご理解をお願いいたします。",
+    "dari": "さくら総合病院 院長",
+    "catatan": "※ただし、病院から呼ばれたご家族は、18時以降でも面会できます。"
+  },
+  "pertanyaan": { "teks": "11月5日に友達のお見舞いに行くとき、ルールを守っているのはどれですか。" },
+  "pilihan": [
+    { "teks": "13時30分に1人で行って、20分話す", "benar": false },
+    { "teks": "15時に友達と3人で行って、15分話す", "benar": false },
+    { "teks": "16時に2人で行って、マスクをして25分話す", "benar": true },
+    { "teks": "19時に1人で行って、マスクをして10分話す", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Perubahan Jam Besuk Pasien Rawat Inap",
+    "isi": "Untuk mencegah penyebaran flu, mulai 1 November kami mengubah aturan besuk.\nSebelumnya jam besuk adalah pukul 13.00 hingga 20.00, namun mulai 1 November menjadi pukul 14.00 hingga 18.00.\nJumlah pembesuk dibatasi maksimal 2 orang per kunjungan dengan durasi maksimal 30 menit.\nSebelum masuk ruang perawatan, tuliskan nama pada kartu kunjungan di ruang perawat dan pastikan memakai masker.\nSelain itu, anak-anak usia SD ke bawah tidak diperbolehkan masuk ruang perawatan untuk mencegah penularan.\nBagi yang memiliki gejala masuk angin seperti demam atau batuk, mohon menahan diri untuk tidak membesuk.\nDemi menjaga keselamatan pasien, kami mohon pengertian Anda semua.",
+    "dari": "Direktur Rumah Sakit Umum Sakura",
+    "catatan": "※Namun, anggota keluarga yang dipanggil oleh pihak rumah sakit tetap dapat membesuk meskipun setelah pukul 18.00."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>11月5日に友達のお見舞いに行くとき、ルールを守っているのはどれですか。</jp>\nArtinya: \"Saat pergi menjenguk teman pada 5 November, manakah yang mematuhi aturan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>16時に2人で行って、マスクをして25分話す</jp>\nArtinya: \"Pergi berdua pada pukul 16.00, memakai masker, dan berbincang selama 25 menit.\"\nMulai 1 November berlaku aturan <jp>14時から18時まで</jp>, <jp>1回につき2人まで、時間は30分以内</jp>, serta wajib <jp>必ずマスクをつけてください。</jp>. Pilihan ini memenuhi seluruh syarat tersebut, sedangkan pukul 19.00 hanya untuk keluarga yang dipanggil rumah sakit.\n\nJawaban lain:\n• <jp>13時30分に1人で行って、20分話す</jp> : Artinya \"Pergi sendiri pukul 13.30 dan berbincang 20 menit.\"\n• <jp>15時に友達と3人で行って、15分話す</jp> : Artinya \"Pergi bertiga bersama teman pukul 15.00 dan berbincang 15 menit.\"\n• <jp>19時に1人で行って、マスクをして10分話す</jp> : Artinya \"Pergi sendiri pukul 19.00, memakai masker, dan berbincang 10 menit.\""
+}
