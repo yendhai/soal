@@ -1,0 +1,11 @@
+{
+  "label": "Pekerjaan rumah",
+  "pertanyaan": "日曜日の朝は、洗濯を（　　）、部屋の掃除をしたりします。",
+  "pilihan": [
+    { "teks": "したり", "gambar": "", "benar": true },
+    { "teks": "して", "gambar": "", "benar": false },
+    { "teks": "すると", "gambar": "", "benar": false },
+    { "teks": "すれば", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>日曜日の朝は、洗濯を（　　）、部屋の掃除をしたりします。</jp>\nArtinya: \"Pada hari Minggu pagi, saya (...) mencuci pakaian, membersihkan kamar, dan sebagainya.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>日曜日の朝は、洗濯を（したり）、部屋の掃除をしたりします。</jp>\nArtinya: \"Pada hari Minggu pagi, saya (mencuci pakaian), membersihkan kamar, dan pekerjaan rumah lainnya.\"\nArti pilihan: <jp>したり</jp> berarti \"melakukan (di antara kegiatan lain)\". Pola [kata kerja bentuk <jp>た</jp>] + <jp>り</jp> berpasangan dengan <jp>掃除をしたりします</jp> untuk menyebutkan beberapa contoh kegiatan secara setara.\n\nJawaban lain (sama-sama bentuk penghubung dari kata kerja <jp>する</jp>):\n• <jp>して</jp>: Artinya \"melakukan lalu...\". Bentuk <jp>て</jp> tidak dapat dipasangkan dengan pola <jp>～たりします</jp>.\n• <jp>すると</jp>: Artinya \"kalau melakukan\". Bentuk syarat <jp>と</jp> tidak sesuai dengan struktur <jp>～たりします</jp>.\n• <jp>すれば</jp>: Artinya \"jika melakukan\". Bentuk syarat <jp>ば</jp> tidak cocok dipasangkan dengan <jp>～たりします</jp>."
+}

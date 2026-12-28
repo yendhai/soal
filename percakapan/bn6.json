@@ -1,0 +1,12 @@
+{
+  "label": "Galeri seni",
+  "situasi": "美術館で絵を見ています。ここで写真を撮ってもいいかどうか分かりません。美術館のスタッフに何と言いますか。",
+  "pertanyaan": "何と言いますか。",
+  "pilihan": [
+    { "teks": "すみません、ここで写真を撮らなくてもいいですか。", "gambar": "", "benar": false },
+    { "teks": "すみません、ここで写真を撮ってもいいですか。", "gambar": "", "benar": true },
+    { "teks": "すみません、ここで写真を撮ってください。", "gambar": "", "benar": false },
+    { "teks": "すみません、ここで写真を撮らないでください。", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>美術館で絵を見ています。ここで写真を撮ってもいいかどうか分かりません。美術館のスタッフに何と言いますか。</jp>\nArtinya: \"Anda sedang melihat lukisan di galeri seni. Anda tidak tahu apakah boleh mengambil foto di sini atau tidak. Apa yang akan Anda katakan kepada staf galeri seni?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>すみません、ここで写真を撮ってもいいですか。</jp>\nArtinya: \"Permisi, (bolehkah saya mengambil foto) di sini?\"\nArti pilihan: <jp>すみません、ここで写真を撮ってもいいですか。</jp> berarti \"Permisi, bolehkah mengambil foto di sini?\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>もいいですか</jp> adalah ungkapan sopan yang tepat untuk menanyakan izin kepada staf.\n\nJawaban lain (sama-sama kalimat sopan dengan frasa <jp>写真を撮る</jp>):\n• <jp>すみません、ここで写真を撮らなくてもいいですか。</jp>: Artinya \"Permisi, bolehkah saya tidak mengambil foto di sini?\". Bertentangan dengan tujuan menanyakan izin memotret.\n• <jp>すみません、ここで写真を撮ってください。</jp>: Artinya \"Permisi, tolong ambilkan foto di sini.\". Meminta staf memotret tanpa menanyakan izin aturan tempat.\n• <jp>すみません、ここで写真を撮らないでください。</jp>: Artinya \"Permisi, tolong jangan mengambil foto di sini.\". Kalimat melarang staf yang tidak sesuai peran."
+}

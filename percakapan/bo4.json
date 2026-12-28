@@ -1,0 +1,11 @@
+{
+  "label": "Pekerjaan rumah",
+  "pertanyaan": "急に雨が降って、外にほした洗濯物がぬれてしまいました。もっと早く中に（　　）。",
+  "pilihan": [
+    { "teks": "入れなければよかったです", "gambar": "", "benar": false },
+    { "teks": "入れればよかったです", "gambar": "", "benar": true },
+    { "teks": "入れてもいいです", "gambar": "", "benar": false },
+    { "teks": "入れなくてもいいです", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>急に雨が降って、外にほした洗濯物がぬれてしまいました。もっと早く中に（　　）。</jp>\nArtinya: \"Hujan turun mendadak dan jemuran di luar jadi basah. (...) ke dalam lebih cepat.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>急に雨が降って、外にほした洗濯物がぬれてしまいました。もっと早く中に（入れればよかったです）。</jp>\nArtinya: \"Hujan turun mendadak sehingga jemuran di luar menjadi basah. (Seharusnya saya memasukkannya) ke dalam lebih cepat.\"\nArti pilihan: <jp>入れればよかったです</jp> berarti \"seharusnya memasukkan\". Pola [kata kerja bentuk <jp>ば</jp>] + <jp>よかったです</jp> digunakan untuk menyatakan penyesalan atas hal yang tidak sempat dilakukan sebelumnya.\n\nJawaban lain (sama-sama pola evaluasi dan izin dengan kata kerja <jp>入れる</jp>):\n• <jp>入れなければよかったです</jp>: Artinya \"seharusnya tidak memasukkan\". Bentuk negatif ini berlawanan dengan konteks jemuran yang terlanjur basah.\n• <jp>入れてもいいです</jp>: Artinya \"boleh memasukkan\". Menyatakan izin, bukan penyesalan.\n• <jp>入れなくてもいいです</jp>: Artinya \"tidak perlu memasukkan\". Tidak sesuai dengan penyesalan atas jemuran yang kebasahan."
+}

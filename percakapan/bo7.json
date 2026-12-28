@@ -1,0 +1,12 @@
+{
+  "label": "Pekerjaan rumah",
+  "situasi": "台所で料理をしています。手がぬれていてゴミを出せません。家族にゴミを捨ててほしいです。家族に何と言いますか。",
+  "pertanyaan": "何と言いますか。",
+  "pilihan": [
+    { "teks": "ごめん、手がぬれているから、このゴミを捨ててくれる？", "gambar": "", "benar": true },
+    { "teks": "ごめん、手がぬれているから、このゴミを捨ててあげる？", "gambar": "", "benar": false },
+    { "teks": "ごめん、手がぬれているから、このゴミを捨てないでくれる？", "gambar": "", "benar": false },
+    { "teks": "ごめん、手がぬれているから、このゴミを捨てなくてもいいよ。", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>台所で料理をしています。手がぬれていてゴミを出せません。家族にゴミを捨ててほしいです。家族に何と言いますか。</jp>\nArtinya: \"Anda sedang memasak di dapur. Karena tangan basah, Anda tidak bisa membuang sampah. Anda ingin anggota keluarga membuangkan sampah. Apa yang akan Anda katakan kepada keluarga?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>ごめん、手がぬれているから、このゴミを捨ててくれる？</jp>\nArtinya: \"Maaf, karena tanganku basah, (maukah kamu membuang) sampah ini?\"\nArti pilihan: <jp>ごめん、手がぬれているから、このゴミを捨ててくれる？</jp> berarti \"Maaf, karena tanganku basah, maukah kamu membuangkan sampah ini untukku?\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>くれる？</jp> adalah ungkapan akrab yang tepat untuk meminta bantuan kepada keluarga.\n\nJawaban lain (sama-sama kalimat kasual dengan kata kerja <jp>捨てる</jp>):\n• <jp>ごめん、手がぬれているから、このゴミを捨ててあげる？</jp>: Artinya \"Maaf, karena tanganku basah, mau aku buangkan sampah ini untukmu?\". Pola + <jp>あげる</jp> berarti pembicara yang menawarkan bantuan, terbalik arahnya.\n• <jp>ごめん、手がぬれているから、このゴミを捨てないでくれる？</jp>: Artinya \"Maaf, karena tanganku basah, tolong jangan buang sampah ini, ya?\". Bentuk negatif ini berlawanan dengan permintaan.\n• <jp>ごめん、手がぬれているから、このゴミを捨てなくてもいいよ。</jp>: Artinya \"Maaf, karena tanganku basah, kamu tidak perlu membuang sampah ini, kok.\". Pola <jp>なくてもいい</jp> menyatakan tidak perlu, tidak sesuai situasi."
+}

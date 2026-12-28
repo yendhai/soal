@@ -1,0 +1,11 @@
+{
+  "label": "Pekerjaan rumah",
+  "pertanyaan": "新しい掃除機はとても軽くて、（　　）。",
+  "pilihan": [
+    { "teks": "使いにくいです", "gambar": "", "benar": false },
+    { "teks": "使いたいです", "gambar": "", "benar": false },
+    { "teks": "使いやすいです", "gambar": "", "benar": true },
+    { "teks": "使いすぎます", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>新しい掃除機はとても軽くて、（　　）。</jp>\nArtinya: \"Penyedot debu yang baru sangat ringan, dan (...).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>新しい掃除機はとても軽くて、（使いやすいです）。</jp>\nArtinya: \"Penyedot debu yang baru sangat ringan sehingga (mudah dipakai).\"\nArti pilihan: <jp>使いやすいです</jp> berarti \"mudah dipakai\". Pola [kata kerja bentuk <jp>ます</jp> tanpa <jp>ます</jp>] + <jp>やすい</jp> menyatakan kemudahan pemakaian alat, selaras dengan sifat positif <jp>とても軽くて</jp>.\n\nJawaban lain (sama-sama pola akhiran setelah bentuk <jp>ます</jp> dari <jp>使う</jp>):\n• <jp>使いにくいです</jp>: Artinya \"sulit dipakai\". Pola + <jp>にくい</jp> bertentangan dengan kelebihan alat yang ringan.\n• <jp>使いたいです</jp>: Artinya \"ingin memakai\". Menyatakan keinginan manusia, tidak cocok dengan topik benda <jp>新しい掃除機は</jp>.\n• <jp>使いすぎます</jp>: Artinya \"terlalu banyak memakai\". Tidak sesuai untuk mendeskripsikan kualitas alat."
+}

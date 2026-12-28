@@ -1,0 +1,11 @@
+{
+  "label": "Pekerjaan rumah",
+  "pertanyaan": "いつも晩ごはんを（　　）、すぐにお皿を洗います。",
+  "pilihan": [
+    { "teks": "食べるまえに", "gambar": "", "benar": false },
+    { "teks": "食べながら", "gambar": "", "benar": false },
+    { "teks": "食べたのに", "gambar": "", "benar": false },
+    { "teks": "食べてから", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>いつも晩ごはんを（　　）、すぐにお皿を洗います。</jp>\nArtinya: \"Saya selalu (...) makan malam, lalu segera mencuci piring.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>いつも晩ごはんを（食べてから）、すぐにお皿を洗います。</jp>\nArtinya: \"Saya selalu segera mencuci piring (setelah makan) malam.\"\nArti pilihan: <jp>食べてから</jp> berarti \"setelah makan\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>から</jp> digunakan untuk menyatakan urutan tindakan yang dilakukan secara berurutan.\n\nJawaban lain (sama-sama kata kerja <jp>食べる</jp> dengan kata hubung klausa):\n• <jp>食べるまえに</jp>: Artinya \"sebelum makan\". Urutan waktunya tidak wajar untuk kebiasaan mencuci piring bekas makan malam.\n• <jp>食べながら</jp>: Artinya \"sambil makan\". Tidak masuk akal mencuci piring bersamaan dengan makan malam.\n• <jp>食べたのに</jp>: Artinya \"padahal sudah makan\". Menyatakan pertentangan yang tidak cocok dengan rutinitas rumah tangga."
+}

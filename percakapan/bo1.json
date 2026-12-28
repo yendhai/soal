@@ -1,0 +1,11 @@
+{
+  "label": "Pekerjaan rumah",
+  "pertanyaan": "あした友達が遊びに来るので、今のうちに部屋を（　　）。",
+  "pilihan": [
+    { "teks": "掃除してみます", "gambar": "", "benar": false },
+    { "teks": "掃除してしまいます", "gambar": "", "benar": false },
+    { "teks": "掃除しておきます", "gambar": "", "benar": true },
+    { "teks": "掃除してあります", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>あした友達が遊びに来るので、今のうちに部屋を（　　）。</jp>\nArtinya: \"Karena besok teman datang bermain, selagi sekarang saya (...) kamar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>あした友達が遊びに来るので、今のうちに部屋を（掃除しておきます）。</jp>\nArtinya: \"Karena besok teman datang bermain, selagi sekarang saya akan (membersihkan terlebih dahulu) kamar.\"\nArti pilihan: <jp>掃除しておきます</jp> berarti \"membersihkan terlebih dahulu sebagai persiapan\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>おく</jp> tepat untuk tindakan persiapan sebelum kedatangan tamu besok.\n\nJawaban lain (sama-sama kata kerja bantu setelah <jp>掃除して</jp>):\n• <jp>掃除してみます</jp>: Artinya \"mencoba membersihkan\". Tidak cocok karena membersihkan kamar untuk tamu adalah persiapan, bukan percobaan.\n• <jp>掃除してしまいます</jp>: Artinya \"akan terlanjur/tuntas membersihkan\". Tidak menonjolkan makna persiapan untuk besok.\n• <jp>掃除してあります</jp>: Artinya \"dalam keadaan sudah dibersihkan\". Pola + <jp>ある</jp> umumnya memakai partikel <jp>が</jp> untuk hasil, tidak cocok dengan partikel <jp>を</jp> dan <jp>今のうちに</jp>."
+}

@@ -1,0 +1,11 @@
+{
+  "label": "Galeri seni",
+  "pertanyaan": "今日は強い雨が降っている（　　）、美術館の前には長い列ができています。",
+  "pilihan": [
+    { "teks": "ので", "gambar": "", "benar": false },
+    { "teks": "ために", "gambar": "", "benar": false },
+    { "teks": "なら", "gambar": "", "benar": false },
+    { "teks": "のに", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>今日は強い雨が降っている（　　）、美術館の前には長い列ができています。</jp>\nArtinya: \"(...) hari ini turun hujan deras, di depan galeri seni terbentuk antrean panjang.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>今日は強い雨が降っている（のに）、美術館の前には長い列ができています。</jp>\nArtinya: \"(Padahal) hari ini turun hujan deras, di depan galeri seni tetap terbentuk antrean panjang.\"\nArti pilihan: <jp>のに</jp> berarti \"padahal/meskipun\". Pola [bentuk biasa] + <jp>のに</jp> digunakan untuk menyatakan kenyataan yang di luar dugaan, yaitu ramainya pengunjung meski cuaca hujan deras.\n\nJawaban lain (sama-sama kata hubung antarklausa):\n• <jp>ので</jp>: Artinya \"karena\". Menyatakan sebab-akibat, tidak masuk akal jika hujan deras menjadi penyebab orang mengantre panjang.\n• <jp>ために</jp>: Artinya \"demi/untuk\". Menyatakan tujuan, tidak sesuai dengan konteks pertentangan cuaca.\n• <jp>なら</jp>: Artinya \"kalau/jika\". Menyatakan pengandaian, bukan fakta yang sedang terjadi."
+}

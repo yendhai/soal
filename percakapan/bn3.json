@@ -1,0 +1,11 @@
+{
+  "label": "Galeri seni",
+  "pertanyaan": "学生証を見せれば、安く美術館に（　　）。",
+  "pilihan": [
+    { "teks": "入るつもりです", "gambar": "", "benar": false },
+    { "teks": "入ったことがあります", "gambar": "", "benar": false },
+    { "teks": "入ることができます", "gambar": "", "benar": true },
+    { "teks": "入ったばかりです", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>学生証を見せれば、安く美術館に（　　）。</jp>\nArtinya: \"Jika menunjukkan kartu pelajar, (...) ke galeri seni dengan murah.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>学生証を見せれば、安く美術館に（入ることができます）。</jp>\nArtinya: \"Jika menunjukkan kartu pelajar, Anda (bisa masuk) ke galeri seni dengan murah.\"\nArti pilihan: <jp>入ることができます</jp> berarti \"bisa/dapat masuk\". Pola [kata kerja bentuk kamus] + <jp>ことができます</jp> tepat untuk menjelaskan fasilitas atau kemungkinan yang berlaku jika syarat terpenuhi.\n\nJawaban lain (sama-sama pola kalimat dengan kata kerja <jp>入る</jp>):\n• <jp>入るつもりです</jp>: Artinya \"bermaksud masuk\". Menyatakan niat pribadi, tidak cocok untuk informasi aturan diskon umum.\n• <jp>入ったことがあります</jp>: Artinya \"pernah masuk\". Menyatakan pengalaman masa lalu, tidak cocok dengan kalimat syarat <jp>見せれば</jp>.\n• <jp>入ったばかりです</jp>: Artinya \"baru saja masuk\". Tidak sesuai dengan pola pengandaian <jp>見せれば</jp>."
+}

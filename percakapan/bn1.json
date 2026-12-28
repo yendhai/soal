@@ -1,0 +1,11 @@
+{
+  "label": "Galeri seni",
+  "pertanyaan": "美術館の大切な絵には、手で（　　）。",
+  "pilihan": [
+    { "teks": "さわらなくてもいいです", "gambar": "", "benar": false },
+    { "teks": "さわってはいけません", "gambar": "", "benar": true },
+    { "teks": "さわってもいいです", "gambar": "", "benar": false },
+    { "teks": "さわらなければなりません", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>美術館の大切な絵には、手で（　　）。</jp>\nArtinya: \"Lukisan berharga di galeri seni (...) dengan tangan.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>美術館の大切な絵には、手で（さわってはいけません）。</jp>\nArtinya: \"Lukisan berharga di galeri seni (tidak boleh disentuh) dengan tangan.\"\nArti pilihan: <jp>さわってはいけません</jp> berarti \"tidak boleh menyentuh\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>はいけません</jp> digunakan untuk menyatakan larangan atau aturan resmi di galeri seni.\n\nJawaban lain (sama-sama pola aturan dan izin dengan kata kerja <jp>さわる</jp>):\n• <jp>さわらなくてもいいです</jp>: Artinya \"tidak perlu menyentuh\". Hanya menyatakan tidak wajib, bukan larangan.\n• <jp>さわってもいいです</jp>: Artinya \"boleh menyentuh\". Bertentangan dengan aturan menjaga karya seni.\n• <jp>さわらなければなりません</jp>: Artinya \"harus menyentuh\". Berlawanan dengan tata tertib galeri seni."
+}

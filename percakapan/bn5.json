@@ -1,0 +1,11 @@
+{
+  "label": "Galeri seni",
+  "pertanyaan": "友達の話によると、駅の近くの新しい美術館はとても（　　）。",
+  "pilihan": [
+    { "teks": "おもしろいそうです", "gambar": "", "benar": true },
+    { "teks": "おもしろそうです", "gambar": "", "benar": false },
+    { "teks": "おもしろすぎます", "gambar": "", "benar": false },
+    { "teks": "おもしろくなりました", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>友達の話によると、駅の近くの新しい美術館はとても（　　）。</jp>\nArtinya: \"Menurut cerita teman, galeri seni baru di dekat stasiun sangat (...).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>友達の話によると、駅の近くの新しい美術館はとても（おもしろいそうです）。</jp>\nArtinya: \"Menurut cerita teman, galeri seni baru di dekat stasiun (katanya) sangat (menarik).\"\nArti pilihan: <jp>おもしろいそうです</jp> berarti \"katanya/kabarnya menarik\". Pola [kata sifat <jp>い</jp> utuh] + <jp>そうです</jp> digunakan untuk menyampaikan informasi dari orang lain, selaras dengan <jp>友達の話によると</jp>.\n\nJawaban lain (sama-sama pola akhiran dari kata sifat <jp>おもしろい</jp>):\n• <jp>おもしろそうです</jp>: Artinya \"kelihatannya menarik\". Pola [kata sifat <jp>い</jp> tanpa <jp>い</jp>] + <jp>そうです</jp> menyatakan kesan visual pembicara sendiri, tidak cocok dipasangkan dengan <jp>友達の話によると</jp>.\n• <jp>おもしろすぎます</jp>: Artinya \"terlalu menarik\". Tidak memiliki makna kutipan untuk berpasangan dengan <jp>によると</jp>.\n• <jp>おもしろくなりました</jp>: Artinya \"menjadi menarik\". Tidak menandakan informasi yang didengar dari sumber lain."
+}

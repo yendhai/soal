@@ -1,0 +1,11 @@
+{
+  "label": "Galeri seni",
+  "pertanyaan": "美術館の中に（　　）、大きい荷物をロッカーに預けてください。",
+  "pilihan": [
+    { "teks": "入るまえに", "gambar": "", "benar": true },
+    { "teks": "入ったあとで", "gambar": "", "benar": false },
+    { "teks": "入りながら", "gambar": "", "benar": false },
+    { "teks": "入ったのに", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>美術館の中に（　　）、大きい荷物をロッカーに預けてください。</jp>\nArtinya: \"(...) ke dalam galeri seni, tolong titipkan barang bawaan besar di loker.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>美術館の中に（入るまえに）、大きい荷物をロッカーに預けてください。</jp>\nArtinya: \"(Sebelum masuk) ke dalam galeri seni, tolong titipkan barang bawaan besar di loker.\"\nArti pilihan: <jp>入るまえに</jp> berarti \"sebelum masuk\". Pola [kata kerja bentuk kamus] + <jp>まえに</jp> tepat digunakan untuk menyatakan prosedur yang harus dilakukan sebelum memasuki ruang pameran.\n\nJawaban lain (sama-sama kata kerja <jp>入る</jp> dengan kata hubung klausa):\n• <jp>入ったあとで</jp>: Artinya \"setelah masuk\". Urutannya salah karena barang besar harus dititipkan lebih dahulu sebelum masuk.\n• <jp>入りながら</jp>: Artinya \"sambil masuk\". Tidak masuk akal menitipkan tas di loker bersamaan dengan masuk ke ruang pameran.\n• <jp>入ったのに</jp>: Artinya \"padahal sudah masuk\". Menyatakan pertentangan, tidak cocok dengan kalimat instruksi sopan."
+}

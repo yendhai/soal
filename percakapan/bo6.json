@@ -1,0 +1,11 @@
+{
+  "label": "Pekerjaan rumah",
+  "pertanyaan": "私が仕事で忙しかったとき、夫が晩ごはんを作って（　　）。",
+  "pilihan": [
+    { "teks": "もらいました", "gambar": "", "benar": false },
+    { "teks": "あげました", "gambar": "", "benar": false },
+    { "teks": "ありました", "gambar": "", "benar": false },
+    { "teks": "くれました", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>私が仕事で忙しかったとき、夫が晩ごはんを作って（　　）。</jp>\nArtinya: \"Ketika saya sibuk bekerja, suami (...) membuat makan malam.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>私が仕事で忙しかったとき、夫が晩ごはんを作って（くれました）。</jp>\nArtinya: \"Ketika saya sibuk bekerja, suami (berbaik hati membuatkan) makan malam untuk saya.\"\nArti pilihan: <jp>くれました</jp> berarti \"memberi bantuan kepada saya\". Pola [pemberi bantuan] + <jp>が</jp> + [kata kerja bentuk <jp>て</jp>] + <jp>くれる</jp> tepat digunakan karena pemberi bantuan (<jp>夫</jp>) ditandai partikel <jp>が</jp> dan penerima manfaatnya adalah pembicara.\n\nJawaban lain (sama-sama kata kerja bantu setelah <jp>作って</jp>):\n• <jp>もらいました</jp>: Artinya \"menerima bantuan\". Secara tata bahasa salah karena pola <jp>てもらう</jp> mengharuskan pemberi bantuan memakai partikel <jp>に</jp>, bukan <jp>夫が</jp>.\n• <jp>あげました</jp>: Artinya \"memberi bantuan kepada orang lain\". Tidak digunakan ketika orang lain melakukan sesuatu untuk pembicara.\n• <jp>ありました</jp>: Artinya \"dalam keadaan sudah dibuat\". Pola + <jp>ある</jp> memakai partikel <jp>が</jp> pada objek hasil (<jp>晩ごはんが</jp>), bukan dengan subjek pelaku <jp>夫が</jp> dan partikel <jp>を</jp>."
+}
