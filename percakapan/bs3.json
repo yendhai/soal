@@ -1,0 +1,11 @@
+{
+  "label": "Salon",
+  "pertanyaan": "髪を短く切ったので、毎日（　　）。",
+  "pilihan": [
+    { "teks": "洗いやすくなりました", "gambar": "", "benar": true },
+    { "teks": "洗いにくくなりました", "gambar": "", "benar": false },
+    { "teks": "洗いたくなりました", "gambar": "", "benar": false },
+    { "teks": "洗いすぎてしまいました", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>髪を短く切ったので、毎日（　　）。</jp>\nArtinya: \"Karena memotong rambut menjadi pendek, setiap hari (...).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>髪を短く切ったので、毎日（洗いやすくなりました）。</jp>\nArtinya: \"Karena memotong rambut menjadi pendek, setiap hari (menjadi mudah keramas).\"\nArti pilihan: <jp>洗いやすくなりました</jp> berarti \"menjadi mudah dicuci\". Pola [bentuk <jp>ます</jp> tanpa <jp>ます</jp>] + <jp>やすい</jp> yang diubah menjadi <jp>やすくなりました</jp> menyatakan perubahan kemudahan setelah rambut dipotong pendek.\n\nJawaban lain (sama-sama pola perubahan setelah bentuk <jp>ます</jp> dari <jp>洗う</jp>):\n• <jp>洗いにくくなりました</jp>: Artinya \"menjadi sulit dicuci\". Berlawanan dengan kenyataan rambut pendek lebih mudah dicuci.\n• <jp>洗いたくなりました</jp>: Artinya \"menjadi ingin mencuci\". Tidak logis sebagai akibat langsung rambut pendek setiap hari.\n• <jp>洗いすぎてしまいました</jp>: Artinya \"terlanjur terlalu banyak mencuci\". Tidak sesuai dengan alasan memotong pendek."
+}

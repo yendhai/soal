@@ -1,0 +1,11 @@
+{
+  "label": "Valentine",
+  "pertanyaan": "バレンタインデーに、友達が私にチョコレートを（　　）。",
+  "pilihan": [
+    { "teks": "くれました", "gambar": "", "benar": true },
+    { "teks": "あげました", "gambar": "", "benar": false },
+    { "teks": "もらいました", "gambar": "", "benar": false },
+    { "teks": "いただきました", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>バレンタインデーに、友達が私にチョコレートを（　　）。</jp>\nArtinya: \"Pada Hari Valentine, teman (...) cokelat kepada saya.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>バレンタインデーに、友達が私にチョコレートを（くれました）。</jp>\nArtinya: \"Pada Hari Valentine, teman (memberikan) cokelat kepada saya.\"\nArti pilihan: <jp>くれました</jp> berarti \"memberi (kepada saya)\". Kata kerja <jp>くれる</jp> wajib digunakan ketika orang lain (<jp>友達が</jp>) memberikan sesuatu kepada pembicara (<jp>私に</jp>).\n\nJawaban lain (sama-sama kata kerja memberi dan menerima):\n• <jp>あげました</jp>: Artinya \"memberi (kepada orang lain)\". Tidak dapat digunakan jika penerimanya adalah diri sendiri (<jp>私に</jp>).\n• <jp>もらいました</jp>: Artinya \"menerima\". Secara tata bahasa salah karena subjek <jp>もらう</jp> harus penerima (<jp>私が</jp>), bukan pemberi (<jp>友達が</jp>).\n• <jp>いただきました</jp>: Artinya \"menerima (bentuk merendah)\". Sama seperti <jp>もらいました</jp>, subjeknya harus penerima, bukan <jp>友達が</jp>."
+}

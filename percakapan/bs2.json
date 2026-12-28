@@ -1,0 +1,11 @@
+{
+  "label": "Salon",
+  "pertanyaan": "きのう美容院で、髪を少し短く（　　）。",
+  "pilihan": [
+    { "teks": "切ってあげました", "gambar": "", "benar": false },
+    { "teks": "切っておきました", "gambar": "", "benar": false },
+    { "teks": "切ってありました", "gambar": "", "benar": false },
+    { "teks": "切ってもらいました", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>きのう美容院で、髪を少し短く（　　）。</jp>\nArtinya: \"Kemarin di salon, saya (...) rambut sedikit lebih pendek.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>きのう美容院で、髪を少し短く（切ってもらいました）。</jp>\nArtinya: \"Kemarin di salon, saya (minta dipotongkan) rambut sedikit lebih pendek.\"\nArti pilihan: <jp>切ってもらいました</jp> berarti \"menerima jasa dipotongkan\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>もらう</jp> digunakan karena penata rambut di salon yang memotongkan rambut pelanggan.\n\nJawaban lain (sama-sama kata kerja bantu setelah <jp>切って</jp>):\n• <jp>切ってあげました</jp>: Artinya \"memotongkan untuk orang lain\". Arah jasanya terbalik karena pembicara adalah pelanggan di salon.\n• <jp>切っておきました</jp>: Artinya \"memotong sendiri sebagai persiapan\". Tidak sesuai dengan konteks menerima layanan di salon.\n• <jp>切ってありました</jp>: Artinya \"dalam keadaan sudah dipotong\". Pola + <jp>ある</jp> umumnya memakai partikel <jp>が</jp>, bukan <jp>髪を</jp>."
+}

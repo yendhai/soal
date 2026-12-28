@@ -1,0 +1,11 @@
+{
+  "label": "Salon",
+  "pertanyaan": "週末の美容院はこむので、まえもって電話で（　　）。",
+  "pilihan": [
+    { "teks": "予約してみます", "gambar": "", "benar": false },
+    { "teks": "予約してしまいます", "gambar": "", "benar": false },
+    { "teks": "予約しておきます", "gambar": "", "benar": true },
+    { "teks": "予約してあります", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>週末の美容院はこむので、まえもって電話で（　　）。</jp>\nArtinya: \"Karena salon akhir pekan ramai, saya (...) lewat telepon sebelumnya.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>週末の美容院はこむので、まえもって電話で（予約しておきます）。</jp>\nArtinya: \"Karena salon pada akhir pekan ramai, saya akan (memesan terlebih dahulu) lewat telepon sebelumnya.\"\nArti pilihan: <jp>予約しておきます</jp> berarti \"memesan terlebih dahulu sebagai persiapan\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>おく</jp> sangat cocok dipasangkan dengan keterangan <jp>まえもって</jp>.\n\nJawaban lain (sama-sama kata kerja bantu setelah <jp>予約して</jp>):\n• <jp>予約してみます</jp>: Artinya \"mencoba memesan\". Kurang cocok dengan kata penegas persiapan <jp>まえもって</jp>.\n• <jp>予約してしまいます</jp>: Artinya \"terlanjur/selesai memesan\". Tidak menonjolkan makna persiapan lebih awal.\n• <jp>予約してあります</jp>: Artinya \"dalam keadaan sudah dipesan\". Menyatakan hasil yang sudah ada, tidak cocok dengan rencana persiapan <jp>まえもって電話で</jp>."
+}

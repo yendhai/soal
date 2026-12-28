@@ -1,0 +1,11 @@
+{
+  "label": "Salon",
+  "pertanyaan": "予約しないで美容院へ行ったら、二時間も待ちました。まえもって（　　）。",
+  "pilihan": [
+    { "teks": "予約しなければよかったです", "gambar": "", "benar": false },
+    { "teks": "予約してもいいです", "gambar": "", "benar": false },
+    { "teks": "予約しなくてもいいです", "gambar": "", "benar": false },
+    { "teks": "予約すればよかったです", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>予約しないで美容院へ行ったら、二時間も待ちました。まえもって（　　）。</jp>\nArtinya: \"Saat pergi ke salon tanpa reservasi, saya menunggu sampai dua jam. (...) sebelumnya.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>予約しないで美容院へ行ったら、二時間も待ちました。まえもって（予約すればよかったです）。</jp>\nArtinya: \"Saat pergi ke salon tanpa reservasi, saya menunggu sampai dua jam. (Seharusnya saya memesan) sebelumnya.\"\nArti pilihan: <jp>予約すればよかったです</jp> berarti \"seharusnya memesan/reservasi\". Pola [kata kerja bentuk <jp>ば</jp>] + <jp>よかったです</jp> digunakan untuk menyatakan penyesalan setelah mengalami antrean panjang.\n\nJawaban lain (sama-sama pola evaluasi dan izin dengan <jp>予約する</jp>):\n• <jp>予約しなければよかったです</jp>: Artinya \"seharusnya tidak memesan\". Berlawanan dengan konteks penyesalan karena tidak memesan.\n• <jp>予約してもいいです</jp>: Artinya \"boleh memesan\". Menyatakan izin, bukan penyesalan.\n• <jp>予約しなくてもいいです</jp>: Artinya \"tidak perlu memesan\". Bertentangan dengan pengalaman menunggu selama dua jam."
+}

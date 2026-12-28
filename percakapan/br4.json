@@ -1,0 +1,11 @@
+{
+  "label": "Valentine",
+  "pertanyaan": "この箱のチョコレートは、見た目がきれいでとても（　　）。",
+  "pilihan": [
+    { "teks": "おいしすぎます", "gambar": "", "benar": false },
+    { "teks": "おいしくないです", "gambar": "", "benar": false },
+    { "teks": "おいしくなりました", "gambar": "", "benar": false },
+    { "teks": "おいしそうです", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>この箱のチョコレートは、見た目がきれいでとても（　　）。</jp>\nArtinya: \"Cokelat di kotak ini tampilannya cantik dan sangat (...).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>この箱のチョコレートは、見た目がきれいでとても（おいしそうです）。</jp>\nArtinya: \"Cokelat di kotak ini tampilannya cantik dan sangat (kelihatannya enak).\"\nArti pilihan: <jp>おいしそうです</jp> berarti \"kelihatannya enak\". Pola [kata sifat <jp>い</jp> tanpa <jp>い</jp>] + <jp>そうです</jp> tepat digunakan untuk mengungkapkan kesan visual berdasarkan <jp>見た目がきれいで</jp>.\n\nJawaban lain (sama-sama pola akhiran dari kata sifat <jp>おいしい</jp>):\n• <jp>おいしすぎます</jp>: Artinya \"terlalu enak\". Mengandaikan sudah mencicipinya, kurang cocok dengan fokus penilaian tampilan luar <jp>見た目がきれいで</jp>.\n• <jp>おいしくないです</jp>: Artinya \"tidak enak\". Bertentangan dengan nada pujian <jp>きれいでとても</jp>.\n• <jp>おいしくなりました</jp>: Artinya \"menjadi enak\". Menyatakan perubahan rasa, tidak sesuai dengan konteks melihat kotak cokelat."
+}

@@ -1,0 +1,11 @@
+{
+  "label": "Salon",
+  "pertanyaan": "美容院で「この写真の（　　）切ってください」と頼みました。",
+  "pilihan": [
+    { "teks": "ために", "gambar": "", "benar": false },
+    { "teks": "ように", "gambar": "", "benar": true },
+    { "teks": "まえに", "gambar": "", "benar": false },
+    { "teks": "あとで", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>美容院で「この写真の（　　）切ってください」と頼みました。</jp>\nArtinya: \"Di salon, saya meminta, 'Tolong potong (...) foto ini.'\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>美容院で「この写真の（ように）切ってください」と頼みました。</jp>\nArtinya: \"Di salon, saya meminta, 'Tolong potong (seperti) foto ini.'\"\nArti pilihan: <jp>ように</jp> berarti \"seperti\". Pola [kata benda] + <jp>のように</jp> digunakan untuk meminta contoh atau hasil yang menyerupai acuan pada foto.\n\nJawaban lain (sama-sama kata penanda setelah <jp>この写真の</jp>):\n• <jp>ために</jp>: Artinya \"demi/untuk\". Menyatakan tujuan, tidak logis meminta rambut dipotong demi sebuah foto.\n• <jp>まえに</jp>: Artinya \"sebelum\". Menunjukkan urutan waktu, tidak sesuai konteks contoh gaya rambut.\n• <jp>あとで</jp>: Artinya \"setelah\". Menunjukkan urutan waktu, tidak cocok dengan kata benda <jp>写真</jp> di sini."
+}

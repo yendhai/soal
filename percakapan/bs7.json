@@ -1,0 +1,12 @@
+{
+  "label": "Salon",
+  "situasi": "美容院で髪を切ります。長さは三センチだけ切ってほしいです。美容師に何と言いますか。",
+  "pertanyaan": "何と言いますか。",
+  "pilihan": [
+    { "teks": "三センチだけ切ってください。", "gambar": "", "benar": true },
+    { "teks": "三センチだけ切らないでください。", "gambar": "", "benar": false },
+    { "teks": "三センチだけ切ってもいいですか。", "gambar": "", "benar": false },
+    { "teks": "三センチだけ切ってあげます。", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>美容院で髪を切ります。長さは三センチだけ切ってほしいです。美容師に何と言いますか。</jp>\nArtinya: \"Anda akan memotong rambut di salon. Anda ingin panjangnya dipotong tiga sentimeter saja. Apa yang akan Anda katakan kepada penata rambut?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>三センチだけ切ってください。</jp>\nArtinya: \"(Tolong potong) tiga sentimeter saja.\"\nArti pilihan: <jp>三センチだけ切ってください。</jp> berarti \"Tolong potong tiga sentimeter saja.\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>ください</jp> adalah ungkapan sopan dan jelas untuk menyampaikan permintaan kepada penata rambut.\n\nJawaban lain (sama-sama kalimat dengan kata kerja <jp>切る</jp>):\n• <jp>三センチだけ切らないでください。</jp>: Artinya \"Tolong jangan potong tiga sentimeter saja.\". Kalimat larangan yang berlawanan dengan keinginan.\n• <jp>三センチだけ切ってもいいですか。</jp>: Artinya \"Bolehkah saya memotong tiga sentimeter saja?\". Meminta izin memotong sendiri, bukan meminta penata rambut.\n• <jp>三センチだけ切ってあげます。</jp>: Artinya \"Saya potongkan tiga sentimeter saja untuk Anda.\". Terbalik peran antara pelanggan dan penata rambut."
+}

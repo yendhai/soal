@@ -1,0 +1,11 @@
+{
+  "label": "Salon",
+  "pertanyaan": "美容院で初めて髪を明るく染めましたが、少し（　　）ので、暗く直してもらいました。",
+  "pilihan": [
+    { "teks": "明るくなかった", "gambar": "", "benar": false },
+    { "teks": "明るかったら", "gambar": "", "benar": false },
+    { "teks": "明るすぎた", "gambar": "", "benar": true },
+    { "teks": "明るくて", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>美容院で初めて髪を明るく染めましたが、少し（　　）ので、暗く直してもらいました。</jp>\nArtinya: \"Di salon saya pertama kali mewarnai rambut jadi terang, tetapi karena sedikit (...), saya minta diperbaiki menjadi lebih gelap.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>美容院で初めて髪を明るく染めましたが、少し（明るすぎた）ので、暗く直してもらいました。</jp>\nArtinya: \"Di salon saya pertama kali mewarnai rambut jadi terang, tetapi karena sedikit (terlalu terang), saya minta diperbaiki menjadi lebih gelap.\"\nArti pilihan: <jp>明るすぎた</jp> berarti \"terlalu terang\". Pola [kata sifat <jp>い</jp> tanpa <jp>い</jp>] + <jp>すぎる</jp> (bentuk biasa lampau: <jp>すぎた</jp>) tepat disambung ke <jp>ので</jp> sebagai alasan meminta warna digelapkan.\n\nJawaban lain (sama-sama perubahan bentuk dari kata sifat <jp>明るい</jp>):\n• <jp>明るくなかった</jp>: Artinya \"tidak terang\". Bertentangan dengan alasan meminta warna rambut dibuat lebih gelap.\n• <jp>明るかったら</jp>: Artinya \"kalau terang\". Bentuk pengandaian <jp>たら</jp> tidak dapat diikuti partikel <jp>ので</jp>.\n• <jp>明るくて</jp>: Artinya \"terang lalu...\". Bentuk <jp>て</jp> tidak dapat disambungkan secara langsung ke <jp>ので</jp>."
+}

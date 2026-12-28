@@ -1,0 +1,11 @@
+{
+  "label": "Valentine",
+  "pertanyaan": "バレンタインなので、初めて自分でチョコケーキを作って（　　）。",
+  "pilihan": [
+    { "teks": "ありました", "gambar": "", "benar": false },
+    { "teks": "おきました", "gambar": "", "benar": false },
+    { "teks": "みました", "gambar": "", "benar": true },
+    { "teks": "きました", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>バレンタインなので、初めて自分でチョコケーキを作って（　　）。</jp>\nArtinya: \"Karena Hari Valentine, untuk pertama kalinya saya (...) membuat kue cokelat sendiri.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>バレンタインなので、初めて自分でチョコケーキを作って（みました）。</jp>\nArtinya: \"Karena Hari Valentine, untuk pertama kalinya saya (mencoba) membuat kue cokelat sendiri.\"\nArti pilihan: <jp>みました</jp> berarti \"mencoba melakukan\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>みる</jp> sangat cocok dipasangkan dengan <jp>初めて</jp> untuk menyatakan pengalaman pertama kali mencoba sesuatu.\n\nJawaban lain (sama-sama kata kerja bantu setelah bentuk <jp>て</jp>):\n• <jp>ありました</jp>: Artinya \"dalam keadaan sudah dibuat\". Pola + <jp>ある</jp> umumnya memakai partikel <jp>が</jp>, bukan <jp>を</jp>, dan tidak cocok dengan <jp>初めて</jp>.\n• <jp>おきました</jp>: Artinya \"sudah membuat sebagai persiapan\". Tidak menonjolkan makna mencoba untuk pertama kalinya.\n• <jp>きました</jp>: Artinya \"pergi membuat lalu kembali\". Tidak sesuai dengan konteks mencoba membuat kue sendiri."
+}

@@ -1,0 +1,12 @@
+{
+  "label": "Valentine",
+  "situasi": "バレンタインデーに、自分で作ったチョコレートを友達にあげたいです。渡すとき、友達に何と言いますか。",
+  "pertanyaan": "何と言いますか。",
+  "pilihan": [
+    { "teks": "これ、自分で作ったんだけど、食べてくれてありがとう。", "gambar": "", "benar": false },
+    { "teks": "これ、自分で作ったんだけど、よかったら食べてね。", "gambar": "", "benar": true },
+    { "teks": "これ、自分で作ったんだけど、食べないでね。", "gambar": "", "benar": false },
+    { "teks": "これ、自分で作ったんだけど、食べてもいい？", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>バレンタインデーに、自分で作ったチョコレートを友達にあげたいです。渡すとき、友達に何と言いますか。</jp>\nArtinya: \"Pada Hari Valentine, Anda ingin memberikan cokelat buatan sendiri kepada teman. Ketika menyerahkannya, apa yang akan Anda katakan kepada teman?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>これ、自分で作ったんだけど、よかったら食べてね。</jp>\nArtinya: \"Ini kubuat sendiri, (kalau berkenan silakan dimakan, ya).\"\nArti pilihan: <jp>これ、自分で作ったんだけど、よかったら食べてね。</jp> berarti \"Ini kubuat sendiri, kalau mau/berkenan makanlah ya.\". Ungkapan <jp>よかったら</jp> + [bentuk <jp>てね</jp>] sangat alami dan ramah saat memberikan makanan buatan sendiri kepada teman.\n\nJawaban lain (sama-sama kalimat kasual saat membahas cokelat buatan sendiri):\n• <jp>これ、自分で作ったんだけど、食べてくれてありがとう。</jp>: Artinya \"...terima kasih sudah memakannya.\". Tidak tepat diucapkan saat baru menyerahkan sebelum dimakan.\n• <jp>これ、自分で作ったんだけど、食べないでね。</jp>: Artinya \"...jangan dimakan, ya.\". Larangan yang berlawanan dengan niat memberi.\n• <jp>これ、自分で作ったんだけど、食べてもいい？</jp>: Artinya \"...bolehkah aku memakannya?\". Meminta izin makan sendiri, bukan menawarkan kepada teman."
+}

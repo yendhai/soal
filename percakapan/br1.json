@@ -1,0 +1,11 @@
+{
+  "label": "Valentine",
+  "pertanyaan": "バレンタインに手作りのチョコレートを（　　）、スーパーで材料を買いました。",
+  "pilihan": [
+    { "teks": "作るのに", "gambar": "", "benar": false },
+    { "teks": "作るために", "gambar": "", "benar": true },
+    { "teks": "作ったので", "gambar": "", "benar": false },
+    { "teks": "作ったあとで", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>バレンタインに手作りのチョコレートを（　　）、スーパーで材料を買いました。</jp>\nArtinya: \"(...) cokelat buatan sendiri untuk Hari Valentine, saya membeli bahan-bahan di supermarket.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>バレンタインに手作りのチョコレートを（作るために）、スーパーで材料を買いました。</jp>\nArtinya: \"(Untuk membuat) cokelat buatan sendiri pada Hari Valentine, saya membeli bahan-bahan di supermarket.\"\nArti pilihan: <jp>作るために</jp> berarti \"untuk/demi membuat\". Pola [kata kerja bentuk kamus volisional] + <jp>ために</jp> digunakan untuk menyatakan tujuan jelas dari tindakan membeli bahan.\n\nJawaban lain (sama-sama kata kerja <jp>作る</jp> dengan kata hubung klausa):\n• <jp>作るのに</jp>: Artinya \"padahal membuat\". Menyatakan pertentangan, tidak cocok dengan persiapan membeli bahan.\n• <jp>作ったので</jp>: Artinya \"karena sudah membuat\". Tidak logis membeli bahan setelah cokelatnya selesai dibuat.\n• <jp>作ったあとで</jp>: Artinya \"setelah membuat\". Urutan waktunya terbalik karena bahan dibeli sebelum membuat cokelat."
+}

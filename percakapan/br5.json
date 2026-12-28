@@ -1,0 +1,11 @@
+{
+  "label": "Valentine",
+  "pertanyaan": "バレンタインにチョコをたくさんもらいましたが、おなかが痛くなるので（　　）。",
+  "pilihan": [
+    { "teks": "食べすぎないようにしています", "gambar": "", "benar": true },
+    { "teks": "食べすぎるようにしています", "gambar": "", "benar": false },
+    { "teks": "食べすぎなければなりません", "gambar": "", "benar": false },
+    { "teks": "食べすぎたばかりです", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>バレンタインにチョコをたくさんもらいましたが、おなかが痛くなるので（　　）。</jp>\nArtinya: \"Saya mendapat banyak cokelat saat Valentine, tetapi karena perut akan sakit, saya (...).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>バレンタインにチョコをたくさんもらいましたが、おなかが痛くなるので（食べすぎないようにしています）。</jp>\nArtinya: \"Saya mendapat banyak cokelat saat Valentine, tetapi karena bisa sakit perut, saya (berusaha agar tidak makan terlalu banyak).\"\nArti pilihan: <jp>食べすぎないようにしています</jp> berarti \"berusaha agar tidak makan terlalu banyak\". Pola [kata kerja bentuk <jp>ない</jp>] + <jp>ようにしています</jp> menyatakan kebiasaan atau usaha menjaga diri yang sedang dijalankan.\n\nJawaban lain (sama-sama pola tata bahasa dengan <jp>食べすぎる</jp>):\n• <jp>食べすぎるようにしています</jp>: Artinya \"berusaha agar makan terlalu banyak\". Bertentangan dengan alasan agar tidak sakit perut.\n• <jp>食べすぎなければなりません</jp>: Artinya \"harus makan terlalu banyak\". Menyatakan kewajiban yang berlawanan dengan konteks.\n• <jp>食べすぎたばかりです</jp>: Artinya \"baru saja makan terlalu banyak\". Tidak cocok dengan hubungan sebab-akibat <jp>おなかが痛くなるので</jp>."
+}
