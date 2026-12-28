@@ -1,0 +1,25 @@
+{
+  "label": "Longsor",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "土砂崩れによる山道通行止めのお知らせ",
+    "isi": "昨夜の大雨の影響で、あおば山通りの「みどり橋」付近で土砂崩れが発生しました。\n安全のため、本日6月20日（金）から復旧工事が終わるまで、この道路は全面通行止めとなります。\n車やバイクだけでなく、自転車や歩いて通ることも一切できません。\nこれに伴い、「東村行き」の路線バスは、西トンネルを通る別のルートへ変更して運行します。\nルート変更のため、東村までの所要時間は通常より約15分多くかかります。\nまた、工事期間中は「みどり橋」と「山の入り口」の2つのバス停は利用できません。\nご利用のみなさまにはご不便をおかけしますが、ご理解をお願いいたします。",
+    "dari": "市役所 道路管理課",
+    "catatan": "※工事は7月5日（土）ごろに終わる予定ですが、また大雨が降った場合は延びることがあります。"
+  },
+  "pertanyaan": { "teks": "6月22日に「東村行き」のバスに乗るとき、正しいものはどれですか。" },
+  "pilihan": [
+    { "teks": "東村行きのバスは工事が終わるまで完全に休みになる", "benar": false },
+    { "teks": "西トンネルを通るため、いつもより約15分多く時間がかかる", "benar": true },
+    { "teks": "「みどり橋」のバス停から乗ることができる", "benar": false },
+    { "teks": "歩いてなら「みどり橋」の近くを通ることができる", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Penutupan Jalan Gunung Akibat Tanah Longsor",
+    "isi": "Akibat pengaruh hujan deras tadi malam, terjadi tanah longsor di sekitar \"Jembatan Midori\" pada Jalan Gunung Aoba.\nDemi keselamatan, mulai hari ini 20 Juni (Jumat) hingga pekerjaan perbaikan selesai, jalan ini ditutup total.\nTidak hanya mobil dan sepeda motor, melintas dengan sepeda maupun berjalan kaki sama sekali tidak diperbolehkan.\nSehubungan dengan ini, bus rute \"Tujuan Desa Higashi\" beroperasi dengan dialihkan ke jalur lain melewati Terowongan Barat.\nKarena perubahan jalur, waktu tempuh menuju Desa Higashi membutuhkan waktu sekitar 15 menit lebih lama dari biasanya.\nSelain itu, selama masa perbaikan 2 halte bus yaitu \"Jembatan Midori\" dan \"Pintu Masuk Gunung\" tidak dapat digunakan.\nKami mohon maaf atas ketidaknyamanan bagi para pengguna, dan terima kasih atas pengertian Anda.",
+    "dari": "Bagian Pengelolaan Jalan, Balai Kota",
+    "catatan": "※Perbaikan dijadwalkan selesai sekitar Sabtu, 5 Juli, tetapi dapat diperpanjang jika turun hujan deras lagi."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>6月22日に「東村行き」のバスに乗るとき、正しいものはどれですか。</jp>\nArtinya: \"Saat naik bus 'Tujuan Desa Higashi' pada 22 Juni, manakah pernyataan yang benar?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>西トンネルを通るため、いつもより約15分多く時間がかかる</jp>\nArtinya: \"Karena melewati Terowongan Barat, memakan waktu sekitar 15 menit lebih lama dari biasanya.\"\nDi dalam pengumuman tertulis <jp>「東村行き」の路線バスは、西トンネルを通る別のルートへ変更して運行します。ルート変更のため、東村までの所要時間は通常より約15分多くかかります。</jp>.\n\nJawaban lain:\n• <jp>東村行きのバスは工事が終わるまで完全に休みになる</jp> : Artinya \"Bus tujuan Desa Higashi libur total sampai perbaikan selesai.\"\n• <jp>「みどり橋」のバス停から乗ることができる</jp> : Artinya \"Bisa naik dari halte bus 'Jembatan Midori'.\"\n• <jp>歩いてなら「みどり橋」の近くを通ることができる</jp> : Artinya \"Jika berjalan kaki bisa melintas dekat 'Jembatan Midori'.\""
+}

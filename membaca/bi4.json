@@ -1,0 +1,21 @@
+{
+  "label": "Gempa 2",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "地震のときに役立つ「災害用伝言ダイヤル（171）」",
+    "isi": "大きな地震が起きると、たくさんの人が一斉に電話をかけるため、普通の電話はつながりにくくなります。\nそんなときに家族と連絡を取り合うため、日本では「災害用伝言ダイヤル（171）」という無料のサービスがあります。\n自分の無事を伝えたいときは、まず「171」に電話をかけて、録音の番号「1」を押します。\n次に、あらかじめ家族と決めておいた電話番号を入力して、「無事です、さくら小学校にいます」などの伝言を30秒以内で録音します。\n反対に、家族が残した伝言を聞きたいときは、「171」にかけたあと、再生の番号「2」を押して同じ電話番号を入力します。\nこのサービスは大きな災害が起きたときにだけ使えます。\nただし、いざというときに使い方を間違えないよう、毎月1日と15日は無料で体験利用ができます。\nどの電話番号を使うか、普段から家族や友達と話し合っておくと安心です。"
+  },
+  "pertanyaan": { "teks": "「災害用伝言ダイヤル（171）」で、家族が残した伝言を聞きたいとき、171をかけたあとにどの番号を押しますか。" },
+  "pilihan": [
+    { "teks": "「1」", "benar": false },
+    { "teks": "「2」", "benar": true },
+    { "teks": "「3」", "benar": false },
+    { "teks": "「0」", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "\"Layanan Pesan Suara Bencana (171)\" yang Berguna Saat Gempa",
+    "isi": "Saat terjadi gempa bumi besar, karena banyak orang menelepon secara bersamaan, telepon biasa menjadi sulit tersambung.\nUntuk tetap bisa saling menghubungi keluarga pada saat seperti itu, di Jepang ada layanan gratis bernama \"Layanan Pesan Suara Bencana (171)\".\nKetika ingin mengabarkan keselamatan diri sendiri, pertama telepon \"171\", lalu tekan nomor rekam \"1\".\nBerikutnya, masukkan nomor telepon yang sudah disepakati bersama keluarga sebelumnya, lalu rekam pesan seperti \"Saya selamat, ada di SD Sakura\" maksimal 30 detik.\nSebaliknya, ketika ingin mendengarkan pesan yang ditinggalkan keluarga, setelah menelepon \"171\", tekan nomor putar ulang \"2\" lalu masukkan nomor telepon yang sama.\nLayanan ini hanya dapat digunakan ketika terjadi bencana besar.\nNamun, agar tidak salah cara menggunakannya saat darurat, setiap tanggal 1 dan tanggal 15 tiap bulan dapat dicoba secara gratis.\nAkan lebih tenang jika sejak hari biasa sudah mendiskusikan nomor telepon mana yang dipakai bersama keluarga atau teman."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「災害用伝言ダイヤル（171）」で、家族が残した伝言を聞きたいとき、171をかけたあとにどの番号を押しますか。</jp>\nArtinya: \"Saat ingin mendengarkan pesan yang ditinggalkan keluarga pada 'Layanan Pesan Suara Bencana (171)', nomor berapa yang ditekan setelah menelepon 171?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>「2」</jp>\nArtinya: \"Angka '2'.\"\nDi dalam teks tertulis <jp>家族が残した伝言を聞きたいときは、「171」にかけたあと、再生の番号「2」を押して同じ電話番号を入力します。</jp>. Adapun <jp>「1」</jp> adalah nomor untuk merekam pesan.\n\nJawaban lain:\n• <jp>「1」</jp> : Artinya \"Angka '1'.\"\n• <jp>「3」</jp> : Artinya \"Angka '3'.\"\n• <jp>「0」</jp> : Artinya \"Angka '0'.\""
+}

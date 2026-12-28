@@ -1,0 +1,27 @@
+{
+  "label": "Gempa 2",
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "3月12日（木）",
+    "kepada": "社員のみなさん",
+    "judul": "さきほどの地震について（安否確認）",
+    "isi": "本日10時15分ごろ、この地域で震度5弱の地震が発生しました。\n現在のところ会社の建物に大きな被害はありませんが、全社員の安全を確認しています。\n在宅勤務や外回りで会社にいない社員は、12時までに必ずこのメールへ返信してください。\n返信には、①本人と家族が無事か、②今どこにいるか、③通常通り仕事ができるか、の3点を書いてください。\n現在、電車の東線は安全確認のため運転を見合わせています。\n外回りで会社の外にいる社員は、無理に会社へ戻らなくてかまいませんので、安全な場所で待機してください。\n電車が動き出したら、上司に連絡して今後の予定を確認しましょう。\nこのあとも余震に気をつけて行動してください。",
+    "dari": "総務部 田中"
+  },
+  "pertanyaan": { "teks": "外回りで会社の外にいる社員は、このメールを読んだあとどうすればいいですか。" },
+  "pilihan": [
+    { "teks": "すぐタクシーに乗って会社へ戻る", "benar": false },
+    { "teks": "12時までに安全かどうかなどを返信し、安全な場所で待つ", "benar": true },
+    { "teks": "東線が動き出すまで返信しないで待つ", "benar": false },
+    { "teks": "何も連絡せずにそのまま家へ帰る", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "12 Maret (Kamis)",
+    "kepada": "Para Karyawan",
+    "judul": "Mengenai Gempa Barusan (Konfirmasi Keselamatan)",
+    "isi": "Hari ini sekitar pukul 10.15 terjadi gempa bumi berskala 5 lemah di wilayah ini.\nSejauh ini tidak ada kerusakan besar pada gedung kantor, tetapi kami sedang memastikan keselamatan seluruh karyawan.\nKaryawan yang sedang bekerja dari rumah atau bertugas di luar kantor harap wajib membalas email ini paling lambat pukul 12.00.\nDalam balasan, tuliskan 3 hal: (1) apakah Anda dan keluarga selamat, (2) di mana posisi sekarang, dan (3) apakah bisa bekerja seperti biasa.\nSaat ini kereta Jalur Timur sedang menghentikan operasi sementara untuk pemeriksaan keamanan.\nKaryawan yang sedang bertugas di luar tidak perlu memaksakan diri kembali ke kantor, silakan menunggu di tempat yang aman.\nSetelah kereta kembali beroperasi, hubungi atasan untuk memastikan rencana selanjutnya.\nSetelah ini pun, harap berhati-hati terhadap gempa susulan saat beraktivitas.",
+    "dari": "Tanaka, Bagian Umum"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>外回りで会社の外にいる社員は、このメールを読んだあとどうすればいいですか。</jp>\nArtinya: \"Apa yang harus dilakukan karyawan yang sedang bertugas di luar kantor setelah membaca email ini?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>12時までに安全かどうかなどを返信し、安全な場所で待つ</jp>\nArtinya: \"Membalas email mengenai keselamatannya paling lambat pukul 12.00 dan menunggu di tempat aman.\"\nDi dalam surat tertulis <jp>在宅勤務や外回りで会社にいない社員は、12時までに必ずこのメールへ返信してください。</jp> dan <jp>無理に会社へ戻らなくてかまいませんので、安全な場所で待機してください。</jp>.\n\nJawaban lain:\n• <jp>すぐタクシーに乗って会社へ戻る</jp> : Artinya \"Langsung naik taksi untuk kembali ke kantor.\"\n• <jp>東線が動き出すまで返信しないで待つ</jp> : Artinya \"Menunggu tanpa membalas sampai Jalur Timur beroperasi.\"\n• <jp>何も連絡せずにそのまま家へ帰る</jp> : Artinya \"Langsung pulang ke rumah tanpa menghubungi siapa pun.\""
+}

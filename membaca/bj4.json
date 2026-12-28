@@ -1,0 +1,23 @@
+{
+  "label": "Longsor",
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "7月6日（日）",
+    "judul": "大雨で避難所へ行った日記",
+    "isi": "昨日の夜からずっと激しい雨が降っていて、今日の14時ごろ、私のスマートフォンから大きな警報音が鳴った。\n画面を見ると、私のアパートが山の近くにあるため、市から土砂災害の避難指示が出ていた。\n少し怖くなったが、用意しておいた非常用バッグ（パスポート、在留カード、水、タオル）を持って、隣の部屋の住民と一緒に避難することにした。\n歩いて10分のところにある東小学校へ行き、体育館の受付で名前と住所を書いた。\n避難所にはすでに近所の人たちが50人くらい集まっていて、市の職員が毛布とペットボトルの水を配ってくれた。\nみんなでテレビの天気ニュースを見ながら、雨が弱くなるのを静かに待った。\n幸い、20時ごろに雨が止んでこの地域では土砂崩れは起きず、21時に避難指示が解除されて家へ帰ることができた。\n普段から避難所の場所と持ち物を確認しておいて、本当によかったと思った。"
+  },
+  "pertanyaan": { "teks": "「私」が今日、東小学校へ避難した理由は何ですか。" },
+  "pilihan": [
+    { "teks": "アパートの1階に川の水が入ってきたから", "benar": false },
+    { "teks": "アパートが山の近くで、市から土砂災害の避難指示が出たから", "benar": true },
+    { "teks": "家の電気と水道が止まってしまったから", "benar": false },
+    { "teks": "東小学校で防災訓練が行われていたから", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "6 Juli (Minggu)",
+    "judul": "Buku Harian Pergi ke Tempat Pengungsian Saat Hujan Deras",
+    "isi": "Sejak kemarin malam hujan lebat turun terus-menerus, dan hari ini sekitar pukul 14.00 terdengar bunyi alarm keras dari ponsel pintar saya.\nSaat melihat layar, karena apartemen saya berada di dekat gunung, pemerintah kota mengeluarkan perintah evakuasi bahaya tanah longsor.\nSaya agak takut, tetapi saya membawa tas darurat yang sudah disiapkan (paspor, kartu izin tinggal, air, handuk) dan memutuskan mengungsi bersama penghuni kamar sebelah.\nKami pergi ke SD Higashi yang berjarak 10 menit jalan kaki, lalu menulis nama dan alamat di meja pendaftaran gedung olahraga.\nDi tempat pengungsian sudah berkumpul sekitar 50 warga sekitar, dan petugas kota membagikan selimut serta air botol plastik.\nKami semua menunggu dengan tenang agar hujan mereda sambil menonton berita cuaca di televisi.\nUntungnya, sekitar pukul 20.00 hujan berhenti dan tidak terjadi tanah longsor di wilayah ini, sehingga pada pukul 21.00 perintah evakuasi dicabut dan saya bisa pulang ke rumah.\nSaya merasa sangat bersyukur sudah memeriksa lokasi tempat pengungsian dan barang bawaan sejak hari biasa."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「私」が今日、東小学校へ避難した理由は何ですか。</jp>\nArtinya: \"Apa alasan 'saya' mengungsi ke SD Higashi hari ini?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>アパートが山の近くで、市から土砂災害の避難指示が出たから</jp>\nArtinya: \"Karena apartemen berada di dekat gunung dan keluar perintah evakuasi tanah longsor dari pemerintah kota.\"\nDi dalam buku harian tertulis <jp>画面を見ると、私のアパートが山の近くにあるため、市から土砂災害の避難指示が出ていた。</jp> (\"Saat melihat layar, karena apartemen saya dekat gunung, pemerintah kota mengeluarkan perintah evakuasi bahaya tanah longsor.\").\n\nJawaban lain:\n• <jp>アパートの1階に川の水が入ってきたから</jp> : Artinya \"Karena air sungai masuk ke lantai 1 apartemen.\"\n• <jp>家の電気と水道が止まってしまったから</jp> : Artinya \"Karena listrik dan air di rumah terhenti.\"\n• <jp>東小学校で防災訓練が行われていたから</jp> : Artinya \"Karena sedang diadakan latihan bencana di SD Higashi.\""
+}

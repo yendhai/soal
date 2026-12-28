@@ -1,0 +1,41 @@
+{
+  "label": "Longsor",
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "大雨・土砂災害の「警戒レベル」と行動",
+    "tabel": {
+      "kepala": ["警戒レベル", "出される情報", "とるべき行動"],
+      "baris": [
+        ["レベル2", "大雨注意報", "避難する場所や道を確認する"],
+        ["レベル3", "高齢者等避難", "お年寄りや体の不自由な人は避難を始める"],
+        ["レベル4", "避難指示", "危険な場所にいる人は全員すぐ避難する"],
+        ["レベル5", "緊急安全確保", "すでに災害が発生。命を守る最善の行動をとる"]
+      ]
+    },
+    "catatan": "※山の斜面やがけの近くに住んでいる人は、レベル4が出たら必ず避難してください（レベル5を待ってはいけません）。\n※夜に外へ出るのが危険な場合は、家の2階など、がけから反対側の部屋へ移動してください。",
+    "isi": "大雨で土砂災害の危険が高まったとき、市役所から出される警戒レベルと、住民がとるべき行動の表です。"
+  },
+  "pertanyaan": { "teks": "がけの近くに住んでいる健康な若い大人が、全員すぐに避難しなければならないのは、どのレベルが出たときですか。" },
+  "pilihan": [
+    { "teks": "レベル2（大雨注意報）", "benar": false },
+    { "teks": "レベル3（高齢者等避難）", "benar": false },
+    { "teks": "レベル4（避難指示）", "benar": true },
+    { "teks": "レベル5（緊急安全確保）", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "\"Tingkat Kewaspadaan\" dan Tindakan Saat Hujan Deras & Tanah Longsor",
+    "tabel": {
+      "kepala": ["Tingkat Kewaspadaan", "Informasi yang Dikeluarkan", "Tindakan yang Harus Diambil"],
+      "baris": [
+        ["Level 2", "Peringatan Waspada Hujan Deras", "Memeriksa lokasi dan rute pengungsian"],
+        ["Level 3", "Evakuasi Lansia dll.", "Lansia dan penyandang disabilitas mulai mengungsi"],
+        ["Level 4", "Perintah Evakuasi", "Semua orang di tempat berbahaya segera mengungsi"],
+        ["Level 5", "Pengamanan Keselamatan Darurat", "Bencana sudah terjadi. Lakukan tindakan terbaik menyelamatkan nyawa"]
+      ]
+    },
+    "catatan": "※Warga yang tinggal dekat lereng gunung atau tebing wajib mengungsi begitu Level 4 keluar (jangan menunggu Level 5).\n※Jika keluar rumah pada malam hari berbahaya, berpindahlah ke lantai 2 atau ruangan di sisi yang berlawanan dari tebing.",
+    "isi": "Ini adalah tabel tingkat kewaspadaan dari balai kota dan tindakan yang harus diambil warga saat bahaya tanah longsor meningkat akibat hujan deras."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>がけの近くに住んでいる健康な若い大人が、全員すぐに避難しなければならないのは、どのレベルが出たときですか。</jp>\nArtinya: \"Pada tingkat manakah orang dewasa muda yang sehat yang tinggal dekat tebing harus segera mengungsi semuanya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>レベル4（避難指示）</jp>\nArtinya: \"Level 4 (Perintah Evakuasi).\"\nPada tabel dan catatan tertulis <jp>危険な場所にいる人は全員すぐ避難する</jp> serta <jp>山の斜面やがけの近くに住んでいる人は、レベル4が出たら必ず避難してください（レベル5を待ってはいけません）。</jp>.\n\nJawaban lain:\n• <jp>レベル2（大雨注意報）</jp> : Artinya \"Level 2 (Peringatan Waspada Hujan Deras).\"\n• <jp>レベル3（高齢者等避難）</jp> : Artinya \"Level 3 (Evakuasi Lansia dll.).\"\n• <jp>レベル5（緊急安全確保）</jp> : Artinya \"Level 5 (Pengamanan Keselamatan Darurat).\""
+}

@@ -1,0 +1,21 @@
+{
+  "label": "Longsor",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "土砂災害の前に見られる危険なサイン",
+    "isi": "日本は山やがけが多いため、梅雨や台風の時期に大雨が降ると、土砂災害が起きることがあります。\n土砂災害が起きる前には、自然が危険なサイン（前触れ）を出すことが多いです。\nたとえば、がけや山の斜面から茶色くにごった水がふき出したり、小石がパラパラと落ちてきたりします。\nまた、斜面にひびが入ったり、立っている木が傾いたりするのも危険なサインです。\nさらに、雨が強く降っているのに川の水位が急に下がったときは、特に注意が必要です。\nこれは、上流で土砂が川をせき止めている可能性があり、急に大量の土や水が流れてくる危険があるためです。\nそのほか、ふだんと違う土のにおいがしたり、山からゴーッという地鳴りが聞こえたりすることもあります。\nこのようなサインを1つでも見つけたら、避難指示を待たずにすぐ安全な場所へ逃げてください。"
+  },
+  "pertanyaan": { "teks": "雨が強く降っているのに川の水位が急に下がったとき、なぜとても危険なのですか。" },
+  "pilihan": [
+    { "teks": "上流で土砂が川をせき止めている可能性があるから", "benar": true },
+    { "teks": "雨がもうすぐ止むサインだから", "benar": false },
+    { "teks": "川の水が全部海へ流れてしまったから", "benar": false },
+    { "teks": "山の木が倒れて水を吸ってしまったから", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Tanda-Tanda Bahaya yang Terlihat Sebelum Tanah Longsor",
+    "isi": "Karena Jepang memiliki banyak gunung dan tebing, tanah longsor terkadang terjadi saat hujan deras turun pada musim hujan atau topan.\nSebelum tanah longsor terjadi, alam sering menunjukkan tanda-tanda bahaya (pertanda awal).\nMisalnya, air keruh berwarna cokelat menyembur keluar dari tebing atau lereng gunung, atau kerikil kecil mulai berjatuhan.\nSelain itu, munculnya retakan pada lereng atau miringnya pohon yang berdiri juga merupakan tanda bahaya.\nLebih lanjut, ketika permukaan air sungai tiba-tiba turun padahal hujan turun deras, diperlukan kewaspadaan khusus.\nHal ini karena ada kemungkinan tanah longsor menyumbat sungai di bagian hulu, sehingga berbahaya akan mengalirkan tanah dan air dalam jumlah besar secara mendadak.\nSelain itu, terkadang tercium bau tanah yang tidak biasa atau terdengar suara gemuruh dari gunung.\nJika menemukan satu saja tanda seperti ini, segera larilah ke tempat aman tanpa menunggu perintah evakuasi."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>雨が強く降っているのに川の水位が急に下がったとき、なぜとても危険なのですか。</jp>\nArtinya: \"Ketika permukaan air sungai tiba-tiba turun padahal hujan turun deras, mengapa hal itu sangat berbahaya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>上流で土砂が川をせき止めている可能性があるから</jp>\nArtinya: \"Karena ada kemungkinan tanah longsor menyumbat sungai di bagian hulu.\"\nDi dalam teks tertulis <jp>これは、上流で土砂が川をせき止めている可能性があり、急に大量の土や水が流れてくる危険があるためです。</jp>.\n\nJawaban lain:\n• <jp>雨がもうすぐ止むサインだから</jp> : Artinya \"Karena merupakan tanda hujan akan segera berhenti.\"\n• <jp>川の水が全部海へ流れてしまったから</jp> : Artinya \"Karena seluruh air sungai sudah mengalir ke laut.\"\n• <jp>山の木が倒れて水を吸ってしまったから</jp> : Artinya \"Karena pohon di gunung tumbang dan menyerap air.\""
+}

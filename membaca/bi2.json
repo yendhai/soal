@@ -1,0 +1,25 @@
+{
+  "label": "Gempa 2",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "秋の地域防災訓練のお知らせ",
+    "isi": "大きな地震に備えて、11月16日（日）の9時30分から11時30分まで、さくら小学校の校庭で防災訓練を行います。\n当日は、地震のゆれを体験できる「起震車体験」や、消火器の使い方訓練、非常食の試食などを行います。\n参加費は無料で、事前の申し込みも必要ありません。\n外国人の方も大歓迎ですので、ぜひご家族やご近所の方と一緒にご参加ください。\n当日は動きやすい服装とくつでお越しください（サンダルやハイヒールは危険なのでご遠慮ください）。\n小雨の場合は小学校の体育館で行います。\nただし、大雨や台風の場合は中止となります。",
+    "dari": "さくら地区 防災会",
+    "catatan": "※非常食のお土産（アルファ米1食）は、最初から最後まで参加した先着150名様にお渡しします。"
+  },
+  "pertanyaan": { "teks": "この防災訓練で、お土産の非常食をもらうための条件として正しいものはどれですか。" },
+  "pilihan": [
+    { "teks": "前日までにホームページから申し込むこと", "benar": false },
+    { "teks": "最初から最後まで参加した先着150名に入ること", "benar": true },
+    { "teks": "自分の家から非常食を1食持って来ること", "benar": false },
+    { "teks": "起震車体験に参加してアンケートを書くこと", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Latihan Kesiapsiagaan Bencana Wilayah Musim Gugur",
+    "isi": "Untuk bersiap menghadapi gempa bumi besar, akan diadakan latihan penanggulangan bencana pada Minggu, 16 November pukul 09.30 hingga 11.30 di lapangan SD Sakura.\nPada hari-H akan diadakan \"Pengalaman Mobil Simulasi Gempa\" untuk merasakan guncangan gempa, latihan cara memakai alat pemadam api, serta mencicipi makanan darurat.\nBiaya partisipasi gratis dan tidak memerlukan pendaftaran sebelumnya.\nWarga asing pun sangat dipersilakan, jadi mari ikut bersama keluarga dan tetangga.\nPada hari-H harap datang dengan pakaian dan sepatu yang mudah untuk bergerak (mohon hindari sandal atau sepatu hak tinggi karena berbahaya).\nJika hujan ringan, acara tetap dilaksanakan di gedung olahraga SD.\nNamun, jika hujan deras atau topan, acara dibatalkan.",
+    "dari": "Perkumpulan Kesiapsiagaan Bencana Wilayah Sakura",
+    "catatan": "※Oleh-oleh makanan darurat (1 porsi nasi kering instan) diberikan kepada 150 orang pertama yang mengikuti acara dari awal sampai akhir."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>この防災訓練で、お土産の非常食をもらうための条件として正しいものはどれですか。</jp>\nArtinya: \"Manakah syarat yang benar untuk mendapatkan oleh-oleh makanan darurat pada latihan penanggulangan bencana ini?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>最初から最後まで参加した先着150名に入ること</jp>\nArtinya: \"Termasuk dalam 150 orang pertama yang ikut dari awal sampai akhir.\"\nPada bagian catatan tertulis <jp>非常食のお土産（アルファ米1食）は、最初から最後まで参加した先着150名様にお渡しします。</jp>.\n\nJawaban lain:\n• <jp>前日までにホームページから申し込むこと</jp> : Artinya \"Mendaftar lewat situs web paling lambat sehari sebelumnya.\"\n• <jp>自分の家から非常食を1食持って来ること</jp> : Artinya \"Membawa 1 porsi makanan darurat dari rumah sendiri.\"\n• <jp>起震車体験に参加してアンケートを書くこと</jp> : Artinya \"Mengikuti simulasi mobil gempa dan mengisi kuesioner.\""
+}
