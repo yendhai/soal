@@ -1,0 +1,11 @@
+{
+  "label": "Haru.春",
+  "pertanyaan": "暖かくなって、公園の桜が少しずつ（　　）。",
+  "pilihan": [
+    { "teks": "咲き終わりました", "gambar": "", "benar": false },
+    { "teks": "咲きすぎました", "gambar": "", "benar": false },
+    { "teks": "咲き始めました", "gambar": "", "benar": true },
+    { "teks": "咲き忘れました", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>暖かくなって、公園の桜が少しずつ（　　）。</jp>\nArtinya: \"Cuaca menjadi hangat, dan sakura di taman sedikit demi sedikit (...).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>暖かくなって、公園の桜が少しずつ（咲き始めました）。</jp>\nArtinya: \"Cuaca menjadi hangat, dan sakura di taman (mulai mekar) sedikit demi sedikit.\"\nArti pilihan: <jp>咲き始めました</jp> berarti \"mulai mekar\". Pola [kata kerja bentuk <jp>ます</jp> tanpa <jp>ます</jp>] + <jp>始める</jp> digunakan untuk menyatakan suatu kejadian atau tindakan yang baru mulai berlangsung, cocok dengan keterangan <jp>少しずつ</jp>.\n\nJawaban lain (sama-sama kata kerja majemuk setelah bentuk <jp>ます</jp> dari <jp>咲く</jp>):\n• <jp>咲き終わりました</jp>: Artinya \"selesai mekar\". Pola + <jp>終わる</jp> menyatakan berakhirnya proses, bertentangan dengan konteks awal musim semi yang baru menghangat.\n• <jp>咲きすぎました</jp>: Artinya \"terlalu banyak mekar\". Pola + <jp>すぎる</jp> menyatakan kadar berlebihan, tidak sesuai dengan keterangan <jp>少しずつ</jp>.\n• <jp>咲き忘れました</jp>: Artinya \"lupa mekar\". Pola + <jp>忘れる</jp> hanya dipakai untuk kelalaian pelaku berakal, tidak alami untuk bunga."
+}

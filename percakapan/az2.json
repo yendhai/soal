@@ -1,0 +1,11 @@
+{
+  "label": "Aki.秋",
+  "pertanyaan": "秋は涼しい（　　）、おいしい食べ物も多いので、一番好きな季節です。",
+  "pilihan": [
+    { "teks": "し", "gambar": "", "benar": true },
+    { "teks": "のに", "gambar": "", "benar": false },
+    { "teks": "けれど", "gambar": "", "benar": false },
+    { "teks": "なら", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>秋は涼しい（　　）、おいしい食べ物も多いので、一番好きな季節です。</jp>\nArtinya: \"Musim gugur sejuk (...) makanan lezat juga banyak, jadi ini adalah musim yang paling saya sukai.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>秋は涼しい（し）、おいしい食べ物も多いので、一番好きな季節です。</jp>\nArtinya: \"Karena musim gugur (selain) sejuk (juga) banyak makanan lezat, ini adalah musim yang paling saya sukai.\"\nArti pilihan: <jp>し</jp> berarti \"selain... juga...\". Pola [bentuk biasa] + <jp>し</jp> digunakan untuk menyebutkan lebih dari satu alasan atau keunggulan yang setara sebelum menyampaikan kesimpulan.\n\nJawaban lain (sama-sama kata hubung antarklausa):\n• <jp>のに</jp>: Artinya \"padahal/meskipun\". Menyatakan pertentangan yang di luar dugaan, tidak cocok karena kedua klausa sama-sama berisi hal positif.\n• <jp>けれど</jp>: Artinya \"tetapi\". Menyatakan pertentangan antara dua klausa, padahal sejuk dan banyak makanan enak saling mendukung.\n• <jp>なら</jp>: Artinya \"kalau/jika\". Menyatakan syarat atau pengandaian, bukan daftar alasan."
+}

@@ -1,0 +1,12 @@
+{
+  "label": "Haru.春",
+  "situasi": "春になって、友達が大学に入学しました。お祝いの言葉を伝えたいです。友達に何と言いますか。",
+  "pertanyaan": "何と言いますか。",
+  "pilihan": [
+    { "teks": "入学ありがとうございます。これからもよろしくお願いします。", "gambar": "", "benar": false },
+    { "teks": "入学すみませんでした。これからも気をつけてください。", "gambar": "", "benar": false },
+    { "teks": "入学おつかれさまでした。ゆっくり休んでください。", "gambar": "", "benar": false },
+    { "teks": "入学おめでとうございます。これからも応援しています。", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>春になって、友達が大学に入学しました。お祝いの言葉を伝えたいです。友達に何と言いますか。</jp>\nArtinya: \"Memasuki musim semi, teman Anda masuk universitas. Anda ingin menyampaikan ucapan selamat. Apa yang akan Anda katakan kepada teman tersebut?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>入学おめでとうございます。これからも応援しています。</jp>\nArtinya: \"(Selamat atas masuk universitas. Mulai sekarang pun saya mendukungmu.)\"\nArti pilihan: <jp>入学おめでとうございます。これからも応援しています。</jp> berarti \"Selamat masuk universitas. Mulai sekarang juga saya mendukungmu.\". Ungkapan <jp>おめでとうございます</jp> adalah bentuk sopan yang tepat untuk memberi ucapan selamat atas pencapaian atau awal baru.\n\nJawaban lain (sama-sama ungkapan salam/respons sopan dalam situasi berbeda):\n• <jp>入学ありがとうございます。これからもよろしくお願いします。</jp>: Artinya \"Terima kasih atas masuk universitas. Mohon bantuannya juga ke depannya.\". <jp>ありがとうございます</jp> dipakai untuk berterima kasih, bukan memberi ucapan selamat.\n• <jp>入学すみませんでした。これからも気をつけてください。</jp>: Artinya \"Maaf atas masuk universitas. Tolong berhati-hati juga ke depannya.\". <jp>すみませんでした</jp> adalah permintaan maaf, tidak sesuai dengan suasana perayaan.\n• <jp>入学おつかれさまでした。ゆっくり休んでください。</jp>: Artinya \"Terima kasih atas kerja kerasnya saat masuk universitas. Silakan beristirahat dengan tenang.\". <jp>おつかれさまでした</jp> digunakan setelah menyelesaikan pekerjaan atau kegiatan yang melelahkan, bukan untuk ucapan selamat masuk universitas."
+}

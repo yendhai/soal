@@ -1,0 +1,11 @@
+{
+  "label": "Aki.秋",
+  "pertanyaan": "十月になって、毎日だんだん涼しくなって（　　）。",
+  "pilihan": [
+    { "teks": "おきました", "gambar": "", "benar": false },
+    { "teks": "きました", "gambar": "", "benar": true },
+    { "teks": "みました", "gambar": "", "benar": false },
+    { "teks": "しまいました", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>十月になって、毎日だんだん涼しくなって（　　）。</jp>\nArtinya: \"Memasuki bulan Oktober, setiap hari perlahan menjadi sejuk (...).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>十月になって、毎日だんだん涼しくなって（きました）。</jp>\nArtinya: \"Memasuki bulan Oktober, setiap hari udara (semakin terasa) sejuk.\"\nArti pilihan: <jp>きました</jp> berarti \"mulai terasa/berubah hingga sekarang\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>くる</jp> (bentuk lampau sopan: <jp>きました</jp>) digunakan untuk menyatakan perubahan keadaan yang berlangsung secara bertahap dari waktu lalu sampai sekarang, sangat cocok dengan kata <jp>だんだん</jp>.\n\nJawaban lain (sama-sama kata kerja bantu setelah bentuk <jp>て</jp>):\n• <jp>おきました</jp>: Artinya \"sudah melakukan sebagai persiapan\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>おく</jp> dipakai untuk tindakan persiapan yang disengaja, tidak cocok untuk perubahan cuaca alami.\n• <jp>みました</jp>: Artinya \"mencoba melakukan\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>みる</jp> menyatakan percobaan oleh manusia, tidak dapat dipakai untuk perubahan suhu udara.\n• <jp>しまいました</jp>: Artinya \"terlanjur/selesai seluruhnya\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>しまう</jp> menyatakan penyesalan atau tuntasnya aksi, tidak sesuai dengan proses bertahap <jp>だんだん</jp>."
+}

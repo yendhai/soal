@@ -1,0 +1,11 @@
+{
+  "label": "Haru.春",
+  "pertanyaan": "日本に来て一年たちました。今年の春は、日本語が前より上手に（　　）。",
+  "pilihan": [
+    { "teks": "話すことにしました", "gambar": "", "benar": false },
+    { "teks": "話さなければなりません", "gambar": "", "benar": false },
+    { "teks": "話せるようになりました", "gambar": "", "benar": true },
+    { "teks": "話してはいけません", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>日本に来て一年たちました。今年の春は、日本語が前より上手に（　　）。</jp>\nArtinya: \"Sudah satu tahun berlalu sejak datang ke Jepang. Musim semi tahun ini, bahasa Jepang (...) lebih mahir daripada sebelumnya.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>日本に来て一年たちました。今年の春は、日本語が前より上手に（話せるようになりました）。</jp>\nArtinya: \"Sudah satu tahun sejak saya datang ke Jepang. Musim semi tahun ini, saya (menjadi bisa berbicara) bahasa Jepang lebih mahir daripada sebelumnya.\"\nArti pilihan: <jp>話せるようになりました</jp> berarti \"menjadi bisa berbicara\". Pola [kata kerja bentuk potensial] + <jp>ようになる</jp> menyatakan perubahan kemampuan yang sebelumnya tidak bisa menjadi bisa, cocok dengan keterangan <jp>前より上手に</jp>.\n\nJawaban lain (sama-sama pola tata bahasa dengan kata kerja <jp>話す</jp>):\n• <jp>話すことにしました</jp>: Artinya \"memutuskan untuk berbicara\". Pola [bentuk kamus] + <jp>ことにする</jp> menyatakan keputusan pribadi, tidak cocok untuk peningkatan kemampuan bahasa.\n• <jp>話さなければなりません</jp>: Artinya \"harus berbicara\". Pola <jp>なければならない</jp> menyatakan kewajiban, bukan perkembangan kemampuan setelah setahun.\n• <jp>話してはいけません</jp>: Artinya \"tidak boleh berbicara\". Pola [bentuk <jp>て</jp>] + <jp>はいけない</jp> menyatakan larangan, bertentangan dengan konteks."
+}

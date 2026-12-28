@@ -1,0 +1,11 @@
+{
+  "label": "Aki.秋",
+  "pertanyaan": "秋の休日は、本を（　　）、散歩をしたりして過ごします。",
+  "pilihan": [
+    { "teks": "読んで", "gambar": "", "benar": false },
+    { "teks": "読んだり", "gambar": "", "benar": true },
+    { "teks": "読むと", "gambar": "", "benar": false },
+    { "teks": "読めば", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>秋の休日は、本を（　　）、散歩をしたりして過ごします。</jp>\nArtinya: \"Pada hari libur musim gugur, saya menghabiskan waktu dengan (...) buku, berjalan-jalan, dan sebagainya.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>秋の休日は、本を（読んだり）、散歩をしたりして過ごします。</jp>\nArtinya: \"Pada hari libur musim gugur, saya menghabiskan waktu dengan (membaca) buku, berjalan-jalan, dan kegiatan lainnya.\"\nArti pilihan: <jp>読んだり</jp> berarti \"membaca (di antara kegiatan lain)\". Pola [kata kerja bentuk <jp>た</jp>] + <jp>り</jp> berpasangan dengan <jp>散歩をしたりして</jp> untuk menyebutkan beberapa contoh kegiatan secara tidak berurutan.\n\nJawaban lain (sama-sama konjugasi penghubung dari kata kerja <jp>読む</jp>):\n• <jp>読んで</jp>: Artinya \"membaca lalu...\". Bentuk <jp>て</jp> menyatakan urutan atau cara, sehingga tidak bisa berpasangan dengan pola <jp>～たりする</jp>.\n• <jp>読むと</jp>: Artinya \"kalau membaca\". Bentuk syarat <jp>と</jp> menyatakan akibat otomatis, tidak sesuai dengan struktur <jp>～たりする</jp>.\n• <jp>読めば</jp>: Artinya \"jika membaca\". Bentuk syarat <jp>ば</jp> menyatakan pengandaian, tidak cocok dipasangkan dengan <jp>～たりする</jp>."
+}

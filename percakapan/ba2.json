@@ -1,0 +1,11 @@
+{
+  "label": "Haru.春",
+  "pertanyaan": "春に（　　）、あちこちで桜の花が咲きます。",
+  "pilihan": [
+    { "teks": "なると", "gambar": "", "benar": true },
+    { "teks": "なるまえに", "gambar": "", "benar": false },
+    { "teks": "なるのに", "gambar": "", "benar": false },
+    { "teks": "なるため", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>春に（　　）、あちこちで桜の花が咲きます。</jp>\nArtinya: \"(...) musim semi, bunga sakura bermekaran di mana-mana.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>春に（なると）、あちこちで桜の花が咲きます。</jp>\nArtinya: \"(Begitu tiba) musim semi, bunga sakura bermekaran di mana-mana.\"\nArti pilihan: <jp>なると</jp> berarti \"kalau/ketika menjadi\". Pola [kata kerja bentuk kamus] + <jp>と</jp> digunakan untuk menyatakan kondisi alami atau fenomena yang pasti terjadi setiap kali syaratnya terpenuhi.\n\nJawaban lain (sama-sama kata kerja <jp>なる</jp> dengan kata hubung klausa):\n• <jp>なるまえに</jp>: Artinya \"sebelum menjadi\". Tidak sesuai fakta musim karena bunga sakura mekar saat musim semi tiba, bukan sebelumnya.\n• <jp>なるのに</jp>: Artinya \"padahal menjadi\". Menyatakan pertentangan yang tidak terduga, padahal mekarnya sakura di musim semi adalah hal wajar.\n• <jp>なるため</jp>: Artinya \"demi menjadi\". Menyatakan tujuan yang disengaja, tidak cocok untuk pergantian musim secara alami."
+}

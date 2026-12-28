@@ -1,0 +1,11 @@
+{
+  "label": "Haru.春",
+  "pertanyaan": "明日はお花見なので、今日の夜のうちにお弁当を作って（　　）。",
+  "pilihan": [
+    { "teks": "みます", "gambar": "", "benar": false },
+    { "teks": "おきます", "gambar": "", "benar": true },
+    { "teks": "しまいます", "gambar": "", "benar": false },
+    { "teks": "きます", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>明日はお花見なので、今日の夜のうちにお弁当を作って（　　）。</jp>\nArtinya: \"Karena besok ada hanami, malam ini saya (...) membuat bekal.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>明日はお花見なので、今日の夜のうちにお弁当を作って（おきます）。</jp>\nArtinya: \"Karena besok ada hanami, saya akan membuat bekal (sebagai persiapan) malam ini.\"\nArti pilihan: <jp>おきます</jp> berarti \"melakukan terlebih dahulu sebagai persiapan\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>おく</jp> sangat tepat untuk tindakan menyiapkan sesuatu sebelum acara keesokan harinya.\n\nJawaban lain (sama-sama kata kerja bantu setelah bentuk <jp>て</jp>):\n• <jp>みます</jp>: Artinya \"mencoba melakukan\". Pola [bentuk <jp>て</jp>] + <jp>みる</jp> menyatakan percobaan, tidak menonjolkan makna persiapan untuk acara besok.\n• <jp>しまいます</jp>: Artinya \"terlanjur/selesai melakukan\". Pola [bentuk <jp>て</jp>] + <jp>しまう</jp> umumnya bernuansa penyesalan atau tuntasnya aksi, bukan persiapan terencana.\n• <jp>きます</jp>: Artinya \"pergi melakukan lalu kembali\". Pola [bentuk <jp>て</jp>] + <jp>くる</jp> menyatakan perpindahan arah atau perubahan, tidak cocok untuk menyiapkan bekal di rumah."
+}

@@ -1,0 +1,11 @@
+{
+  "label": "Aki.秋",
+  "pertanyaan": "山の紅葉を見に行きましたが、思ったより寒かったです。厚いコートを着て（　　）。",
+  "pilihan": [
+    { "teks": "いかなければよかったです", "gambar": "", "benar": false },
+    { "teks": "いってもいいです", "gambar": "", "benar": false },
+    { "teks": "いけばよかったです", "gambar": "", "benar": true },
+    { "teks": "いかなくてもいいです", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>山の紅葉を見に行きましたが、思ったより寒かったです。厚いコートを着て（　　）。</jp>\nArtinya: \"Saya pergi melihat daun musim gugur di gunung, tetapi lebih dingin daripada yang saya kira. (...) memakai mantel tebal.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>山の紅葉を見に行きましたが、思ったより寒かったです。厚いコートを着て（いけばよかったです）。</jp>\nArtinya: \"Saya pergi melihat daun musim gugur di gunung, tetapi lebih dingin daripada yang saya kira. (Seharusnya saya pergi) memakai mantel tebal.\"\nArti pilihan: <jp>いけばよかったです</jp> berarti \"seharusnya pergi\". Pola [kata kerja bentuk <jp>ば</jp>] + <jp>よかったです</jp> digunakan untuk menyatakan penyesalan atas hal yang tidak dilakukan pada masa lalu.\n\nJawaban lain (sama-sama pola ekspresi evaluasi/izin dengan kata kerja <jp>いく</jp>):\n• <jp>いかなければよかったです</jp>: Artinya \"seharusnya tidak pergi\". Bentuk negatif ini berlawanan dengan situasi kedinginan yang justru membutuhkan mantel tebal.\n• <jp>いってもいいです</jp>: Artinya \"boleh pergi\". Pola [bentuk <jp>て</jp>] + <jp>もいいです</jp> menyatakan izin, bukan penyesalan atas kejadian lampau.\n• <jp>いかなくてもいいです</jp>: Artinya \"tidak perlu pergi\". Pola [bentuk <jp>ない</jp> tanpa <jp>い</jp>] + <jp>くてもいいです</jp> menyatakan tidak ada keharusan, tidak cocok dengan konteks penyesalan."
+}

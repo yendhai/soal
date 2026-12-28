@@ -1,0 +1,11 @@
+{
+  "label": "Haru.春",
+  "pertanyaan": "春は風が（　　）、ピクニックのときは帽子が飛ばないように気をつけてください。",
+  "pilihan": [
+    { "teks": "強いのに", "gambar": "", "benar": false },
+    { "teks": "強くても", "gambar": "", "benar": false },
+    { "teks": "強いけれど", "gambar": "", "benar": false },
+    { "teks": "強いので", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>春は風が（　　）、ピクニックのときは帽子が飛ばないように気をつけてください。</jp>\nArtinya: \"Di musim semi anginnya (...), saat piknik tolong berhati-hati agar topi tidak terbang.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>春は風が（強いので）、ピクニックのときは帽子が飛ばないように気をつけてください。</jp>\nArtinya: \"(Karena) angin di musim semi (kencang), tolong berhati-hati agar topi Anda tidak terbang saat piknik.\"\nArti pilihan: <jp>強いので</jp> berarti \"karena kencang\". Pola [kata sifat <jp>い</jp>] + <jp>ので</jp> digunakan untuk menyampaikan alasan secara objektif dan sopan sebelum memberikan imbauan.\n\nJawaban lain (sama-sama kata hubung klausa untuk kata sifat <jp>強い</jp>):\n• <jp>強いのに</jp>: Artinya \"padahal kencang\". Menyatakan pertentangan yang di luar dugaan, tidak cocok dengan hubungan sebab-akibat pada imbauan.\n• <jp>強くても</jp>: Artinya \"meskipun kencang\". Pola [kata sifat <jp>い</jp> tanpa <jp>い</jp>] + <jp>くても</jp> menyatakan pertentangan konsesif, bukan alasan.\n• <jp>強いけれど</jp>: Artinya \"kencang, tetapi\". Menyatakan pertentangan, tidak selaras dengan peringatan agar topi tidak terbang."
+}

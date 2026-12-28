@@ -1,0 +1,12 @@
+{
+  "label": "Aki.秋",
+  "situasi": "秋になったので、友達と一緒に公園へ紅葉を見に行きたいです。友達を誘うとき、何と言いますか。",
+  "pertanyaan": "何と言いますか。",
+  "pilihan": [
+    { "teks": "今度、一緒に公園へ紅葉を見に行きませんか。", "gambar": "", "benar": true },
+    { "teks": "今度、一緒に公園へ紅葉を見に行ってもいいですか。", "gambar": "", "benar": false },
+    { "teks": "今度、一緒に公園へ紅葉を見に行かなければなりませんか。", "gambar": "", "benar": false },
+    { "teks": "今度、一緒に公園へ紅葉を見に行かないでください。", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>秋になったので、友達と一緒に公園へ紅葉を見に行きたいです。友達を誘うとき、何と言いますか。</jp>\nArtinya: \"Karena sudah masuk musim gugur, Anda ingin pergi melihat daun musim gugur di taman bersama teman. Ketika mengajak teman, apa yang akan Anda katakan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>今度、一緒に公園へ紅葉を見に行きませんか。</jp>\nArtinya: \"Lain kali, (maukah pergi) melihat daun musim gugur ke taman bersama?\"\nArti pilihan: <jp>今度、一緒に公園へ紅葉を見に行きませんか。</jp> berarti \"Maukah lain kali pergi melihat daun musim gugur ke taman bersama?\". Pola [kata kerja bentuk <jp>ます</jp> negatif tanya: <jp>ませんか</jp>] adalah ungkapan sopan yang tepat untuk mengajak orang lain.\n\nJawaban lain (sama-sama kalimat dengan kata kerja <jp>行く</jp> dalam berbagai pola fungsi):\n• <jp>今度、一緒に公園へ紅葉を見に行ってもいいですか。</jp>: Artinya \"Bolehkah lain kali pergi melihat daun musim gugur ke taman bersama?\". Pola [bentuk <jp>て</jp>] + <jp>もいいですか</jp> digunakan untuk meminta izin, bukan mengajak.\n• <jp>今度、一緒に公園へ紅葉を見に行かなければなりませんか。</jp>: Artinya \"Apakah lain kali harus pergi melihat daun musim gugur ke taman bersama?\". Pola <jp>なければなりませんか</jp> menanyakan kewajiban, bukan ajakan.\n• <jp>今度、一緒に公園へ紅葉を見に行かないでください。</jp>: Artinya \"Tolong jangan pergi melihat daun musim gugur ke taman bersama lain kali.\". Pola [bentuk <jp>ない</jp>] + <jp>でください</jp> adalah larangan, berlawanan dengan maksud mengajak."
+}

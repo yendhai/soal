@@ -1,0 +1,11 @@
+{
+  "label": "Aki.秋",
+  "pertanyaan": "天気予報によると、明日は秋らしいいい天気に（　　）。",
+  "pilihan": [
+    { "teks": "なりそうです", "gambar": "", "benar": false },
+    { "teks": "なったそうです", "gambar": "", "benar": false },
+    { "teks": "なるつもりです", "gambar": "", "benar": false },
+    { "teks": "なるそうです", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>天気予報によると、明日は秋らしいいい天気に（　　）。</jp>\nArtinya: \"Menurut ramalan cuaca, besok (...) cuaca cerah khas musim gugur.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>天気予報によると、明日は秋らしいいい天気に（なるそうです）。</jp>\nArtinya: \"Menurut ramalan cuaca, (kabarnya) besok (akan menjadi) cuaca cerah khas musim gugur.\"\nArti pilihan: <jp>なるそうです</jp> berarti \"kabarnya/katanya akan menjadi\". Pola [bentuk biasa] + <jp>そうです</jp> digunakan untuk menyampaikan informasi yang diperoleh dari sumber lain, selaras dengan penanda sumber <jp>天気予報によると</jp>.\n\nJawaban lain (sama-sama pola akhiran kalimat dengan kata kerja <jp>なる</jp>):\n• <jp>なりそうです</jp>: Artinya \"kelihatannya akan menjadi\". Pola [bentuk <jp>ます</jp> tanpa <jp>ます</jp>] + <jp>そうです</jp> menyatakan perkiraan dari pengamatan langsung pembicara, tidak cocok dipasangkan dengan <jp>天気予報によると</jp>.\n• <jp>なったそうです</jp>: Artinya \"katanya sudah menjadi\". Bentuk lampau ini bertentangan dengan keterangan waktu masa depan <jp>明日</jp>.\n• <jp>なるつもりです</jp>: Artinya \"bermaksud/berencana menjadi\". Pola <jp>つもりです</jp> hanya digunakan untuk niat manusia, bukan untuk cuaca."
+}

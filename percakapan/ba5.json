@@ -1,0 +1,11 @@
+{
+  "label": "Haru.春",
+  "pertanyaan": "空が暗くなってきましたね。午後から雨が（　　）。",
+  "pilihan": [
+    { "teks": "降るかもしれません", "gambar": "", "benar": true },
+    { "teks": "降ったかもしれません", "gambar": "", "benar": false },
+    { "teks": "降るつもりです", "gambar": "", "benar": false },
+    { "teks": "降ることにします", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>空が暗くなってきましたね。午後から雨が（　　）。</jp>\nArtinya: \"Langit mulai gelap, ya. Mulai siang nanti hujan (...).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>空が暗くなってきましたね。午後から雨が（降るかもしれません）。</jp>\nArtinya: \"Langit mulai gelap, ya. Mulai siang nanti hujan (mungkin akan turun).\"\nArti pilihan: <jp>降るかもしれません</jp> berarti \"mungkin akan turun\". Pola [bentuk biasa non-lampau] + <jp>かもしれません</jp> digunakan untuk menyatakan perkiraan kemungkinan yang akan terjadi nanti berdasarkan tanda langit gelap.\n\nJawaban lain (sama-sama pola akhiran kalimat dengan kata kerja <jp>降る</jp>):\n• <jp>降ったかもしれません</jp>: Artinya \"mungkin sudah turun\". Bentuk lampau ini bertentangan dengan keterangan waktu yang akan datang <jp>午後から</jp>.\n• <jp>降るつもりです</jp>: Artinya \"bermaksud turun\". Pola <jp>つもりです</jp> hanya digunakan untuk niat manusia, bukan fenomena alam seperti hujan.\n• <jp>降ることにします</jp>: Artinya \"memutuskan untuk turun\". Pola <jp>ことにします</jp> menyatakan keputusan pribadi pelaku berakal, tidak bisa dipakai untuk hujan."
+}
