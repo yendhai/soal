@@ -1,14 +1,12 @@
 {
   "label": ["Kapal"],
-  "gambar": "az_kapal",
-  "pertanyaan": {
-    "teks": "絵の男の人は 【ふね】 をうんてんしています。\n【ふね】 を漢字で書くと、どれですか。"
-  },
+  "situasi": { "gambar": "az_kapal" },
+  "pertanyaan": { "teks": "絵の男の人は 【ふね】 をうんてんしています。\n【ふね】 を漢字で書くと、どれですか。" },
   "pilihan": [
-    {"teks": "船", "benar": true},
-    {"teks": "車", "benar": false},
-    {"teks": "駅", "benar": false},
-    {"teks": "橋", "benar": false}
+    { "teks": "船", "benar": true },
+    { "teks": "車", "benar": false },
+    { "teks": "駅", "benar": false },
+    { "teks": "橋", "benar": false }
   ],
   "penjelasan": "Kalimat soal:\n<jp>絵の男の人は 【ふね】 をうんてんしています。</jp>\nArtinya: \"Pria dalam gambar sedang mengemudikan kapal.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>船</jp>: Dibaca <jp>ふね</jp>, artinya kapal atau perahu, sesuai dengan gambar kapten yang memegang roda kemudi kapal di laut. Kanji <jp>船</jp> (onyomi: <jp>セン</jp> / kunyomi: <jp>ふね・ふな</jp>, artinya kapal, contoh: <jp>船長</jp> / kapten kapal).\n\nJawaban lain (sama-sama kanji transportasi dan prasarana):\n• <jp>車</jp>: Dibaca <jp>くるま</jp> (onyomi: <jp>シャ</jp>, artinya mobil/kendaraan). Salah karena bukan kapal.\n• <jp>駅</jp>: Dibaca <jp>えき</jp> (onyomi: <jp>エキ</jp>, artinya stasiun). Salah karena berbeda kanji dan arti.\n• <jp>橋</jp>: Dibaca <jp>はし</jp> (onyomi: <jp>キョウ</jp>, artinya jembatan). Salah karena bukan <jp>ふね</jp>."
 }

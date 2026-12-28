@@ -1,14 +1,12 @@
 {
   "label": ["Konbini"],
-  "gambar": "bh_kantongkresek",
-  "pertanyaan": {
-    "teks": "絵を見て、正しい文を選びなさい。"
-  },
+  "situasi": { "gambar": "bh_kantongkresek" },
+  "pertanyaan": { "teks": "絵を見て、正しい文を選びなさい。" },
   "pilihan": [
-    {"teks": "男の人はおべんとうが入った袋を持って、店を出ます。", "benar": true},
-    {"teks": "男の人は袋を持たずに、これから店の中に入ります。", "benar": false},
-    {"teks": "男の人は店の前で、おべんとうを食べています。", "benar": false},
-    {"teks": "男の人は大きなかごを持って、野菜を選んでいます。", "benar": false}
+    { "teks": "男の人はおべんとうが入った袋を持って、店を出ます。", "benar": true },
+    { "teks": "男の人は袋を持たずに、これから店の中に入ります。", "benar": false },
+    { "teks": "男の人は店の前で、おべんとうを食べています。", "benar": false },
+    { "teks": "男の人は大きなかごを持って、野菜を選んでいます。", "benar": false }
   ],
   "penjelasan": "Kalimat soal:\n<jp>絵を見て、正しい文を選びなさい。</jp>\nArtinya: \"Lihatlah gambar, lalu pilihlah kalimat yang benar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>男の人はおべんとうが入った袋を持って、店を出ます。</jp>: Artinya \"Pria itu keluar dari toko sambil membawa kantong berisi bento.\" Sesuai dengan ilustrasi pria berjas yang berjalan keluar dari pintu otomatis konbini sambil menenteng kantong plastik berisi bento. Kanji <jp>袋</jp> dibaca <jp>ふくろ</jp> (onyomi: <jp>タイ</jp> / kunyomi: <jp>ふくろ</jp>, artinya kantong/tas, contoh: <jp>レジ袋</jp> / kantong plastik kasir).\n\nJawaban lain:\n• <jp>男の人は袋を持たずに、これから店の中に入ります。</jp>: Artinya \"Pria itu hendak masuk ke dalam toko tanpa membawa kantong.\" Salah karena ia berjalan keluar toko sambil menenteng kantong (<jp>袋</jp>).\n• <jp>男の人は店の前で、おべんとうを食べています。</jp>: Artinya \"Pria itu sedang makan bento di depan toko.\" Salah karena ia hanya berjalan menenteng kantong, bukan sedang makan.\n• <jp>男の人は大きなかごを持って、野菜を選んでいます。</jp>: Artinya \"Pria itu membawa keranjang besar dan sedang memilih sayuran.\" Salah karena ia berada di luar konbini, tidak membawa keranjang sayur."
 }

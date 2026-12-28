@@ -1,14 +1,12 @@
 {
   "label": ["Bank"],
-  "gambar": "au_mengantri",
-  "pertanyaan": {
-    "teks": "銀行の窓口の前に 【ならぶ】 人がいます。\n【ならぶ】 を漢字で書くと、どれですか。"
-  },
+  "situasi": { "gambar": "au_mengantri" },
+  "pertanyaan": { "teks": "銀行の窓口の前に 【ならぶ】 人がいます。\n【ならぶ】 を漢字で書くと、どれですか。" },
   "pilihan": [
-    {"teks": "並ぶ", "benar": true},
-    {"teks": "選ぶ", "benar": false},
-    {"teks": "遊ぶ", "benar": false},
-    {"teks": "運ぶ", "benar": false}
+    { "teks": "並ぶ", "benar": true },
+    { "teks": "選ぶ", "benar": false },
+    { "teks": "遊ぶ", "benar": false },
+    { "teks": "運ぶ", "benar": false }
   ],
   "penjelasan": "Kalimat soal:\n<jp>銀行の窓口の前に 【ならぶ】 人がいます。</jp>\nArtinya: \"Ada orang yang mengantri di depan loket bank.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>並ぶ</jp>: Dibaca <jp>ならぶ</jp>, artinya mengantri atau berbaris, sesuai dengan gambar orang-orang yang antri di depan <jp>窓口 1</jp>. Kanji <jp>並</jp> (onyomi: <jp>ヘイ</jp> / kunyomi: <jp>なら.ぶ</jp>, artinya berbaris/sejajar, contoh: <jp>並木</jp> / deretan pohon).\n\nJawaban lain (sama-sama berakhiran <jp>〜ぶ</jp>):\n• <jp>選ぶ</jp>: Dibaca <jp>えらぶ</jp> (kanji <jp>選</jp>, onyomi: <jp>セン</jp> / kunyomi: <jp>えら.ぶ</jp>, artinya memilih). Salah karena tidak sesuai dengan kata <jp>ならぶ</jp>.\n• <jp>遊ぶ</jp>: Dibaca <jp>あそぶ</jp> (kanji <jp>遊</jp>, onyomi: <jp>ユウ</jp> / kunyomi: <jp>あそ.ぶ</jp>, artinya bermain). Salah karena maknanya berbeda.\n• <jp>運ぶ</jp>: Dibaca <jp>はこぶ</jp> (kanji <jp>運</jp>, onyomi: <jp>ウン</jp> / kunyomi: <jp>はこ.ぶ</jp>, artinya membawa atau mengangkut). Salah karena tidak berarti mengantri."
 }

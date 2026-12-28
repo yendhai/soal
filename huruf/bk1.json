@@ -1,14 +1,12 @@
 {
   "label": ["Kantor pos"],
-  "gambar": "bk_surat",
-  "pertanyaan": {
-    "teks": "絵を見て、正しい文を選びなさい。"
-  },
+  "situasi": { "gambar": "bk_surat" },
+  "pertanyaan": { "teks": "絵を見て、正しい文を選びなさい。" },
   "pilihan": [
-    {"teks": "男の人はゆうびんきょくの窓口で、手紙を出しています。", "benar": true},
-    {"teks": "男の人はゆうびんきょくで、大きなはこのにもつをわたしています。", "benar": false},
-    {"teks": "男の人はゆうびんきょくの外で、ポストに手紙を入れています。", "benar": false},
-    {"teks": "男の人はゆうびんきょくのいすにすわって、本を読んでいます。", "benar": false}
+    { "teks": "男の人はゆうびんきょくの窓口で、手紙を出しています。", "benar": true },
+    { "teks": "男の人はゆうびんきょくで、大きなはこのにもつをわたしています。", "benar": false },
+    { "teks": "男の人はゆうびんきょくの外で、ポストに手紙を入れています。", "benar": false },
+    { "teks": "男の人はゆうびんきょくのいすにすわって、本を読んでいます。", "benar": false }
   ],
   "penjelasan": "Kalimat soal:\n<jp>絵を見て、正しい文を選びなさい。</jp>\nArtinya: \"Lihatlah gambar, lalu pilihlah kalimat yang benar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>男の人はゆうびんきょくの窓口で、手紙を出しています。</jp>: Artinya \"Pria itu sedang mengirim surat di loket kantor pos.\" Sesuai dengan ilustrasi pria yang menyerahkan amplop surat kepada petugas kantor pos di depan papan <jp>郵便・手紙</jp>. Kanji <jp>手紙</jp> dibaca <jp>てがみ</jp> (kanji <jp>手</jp> artinya tangan; kanji <jp>紙</jp> artinya kertas, contoh: <jp>手紙を書く</jp> / menulis surat).\n\nJawaban lain:\n• <jp>男の人はゆうびんきょくで、大きなはこのにもつをわたしています。</jp>: Artinya \"Pria itu menyerahkan paket kotak besar di kantor pos.\" Salah karena ia menyerahkan surat, bukan kotak besar (<jp>大きなはこ</jp>).\n• <jp>男の人はゆうびんきょくの外で、ポストに手紙を入れています。</jp>: Artinya \"Pria itu memasukkan surat ke kotak pos di luar kantor pos.\" Salah karena ia berada di dalam kantor pos dan menyerahkannya langsung kepada petugas.\n• <jp>男の人はゆうびんきょくのいすにすわって、本を読んでいます。</jp>: Artinya \"Pria itu duduk di kursi kantor pos sambil membaca buku.\" Salah karena ia berdiri di depan loket."
 }

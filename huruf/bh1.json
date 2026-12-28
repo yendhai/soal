@@ -1,14 +1,12 @@
 {
   "label": ["Konbini"],
-  "gambar": "bh_bento",
-  "pertanyaan": {
-    "teks": "男の人はコンビニで 【弁当】 を買います。\n【弁当】 はどう読みますか。"
-  },
+  "situasi": { "gambar": "bh_bento" },
+  "pertanyaan": { "teks": "男の人はコンビニで 【弁当】 を買います。\n【弁当】 はどう読みますか。" },
   "pilihan": [
-    {"teks": "べんとう", "benar": true},
-    {"teks": "べんり", "benar": false},
-    {"teks": "べんきょう", "benar": false},
-    {"teks": "へんじ", "benar": false}
+    { "teks": "べんとう", "benar": true },
+    { "teks": "べんり", "benar": false },
+    { "teks": "べんきょう", "benar": false },
+    { "teks": "へんじ", "benar": false }
   ],
   "penjelasan": "Kalimat soal:\n<jp>男の人はコンビニで 【弁当】 を買います。</jp>\nArtinya: \"Pria itu membeli bento (bekal makanan) di konbini.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>べんとう</jp>: Merupakan cara baca onyomi untuk <jp>弁当</jp> yang artinya nasi kotak atau bekal makanan, sesuai dengan gambar pria mengambil bento dari rak konbini. Kanji <jp>弁</jp> (onyomi: <jp>ベン</jp>, artinya mengatur/berbicara) dan <jp>当</jp> (onyomi: <jp>トウ</jp> / kunyomi: <jp>あ.たる</jp>, artinya tepat/sesuai, contoh: <jp>お弁当箱</jp> / kotak bekal).\n\nJawaban lain (jebakan bunyi awal <jp>べん・へん</jp>):\n• <jp>べんり</jp>: Praktis, ditulis <jp>便利</jp>. Salah karena berbeda kanji dan arti.\n• <jp>べんきょう</jp>: Belajar, ditulis <jp>勉強</jp>. Salah karena bukan makanan.\n• <jp>へんじ</jp>: Balasan, ditulis <jp>返事</jp>. Salah karena berbeda kanji dan arti."
 }

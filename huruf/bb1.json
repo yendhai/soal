@@ -1,14 +1,12 @@
 {
   "label": ["Valentine"],
-  "gambar": "bb_cinta",
-  "pertanyaan": {
-    "teks": "女の人は手紙に 【恋】 のきもちを書いています。\n【恋】 はどう読みますか。"
-  },
+  "situasi": { "gambar": "bb_cinta" },
+  "pertanyaan": { "teks": "女の人は手紙に 【恋】 のきもちを書いています。\n【恋】 はどう読みますか。" },
   "pilihan": [
-    {"teks": "こい", "benar": true},
-    {"teks": "あい", "benar": false},
-    {"teks": "ゆめ", "benar": false},
-    {"teks": "うた", "benar": false}
+    { "teks": "こい", "benar": true },
+    { "teks": "あい", "benar": false },
+    { "teks": "ゆめ", "benar": false },
+    { "teks": "うた", "benar": false }
   ],
   "penjelasan": "Kalimat soal:\n<jp>女の人は手紙に 【恋】 のきもちを書いています。</jp>\nArtinya: \"Wanita itu sedang menuliskan perasaan cintanya di dalam surat.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>こい</jp>: Merupakan cara baca kunyomi untuk <jp>恋</jp> yang artinya cinta atau asmara, sesuai dengan gambar wanita yang menulis surat di samping cokelat berbentuk hati pada bulan Februari (<jp>2月</jp>). Kanji <jp>恋</jp> (onyomi: <jp>レン</jp> / kunyomi: <jp>こい</jp>, artinya cinta, contoh: <jp>恋愛</jp> / percintaan).\n\nJawaban lain:\n• <jp>あい</jp>: Berarti kasih sayang atau cinta, ditulis <jp>愛</jp>. Salah karena berbeda kanji dengan <jp>恋</jp>.\n• <jp>ゆめ</jp>: Berarti mimpi, ditulis <jp>夢</jp>. Salah karena bukan cara baca <jp>恋</jp>.\n• <jp>うた</jp>: Berarti lagu, ditulis <jp>歌</jp>. Salah karena berbeda kanji dan arti."
 }

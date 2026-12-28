@@ -1,14 +1,12 @@
 {
   "label": ["Kehilangan barang"],
-  "gambar": "bm_bertanya",
-  "pertanyaan": {
-    "teks": "絵を見て、正しい文を選びなさい。"
-  },
+  "situasi": { "gambar": "bm_bertanya" },
+  "pertanyaan": { "teks": "絵を見て、正しい文を選びなさい。" },
   "pilihan": [
-    {"teks": "男の人はとおりがかりの女の人に、さいふを見なかったか聞いています。", "benar": true},
-    {"teks": "男の人は女の人に、ひろったさいふをわたしています。", "benar": false},
-    {"teks": "二人は公園のベンチにすわって、たのしく話しています。", "benar": false},
-    {"teks": "女の人はなくしたかばんについて、男の人に聞いています。", "benar": false}
+    { "teks": "男の人はとおりがかりの女の人に、さいふを見なかったか聞いています。", "benar": true },
+    { "teks": "男の人は女の人に、ひろったさいふをわたしています。", "benar": false },
+    { "teks": "二人は公園のベンチにすわって、たのしく話しています。", "benar": false },
+    { "teks": "女の人はなくしたかばんについて、男の人に聞いています。", "benar": false }
   ],
   "penjelasan": "Kalimat soal:\n<jp>絵を見て、正しい文を選びなさい。</jp>\nArtinya: \"Lihatlah gambar, lalu pilihlah kalimat yang benar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>男の人はとおりがかりの女の人に、さいふを見なかったか聞いています。</jp>: Artinya \"Pria itu sedang bertanya kepada wanita yang lewat apakah ia melihat dompet.\" Sesuai dengan ilustrasi pria yang tampak panik bertanya sambil memikirkan dompetnya yang hilang di taman. Kanji <jp>聞く</jp> dibaca <jp>きく</jp> (kanji <jp>聞</jp> onyomi: <jp>ブン・モン</jp> / kunyomi: <jp>き.く</jp>, artinya mendengar atau bertanya, contoh: <jp>新聞</jp> / koran).\n\nJawaban lain:\n• <jp>男の人は女の人に、ひろったさいふをわたしています。</jp>: Artinya \"Pria itu menyerahkan dompet yang dipungutnya kepada wanita.\" Salah karena ia kehilangan dompet dan sedang bertanya, bukan menyerahkannya.\n• <jp>二人は公園のベンチにすわって、たのしく話しています。</jp>: Artinya \"Mereka berdua duduk di bangku taman mengobrol dengan senang.\" Salah karena mereka berdiri dan pria itu terlihat cemas.\n• <jp>女の人はなくしたかばんについて、男の人に聞いています。</jp>: Artinya \"Wanita itu bertanya kepada pria tentang tas yang hilang.\" Salah karena yang bertanya adalah pria dan barangnya adalah dompet."
 }

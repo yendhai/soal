@@ -1,14 +1,12 @@
 {
   "label": ["Haru.春"],
-  "gambar": "bf_memanen",
-  "pertanyaan": {
-    "teks": "おじいさんとおばあさんは、はたけで 【野菜】 をとっています。\n【野菜】 はどう読みますか。"
-  },
+  "situasi": { "gambar": "bf_memanen" },
+  "pertanyaan": { "teks": "おじいさんとおばあさんは、はたけで 【野菜】 をとっています。\n【野菜】 はどう読みますか。" },
   "pilihan": [
-    {"teks": "やさい", "benar": true},
-    {"teks": "くだもの", "benar": false},
-    {"teks": "さかな", "benar": false},
-    {"teks": "にく", "benar": false}
+    { "teks": "やさい", "benar": true },
+    { "teks": "くだもの", "benar": false },
+    { "teks": "さかな", "benar": false },
+    { "teks": "にく", "benar": false }
   ],
   "penjelasan": "Kalimat soal:\n<jp>おじいさんとおばあさんは、はたけで 【野菜】 をとっています。</jp>\nArtinya: \"Kakek dan nenek sedang memanen sayuran di ladang.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>やさい</jp>: Merupakan cara baca onyomi untuk <jp>野菜</jp> yang artinya sayuran, sesuai dengan gambar memanen sayur. Kanji <jp>野</jp> (onyomi: <jp>ヤ</jp> / kunyomi: <jp>の</jp>, artinya ladang/alam liar) dan <jp>菜</jp> (onyomi: <jp>サイ</jp>, artinya sayur, contoh: <jp>生野菜</jp> / sayur mentah).\n\nJawaban lain (sama-sama kosakata bahan makanan):\n• <jp>くだもの</jp>: Buah-buahan, ditulis <jp>果物</jp>. Salah karena berbeda kanji dan arti.\n• <jp>さかな</jp>: Ikan, ditulis <jp>魚</jp>. Salah karena bukan hasil ladang.\n• <jp>にく</jp>: Daging, ditulis <jp>肉</jp>. Salah karena bukan cara baca <jp>野菜</jp>."
 }

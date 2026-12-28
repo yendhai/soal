@@ -1,14 +1,12 @@
 {
   "label": ["Bank"],
-  "gambar": "au_konsultasi",
-  "pertanyaan": {
-    "teks": "絵の女の人は、窓口で銀行員と 【相談】 しています。\n【相談】 はどう読みますか。"
-  },
+  "situasi": { "gambar": "au_konsultasi" },
+  "pertanyaan": { "teks": "絵の女の人は、窓口で銀行員と 【相談】 しています。\n【相談】 はどう読みますか。" },
   "pilihan": [
-    {"teks": "そうだん", "benar": true},
-    {"teks": "しょうだん", "benar": false},
-    {"teks": "かいだん", "benar": false},
-    {"teks": "たいだん", "benar": false}
+    { "teks": "そうだん", "benar": true },
+    { "teks": "しょうだん", "benar": false },
+    { "teks": "かいだん", "benar": false },
+    { "teks": "たいだん", "benar": false }
   ],
   "penjelasan": "Kalimat soal:\n<jp>絵の女の人は、窓口で銀行員と 【相談】 しています。</jp>\nArtinya: \"Wanita dalam gambar sedang berkonsultasi dengan pegawai bank di loket.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>そうだん</jp>: Merupakan cara baca onyomi untuk <jp>相談</jp> yang artinya konsultasi atau diskusi, sesuai dengan papan <jp>相談窓口</jp> di meja bank pada gambar. Kanji <jp>相</jp> (onyomi: <jp>ソウ</jp> / kunyomi: <jp>あい</jp>, artinya saling) dan <jp>談</jp> (onyomi: <jp>ダン</jp>, artinya berbicara, contoh: <jp>相談窓口</jp> / loket konsultasi).\n\nJawaban lain (sama-sama berakhiran <jp>〜だん</jp>):\n• <jp>しょうだん</jp>: Ditulis dengan kanji <jp>商談</jp> (artinya negosiasi bisnis atau transaksi dagang). Salah karena <jp>相</jp> dibaca <jp>ソウ</jp>, bukan <jp>ショウ</jp>.\n• <jp>かいだん</jp>: Bisa ditulis <jp>階段</jp> (tangga) atau <jp>会談</jp> (perundingan formal). Salah karena berbeda kanji penyusun dan cara baca.\n• <jp>たいだん</jp>: Ditulis dengan kanji <jp>対談</jp> (artinya dialog atau wawancara tatap muka). Salah karena tidak sesuai dengan kanji <jp>相談</jp>."
 }

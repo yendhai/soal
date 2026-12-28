@@ -1,14 +1,12 @@
 {
   "label": ["Kehilangan barang"],
-  "gambar": "bm_melapor",
-  "pertanyaan": {
-    "teks": "さいふをなくしたので、 【交番】 に行ってけいさつかんに話しました。\n【交番】 はどう読みますか。"
-  },
+  "situasi": { "gambar": "bm_melapor" },
+  "pertanyaan": { "teks": "さいふをなくしたので、 【交番】 に行ってけいさつかんに話しました。\n【交番】 はどう読みますか。" },
   "pilihan": [
-    {"teks": "こうばん", "benar": true},
-    {"teks": "こうえん", "benar": false},
-    {"teks": "こうこう", "benar": false},
-    {"teks": "こうじょう", "benar": false}
+    { "teks": "こうばん", "benar": true },
+    { "teks": "こうえん", "benar": false },
+    { "teks": "こうこう", "benar": false },
+    { "teks": "こうじょう", "benar": false }
   ],
   "penjelasan": "Kalimat soal:\n<jp>さいふをなくしたので、 【交番】 に行ってけいさつかんに話しました。</jp>\nArtinya: \"Karena kehilangan dompet, (saya) pergi ke pos polisi kecil dan melapor kepada petugas polisi.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>こうばん</jp>: Merupakan cara baca onyomi untuk <jp>交番</jp> yang artinya pos polisi kecil di lingkungan sekitar, sesuai dengan gambar pria yang melapor kepada polisi di dalam pos polisi. Kanji <jp>交</jp> (onyomi: <jp>コウ</jp>, artinya bergantian/berinteraksi) dan <jp>番</jp> (onyomi: <jp>バン</jp>, artinya giliran/jaga, contoh: <jp>交通</jp> / lalu lintas).\n\nJawaban lain (sama-sama diawali <jp>こう</jp>):\n• <jp>こうえん</jp>: Taman, ditulis <jp>公園</jp>. Salah karena berbeda kanji dan tempat.\n• <jp>こうこう</jp>: SMA, ditulis <jp>高校</jp>. Salah karena bukan pos polisi.\n• <jp>こうじょう</jp>: Pabrik, ditulis <jp>工場</jp>. Salah karena berbeda kanji dan arti."
 }

@@ -1,14 +1,12 @@
 {
   "label": ["Pantai"],
-  "gambar": "aw_pantai",
-  "pertanyaan": {
-    "teks": "絵を見て、正しい文を選びなさい。"
-  },
+  "situasi": { "gambar": "aw_pantai" },
+  "pertanyaan": { "teks": "絵を見て、正しい文を選びなさい。" },
   "pilihan": [
-    {"teks": "二人は海岸で、すなのしろを作って遊んでいます。", "benar": true},
-    {"teks": "二人は海岸で、海に入って泳いでいます。", "benar": false},
-    {"teks": "二人は海岸で、大きな魚をつっています。", "benar": false},
-    {"teks": "二人は海岸で、本を読みながら休んでいます。", "benar": false}
+    { "teks": "二人は海岸で、すなのしろを作って遊んでいます。", "benar": true },
+    { "teks": "二人は海岸で、海に入って泳いでいます。", "benar": false },
+    { "teks": "二人は海岸で、大きな魚をつっています。", "benar": false },
+    { "teks": "二人は海岸で、本を読みながら休んでいます。", "benar": false }
   ],
   "penjelasan": "Kalimat soal:\n<jp>絵を見て、正しい文を選びなさい。</jp>\nArtinya: \"Lihatlah gambar, lalu pilihlah kalimat yang benar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>二人は海岸で、すなのしろを作って遊んでいます。</jp>: Artinya \"Mereka berdua sedang bermain membuat istana pasir di pantai.\" Sesuai dengan ilustrasi pasangan yang berlutut di pasir sambil membentuk istana pasir dengan ember dan sekop. Kanji <jp>海岸</jp> dibaca <jp>かいがん</jp> (kanji <jp>海</jp> onyomi: <jp>カイ</jp> / kunyomi: <jp>うみ</jp> artinya laut; kanji <jp>岸</jp> onyomi: <jp>ガン</jp> / kunyomi: <jp>きし</jp> artinya tepian, contoh: <jp>海岸線</jp> / garis pantai).\n\nJawaban lain:\n• <jp>二人は海岸で、海に入って泳いでいます。</jp>: Artinya \"Mereka berdua masuk ke laut dan berenang di pantai.\" Salah karena keduanya berada di atas pasir, tidak sedang berenang (<jp>泳ぐ</jp>) di air.\n• <jp>二人は海岸で、大きな魚をつっています。</jp>: Artinya \"Mereka berdua sedang memancing ikan besar di pantai.\" Salah karena tidak ada pancingan maupun ikan (<jp>魚</jp>) pada gambar.\n• <jp>二人は海岸で、本を読みながら休んでいます。</jp>: Artinya \"Mereka berdua sedang beristirahat sambil membaca buku di pantai.\" Salah karena tidak ada buku (<jp>本</jp>) dan mereka sedang aktif membuat istana pasir."
 }

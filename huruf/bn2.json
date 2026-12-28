@@ -1,14 +1,12 @@
 {
   "label": ["Pabrik makanan 2"],
-  "gambar": "bn_memeriksa",
-  "pertanyaan": {
-    "teks": "社員はそうこで、原料の数を 【調べる】 ところです。\n【調べる】 はどう読みますか。"
-  },
+  "situasi": { "gambar": "bn_memeriksa" },
+  "pertanyaan": { "teks": "社員はそうこで、原料の数を 【調べる】 ところです。\n【調べる】 はどう読みますか。" },
   "pilihan": [
-    {"teks": "しらべる", "benar": true},
-    {"teks": "たべる", "benar": false},
-    {"teks": "ならべる", "benar": false},
-    {"teks": "くらべる", "benar": false}
+    { "teks": "しらべる", "benar": true },
+    { "teks": "たべる", "benar": false },
+    { "teks": "ならべる", "benar": false },
+    { "teks": "くらべる", "benar": false }
   ],
   "penjelasan": "Kalimat soal:\n<jp>社員はそうこで、原料の数を 【調べる】 ところです。</jp>\nArtinya: \"Karyawan sedang memeriksa jumlah bahan baku di gudang.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>しらべる</jp>: Merupakan cara baca kunyomi untuk <jp>調べる</jp> yang artinya memeriksa atau mengecek, sesuai dengan gambar pekerja mencatat pemeriksaan barang berlabel <jp>原料</jp> di gudang. Kanji <jp>調</jp> (onyomi: <jp>チョウ</jp> / kunyomi: <jp>しら.べる</jp>, artinya memeriksa/menyelidiki, contoh: <jp>調査</jp> / survei).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜べる</jp>):\n• <jp>たべる</jp>: Makan, ditulis <jp>食べる</jp>. Salah karena berbeda kanji dan arti.\n• <jp>ならべる</jp>: Menyusun/menjajarkan, ditulis <jp>並べる</jp>. Salah karena di gambar pekerja sedang mencatat pemeriksaan.\n• <jp>くらべる</jp>: Membandingkan, ditulis <jp>比べる</jp>. Salah karena bukan cara baca <jp>調べる</jp>."
 }

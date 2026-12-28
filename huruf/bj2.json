@@ -1,14 +1,12 @@
 {
   "label": ["Pekerjaan rumah"],
-  "gambar": "bj_sepatu",
-  "pertanyaan": {
-    "teks": "男の人はげんかんで、黒い 【靴】 をふいています。\n【靴】 はどう読みますか。"
-  },
+  "situasi": { "gambar": "bj_sepatu" },
+  "pertanyaan": { "teks": "男の人はげんかんで、黒い 【靴】 をふいています。\n【靴】 はどう読みますか。" },
   "pilihan": [
-    {"teks": "くつ", "benar": true},
-    {"teks": "ふく", "benar": false},
-    {"teks": "かさ", "benar": false},
-    {"teks": "かばん", "benar": false}
+    { "teks": "くつ", "benar": true },
+    { "teks": "ふく", "benar": false },
+    { "teks": "かさ", "benar": false },
+    { "teks": "かばん", "benar": false }
   ],
   "penjelasan": "Kalimat soal:\n<jp>男の人はげんかんで、黒い 【靴】 をふいています。</jp>\nArtinya: \"Pria itu sedang mengelap sepatu hitam di pintu masuk rumah.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>くつ</jp>: Merupakan cara baca kunyomi untuk <jp>靴</jp> yang artinya sepatu, sesuai dengan gambar pria yang mengelap sepatu kulit hitam dengan kain di area genkan. Kanji <jp>靴</jp> (onyomi: <jp>カ</jp> / kunyomi: <jp>くつ</jp>, artinya sepatu, contoh: <jp>靴下</jp> / kaus kaki).\n\nJawaban lain (sama-sama benda yang dipakai):\n• <jp>ふく</jp>: Pakaian, ditulis <jp>服</jp>. Salah karena berbeda kanji dan benda.\n• <jp>かさ</jp>: Payung, ditulis <jp>傘</jp>. Salah karena payung berada di belakang, bukan yang sedang dilap.\n• <jp>かばん</jp>: Tas, ditulis <jp>鞄</jp>. Salah karena bukan cara baca <jp>靴</jp>."
 }

@@ -1,14 +1,12 @@
 {
   "label": ["Perpustakaan"],
-  "gambar": "bc_rakbuku",
-  "pertanyaan": {
-    "teks": "女の学生は 【本棚】 から本を取っています。\n【本棚】 はどう読みますか。"
-  },
+  "situasi": { "gambar": "bc_rakbuku" },
+  "pertanyaan": { "teks": "女の学生は 【本棚】 から本を取っています。\n【本棚】 はどう読みますか。" },
   "pilihan": [
-    {"teks": "ほんだな", "benar": true},
-    {"teks": "ほんや", "benar": false},
-    {"teks": "ほんばこ", "benar": false},
-    {"teks": "ほんぶ", "benar": false}
+    { "teks": "ほんだな", "benar": true },
+    { "teks": "ほんや", "benar": false },
+    { "teks": "ほんばこ", "benar": false },
+    { "teks": "ほんぶ", "benar": false }
   ],
   "penjelasan": "Kalimat soal:\n<jp>女の学生は 【本棚】 から本を取っています。</jp>\nArtinya: \"Siswi itu sedang mengambil buku dari rak buku.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>ほんだな</jp>: Merupakan cara baca untuk <jp>本棚</jp> yang artinya rak buku, sesuai dengan gambar mengambil buku di rak buku. Kanji <jp>本</jp> (onyomi: <jp>ホン</jp>, artinya buku) dan <jp>棚</jp> (kunyomi: <jp>たな</jp>, berubah menjadi <jp>だな</jp>, artinya rak, contoh: <jp>食器棚</jp> / lemari piring).\n\nJawaban lain (sama-sama diawali <jp>ほん</jp>):\n• <jp>ほんや</jp>: Toko buku, ditulis <jp>本屋</jp>. Salah karena berbeda kanji kedua.\n• <jp>ほんばこ</jp>: Kotak/lemari buku, ditulis <jp>本箱</jp>. Salah karena memakai <jp>箱</jp> (kotak), bukan <jp>棚</jp> (rak).\n• <jp>ほんぶ</jp>: Kantor pusat atau markas, ditulis <jp>本部</jp>. Salah karena berbeda kanji dan arti."
 }

@@ -1,14 +1,12 @@
 {
   "label": ["Restoran"],
-  "gambar": "bi_memesan",
-  "pertanyaan": {
-    "teks": "絵を見て、正しい文を選びなさい。"
-  },
+  "situasi": { "gambar": "bi_memesan" },
+  "pertanyaan": { "teks": "絵を見て、正しい文を選びなさい。" },
   "pilihan": [
-    {"teks": "二人はメニューを見ながら、店員に料理を注文しています。", "benar": true},
-    {"teks": "二人はもう食事をおわって、レジでお金をはらっています。", "benar": false},
-    {"teks": "二人はレストランのキッチンで、いっしょに料理を作っています。", "benar": false},
-    {"teks": "男の人は一人でメニューを見て、コーヒーを飲んでいます。", "benar": false}
+    { "teks": "二人はメニューを見ながら、店員に料理を注文しています。", "benar": true },
+    { "teks": "二人はもう食事をおわって、レジでお金をはらっています。", "benar": false },
+    { "teks": "二人はレストランのキッチンで、いっしょに料理を作っています。", "benar": false },
+    { "teks": "男の人は一人でメニューを見て、コーヒーを飲んでいます。", "benar": false }
   ],
   "penjelasan": "Kalimat soal:\n<jp>絵を見て、正しい文を選びなさい。</jp>\nArtinya: \"Lihatlah gambar, lalu pilihlah kalimat yang benar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>二人はメニューを見ながら、店員に料理を注文しています。</jp>: Artinya \"Mereka berdua sedang melihat menu sambil memesan makanan kepada pelayan.\" Sesuai dengan ilustrasi pasangan yang memegang buku menu dan pelayan yang mencatat pesanan mereka. Kanji <jp>注文</jp> dibaca <jp>ちゅうもん</jp> (kanji <jp>注</jp> onyomi: <jp>チュウ</jp> artinya menuang/memperhatikan; kanji <jp>文</jp> onyomi: <jp>モン・ブン</jp> artinya kalimat/tulisan, contoh: <jp>注文書</jp> / formulir pesanan).\n\nJawaban lain:\n• <jp>二人はもう食事をおわって、レジでお金をはらっています。</jp>: Artinya \"Mereka berdua sudah selesai makan dan membayar di kasir.\" Salah karena di meja belum ada makanan dan mereka baru memesan.\n• <jp>二人はレストランのキッチンで、いっしょに料理を作っています。</jp>: Artinya \"Mereka berdua memasak bersama di dapur restoran.\" Salah karena mereka adalah tamu yang duduk di meja.\n• <jp>男の人は一人でメニューを見て、コーヒーを飲んでいます。</jp>: Artinya \"Pria itu melihat menu sendirian sambil minum kopi.\" Salah karena ia duduk berdua bersama seorang wanita."
 }

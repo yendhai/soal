@@ -1,14 +1,12 @@
 {
   "label": ["Valentine"],
-  "gambar": "bb_pacar",
-  "pertanyaan": {
-    "teks": "絵を見て、正しい文を選びなさい。"
-  },
+  "situasi": { "gambar": "bb_pacar" },
+  "pertanyaan": { "teks": "絵を見て、正しい文を選びなさい。" },
   "pilihan": [
-    {"teks": "女の人は公園で、恋人にプレゼントをわたしています。", "benar": true},
-    {"teks": "男の人は女の人に、大きな花たばをわたしています。", "benar": false},
-    {"teks": "二人はレストランの中で、いっしょにケーキを食べています。", "benar": false},
-    {"teks": "女の人は一人でベンチにすわって、本を読んでいます。", "benar": false}
+    { "teks": "女の人は公園で、恋人にプレゼントをわたしています。", "benar": true },
+    { "teks": "男の人は女の人に、大きな花たばをわたしています。", "benar": false },
+    { "teks": "二人はレストランの中で、いっしょにケーキを食べています。", "benar": false },
+    { "teks": "女の人は一人でベンチにすわって、本を読んでいます。", "benar": false }
   ],
   "penjelasan": "Kalimat soal:\n<jp>絵を見て、正しい文を選びなさい。</jp>\nArtinya: \"Lihatlah gambar, lalu pilihlah kalimat yang benar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>女の人は公園で、恋人にプレゼントをわたしています。</jp>: Artinya \"Wanita itu sedang menyerahkan hadiah kepada pacarnya di taman.\" Sesuai dengan ilustrasi wanita tersenyum memberikan kotak kado berpita kepada pria di taman. Kanji <jp>恋人</jp> dibaca <jp>こいびと</jp> (kanji <jp>恋</jp> artinya cinta; kanji <jp>人</jp> artinya orang, contoh: <jp>恋人同士</jp> / pasangan kekasih).\n\nJawaban lain:\n• <jp>男の人は女の人に、大きな花たばをわたしています。</jp>: Artinya \"Pria itu menyerahkan buket bunga besar kepada wanita.\" Salah karena yang memberikan hadiah adalah wanita, dan yang diberikan adalah kotak kado, bukan bunga (<jp>花たば</jp>).\n• <jp>二人はレストランの中で、いっしょにケーキを食べています。</jp>: Artinya \"Mereka berdua makan kue bersama di dalam restoran.\" Salah karena mereka berada di luar ruangan memakai mantel dan syal.\n• <jp>女の人は一人でベンチにすわって、本を読んでいます。</jp>: Artinya \"Wanita itu duduk sendirian di bangku sambil membaca buku.\" Salah karena mereka berdua berdiri berhadapan."
 }

@@ -1,14 +1,12 @@
 {
   "label": ["Konbini"],
-  "gambar": "bh_menghangatkan",
-  "pertanyaan": {
-    "teks": "店員はレンジでおべんとうを 【あたためる】 ところです。\n【あたためる】 を漢字で書くと、どれですか。"
-  },
+  "situasi": { "gambar": "bh_menghangatkan" },
+  "pertanyaan": { "teks": "店員はレンジでおべんとうを 【あたためる】 ところです。\n【あたためる】 を漢字で書くと、どれですか。" },
   "pilihan": [
-    {"teks": "温める", "benar": true},
-    {"teks": "決める", "benar": false},
-    {"teks": "集める", "benar": false},
-    {"teks": "閉める", "benar": false}
+    { "teks": "温める", "benar": true },
+    { "teks": "決める", "benar": false },
+    { "teks": "集める", "benar": false },
+    { "teks": "閉める", "benar": false }
   ],
   "penjelasan": "Kalimat soal:\n<jp>店員はレンジでおべんとうを 【あたためる】 ところです。</jp>\nArtinya: \"Pegawai toko sedang hendak menghangatkan bento dengan microwave.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>温める</jp>: Dibaca <jp>あたためる</jp>, artinya menghangatkan (makanan atau minuman), sesuai dengan gambar kasir konbini yang menerima bento di dekat microwave. Kanji <jp>温</jp> (onyomi: <jp>オン</jp> / kunyomi: <jp>あたた.める</jp>, artinya hangat, contoh: <jp>温度</jp> / suhu).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜める</jp>):\n• <jp>決める</jp>: Dibaca <jp>きめる</jp> (kanji <jp>決</jp>, artinya memutuskan). Salah karena bukan <jp>あたためる</jp>.\n• <jp>集める</jp>: Dibaca <jp>あつめる</jp> (kanji <jp>集</jp>, artinya mengumpulkan). Salah karena berbeda arti.\n• <jp>閉める</jp>: Dibaca <jp>しめる</jp> (kanji <jp>閉</jp>, artinya menutup). Salah karena tidak berarti menghangatkan."
 }

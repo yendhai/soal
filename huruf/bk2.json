@@ -1,14 +1,12 @@
 {
   "label": ["Kantor pos"],
-  "gambar": "bk_paket",
-  "pertanyaan": {
-    "teks": "女の人はゆうびんきょくで、大きなにもつを 【送る】 ところです。\n【送る】 はどう読みますか。"
-  },
+  "situasi": { "gambar": "bk_paket" },
+  "pertanyaan": { "teks": "女の人はゆうびんきょくで、大きなにもつを 【送る】 ところです。\n【送る】 はどう読みますか。" },
   "pilihan": [
-    {"teks": "おくる", "benar": true},
-    {"teks": "つくる", "benar": false},
-    {"teks": "かえる", "benar": false},
-    {"teks": "のる", "benar": false}
+    { "teks": "おくる", "benar": true },
+    { "teks": "つくる", "benar": false },
+    { "teks": "かえる", "benar": false },
+    { "teks": "のる", "benar": false }
   ],
   "penjelasan": "Kalimat soal:\n<jp>女の人はゆうびんきょくで、大きなにもつを 【送る】 ところです。</jp>\nArtinya: \"Wanita itu sedang hendak mengirim paket besar di kantor pos.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>おくる</jp>: Merupakan cara baca kunyomi untuk <jp>送る</jp> yang artinya mengirim, sesuai dengan gambar wanita menyerahkan kotak kardus besar kepada petugas pos. Kanji <jp>送</jp> (onyomi: <jp>ソウ</jp> / kunyomi: <jp>おく.る</jp>, artinya mengirim/mengantar, contoh: <jp>送料</jp> / ongkos kirim).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜る</jp>):\n• <jp>つくる</jp>: Membuat, ditulis <jp>作る</jp>. Salah karena berbeda kanji dan arti.\n• <jp>かえる</jp>: Pulang atau mengubah, ditulis <jp>帰る</jp> atau <jp>変える</jp>. Salah karena bukan cara baca <jp>送る</jp>.\n• <jp>のる</jp>: Naik (kendaraan), ditulis <jp>乗る</jp>. Salah karena maknanya berbeda."
 }

@@ -1,14 +1,12 @@
 {
   "label": ["Kehilangan barang"],
-  "gambar": "bm_mencari",
-  "pertanyaan": {
-    "teks": "男の人は公園のきのかげで、なくしたものを 【探す】 ところです。\n【探す】 はどう読みますか。"
-  },
+  "situasi": { "gambar": "bm_mencari" },
+  "pertanyaan": { "teks": "男の人は公園のきのかげで、なくしたものを 【探す】 ところです。\n【探す】 はどう読みますか。" },
   "pilihan": [
-    {"teks": "さがす", "benar": true},
-    {"teks": "なおす", "benar": false},
-    {"teks": "わたす", "benar": false},
-    {"teks": "かえす", "benar": false}
+    { "teks": "さがす", "benar": true },
+    { "teks": "なおす", "benar": false },
+    { "teks": "わたす", "benar": false },
+    { "teks": "かえす", "benar": false }
   ],
   "penjelasan": "Kalimat soal:\n<jp>男の人は公園のきのかげで、なくしたものを 【探す】 ところです。</jp>\nArtinya: \"Pria itu sedang mencari barangnya yang hilang di balik semak taman.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>さがす</jp>: Merupakan cara baca kunyomi untuk <jp>探す</jp> yang artinya mencari, sesuai dengan gambar pria yang menyibak semak-semak taman mencari barang hilang. Kanji <jp>探</jp> (onyomi: <jp>タン</jp> / kunyomi: <jp>さが.す</jp>, artinya mencari, contoh: <jp>探し物</jp> / barang yang dicari).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜す</jp>):\n• <jp>なおす</jp>: Memperbaiki, ditulis <jp>直す</jp>. Salah karena berbeda kanji dan arti.\n• <jp>わたす</jp>: Menyerahkan, ditulis <jp>渡す</jp>. Salah karena bukan cara baca <jp>探す</jp>.\n• <jp>かえす</jp>: Mengembalikan, ditulis <jp>返す</jp>. Salah karena maknanya berbeda."
 }

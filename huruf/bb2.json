@@ -1,14 +1,12 @@
 {
   "label": ["Valentine"],
-  "gambar": "bb_makanmalam",
-  "pertanyaan": {
-    "teks": "二人は 【夜】 にレストランでいっしょに食事をしています。\n【夜】 はどう読みますか。"
-  },
+  "situasi": { "gambar": "bb_makanmalam" },
+  "pertanyaan": { "teks": "二人は 【夜】 にレストランでいっしょに食事をしています。\n【夜】 はどう読みますか。" },
   "pilihan": [
-    {"teks": "よる", "benar": true},
-    {"teks": "あさ", "benar": false},
-    {"teks": "ひる", "benar": false},
-    {"teks": "ばん", "benar": false}
+    { "teks": "よる", "benar": true },
+    { "teks": "あさ", "benar": false },
+    { "teks": "ひる", "benar": false },
+    { "teks": "ばん", "benar": false }
   ],
   "penjelasan": "Kalimat soal:\n<jp>二人は 【夜】 にレストランでいっしょに食事をしています。</jp>\nArtinya: \"Mereka berdua sedang makan bersama di restoran pada malam hari.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>よる</jp>: Merupakan cara baca kunyomi untuk <jp>夜</jp> yang artinya malam, sesuai dengan suasana langit gelap dan lilin di meja restoran pada gambar. Kanji <jp>夜</jp> (onyomi: <jp>ヤ</jp> / kunyomi: <jp>よる・よ</jp>, artinya malam, contoh: <jp>今夜</jp> / malam ini).\n\nJawaban lain (sama-sama kosakata waktu):\n• <jp>あさ</jp>: Berarti pagi, ditulis <jp>朝</jp>. Salah karena di luar jendela tampak gelap malam.\n• <jp>ひる</jp>: Berarti siang, ditulis <jp>昼</jp>. Salah karena berbeda kanji dan waktu.\n• <jp>ばん</jp>: Berarti malam/petang, ditulis <jp>晩</jp>. Salah karena bukan cara baca kanji <jp>夜</jp>."
 }

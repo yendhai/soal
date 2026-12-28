@@ -1,14 +1,12 @@
 {
   "label": ["Stasiun"],
-  "gambar": "ay_tiket",
-  "pertanyaan": {
-    "teks": "絵を見て、正しい文を選びなさい。"
-  },
+  "situasi": { "gambar": "ay_tiket" },
+  "pertanyaan": { "teks": "絵を見て、正しい文を選びなさい。" },
   "pilihan": [
-    {"teks": "男の人は駅のきかいで、切符を買っています。", "benar": true},
-    {"teks": "男の人は駅のかいさつぐちを出て、外へ歩いています。", "benar": false},
-    {"teks": "男の人は駅のいすにすわって、電車を待っています。", "benar": false},
-    {"teks": "男の人は駅員に切符のねだんを聞いています。", "benar": false}
+    { "teks": "男の人は駅のきかいで、切符を買っています。", "benar": true },
+    { "teks": "男の人は駅のかいさつぐちを出て、外へ歩いています。", "benar": false },
+    { "teks": "男の人は駅のいすにすわって、電車を待っています。", "benar": false },
+    { "teks": "男の人は駅員に切符のねだんを聞いています。", "benar": false }
   ],
   "penjelasan": "Kalimat soal:\n<jp>絵を見て、正しい文を選びなさい。</jp>\nArtinya: \"Lihatlah gambar, lalu pilihlah kalimat yang benar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>男の人は駅のきかいで、切符を買っています。</jp>: Artinya \"Pria itu sedang membeli tiket di mesin stasiun.\" Sesuai dengan ilustrasi pria yang berdiri mengoperasikan mesin tiket (<jp>きっぷ</jp>) sambil memegang dompet. Kanji <jp>切符</jp> dibaca <jp>きっぷ</jp> (kanji <jp>切</jp> onyomi: <jp>セツ</jp> / kunyomi: <jp>き.る</jp> artinya memotong; kanji <jp>符</jp> onyomi: <jp>フ</jp> artinya tanda/karcis, contoh: <jp>切符売り場</jp> / loket penjualan tiket).\n\nJawaban lain:\n• <jp>男の人は駅のかいさつぐちを出て、外へ歩いています。</jp>: Artinya \"Pria itu keluar dari gerbang tiket stasiun dan berjalan keluar.\" Salah karena ia masih berdiri di depan mesin tiket, belum melewati gerbang (<jp>改札口</jp>).\n• <jp>男の人は駅のいすにすわって、電車を待っています。</jp>: Artinya \"Pria itu duduk di kursi stasiun menunggu kereta.\" Salah karena ia berdiri di depan mesin, tidak duduk di kursi.\n• <jp>男の人は駅員に切符のねだんを聞いています。</jp>: Artinya \"Pria itu bertanya harga tiket kepada petugas stasiun.\" Salah karena tidak ada petugas stasiun (<jp>駅員</jp>) di dekatnya."
 }

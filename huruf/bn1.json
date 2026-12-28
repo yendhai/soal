@@ -1,14 +1,12 @@
 {
   "label": ["Pabrik makanan 2"],
-  "gambar": "bn_melapor",
-  "pertanyaan": {
-    "teks": "絵を見て、正しい文を選びなさい。"
-  },
+  "situasi": { "gambar": "bn_melapor" },
+  "pertanyaan": { "teks": "絵を見て、正しい文を選びなさい。" },
   "pilihan": [
-    {"teks": "きかいが止まったので、社員がリーダーに報告しています。", "benar": true},
-    {"teks": "きかいがよく動いているので、社員は休んでいます。", "benar": false},
-    {"teks": "リーダーは一人で、大きなはこをそうこに運んでいます。", "benar": false},
-    {"teks": "二人は工場の外で、いっしょにひるごはんを食べています。", "benar": false}
+    { "teks": "きかいが止まったので、社員がリーダーに報告しています。", "benar": true },
+    { "teks": "きかいがよく動いているので、社員は休んでいます。", "benar": false },
+    { "teks": "リーダーは一人で、大きなはこをそうこに運んでいます。", "benar": false },
+    { "teks": "二人は工場の外で、いっしょにひるごはんを食べています。", "benar": false }
   ],
   "penjelasan": "Kalimat soal:\n<jp>絵を見て、正しい文を選びなさい。</jp>\nArtinya: \"Lihatlah gambar, lalu pilihlah kalimat yang benar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>きかいが止まったので、社員がリーダーに報告しています。</jp>: Artinya \"Karena mesin berhenti, karyawan sedang melapor kepada leader (atasan).\" Sesuai dengan ilustrasi pekerja pabrik menunjuk layar mesin yang menampilkan tanda peringatan (<jp>!</jp>) kepada atasan bertanda <jp>LEADER</jp>. Kanji <jp>報告</jp> dibaca <jp>ほうこく</jp> (kanji <jp>報</jp> onyomi: <jp>ホウ</jp> artinya berita/laporan; kanji <jp>告</jp> onyomi: <jp>コク</jp> artinya memberitahu, contoh: <jp>報告書</jp> / dokumen laporan).\n\nJawaban lain:\n• <jp>きかいがよく動いているので、社員は休んでいます。</jp>: Artinya \"Karena mesin berjalan baik, karyawan sedang beristirahat.\" Salah karena layar mesin menunjukkan tanda bahaya dan pekerja sedang melapor.\n• <jp>リーダーは一人で、大きなはこをそうこに運んでいます。</jp>: Artinya \"Leader sendirian mengangkut kotak besar ke gudang.\" Salah karena ia sedang berdiri memegang papan jalan mendengarkan laporan.\n• <jp>二人は工場の外で、いっしょにひるごはんを食べています。</jp>: Artinya \"Mereka berdua makan siang bersama di luar pabrik.\" Salah karena mereka berada di dalam ruang produksi memakai seragam putih."
 }
