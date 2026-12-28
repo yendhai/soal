@@ -1,0 +1,25 @@
+{
+  "label": "Konser",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "コンサートご来場のみなさまへのお願い",
+    "isi": "安全にコンサートを楽しんでいただくため、ご来場の前に以下のルールをご確認ください。\n公演中のカメラやスマートフォンによる写真撮影、録画、録音は一切禁止されています。\n安全のため、会場内へびん・缶類の飲み物や、長い傘を持ち込むことはできません。\nなお、500ml以下のペットボトルと折りたたみ傘は持ち込むことができます。\n応援用のうちわやボードは、後ろの席の方の邪魔にならないよう、胸の高さまででお持ちください。\n入場の際に手荷物検査を行いますので、開演時間に間に合うようお早めにお越しください。\nみなさまのご理解とご協力をお願いいたします。",
+    "dari": "ライブ事務局",
+    "catatan": "※一度会場の外へ出ると、再入場はできませんのでご注意ください。"
+  },
+  "pertanyaan": { "teks": "このコンサートの会場内に持ち込むことができるものは、どれですか。" },
+  "pilihan": [
+    { "teks": "長い傘と缶ジュース", "benar": false },
+    { "teks": "500mlのペットボトルと折りたたみ傘", "benar": true },
+    { "teks": "びんに入った飲み物", "benar": false },
+    { "teks": "撮影用のビデオカメラ", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Permohonan bagi Para Pengunjung Konser",
+    "isi": "Agar dapat menikmati konser dengan aman, harap periksa aturan berikut sebelum datang.\nPengambilan foto, perekaman video, dan perekaman suara menggunakan kamera atau ponsel pintar selama pertunjukan sama sekali dilarang.\nDemi keselamatan, dilarang membawa masuk minuman botol kaca/kaleng serta payung panjang ke dalam gedung konser.\nSebagai informasi, botol plastik berukuran 500 ml atau kurang dan payung lipat diperbolehkan dibawa masuk.\nUntuk kipas atau papan dukungan, harap pegang maksimal setinggi dada agar tidak menghalangi penonton di kursi belakang.\nKarena akan dilakukan pemeriksaan tas saat masuk, silakan datang lebih awal agar tidak terlambat dari jam mulai konser.\nKami mohon pengertian dan kerja sama Anda semua.",
+    "dari": "Sekretariat Konser Live",
+    "catatan": "※Harap diperhatikan bahwa jika sudah keluar dari gedung, tidak diperbolehkan masuk kembali."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>このコンサートの会場内に持ち込むことができるものは、どれですか。</jp>\nArtinya: \"Manakah barang yang diperbolehkan dibawa masuk ke dalam gedung konser ini?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>500mlのペットボトルと折りたたみ傘</jp>\nArtinya: \"Botol plastik 500 ml dan payung lipat.\"\nDi dalam pengumuman tertulis <jp>なお、500ml以下のペットボトルと折りたたみ傘は持ち込むことができます。</jp> (\"Sebagai informasi, botol plastik berukuran 500 ml atau kurang dan payung lipat diperbolehkan dibawa masuk.\").\n\nJawaban lain:\n• <jp>長い傘と缶ジュース</jp> : Artinya \"Payung panjang dan jus kaleng.\"\n• <jp>びんに入った飲み物</jp> : Artinya \"Minuman dalam botol kaca.\"\n• <jp>撮影用のビデオカメラ</jp> : Artinya \"Kamera video untuk merekam.\""
+}

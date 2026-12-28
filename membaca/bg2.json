@@ -1,0 +1,39 @@
+{
+  "label": "Kuil",
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "あおば寺 拝観案内・料金表",
+    "tabel": {
+      "kepala": ["場所", "拝観時間", "大人", "高校生以下"],
+      "baris": [
+        ["本堂（メインの建物）", "8:30〜17:00", "500円", "300円"],
+        ["日本庭園", "8:30〜17:00", "400円", "200円"],
+        ["宝物館", "9:00〜16:30", "600円", "300円"]
+      ]
+    },
+    "catatan": "※「共通チケット」（本堂・日本庭園・宝物館の3か所すべて）は、大人1,200円、高校生以下600円です。\n※最終受付は、それぞれの終了時間の30分前までです。",
+    "isi": "あおば寺の各施設の拝観時間と料金です。3か所すべてを見たい方は、お得な共通チケットをご利用ください。"
+  },
+  "pertanyaan": { "teks": "大人1人が、本堂・日本庭園・宝物館の3か所すべてを見るとき、「共通チケット」を買うと、1か所ずつ買うよりいくら安くなりますか。" },
+  "pilihan": [
+    { "teks": "200円", "benar": false },
+    { "teks": "300円", "benar": true },
+    { "teks": "400円", "benar": false },
+    { "teks": "600円", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Informasi Kunjungan & Daftar Tarif Kuil Aoba",
+    "tabel": {
+      "kepala": ["Lokasi", "Jam Kunjungan", "Dewasa", "SMA ke Bawah"],
+      "baris": [
+        ["Aula Utama", "08.30–17.00", "500 yen", "300 yen"],
+        ["Taman Jepang", "08.30–17.00", "400 yen", "200 yen"],
+        ["Gedung Harta Karun", "09.00–16.30", "600 yen", "300 yen"]
+      ]
+    },
+    "catatan": "※\"Tiket Terusan\" (semua 3 tempat: Aula Utama, Taman Jepang, dan Gedung Harta Karun) seharga 1.200 yen untuk dewasa dan 600 yen untuk SMA ke bawah.\n※Pendaftaran terakhir adalah 30 menit sebelum jam tutup masing-masing.",
+    "isi": "Ini adalah jam kunjungan dan tarif masing-masing fasilitas di Kuil Aoba. Bagi yang ingin melihat ketiga tempat, silakan gunakan tiket terusan yang lebih hemat."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>大人1人が、本堂・日本庭園・宝物館の3か所すべてを見るとき、「共通チケット」を買うと、1か所ずつ買うよりいくら安くなりますか。</jp>\nArtinya: \"Saat 1 orang dewasa melihat semua 3 tempat (Aula Utama, Taman Jepang, dan Gedung Harta Karun), jika membeli 'Tiket Terusan', berapa lebih murah dibandingkan membeli satu per satu?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>300円</jp>\nArtinya: \"300 yen.\"\nJika membeli satu per satu untuk dewasa: <jp>500円</jp> + <jp>400円</jp> + <jp>600円</jp> = 1.500 yen. Pada catatan tertulis <jp>「共通チケット」</jp> dewasa seharga <jp>1,200円</jp>, sehingga lebih murah 1.500 yen - 1.200 yen = 300 yen.\n\nJawaban lain:\n• <jp>200円</jp> : Artinya \"200 yen.\"\n• <jp>400円</jp> : Artinya \"400 yen.\"\n• <jp>600円</jp> : Artinya \"600 yen.\""
+}

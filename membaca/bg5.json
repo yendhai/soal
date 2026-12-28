@@ -1,0 +1,21 @@
+{
+  "label": "Kuil",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "日本の「神社」と「お寺」の違い",
+    "isi": "日本にはたくさんの神社とお寺がありますが、初めて見ると違いがわかりにくいことがあります。\n一番見分けやすいのは入り口の形で、神社には「鳥居」がありますが、お寺には屋根のある大きな門があります。\nまた、お寺の建物の中には仏像が置かれており、敷地の横にお墓があることも多いです。\nお参りの仕方も大きく違います。\n神社では2回おじぎをしたあと、手を2回たたいてからお願いごとをしますが、お寺では手をたたきません。\nお寺では、胸の前で音を立てずに静かに手を合わせて祈るのが正しいマナーです。\n名前でも区別しやすく、「〇〇神社」「〇〇神宮」は神社、「〇〇寺」「〇〇院」はお寺です。\n少し違いを知っておくと、日本の歴史ある場所をめぐるのがもっと楽しくなります。"
+  },
+  "pertanyaan": { "teks": "「お寺」でお参りをするとき、正しいやり方はどれですか。" },
+  "pilihan": [
+    { "teks": "音を立てずに静かに手を合わせて祈る", "benar": true },
+    { "teks": "手を2回大きくたたいてから祈る", "benar": false },
+    { "teks": "鳥居の下で2回おじぎをして手をたたく", "benar": false },
+    { "teks": "仏像の前で大きな声でお願いごとを言う", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Perbedaan \"Kuil Shinto\" dan \"Kuil Buddha\" di Jepang",
+    "isi": "Di Jepang terdapat banyak kuil Shinto (jinja) dan kuil Buddha (otera), tetapi saat pertama kali melihatnya terkadang sulit membedakannya.\nYang paling mudah dibedakan adalah bentuk pintu masuknya: kuil Shinto memiliki \"torii\", sedangkan kuil Buddha memiliki gerbang besar beratap.\nSelain itu, di dalam bangunan kuil Buddha terdapat patung Buddha, dan di samping areanya sering kali terdapat pemakaman.\nCara berdoanya pun sangat berbeda.\nDi kuil Shinto, setelah membungkuk 2 kali kita bertepuk tangan 2 kali sebelum berdoa, tetapi di kuil Buddha kita tidak bertepuk tangan.\nDi kuil Buddha, tata krama yang benar adalah mengatupkan kedua tangan dengan tenang tanpa suara di depan dada lalu berdoa.\nDari namanya juga mudah dibedakan: \"... Jinja\" atau \"... Jingu\" adalah kuil Shinto, sedangkan \"... Ji\" atau \"... In\" adalah kuil Buddha.\nJika mengetahui sedikit perbedaannya, berkeliling tempat bersejarah di Jepang akan menjadi lebih menyenangkan."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「お寺」でお参りをするとき、正しいやり方はどれですか。</jp>\nArtinya: \"Saat berdoa di 'Kuil Buddha', manakah cara yang benar?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>音を立てずに静かに手を合わせて祈る</jp>\nArtinya: \"Mengatupkan tangan dengan tenang tanpa suara lalu berdoa.\"\nDi dalam teks tertulis <jp>お寺では、胸の前で音を立てずに静かに手を合わせて祈るのが正しいマナーです。</jp> (\"Di kuil Buddha, tata krama yang benar adalah mengatupkan kedua tangan dengan tenang tanpa suara di depan dada lalu berdoa.\").\n\nJawaban lain:\n• <jp>手を2回大きくたたいてから祈る</jp> : Artinya \"Bertepuk tangan keras 2 kali lalu berdoa.\"\n• <jp>鳥居の下で2回おじぎをして手をたたく</jp> : Artinya \"Membungkuk 2 kali dan bertepuk tangan di bawah gerbang torii.\"\n• <jp>仏像の前で大きな声でお願いごとを言う</jp> : Artinya \"Mengucapkan doa dengan suara keras di depan patung Buddha.\""
+}

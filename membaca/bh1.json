@@ -1,0 +1,41 @@
+{
+  "label": "Konser",
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "秋のクラシックコンサート チケット料金表",
+    "tabel": {
+      "kepala": ["席の種類", "場所", "前売り料金", "当日料金"],
+      "baris": [
+        ["S席", "1階前方・2階最前列", "6,000円", "6,500円"],
+        ["A席", "1階後方・2階中央", "4,500円", "5,000円"],
+        ["B席", "3階席", "3,000円", "3,500円"],
+        ["学生席", "2階後方（限定30席）", "2,000円", "販売なし"]
+      ]
+    },
+    "catatan": "※小学生未満の子どもは入場できません。\n※インターネットで前売り券を買う場合、チケット1枚につき330円の発券手数料がかかります（ホール窓口での購入は手数料無料）。",
+    "isi": "11月3日（月・祝）に市民ホールで開かれるコンサートの料金表です。前売り券は前日の18時まで買えます。"
+  },
+  "pertanyaan": { "teks": "インターネットで「A席」の前売り券を2枚買うと、手数料も含めて全部でいくらですか。" },
+  "pilihan": [
+    { "teks": "9,000円", "benar": false },
+    { "teks": "9,330円", "benar": false },
+    { "teks": "9,660円", "benar": true },
+    { "teks": "10,660円", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Daftar Harga Tiket Konser Musik Klasik Musim Gugur",
+    "tabel": {
+      "kepala": ["Jenis Kursi", "Lokasi", "Harga Presale", "Harga Hari-H"],
+      "baris": [
+        ["Kursi S", "Lantai 1 depan & Lantai 2 baris paling depan", "6.000 yen", "6.500 yen"],
+        ["Kursi A", "Lantai 1 belakang & Lantai 2 tengah", "4.500 yen", "5.000 yen"],
+        ["Kursi B", "Kursi Lantai 3", "3.000 yen", "3.500 yen"],
+        ["Kursi Pelajar", "Lantai 2 belakang (terbatas 30 kursi)", "2.000 yen", "Tidak dijual"]
+      ]
+    },
+    "catatan": "※Anak-anak di bawah usia SD tidak diperbolehkan masuk.\n※Jika membeli tiket presale melalui internet, dikenakan biaya penerbitan 330 yen per lembar tiket (pembelian di loket gedung gratis biaya admin).",
+    "isi": "Ini adalah daftar harga konser yang diadakan di Gedung Warga pada Senin, 3 November (hari libur nasional). Tiket presale dapat dibeli hingga pukul 18.00 sehari sebelumnya."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>インターネットで「A席」の前売り券を2枚買うと、手数料も含めて全部でいくらですか。</jp>\nArtinya: \"Jika membeli 2 lembar tiket presale 'Kursi A' melalui internet, berapa total harganya termasuk biaya admin?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>9,660円</jp>\nArtinya: \"9.660 yen.\"\nHarga presale <jp>A席</jp> adalah <jp>4,500円</jp>, sehingga untuk 2 lembar menjadi 9.000 yen. Sesuai catatan <jp>チケット1枚につき330円の発券手数料がかかります</jp>, biaya admin untuk 2 lembar adalah 330 yen × 2 = 660 yen. Totalnya 9.000 yen + 660 yen = 9.660 yen.\n\nJawaban lain:\n• <jp>9,000円</jp> : Artinya \"9.000 yen.\"\n• <jp>9,330円</jp> : Artinya \"9.330 yen.\"\n• <jp>10,660円</jp> : Artinya \"10.660 yen.\""
+}

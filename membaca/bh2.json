@@ -1,0 +1,27 @@
+{
+  "label": "Konser",
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "7月10日（木）",
+    "kepada": "ユキさん",
+    "judul": "来月のライブの予定について",
+    "isi": "来月の8月9日（土）、いよいよ大好きなバンドのライブだね！\n当日の予定を確認したんだけど、開場が17時で、開演が18時になっているよ。\nただ、Tシャツやタオルなどの公式グッズの販売は、14時から会場の前で始まるんだって。\n人気のグッズはすぐ売り切れてしまうから、14時30分に駅の南口で待ち合わせて、先にグッズを買わない？\nグッズを買ったあと、会場の近くのカフェで軽く食べて休んでから、17時15分ごろに入場しよう。\nライブは2時間半くらいあってずっと立っているから、歩きやすいスニーカーで行くといいよ。\nそれと、今回はスマートフォンの電子チケットだから、充電が切れないようにモバイルバッテリーを忘れないでね。\n集合時間、大丈夫そうなら返信してね！",
+    "dari": "美穂"
+  },
+  "pertanyaan": { "teks": "美穂さんは、なぜ14時30分に待ち合わせようと言っていますか。" },
+  "pilihan": [
+    { "teks": "ライブの開場が14時30分だから", "benar": false },
+    { "teks": "公式グッズが売り切れる前に買いたいから", "benar": true },
+    { "teks": "14時30分に駅の南口でチケットを受け取るから", "benar": false },
+    { "teks": "ライブが15時から始まるから", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "10 Juli (Kamis)",
+    "kepada": "Yuki",
+    "judul": "Mengenai Jadwal Konser Live Bulan Depan",
+    "isi": "Bulan depan tanggal 9 Agustus (Sabtu), akhirnya konser live band favorit kita ya!\nAku sudah mengecek jadwal hari-H, pintu dibuka pukul 17.00 dan konser mulai pukul 18.00.\nHanya saja, katanya penjualan merchandise resmi seperti kaus dan handuk mulai pukul 14.00 di depan gedung.\nKarena barang yang populer cepat habis terjual, bagaimana kalau kita bertemu pukul 14.30 di Pintu Selatan stasiun lalu membeli merchandise dulu?\nSetelah membeli merchandise, kita makan ringan dan istirahat di kafe dekat gedung, baru masuk sekitar pukul 17.15.\nKarena konser berlangsung sekitar 2,5 jam dan berdiri terus, sebaiknya pergi memakai sepatu kets yang nyaman dipakai berjalan ya.\nSelain itu, kali ini memakai tiket elektronik di ponsel pintar, jadi jangan lupa bawa power bank supaya baterai tidak habis ya.\nKalau jam kumpulnya oke, tolong balas ya!",
+    "dari": "Miho"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>美穂さんは、なぜ14時30分に待ち合わせようと言っていますか。</jp>\nArtinya: \"Mengapa Miho mengajak bertemu pada pukul 14.30?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>公式グッズが売り切れる前に買いたいから</jp>\nArtinya: \"Karena ingin membeli merchandise resmi sebelum habis terjual.\"\nDi dalam surat tertulis <jp>人気のグッズはすぐ売り切れてしまうから、14時30分に駅の南口で待ち合わせて、先にグッズを買わない？</jp> (\"Karena barang populer cepat habis terjual, bagaimana kalau bertemu pukul 14.30 di Pintu Selatan stasiun lalu membeli merchandise dulu?\").\n\nJawaban lain:\n• <jp>ライブの開場が14時30分だから</jp> : Artinya \"Karena pintu konser dibuka pukul 14.30.\"\n• <jp>14時30分に駅の南口でチケットを受け取るから</jp> : Artinya \"Karena menerima tiket di Pintu Selatan stasiun pukul 14.30.\"\n• <jp>ライブが15時から始まるから</jp> : Artinya \"Karena konser dimulai pukul 15.00.\""
+}

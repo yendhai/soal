@@ -1,0 +1,25 @@
+{
+  "label": "Konser",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "ツアーオフィシャルグッズ販売のご案内",
+    "isi": "会場正面入り口の特設テントにて、ツアーの公式グッズを販売します。\n販売時間は、開演前の13時から17時30分までと、終演後の30分間です。\nツアーTシャツは3,800円、マフラータオルは2,200円です。\nライブを盛り上げるペンライトは3,500円、キーホルダーは1,000円で販売しています。\n1回の会計で合計6,000円以上お買い上げの方に、非売品の限定ステッカーを1枚プレゼントします。\nお支払いは、現金のほか、クレジットカードやQRコード決済もご利用いただけます。\n各商品はなくなり次第終了となりますので、ご了承ください。",
+    "dari": "オフィシャルグッズ売り場",
+    "catatan": "※コンサート当日のチケットを持っていない方でも、13時から16時まではグッズを購入できます。"
+  },
+  "pertanyaan": { "teks": "1回の会計で限定ステッカーをもらえる買い方は、どれですか。" },
+  "pilihan": [
+    { "teks": "ツアーTシャツ1枚とマフラータオル1枚", "benar": true },
+    { "teks": "マフラータオル1枚とペンライト1本", "benar": false },
+    { "teks": "ツアーTシャツ1枚とキーホルダー1個", "benar": false },
+    { "teks": "ペンライト1本とキーホルダー2個", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Informasi Penjualan Merchandise Resmi Tur",
+    "isi": "Merchandise resmi tur akan dijual di tenda khusus di pintu masuk utama gedung.\nJam penjualan adalah sebelum konser mulai pukul 13.00 hingga 17.30, serta selama 30 menit setelah konser selesai.\nKaus tur seharga 3.800 yen, dan handuk panjang seharga 2.200 yen.\nPenlight untuk memeriahkan konser dijual 3.500 yen, dan gantungan kunci seharga 1.000 yen.\nBagi yang berbelanja total 6.000 yen atau lebih dalam 1 kali transaksi pembayaran, mendapat hadiah 1 lembar stiker terbatas yang tidak diperjualbelikan.\nUntuk pembayaran, selain uang tunai juga dapat menggunakan kartu kredit maupun pembayaran kode QR.\nHarap maklum bahwa masing-masing produk akan berakhir segera setelah habis terjual.",
+    "dari": "Stan Penjualan Merchandise Resmi",
+    "catatan": "※Orang yang tidak memiliki tiket konser hari itu pun tetap dapat membeli merchandise mulai pukul 13.00 hingga 16.00."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>1回の会計で限定ステッカーをもらえる買い方は、どれですか。</jp>\nArtinya: \"Manakah cara pembelian yang bisa mendapatkan stiker terbatas dalam 1 kali transaksi?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>ツアーTシャツ1枚とマフラータオル1枚</jp>\nArtinya: \"1 lembar kaus tur dan 1 lembar handuk panjang.\"\nSyarat mendapat stiker adalah <jp>合計6,000円以上</jp>. Harga <jp>ツアーTシャツ</jp> (<jp>3,800円</jp>) + <jp>マフラータオル</jp> (<jp>2,200円</jp>) = 6.000 yen, sehingga memenuhi syarat. Kombinasi lainnya masing-masing hanya 5.700 yen, 4.800 yen, dan 5.500 yen.\n\nJawaban lain:\n• <jp>マフラータオル1枚とペンライト1本</jp> : Artinya \"1 lembar handuk panjang dan 1 buah penlight.\"\n• <jp>ツアーTシャツ1枚とキーホルダー1個</jp> : Artinya \"1 lembar kaus tur dan 1 buah gantungan kunci.\"\n• <jp>ペンライト1本とキーホルダー2個</jp> : Artinya \"1 buah penlight dan 2 buah gantungan kunci.\""
+}

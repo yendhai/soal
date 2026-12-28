@@ -1,0 +1,23 @@
+{
+  "label": "Kuil",
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "1月3日（土）",
+    "judul": "お正月に神社へ行った日記",
+    "isi": "今日は友達と一緒に、家の近くにある東神社へ初詣に行った。\nもう1月3日だったが、まだ人が多くて、お参りするまでに20分くらい並んだ。\n私は日本語の試験に合格することと、1年間健康でいられることをお願いした。\nそのあと、100円でおみくじを引いたら「小吉」だった。\n紙には「あきらめずに努力すれば願いがかなう」と書いてあって、やる気が出た。\nまた、かばんにつけるために、きれいな青い色の学業のお守りも買った。\n友達は御朱印を集めているので、受付で書いてもらうのを一緒に待った。\n帰る前に神社の前の屋台で温かい甘酒を飲んで、とてもいいお正月になった。"
+  },
+  "pertanyaan": { "teks": "「私」が神社で買って、かばんにつけようとしているものは何ですか。" },
+  "pilihan": [
+    { "teks": "御朱印", "benar": false },
+    { "teks": "学業のお守り", "benar": true },
+    { "teks": "おみくじ", "benar": false },
+    { "teks": "温かい甘酒", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "3 Januari (Sabtu)",
+    "judul": "Buku Harian Pergi ke Kuil Shinto Saat Tahun Baru",
+    "isi": "Hari ini saya pergi bersama teman untuk kunjungan Tahun Baru pertama (hatsumode) ke Kuil Higashi dekat rumah.\nMeskipun sudah tanggal 3 Januari, masih banyak orang sehingga kami mengantre sekitar 20 menit sebelum bisa berdoa.\nSaya berdoa agar lulus ujian bahasa Jepang dan bisa tetap sehat selama setahun.\nSetelah itu, saat menarik kertas ramalan (omikuji) seharga 100 yen, hasilnya \"Keberuntungan Kecil\".\nDi kertasnya tertulis \"jika berusaha tanpa menyerah, harapan akan terwujud\", sehingga saya menjadi bersemangat.\nSelain itu, saya juga membeli jimat belajar berwarna biru yang cantik untuk dipasang di tas.\nKarena teman saya mengoleksi stempel kaligrafi kuil (goshuin), saya ikut menunggunya saat ditulis di loket.\nSebelum pulang kami minum amazake hangat di kios depan kuil, dan menjadi Tahun Baru yang sangat menyenangkan."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>「私」が神社で買って、かばんにつけようとしているものは何ですか。</jp>\nArtinya: \"Apa benda yang dibeli 'saya' di kuil untuk dipasang di tas?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>学業のお守り</jp>\nArtinya: \"Jimat belajar.\"\nDi dalam buku harian tertulis <jp>また、かばんにつけるために、きれいな青い色の学業のお守りも買った。</jp> (\"Selain itu, saya juga membeli jimat belajar berwarna biru yang cantik untuk dipasang di tas.\").\n\nJawaban lain:\n• <jp>御朱印</jp> : Artinya \"Stempel kaligrafi kuil (goshuin).\"\n• <jp>おみくじ</jp> : Artinya \"Kertas ramalan (omikuji).\"\n• <jp>温かい甘酒</jp> : Artinya \"Amazake hangat.\""
+}

@@ -1,0 +1,25 @@
+{
+  "label": "Kuil",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "春の夜間特別拝観のお知らせ",
+    "isi": "光明寺では、4月1日（水）から4月15日（水）まで、春の夜間特別拝観を行います。\n時間は18時から21時までです（最終入場は20時30分）。\nライトアップされた桜の庭園と五重塔を、静かな夜の雰囲気の中でご覧いただけます。\n歴史ある木造の本堂の中は、靴をぬいで上がっていただきます（靴を入れる袋は入り口でお渡しします）。\n庭園内では写真撮影ができますが、三脚の使用はご遠慮ください。\nただし、本堂の中にある仏像の撮影は、フラッシュなしでも一切禁止されています。\nみなさまのご参拝をお待ちしております。",
+    "dari": "光明寺 寺務所",
+    "catatan": "※夜間拝観のチケットは、当日17時30分から門の前の窓口で販売します（事前予約はできません）。"
+  },
+  "pertanyaan": { "teks": "この夜間特別拝観で、禁止されていることは何ですか。" },
+  "pilihan": [
+    { "teks": "庭園で三脚を使わずに写真を撮ること", "benar": false },
+    { "teks": "本堂の中の仏像の写真を撮ること", "benar": true },
+    { "teks": "17時30分から門の前でチケットを買うこと", "benar": false },
+    { "teks": "靴をぬいで本堂の中へ上がること", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Kunjungan Khusus Malam Hari Musim Semi",
+    "isi": "Di Kuil Komyo, mulai 1 April (Rabu) hingga 15 April (Rabu), diadakan kunjungan khusus malam hari musim semi.\nWaktunya mulai pukul 18.00 hingga 21.00 (masuk terakhir pukul 20.30).\nAnda dapat melihat taman sakura beriluminasi dan pagoda lima tingkat dalam suasana malam yang tenang.\nUntuk masuk ke aula utama berbahan kayu yang bersejarah, pengunjung melepas sepatu (kantong untuk memasukkan sepatu diberikan di pintu masuk).\nDi dalam taman diperbolehkan mengambil foto, tetapi mohon tidak menggunakan tripod.\nNamun, memotret patung Buddha di dalam aula utama sama sekali dilarang meskipun tanpa lampu kilat.\nKami menantikan kunjungan Anda semua.",
+    "dari": "Kantor Pengelola Kuil Komyo",
+    "catatan": "※Tiket kunjungan malam dijual pada hari-H mulai pukul 17.30 di loket depan gerbang (tidak dapat dipesan sebelumnya)."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>この夜間特別拝観で、禁止されていることは何ですか。</jp>\nArtinya: \"Hal apa yang dilarang pada kunjungan khusus malam hari ini?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>本堂の中の仏像の写真を撮ること</jp>\nArtinya: \"Memotret patung Buddha di dalam aula utama.\"\nDi dalam pengumuman tertulis <jp>ただし、本堂の中にある仏像の撮影は、フラッシュなしでも一切禁止されています。</jp> (\"Namun, memotret patung Buddha di dalam aula utama sama sekali dilarang meskipun tanpa lampu kilat.\").\n\nJawaban lain:\n• <jp>庭園で三脚を使わずに写真を撮ること</jp> : Artinya \"Berfoto di taman tanpa menggunakan tripod.\"\n• <jp>17時30分から門の前でチケットを買うこと</jp> : Artinya \"Membeli tiket di depan gerbang mulai pukul 17.30.\"\n• <jp>靴をぬいで本堂の中へ上がること</jp> : Artinya \"Melepas sepatu lalu naik masuk ke dalam aula utama.\""
+}

@@ -1,0 +1,25 @@
+{
+  "label": "Kuil",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "初心者歓迎！朝の座禅体験と抹茶の会",
+    "isi": "清流寺では、毎週日曜日の朝7時から8時30分まで、どなたでも参加できる「座禅体験」を開いています。\nお坊さんと一緒に40分間静かに座って心を落ち着けたあと、庭園を見ながらお抹茶と和菓子をいただきます。\n参加費は1人1,500円です（お抹茶・和菓子代を含みます）。\n服装は自由ですが、短いスカートなどは避け、ズボンなど足を組みやすい服でお越しください。\n定員は毎回15名までとなっており、事前の予約が必要です。\n参加したい週の金曜日の17時までに、お寺のホームページからお申し込みください。\n静かな朝の時間を、ぜひお寺で過ごしてみませんか。",
+    "dari": "清流寺 座禅の会",
+    "catatan": "※初めて参加される方は、座り方の説明がありますので開始15分前（6時45分）までに集合してください。"
+  },
+  "pertanyaan": { "teks": "初めてこの座禅体験に参加する人は、日曜日の何時までに集合しなければなりませんか。" },
+  "pilihan": [
+    { "teks": "朝6時45分まで", "benar": true },
+    { "teks": "朝7時まで", "benar": false },
+    { "teks": "朝7時40分まで", "benar": false },
+    { "teks": "朝8時30分まで", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemula Dipersilakan! Kelas Pengalaman Meditasi Duduk Pagi dan Matcha",
+    "isi": "Di Kuil Seiryu, setiap hari Minggu pukul 07.00 hingga 08.30 pagi, diadakan \"Pengalaman Meditasi Duduk (Zazen)\" yang dapat diikuti siapa saja.\nSetelah duduk tenang selama 40 menit bersama biksu untuk menenangkan pikiran, peserta menikmati teh matcha dan kue tradisional Jepang sambil memandang taman.\nBiaya partisipasi adalah 1.500 yen per orang (sudah termasuk teh matcha dan kue Jepang).\nPakaian bebas, tetapi hindari rok pendek dan datanglah memakai celana atau pakaian yang mudah untuk duduk bersila.\nKuota setiap sesi maksimal 15 orang, dan diperlukan reservasi sebelumnya.\nSilakan mendaftar melalui situs web kuil paling lambat pukul 17.00 pada hari Jumat di minggu yang ingin diikuti.\nMaukah Anda menghabiskan waktu pagi yang tenang di kuil?",
+    "dari": "Perkumpulan Zazen Kuil Seiryu",
+    "catatan": "※Bagi yang baru pertama kali ikut, karena ada penjelasan cara duduk, harap berkumpul 15 menit sebelum mulai (paling lambat pukul 06.45)."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>初めてこの座禅体験に参加する人は、日曜日の何時までに集合しなければなりませんか。</jp>\nArtinya: \"Paling lambat pukul berapa pada hari Minggu orang yang baru pertama kali mengikuti pengalaman zazen ini harus berkumpul?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>朝6時45分まで</jp>\nArtinya: \"Paling lambat pukul 06.45 pagi.\"\nPada bagian catatan tertulis <jp>初めて参加される方は、座り方の説明がありますので開始15分前（6時45分）までに集合してください。</jp> (\"Bagi yang baru pertama kali ikut, harap berkumpul 15 menit sebelum mulai, yaitu paling lambat pukul 06.45.\").\n\nJawaban lain:\n• <jp>朝7時まで</jp> : Artinya \"Paling lambat pukul 07.00 pagi.\"\n• <jp>朝7時40分まで</jp> : Artinya \"Paling lambat pukul 07.40 pagi.\"\n• <jp>朝8時30分まで</jp> : Artinya \"Paling lambat pukul 08.30 pagi.\""
+}

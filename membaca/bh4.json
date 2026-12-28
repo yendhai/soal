@@ -1,0 +1,21 @@
+{
+  "label": "Konser",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "日本のコンサートチケットの買い方",
+    "isi": "日本では、人気アーティストのコンサートチケットは、早い者勝ちではなく「抽選」で販売されることが多いです。\nまず、チケット販売サイトに会員登録をして、行きたい公演の日時と席の種類を選んで申し込みます。\n受付期間は1週間ほどあることが多く、期間内ならいつ申し込んでも当たる確率は同じです。\n次に、当選発表の日にメールやサイトで、当たった（当選）か外れた（落選）かを確認します。\n見事に当選したら、決められた期限までにクレジットカードやコンビニで料金を支払ってください。\n期限までに支払わないと、せっかく当たったチケットが無効になってしまいますので注意が必要です。\n最近は紙のチケットではなく、公演の数日前にスマートフォンのアプリに届く「電子チケット」が増えています。\nなお、チケットを高い値段で他の人に売る「高額転売」は禁止されているため、必ず公式サイトから購入しましょう。"
+  },
+  "pertanyaan": { "teks": "チケットの抽選に当たった（当選した）あと、期限までに料金を払わないとどうなりますか。" },
+  "pilihan": [
+    { "teks": "チケットが無効になってしまう", "benar": true },
+    { "teks": "会場の入り口で当日に払えば入れる", "benar": false },
+    { "teks": "自動的に次の日の公演に変わる", "benar": false },
+    { "teks": "紙のチケットが自宅に届く", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Cara Membeli Tiket Konser di Jepang",
+    "isi": "Di Jepang, tiket konser artis populer sering dijual melalui sistem \"undian\", bukan siapa cepat dia dapat.\nPertama, daftar menjadi anggota di situs penjualan tiket, lalu pilih tanggal pertunjukan dan jenis kursi yang diinginkan untuk mendaftar.\nMasa pendaftaran biasanya sekitar 1 minggu, dan kapan pun mendaftar dalam periode tersebut peluang menangnya sama.\nBerikutnya, pada hari pengumuman hasil undian, periksa melalui email atau situs apakah menang (terpilih) atau kalah.\nJika berhasil menang, silakan bayar biayanya dengan kartu kredit atau di konbini sebelum batas waktu yang ditentukan.\nPerlu berhati-hati karena jika tidak membayar sampai batas waktu, tiket yang sudah susah payah dimenangkan akan menjadi tidak berlaku.\nAkhir-akhir ini, bukan tiket kertas, melainkan \"tiket elektronik\" yang muncul di aplikasi ponsel pintar beberapa hari sebelum pertunjukan makin meningkat.\nSebagai informasi, menjual kembali tiket kepada orang lain dengan harga tinggi dilarang, jadi pastikan selalu membeli dari situs resmi."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>チケットの抽選に当たった（当選した）あと、期限までに料金を払わないとどうなりますか。</jp>\nArtinya: \"Setelah menang undian tiket, apa yang terjadi jika tidak membayar biayanya sampai batas waktu?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>チケットが無効になってしまう</jp>\nArtinya: \"Tiket menjadi tidak berlaku.\"\nDi dalam teks tertulis <jp>期限までに支払わないと、せっかく当たったチケットが無効になってしまいますので注意が必要です。</jp> (\"Perlu berhati-hati karena jika tidak membayar sampai batas waktu, tiket yang sudah dimenangkan akan menjadi tidak berlaku.\").\n\nJawaban lain:\n• <jp>会場の入り口で当日に払えば入れる</jp> : Artinya \"Bisa masuk jika membayar di pintu masuk gedung pada hari-H.\"\n• <jp>自動的に次の日の公演に変わる</jp> : Artinya \"Otomatis berubah ke pertunjukan hari berikutnya.\"\n• <jp>紙のチケットが自宅に届く</jp> : Artinya \"Tiket kertas akan dikirim ke rumah.\""
+}

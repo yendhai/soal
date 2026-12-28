@@ -1,0 +1,21 @@
+{
+  "label": "Kuil",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "神社でのお参りの仕方",
+    "isi": "日本の神社でお参りをするときには、古くから伝わるマナーがあります。\nまず、入り口の鳥居の前で軽くおじぎをしてから中へ入り、道の真ん中ではなく端を歩きます。\n次に、手水舎で手と口を清めます。\nひしゃくで水をくみ、左手、右手の順番に洗ったあと、左手に水をためて口をすすぎます。\nこのとき、ひしゃくに直接口をつけてはいけませんので気をつけてください。\n拝殿の前に着いたら、お賽銭箱にお金を静かに入れて、鈴があれば鳴らします。\nそれから、深く2回おじぎをして、胸の前で2回手をたたき、心の中でお願いごとをします。\n最後にもう一度深くおじぎをして、お参りは終わりです。"
+  },
+  "pertanyaan": { "teks": "神社の「手水舎」で口をすすぐとき、してはいけないことは何ですか。" },
+  "pilihan": [
+    { "teks": "左手に水をためて口をすすぐこと", "benar": false },
+    { "teks": "ひしゃくに直接口をつけること", "benar": true },
+    { "teks": "お参りの前に左手から洗うこと", "benar": false },
+    { "teks": "鳥居をくぐったあとに手水舎へ行くこと", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Tata Cara Berdoa di Kuil Shinto",
+    "isi": "Saat berdoa di kuil Shinto di Jepang, terdapat tata krama yang diwariskan sejak zaman dahulu.\nPertama, membungkuklah sedikit di depan gerbang torii di pintu masuk sebelum masuk ke dalam, dan berjalanlah di tepi jalan bukan di bagian tengah.\nBerikutnya, bersihkan tangan dan mulut di tempat air suci (chozuya).\nAmbil air dengan gayung, cuci tangan kiri lalu tangan kanan secara berurutan, kemudian tampung air di tangan kiri untuk berkumur.\nPada saat ini, harap berhati-hati karena tidak boleh menempelkan mulut langsung ke gayung.\nSetibanya di depan aula doa, masukkan koin ke kotak sumbangan dengan pelan, lalu bunyikan lonceng jika ada.\nSetelah itu, membungkuklah dalam sebanyak 2 kali, bertepuk tangan 2 kali di depan dada, lalu ucapkan doa di dalam hati.\nTerakhir, membungkuk dalam sekali lagi, dan doa pun selesai."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>神社の「手水舎」で口をすすぐとき、してはいけないことは何ですか。</jp>\nArtinya: \"Saat berkumur di 'Chozuya' kuil Shinto, apa hal yang tidak boleh dilakukan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>ひしゃくに直接口をつけること</jp>\nArtinya: \"Menempelkan mulut langsung ke gayung.\"\nDi dalam teks tertulis <jp>左手に水をためて口をすすぎます。このとき、ひしゃくに直接口をつけてはいけませんので気をつけてください。</jp> (\"Tampung air di tangan kiri untuk berkumur. Pada saat ini, tidak boleh menempelkan mulut langsung ke gayung.\").\n\nJawaban lain:\n• <jp>左手に水をためて口をすすぐこと</jp> : Artinya \"Menampung air di tangan kiri untuk berkumur.\"\n• <jp>お参りの前に左手から洗うこと</jp> : Artinya \"Mencuci mulai dari tangan kiri sebelum berdoa.\"\n• <jp>鳥居をくぐったあとに手水舎へ行くこと</jp> : Artinya \"Pergi ke chozuya setelah melewati gerbang torii.\""
+}

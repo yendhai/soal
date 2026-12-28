@@ -1,0 +1,21 @@
+{
+  "label": "Konser",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "初めて日本のアリーナライブに行って",
+    "isi": "先日、1万人以上が入る大きなアリーナで、初めて日本のライブを見ました。\n1人で行ったので最初は少し心細かったのですが、周りにも1人で来ている人が多くてすぐ安心しました。\nライブは予定通り18時ぴったりに始まり、時間の正確さに驚きました。\n一番印象に残ったのは、お客さんのマナーのよさです。\n曲の合間に歌手が話しているときはみんな静かに聞き、曲が始まると全員がペンライトを同じリズムで振って、会場が光の海のようでした。\nただ、ライブが終わったあと、安全のためにブロックごとに順番に出る「規制退場」が行われ、外へ出るまで15分ほど待ちました。\n少し時間はかかりましたが、入り口で押されることもなく安全に帰れたので、とてもよい仕組みだと思いました。\n生で聞く音楽の迫力は本当に素晴らしく、また必ず行きたいです。"
+  },
+  "pertanyaan": { "teks": "書いた人が、ライブが終わったあと外へ出るまで15分ほど待ったのはなぜですか。" },
+  "pilihan": [
+    { "teks": "グッズ売り場がとても混んでいたから", "benar": false },
+    { "teks": "安全のためにブロックごとに順番に出る「規制退場」が行われたから", "benar": true },
+    { "teks": "ライブが予定より15分遅れて始まったから", "benar": false },
+    { "teks": "友達と出口で待ち合わせる約束をしていたから", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Pertama Kali Pergi ke Konser Live Arena di Jepang",
+    "isi": "Beberapa hari lalu, saya menonton konser live Jepang untuk pertama kalinya di arena besar yang menampung lebih dari 10.000 orang.\nKarena pergi sendiri awalnya saya sedikit cemas, tetapi di sekitar pun banyak orang yang datang sendiri sehingga saya segera merasa tenang.\nKonser dimulai tepat pukul 18.00 sesuai jadwal, dan saya terkejut dengan ketepatan waktunya.\nHal yang paling berkesan adalah baiknya tata krama para penonton.\nSaat penyanyi berbicara di sela-sela lagu semuanya mendengarkan dengan tenang, lalu saat lagu dimulai semua mengayunkan penlight dengan ritme yang sama sehingga gedung tampak seperti lautan cahaya.\nHanya saja, setelah konser selesai, demi keselamatan dilakukan \"keluar bertahap\" secara bergantian per blok, sehingga saya menunggu sekitar 15 menit sampai bisa keluar.\nMemang memakan sedikit waktu, tetapi karena bisa pulang dengan aman tanpa berdesakan di pintu, menurut saya itu sistem yang sangat baik.\nKekuatan musik yang didengar langsung benar-benar luar biasa, dan saya pasti ingin pergi lagi."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>書いた人が、ライブが終わったあと外へ出るまで15分ほど待ったのはなぜですか。</jp>\nArtinya: \"Mengapa penulis menunggu sekitar 15 menit sampai bisa keluar setelah konser selesai?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>安全のためにブロックごとに順番に出る「規制退場」が行われたから</jp>\nArtinya: \"Karena dilakukan 'keluar bertahap' secara bergantian per blok demi keselamatan.\"\nDi dalam teks tertulis <jp>ライブが終わったあと、安全のためにブロックごとに順番に出る「規制退場」が行われ、外へ出るまで15分ほど待ちました。</jp> (\"Setelah konser selesai, demi keselamatan dilakukan keluar bertahap secara bergantian per blok, sehingga menunggu sekitar 15 menit sampai bisa keluar.\").\n\nJawaban lain:\n• <jp>グッズ売り場がとても混んでいたから</jp> : Artinya \"Karena tempat penjualan merchandise sangat ramai.\"\n• <jp>ライブが予定より15分遅れて始まったから</jp> : Artinya \"Karena konser dimulai terlambat 15 menit dari jadwal.\"\n• <jp>友達と出口で待ち合わせる約束をしていたから</jp> : Artinya \"Karena berjanji bertemu teman di pintu keluar.\""
+}
