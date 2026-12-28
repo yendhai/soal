@@ -1,0 +1,11 @@
+{
+  "label": "Bandara",
+  "pertanyaan": "飛行機の中に危ないものを（　　）。",
+  "pilihan": [
+    { "teks": "持って入らなくてもいいです", "gambar": "", "benar": false },
+    { "teks": "持って入ってもいいです", "gambar": "", "benar": false },
+    { "teks": "持って入らなければなりません", "gambar": "", "benar": false },
+    { "teks": "持って入ってはいけません", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>飛行機の中に危ないものを（　　）。</jp>\nArtinya: \"(...) barang berbahaya ke dalam pesawat.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>飛行機の中に危ないものを（持って入ってはいけません）。</jp>\nArtinya: \"(Tidak boleh membawa masuk) barang berbahaya ke dalam pesawat.\"\nArti pilihan: <jp>持って入ってはいけません</jp> berarti \"tidak boleh membawa masuk\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>はいけません</jp> digunakan untuk menyatakan larangan atau aturan resmi di bandara.\n\nJawaban lain (sama-sama pola aturan dan izin dengan <jp>持って入る</jp>):\n• <jp>持って入らなくてもいいです</jp>: Artinya \"tidak perlu membawa masuk\". Hanya menyatakan tidak wajib, padahal membawa barang berbahaya dilarang.\n• <jp>持って入ってもいいです</jp>: Artinya \"boleh membawa masuk\". Menyatakan izin, bertentangan dengan aturan keselamatan penerbangan.\n• <jp>持って入らなければなりません</jp>: Artinya \"harus membawa masuk\". Menyatakan kewajiban, berlawanan dengan aturan keselamatan."
+}

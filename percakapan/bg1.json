@@ -1,0 +1,11 @@
+{
+  "label": "Bandara",
+  "pertanyaan": "飛行機に乗る（　　）、パスポートを見せなければなりません。",
+  "pilihan": [
+    { "teks": "あとで", "gambar": "", "benar": false },
+    { "teks": "ながら", "gambar": "", "benar": false },
+    { "teks": "まえに", "gambar": "", "benar": true },
+    { "teks": "ばかり", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>飛行機に乗る（　　）、パスポートを見せなければなりません。</jp>\nArtinya: \"(...) naik pesawat, kita harus menunjukkan paspor.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>飛行機に乗る（まえに）、パスポートを見せなければなりません。</jp>\nArtinya: \"(Sebelum) naik pesawat, kita harus menunjukkan paspor.\"\nArti pilihan: <jp>まえに</jp> berarti \"sebelum\". Pola [kata kerja bentuk kamus] + <jp>まえに</jp> digunakan untuk menyatakan urutan waktu suatu tindakan yang dilakukan lebih dahulu.\n\nJawaban lain (sama-sama kata penanda urutan atau waktu):\n• <jp>あとで</jp>: Artinya \"setelah\". Selain salah urutan secara prosedur bandara, pola <jp>あとで</jp> wajib disambung setelah bentuk <jp>た</jp>, bukan bentuk kamus <jp>乗る</jp>.\n• <jp>ながら</jp>: Artinya \"sambil\". Secara tata bahasa salah karena <jp>ながら</jp> disambung ke bentuk <jp>ます</jp> tanpa <jp>ます</jp>, bukan bentuk kamus.\n• <jp>ばかり</jp>: Artinya \"baru saja\". Untuk menyatakan kejadian yang baru selesai, <jp>ばかり</jp> disambung setelah bentuk <jp>た</jp>, bukan bentuk kamus."
+}

@@ -1,0 +1,11 @@
+{
+  "label": "Halte",
+  "pertanyaan": "バス停で二十分（　　）、バスがまだ来ません。",
+  "pilihan": [
+    { "teks": "待っても", "gambar": "", "benar": true },
+    { "teks": "待つので", "gambar": "", "benar": false },
+    { "teks": "待つために", "gambar": "", "benar": false },
+    { "teks": "待つまえに", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>バス停で二十分（　　）、バスがまだ来ません。</jp>\nArtinya: \"(...) dua puluh menit di halte bus, busnya masih belum datang.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>バス停で二十分（待っても）、バスがまだ来ません。</jp>\nArtinya: \"(Meskipun menunggu) dua puluh menit di halte bus, busnya masih belum datang.\"\nArti pilihan: <jp>待っても</jp> berarti \"meskipun menunggu\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>も</jp> digunakan untuk menyatakan pertentangan konsesif antara durasi menunggu yang lama dan bus yang belum tiba.\n\nJawaban lain (sama-sama kata kerja <jp>待つ</jp> dengan kata hubung klausa):\n• <jp>待つので</jp>: Artinya \"karena menunggu\". Menyatakan sebab-akibat, tidak masuk akal jika menunggu menjadi penyebab bus tidak datang.\n• <jp>待つために</jp>: Artinya \"demi menunggu\". Menyatakan tujuan, tidak cocok dengan kenyataan bus belum datang.\n• <jp>待つまえに</jp>: Artinya \"sebelum menunggu\". Tidak sesuai dengan durasi <jp>二十分</jp> dan keterangan <jp>まだ来ません</jp>."
+}

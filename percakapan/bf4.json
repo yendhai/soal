@@ -1,0 +1,11 @@
+{
+  "label": "Halte",
+  "pertanyaan": "道がとてもこんでいますね。バスは少し（　　）。",
+  "pilihan": [
+    { "teks": "遅れたそうです", "gambar": "", "benar": false },
+    { "teks": "遅れすぎました", "gambar": "", "benar": false },
+    { "teks": "遅れ終わりました", "gambar": "", "benar": false },
+    { "teks": "遅れそうです", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>道がとてもこんでいますね。バスは少し（　　）。</jp>\nArtinya: \"Jalannya sangat macet, ya. Busnya sedikit (...).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>道がとてもこんでいますね。バスは少し（遅れそうです）。</jp>\nArtinya: \"Jalannya sangat macet, ya. Busnya (kelihatannya akan) sedikit (terlambat).\"\nArti pilihan: <jp>遅れそうです</jp> berarti \"kelihatannya akan terlambat\". Pola [kata kerja bentuk <jp>ます</jp> tanpa <jp>ます</jp>] + <jp>そうです</jp> digunakan untuk memperkirakan hal yang akan terjadi berdasarkan pengamatan langsung terhadap kemacetan jalan.\n\nJawaban lain (sama-sama pola kalimat dengan kata kerja <jp>遅れる</jp>):\n• <jp>遅れたそうです</jp>: Artinya \"katanya sudah terlambat\". Bentuk lampau dan desas-desus ini tidak cocok dengan pengamatan langsung jalan yang sedang macet.\n• <jp>遅れすぎました</jp>: Artinya \"sudah terlalu terlambat\". Bentuk lampau ini tidak sesuai dengan perkiraan saat sedang menunggu.\n• <jp>遅れ終わりました</jp>: Artinya \"sudah selesai terlambat\". Tidak alami secara makna karena keterlambatan bukan proses yang diselesaikan."
+}

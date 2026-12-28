@@ -1,0 +1,12 @@
+{
+  "label": "Halte",
+  "situasi": "初めて来た町のバス停にいます。このバス停から駅行きのバスが出るかどうか知りたいです。近くにいた人に何と言いますか。",
+  "pertanyaan": "何と言いますか。",
+  "pilihan": [
+    { "teks": "すみません、駅へ行くバスはここから出てもいいですか。", "gambar": "", "benar": false },
+    { "teks": "すみません、駅へ行くバスはここから出ますか。", "gambar": "", "benar": true },
+    { "teks": "すみません、駅へ行くバスはここから出ないでください。", "gambar": "", "benar": false },
+    { "teks": "すみません、駅へ行くバスはここから出なければなりませんか。", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>初めて来た町のバス停にいます。このバス停から駅行きのバスが出るかどうか知りたいです。近くにいた人に何と言いますか。</jp>\nArtinya: \"Anda berada di halte bus di kota yang baru pertama kali Anda kunjungi. Anda ingin tahu apakah bus tujuan stasiun berangkat dari halte ini. Apa yang akan Anda katakan kepada orang di dekat Anda?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>すみません、駅へ行くバスはここから出ますか。</jp>\nArtinya: \"Permisi, (apakah) bus tujuan stasiun (berangkat) dari sini?\"\nArti pilihan: <jp>すみません、駅へ行くバスはここから出ますか。</jp> berarti \"Permisi, apakah bus yang pergi ke stasiun berangkat dari sini?\". Kalimat tanya sopan dengan <jp>ますか</jp> tepat digunakan untuk menanyakan informasi fakta atau jadwal.\n\nJawaban lain (sama-sama kalimat dengan kata kerja <jp>出る</jp>):\n• <jp>すみません、駅へ行くバスはここから出てもいいですか。</jp>: Artinya \"Permisi, bolehkah bus ke stasiun berangkat dari sini?\". Pola <jp>てもいいですか</jp> adalah meminta izin, tidak sesuai untuk menanyakan informasi.\n• <jp>すみません、駅へ行くバスはここから出ないでください。</jp>: Artinya \"Permisi, tolong bus ke stasiun jangan berangkat dari sini.\". Kalimat larangan yang tidak sesuai konteks.\n• <jp>すみません、駅へ行くバスはここから出なければなりませんか。</jp>: Artinya \"Permisi, apakah bus ke stasiun harus berangkat dari sini?\". Menanyakan kewajiban, tidak wajar untuk menanyakan lokasi keberangkatan."
+}
