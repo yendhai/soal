@@ -1,0 +1,13 @@
+{
+  "label": ["Pekerjaan rumah"],
+  "pertanyaan": {
+    "teks": "毎日、仕事がおわってから 【かじ】 をします。\n【かじ】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "家事", "benar": true},
+    {"teks": "火事", "benar": false},
+    {"teks": "家時", "benar": false},
+    {"teks": "花事", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>毎日、仕事がおわってから 【かじ】 をします。</jp>\nArtinya: \"Setiap hari, setelah selesai bekerja (saya) mengerjakan pekerjaan rumah tangga.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>家事</jp>: Dibaca <jp>かじ</jp>, artinya pekerjaan rumah tangga. Kanji <jp>家</jp> (onyomi: <jp>カ</jp> / kunyomi: <jp>いえ</jp>, artinya rumah) dan <jp>事</jp> (onyomi: <jp>ジ</jp> / kunyomi: <jp>こと</jp>, artinya urusan/pekerjaan, contoh: <jp>家族</jp> / keluarga).\n\nJawaban lain (jebakan bunyi homofon <jp>カ</jp> dan <jp>ジ</jp>):\n• <jp>火事</jp>: Dibaca <jp>かじ</jp> juga, namun artinya kebakaran (terdiri dari <jp>火</jp> api dan <jp>事</jp> peristiwa). Salah secara makna.\n• <jp>家時</jp>: Bukan kosakata yang valid. Terdiri dari <jp>家</jp> (rumah) dan <jp>時</jp> (waktu, homofon <jp>ジ</jp>).\n• <jp>花事</jp>: Bukan kosakata untuk pekerjaan rumah. Terdiri dari <jp>花</jp> (bunga, homofon <jp>カ</jp>) dan <jp>事</jp> (urusan)."
+}

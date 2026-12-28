@@ -1,0 +1,13 @@
+{
+  "label": ["Konbini"],
+  "pertanyaan": {
+    "teks": "コンビニで 【昼ご飯】 を買いました。\n【昼ご飯】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "ひるごはん", "benar": true},
+    {"teks": "あさごはん", "benar": false},
+    {"teks": "ばんごはん", "benar": false},
+    {"teks": "おべんとう", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>コンビニで 【昼ご飯】 を買いました。</jp>\nArtinya: \"(Saya) membeli makan siang di konbini.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>ひるごはん</jp>: Merupakan cara baca untuk <jp>昼ご飯</jp> yang artinya makan siang. Kanji <jp>昼</jp> (onyomi: <jp>チュウ</jp> / kunyomi: <jp>ひる</jp>, artinya siang) dan <jp>飯</jp> (onyomi: <jp>ハン</jp> / kunyomi: <jp>めし</jp>, artinya nasi/makanan, contoh: <jp>昼休み</jp> / istirahat siang).\n\nJawaban lain (sama-sama kosakata waktu makan):\n• <jp>あさごはん</jp>: Makan pagi/sarapan, ditulis <jp>朝ご飯</jp>. Salah karena memakai <jp>朝</jp>, bukan <jp>昼</jp>.\n• <jp>ばんごはん</jp>: Makan malam, ditulis <jp>晩ご飯</jp>. Salah karena berbeda kanji waktu.\n• <jp>おべんとう</jp>: Bekal/bento, ditulis <jp>お弁当</jp>. Salah karena bukan cara baca <jp>昼ご飯</jp>."
+}

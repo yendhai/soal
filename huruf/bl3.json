@@ -1,0 +1,14 @@
+{
+  "label": ["Pabrik makanan 1"],
+  "gambar": "bl_sarungtangan",
+  "pertanyaan": {
+    "teks": "こうじょうに入る前に、 【手袋】 をつけます。\n【手袋】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "てぶくろ", "benar": true},
+    {"teks": "てがみ", "benar": false},
+    {"teks": "てつだい", "benar": false},
+    {"teks": "てのひら", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>こうじょうに入る前に、 【手袋】 をつけます。</jp>\nArtinya: \"Sebelum masuk ke pabrik, (pekerja) memakai sarung tangan.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>てぶくろ</jp>: Merupakan cara baca kunyomi untuk <jp>手袋</jp> yang artinya sarung tangan, sesuai dengan gambar pekerja memakai sarung tangan di dekat kotak bertuliskan <jp>手袋 GLOVES</jp>. Kanji <jp>手</jp> (onyomi: <jp>シュ</jp> / kunyomi: <jp>て</jp>, artinya tangan) dan <jp>袋</jp> (kunyomi: <jp>ふくろ</jp>, berubah menjadi <jp>ぶくろ</jp>, artinya kantong, contoh: <jp>レジ袋</jp> / kantong plastik).\n\nJawaban lain (sama-sama diawali <jp>て</jp>):\n• <jp>てがみ</jp>: Surat, ditulis <jp>手紙</jp>. Salah karena berbeda kanji kedua.\n• <jp>てつだい</jp>: Bantuan, ditulis <jp>手伝い</jp>. Salah karena bukan nama alat pelindung tangan.\n• <jp>てのひら</jp>: Telapak tangan, ditulis <jp>手のひら</jp>. Salah karena berbeda makna."
+}

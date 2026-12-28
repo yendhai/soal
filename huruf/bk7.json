@@ -1,0 +1,13 @@
+{
+  "label": ["Kantor pos"],
+  "pertanyaan": {
+    "teks": "はがきに、相手の 【 】 と名前を書いてください。"
+  },
+  "pilihan": [
+    {"teks": "住所", "benar": true},
+    {"teks": "約束", "benar": false},
+    {"teks": "注意", "benar": false},
+    {"teks": "自由", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>はがきに、相手の 【 】 と名前を書いてください。</jp>\nArtinya: \"Silakan tulis [ ] dan nama penerima pada kartu pos.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>住所</jp>: Dibaca <jp>じゅうしょ</jp>, artinya alamat. Paling tepat ditulis bersama nama (<jp>名前</jp>) pada kartu pos (<jp>はがき</jp>). Kanji <jp>住</jp> (onyomi: <jp>ジュウ</jp> / kunyomi: <jp>す.む</jp>, artinya tinggal) dan <jp>所</jp> (onyomi: <jp>ショ</jp> / kunyomi: <jp>ところ</jp>, artinya tempat, contoh: <jp>住所変更</jp> / ganti alamat).\n\nJawaban lain:\n• <jp>約束</jp>: Dibaca <jp>やくそく</jp> (artinya janji). Salah karena tidak ditulis di kartu pos sebagai tujuan pengiriman.\n• <jp>注意</jp>: Dibaca <jp>ちゅうい</jp> (artinya perhatian/peringatan). Salah karena berbeda makna.\n• <jp>自由</jp>: Dibaca <jp>じゆう</jp> (artinya kebebasan). Salah karena tidak cocok dengan konteks pengiriman pos."
+}

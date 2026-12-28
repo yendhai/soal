@@ -1,0 +1,13 @@
+{
+  "label": ["Kehilangan barang"],
+  "pertanyaan": {
+    "teks": "なくしたさいふには、 【 】 なカードが入っています。"
+  },
+  "pilihan": [
+    {"teks": "大切", "benar": true},
+    {"teks": "有名", "benar": false},
+    {"teks": "便利", "benar": false},
+    {"teks": "元気", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>なくしたさいふには、 【 】 なカードが入っています。</jp>\nArtinya: \"Di dalam dompet yang hilang, terdapat kartu yang [ ].\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>大切</jp>: Dibaca <jp>たいせつ</jp>, artinya penting atau berharga. Paling tepat menerangkan kartu identitas atau bank (<jp>大切なカード</jp>). Kanji <jp>大</jp> (onyomi: <jp>ダイ・タイ</jp>, artinya besar) dan <jp>切</jp> (onyomi: <jp>セツ</jp>, artinya memotong/penting, contoh: <jp>親切</jp> / ramah).\n\nJawaban lain (sama-sama kata sifat-na N4):\n• <jp>有名</jp>: Dibaca <jp>ゆうめい</jp> (artinya terkenal). Salah karena tidak tepat menerangkan kartu di dalam dompet.\n• <jp>便利</jp>: Dibaca <jp>べんり</jp> (artinya praktis). Salah karena kurang tepat untuk konteks kepanikan barang hilang.\n• <jp>元気</jp>: Dibaca <jp>げんき</jp> (artinya sehat/bersemangat). Salah karena digunakan untuk makhluk hidup."
+}

@@ -1,0 +1,14 @@
+{
+  "label": ["Pekerjaan rumah"],
+  "gambar": "bj_jemuran",
+  "pertanyaan": {
+    "teks": "絵を見て、正しい文を選びなさい。"
+  },
+  "pilihan": [
+    {"teks": "女の人はベランダで、ほした服がよく乾くかさわっています。", "benar": true},
+    {"teks": "雨が降っているので、女の人は部屋の中に服を入れています。", "benar": false},
+    {"teks": "女の人はキッチンで、たくさんのさらを洗っています。", "benar": false},
+    {"teks": "女の人はベランダのいすにすわって、お茶を飲んでいます。", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>絵を見て、正しい文を選びなさい。</jp>\nArtinya: \"Lihatlah gambar, lalu pilihlah kalimat yang benar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>女の人はベランダで、ほした服がよく乾くかさわっています。</jp>: Artinya \"Wanita itu sedang menyentuh baju yang dijemur di balkon untuk memeriksa apakah sudah mengering dengan baik.\" Sesuai dengan ilustrasi wanita bercelemek di balkon yang menyentuh kaus di tiang jemuran sambil membawa keranjang cucian. Kanji <jp>乾く</jp> dibaca <jp>かわく</jp> (kanji <jp>乾</jp> onyomi: <jp>カン</jp> / kunyomi: <jp>かわ.く</jp>, artinya kering/mengering, contoh: <jp>乾燥機</jp> / mesin pengering).\n\nJawaban lain:\n• <jp>雨が降っているので、女の人は部屋の中に服を入れています。</jp>: Artinya \"Karena turun hujan, wanita itu memasukkan baju ke dalam ruangan.\" Salah karena cuaca di luar cerah berawan, tidak hujan (<jp>雨</jp>).\n• <jp>女の人はキッチンで、たくさんのさらを洗っています。</jp>: Artinya \"Wanita itu sedang mencuci banyak piring di dapur.\" Salah karena ia berada di balkon mengurus jemuran.\n• <jp>女の人はベランダのいすにすわって、お茶を飲んでいます。</jp>: Artinya \"Wanita itu duduk di kursi balkon sambil minum teh.\" Salah karena ia berdiri dan kursi di balkon dipakai meletakkan keranjang cucian."
+}

@@ -1,0 +1,13 @@
+{
+  "label": ["Pekerjaan rumah"],
+  "pertanyaan": {
+    "teks": "母は 【台所】 でばんごはんを作っています。\n【台所】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "だいどころ", "benar": true},
+    {"teks": "げんかん", "benar": false},
+    {"teks": "ろうか", "benar": false},
+    {"teks": "にわ", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>母は 【台所】 でばんごはんを作っています。</jp>\nArtinya: \"Ibu sedang membuat makan malam di dapur.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>だいどころ</jp>: Merupakan cara baca untuk <jp>台所</jp> yang artinya dapur. Kanji <jp>台</jp> (onyomi: <jp>ダイ</jp>, artinya meja/alas) dan <jp>所</jp> (kunyomi: <jp>ところ</jp>, berubah menjadi <jp>どころ</jp>, artinya tempat, contoh: <jp>住所</jp> / alamat).\n\nJawaban lain (sama-sama bagian rumah):\n• <jp>げんかん</jp>: Pintu masuk rumah (genkan), ditulis <jp>玄関</jp>. Salah karena berbeda kanji dan ruangan.\n• <jp>ろうか</jp>: Lorong/koridor, ditulis <jp>廊下</jp>. Salah karena bukan cara baca <jp>台所</jp>.\n• <jp>にわ</jp>: Halaman/kebun, ditulis <jp>庭</jp>. Salah karena berada di luar rumah."
+}

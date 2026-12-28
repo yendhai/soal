@@ -1,0 +1,13 @@
+{
+  "label": ["Restoran"],
+  "pertanyaan": {
+    "teks": "食事といっしょに、つめたいみずを 【のみます】 。\n【のみます】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "飲みます", "benar": true},
+    {"teks": "読みます", "benar": false},
+    {"teks": "休みます", "benar": false},
+    {"teks": "住みます", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>食事といっしょに、つめたいみずを 【のみます】 。</jp>\nArtinya: \"(Saya) minum air dingin bersama makanan.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>飲みます</jp>: Dibaca <jp>のみます</jp>, artinya minum. Kanji <jp>飲</jp> (onyomi: <jp>イン</jp> / kunyomi: <jp>の.む</jp>, artinya minum, contoh: <jp>飲み物</jp> / minuman).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜みます</jp>):\n• <jp>読みます</jp>: Dibaca <jp>よみます</jp> (kanji <jp>読</jp>, artinya membaca). Salah karena bukan <jp>のみます</jp>.\n• <jp>休みます</jp>: Dibaca <jp>やすみます</jp> (kanji <jp>休</jp>, artinya beristirahat). Salah karena berbeda arti.\n• <jp>住みます</jp>: Dibaca <jp>すみます</jp> (kanji <jp>住</jp>, artinya tinggal). Salah karena tidak berarti minum."
+}

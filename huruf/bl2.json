@@ -1,0 +1,14 @@
+{
+  "label": ["Pabrik makanan 1"],
+  "gambar": "bl_memasukkan",
+  "pertanyaan": {
+    "teks": "女の人は大きななべに、材料を 【入れる】 ところです。\n【入れる】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "いれる", "benar": true},
+    {"teks": "わすれる", "benar": false},
+    {"teks": "とれる", "benar": false},
+    {"teks": "くれる", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>女の人は大きななべに、材料を 【入れる】 ところです。</jp>\nArtinya: \"Wanita itu sedang memasukkan bahan makanan ke dalam panci besar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>いれる</jp>: Merupakan cara baca kunyomi untuk <jp>入れる</jp> yang artinya memasukkan, sesuai dengan gambar pekerja pabrik makanan yang menuangkan bahan ke wadah besar. Kanji <jp>入</jp> (onyomi: <jp>ニュウ</jp> / kunyomi: <jp>い.れる・はい.る</jp>, artinya masuk/memasukkan, contoh: <jp>入口</jp> / pintu masuk).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜れる</jp>):\n• <jp>わすれる</jp>: Lupa, ditulis <jp>忘れる</jp>. Salah karena berbeda kanji dan arti.\n• <jp>とれる</jp>: Terambil atau terlepas, ditulis <jp>取れる</jp>. Salah karena bukan cara baca <jp>入れる</jp>.\n• <jp>くれる</jp>: Memberi (kepada saya), ditulis <jp>呉れる</jp>. Salah karena maknanya berbeda."
+}

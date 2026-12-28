@@ -1,0 +1,13 @@
+{
+  "label": ["Pabrik makanan 1"],
+  "pertanyaan": {
+    "teks": "毎日、ここでおいしいパンを 【つくります】 。\n【つくります】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "作ります", "benar": true},
+    {"teks": "乗ります", "benar": false},
+    {"teks": "走ります", "benar": false},
+    {"teks": "売ります", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>毎日、ここでおいしいパンを 【つくります】 。</jp>\nArtinya: \"Setiap hari, di sini (kami) membuat roti yang enak.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>作ります</jp>: Dibaca <jp>つくります</jp>, artinya membuat atau memproduksi. Kanji <jp>作</jp> (onyomi: <jp>サク</jp> / kunyomi: <jp>つく.る</jp>, artinya membuat, contoh: <jp>作業</jp> / pekerjaan produksi).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜ります</jp>):\n• <jp>乗ります</jp>: Dibaca <jp>のります</jp> (kanji <jp>乗</jp>, artinya naik kendaraan). Salah karena bukan <jp>つくります</jp>.\n• <jp>走ります</jp>: Dibaca <jp>はしります</jp> (kanji <jp>走</jp>, artinya berlari). Salah karena berbeda arti.\n• <jp>売ります</jp>: Dibaca <jp>うります</jp> (kanji <jp>売</jp>, artinya menjual). Salah karena tidak berarti membuat."
+}

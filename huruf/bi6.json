@@ -1,0 +1,13 @@
+{
+  "label": ["Restoran"],
+  "pertanyaan": {
+    "teks": "このスープはちょうどいい 【味】 です。\n【味】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "あじ", "benar": true},
+    {"teks": "いろ", "benar": false},
+    {"teks": "かおり", "benar": false},
+    {"teks": "おと", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>このスープはちょうどいい 【味】 です。</jp>\nArtinya: \"Sup ini rasanya pas sekali.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>あじ</jp>: Merupakan cara baca kunyomi untuk <jp>味</jp> yang artinya rasa (makanan/minuman). Kanji <jp>味</jp> (onyomi: <jp>ミ</jp> / kunyomi: <jp>あじ</jp>, artinya rasa, contoh: <jp>意味</jp> / arti).\n\nJawaban lain (sama-sama kosakata indra):\n• <jp>いろ</jp>: Warna, ditulis <jp>色</jp>. Salah karena berbeda kanji dan arti.\n• <jp>かおり</jp>: Aroma/wangi, ditulis <jp>香り</jp>. Salah karena bukan cara baca <jp>味</jp>.\n• <jp>おと</jp>: Suara/bunyi, ditulis <jp>音</jp>. Salah karena tidak merujuk pada rasa sup."
+}

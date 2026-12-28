@@ -1,0 +1,13 @@
+{
+  "label": ["Konbini"],
+  "pertanyaan": {
+    "teks": "家の近くにコンビニがあって、とても 【便利】 です。\n【便利】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "べんり", "benar": true},
+    {"teks": "しんせつ", "benar": false},
+    {"teks": "ゆうめい", "benar": false},
+    {"teks": "じょうぶ", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>家の近くにコンビニがあって、とても 【便利】 です。</jp>\nArtinya: \"Karena ada konbini di dekat rumah, sangat praktis.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>べんり</jp>: Merupakan cara baca onyomi untuk <jp>便利</jp> yang artinya praktis atau mudah digunakan. Kanji <jp>便</jp> (onyomi: <jp>ベン・ビン</jp>, artinya kemudahan/surat) dan <jp>利</jp> (onyomi: <jp>リ</jp>, artinya manfaat/untung, contoh: <jp>不便</jp> / tidak praktis).\n\nJawaban lain (sama-sama kata sifat-na N4):\n• <jp>しんせつ</jp>: Ramah, ditulis <jp>親切</jp>. Salah karena berbeda kanji dan arti.\n• <jp>ゆうめい</jp>: Terkenal, ditulis <jp>有名</jp>. Salah karena bukan cara baca <jp>便利</jp>.\n• <jp>じょうぶ</jp>: Kuat/tahan lama, ditulis <jp>丈夫</jp>. Salah karena berbeda kanji dan makna."
+}

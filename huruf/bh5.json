@@ -1,0 +1,13 @@
+{
+  "label": ["Konbini"],
+  "pertanyaan": {
+    "teks": "このコンビニは24 【じかん】 あいています。\n【じかん】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "時間", "benar": true},
+    {"teks": "時門", "benar": false},
+    {"teks": "持間", "benar": false},
+    {"teks": "寺間", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>このコンビニは24 【じかん】 あいています。</jp>\nArtinya: \"Konbini ini buka 24 jam.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>時間</jp>: Dibaca <jp>じかん</jp>, artinya jam atau waktu. Kanji <jp>時</jp> (onyomi: <jp>ジ</jp> / kunyomi: <jp>とき</jp>, artinya waktu) dan <jp>間</jp> (onyomi: <jp>カン</jp> / kunyomi: <jp>あいだ</jp>, artinya selang/antara, contoh: <jp>営業時間</jp> / jam operasional).\n\nJawaban lain (jebakan kemiripan bentuk kanji):\n• <jp>時門</jp>: Bukan kosakata yang valid. Terdiri dari <jp>時</jp> (waktu) dan <jp>門</jp> (gerbang, mirip bentuk dengan <jp>間</jp>).\n• <jp>持間</jp>: Bukan kosakata yang valid. Terdiri dari <jp>持</jp> (membawa, mirip bentuk dengan <jp>時</jp>) dan <jp>間</jp> (antara).\n• <jp>寺間</jp>: Bukan kosakata untuk waktu. Terdiri dari <jp>寺</jp> (kuil, mirip komponen <jp>時</jp>) dan <jp>間</jp> (antara)."
+}

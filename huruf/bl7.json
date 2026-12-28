@@ -1,0 +1,13 @@
+{
+  "label": ["Pabrik makanan 1"],
+  "pertanyaan": {
+    "teks": "【毎日】 8時に仕事を始めます。\n【毎日】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "まいにち", "benar": true},
+    {"teks": "まいあさ", "benar": false},
+    {"teks": "まいばん", "benar": false},
+    {"teks": "まいしゅう", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>【毎日】 8時に仕事を始めます。</jp>\nArtinya: \"Setiap hari (saya) mulai bekerja pukul 8.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>まいにち</jp>: Merupakan cara baca onyomi untuk <jp>毎日</jp> yang artinya setiap hari. Kanji <jp>毎</jp> (onyomi: <jp>マイ</jp>, artinya setiap) dan <jp>日</jp> (onyomi: <jp>ニチ</jp> / kunyomi: <jp>ひ</jp>, artinya hari, contoh: <jp>毎日新聞</jp> / koran harian Mainichi).\n\nJawaban lain (sama-sama diawali <jp>まい</jp>):\n• <jp>まいあさ</jp>: Setiap pagi, ditulis <jp>毎朝</jp>. Salah karena kanji keduanya <jp>朝</jp>, bukan <jp>日</jp>.\n• <jp>まいばん</jp>: Setiap malam, ditulis <jp>毎晩</jp>. Salah karena berbeda kanji kedua.\n• <jp>まいしゅう</jp>: Setiap minggu, ditulis <jp>毎週</jp>. Salah karena bukan cara baca <jp>毎日</jp>."
+}

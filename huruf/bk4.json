@@ -1,0 +1,13 @@
+{
+  "label": ["Kantor pos"],
+  "pertanyaan": {
+    "teks": "この手紙は 【外国】 へ送ります。\n【外国】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "がいこく", "benar": true},
+    {"teks": "だいがく", "benar": false},
+    {"teks": "りょこう", "benar": false},
+    {"teks": "がくせい", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>この手紙は 【外国】 へ送ります。</jp>\nArtinya: \"Surat ini akan dikirim ke luar negeri.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>がいこく</jp>: Merupakan cara baca onyomi untuk <jp>外国</jp> yang artinya luar negeri atau negara asing. Kanji <jp>外</jp> (onyomi: <jp>ガイ</jp> / kunyomi: <jp>そと</jp>, artinya luar) dan <jp>国</jp> (onyomi: <jp>コク</jp> / kunyomi: <jp>くに</jp>, artinya negara, contoh: <jp>外国人</jp> / orang asing).\n\nJawaban lain:\n• <jp>だいがく</jp>: Universitas, ditulis <jp>大学</jp>. Salah karena berbeda kanji dan arti.\n• <jp>りょこう</jp>: Perjalanan/wisata, ditulis <jp>旅行</jp>. Salah karena bukan cara baca <jp>外国</jp>.\n• <jp>がくせい</jp>: Pelajar/mahasiswa, ditulis <jp>学生</jp>. Salah karena berbeda kanji dan makna."
+}

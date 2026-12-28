@@ -1,0 +1,13 @@
+{
+  "label": ["Pabrik makanan 1"],
+  "pertanyaan": {
+    "teks": "この会社は 【しょくひん】 をつくっています。\n【しょくひん】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "食品", "benar": true},
+    {"teks": "食日", "benar": false},
+    {"teks": "色品", "benar": false},
+    {"teks": "食便", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>この会社は 【しょくひん】 をつくっています。</jp>\nArtinya: \"Perusahaan ini memproduksi bahan/produk makanan.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>食品</jp>: Dibaca <jp>しょくひん</jp>, artinya produk atau bahan makanan. Kanji <jp>食</jp> (onyomi: <jp>ショク</jp> / kunyomi: <jp>た.べる</jp>, artinya makan) dan <jp>品</jp> (onyomi: <jp>ヒン</jp> / kunyomi: <jp>しな</jp>, artinya barang/produk, contoh: <jp>食品工場</jp> / pabrik makanan).\n\nJawaban lain (jebakan bunyi dan bentuk kanji):\n• <jp>食日</jp>: Bukan kosakata yang valid. Terdiri dari <jp>食</jp> (makan) dan <jp>日</jp> (hari, mirip bagian atas <jp>品</jp>).\n• <jp>色品</jp>: Bukan kosakata untuk bahan makanan. Terdiri dari <jp>色</jp> (warna, dibaca <jp>ショク</jp>) dan <jp>品</jp> (barang).\n• <jp>食便</jp>: Bukan kosakata yang valid. Terdiri dari <jp>食</jp> (makan) dan <jp>便</jp> (layanan/kemudahan, dibaca <jp>ビン</jp>)."
+}

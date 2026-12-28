@@ -1,0 +1,14 @@
+{
+  "label": ["Restoran"],
+  "gambar": "bi_makanmalam",
+  "pertanyaan": {
+    "teks": "二人は 【予約】 したせきにすわって、ばんごはんを食べています。\n【予約】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "よやく", "benar": true},
+    {"teks": "よてい", "benar": false},
+    {"teks": "やくそく", "benar": false},
+    {"teks": "よほう", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>二人は 【予約】 したせきにすわって、ばんごはんを食べています。</jp>\nArtinya: \"Mereka berdua duduk di kursi yang sudah dipesan (direservasi) dan sedang makan malam.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>よやく</jp>: Merupakan cara baca onyomi untuk <jp>予約</jp> yang artinya reservasi atau pemesanan tempat sebelumnya, sesuai dengan gambar pasangan yang makan malam di restoran ramai. Kanji <jp>予</jp> (onyomi: <jp>ヨ</jp>, artinya sebelumnya) dan <jp>約</jp> (onyomi: <jp>ヤク</jp>, artinya janji/kira-kira, contoh: <jp>予約席</jp> / kursi reservasi).\n\nJawaban lain (sama-sama kosakata bunyi <jp>よ</jp> atau <jp>やく</jp>):\n• <jp>よてい</jp>: Rencana/jadwal, ditulis <jp>予定</jp>. Salah karena kanji keduanya <jp>定</jp>, bukan <jp>約</jp>.\n• <jp>やくそく</jp>: Janji, ditulis <jp>約束</jp>. Salah karena urutan dan kanji pasangannya berbeda.\n• <jp>よほう</jp>: Ramalan/prakiraan, ditulis <jp>予報</jp>. Salah karena bukan cara baca <jp>予約</jp>."
+}

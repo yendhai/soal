@@ -1,0 +1,13 @@
+{
+  "label": ["Pabrik makanan 2"],
+  "pertanyaan": {
+    "teks": "そうこに大きな 【箱】 をならべます。\n【箱】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "はこ", "benar": true},
+    {"teks": "かご", "benar": false},
+    {"teks": "かぎ", "benar": false},
+    {"teks": "ふくろ", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>そうこに大きな 【箱】 をならべます。</jp>\nArtinya: \"Menyusun kotak-kotak besar di gudang.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>はこ</jp>: Merupakan cara baca kunyomi untuk <jp>箱</jp> yang artinya kotak atau kardus. Kanji <jp>箱</jp> (onyomi: <jp>ソウ</jp> / kunyomi: <jp>はこ</jp>, artinya kotak, contoh: <jp>ごみ箱</jp> / tempat sampah).\n\nJawaban lain (sama-sama nama wadah/benda):\n• <jp>かご</jp>: Keranjang, ditulis <jp>籠</jp>. Salah karena berbeda kanji dan arti.\n• <jp>かぎ</jp>: Kunci, ditulis <jp>鍵</jp>. Salah karena bukan cara baca <jp>箱</jp>.\n• <jp>ふくろ</jp>: Kantong, ditulis <jp>袋</jp>. Salah karena berbeda kanji dan bentuk."
+}

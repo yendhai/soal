@@ -1,0 +1,13 @@
+{
+  "label": ["Pekerjaan rumah"],
+  "pertanyaan": {
+    "teks": "まどを 【 】 、部屋にきれいな空気を入れましょう。"
+  },
+  "pilihan": [
+    {"teks": "開けて", "benar": true},
+    {"teks": "閉めて", "benar": false},
+    {"teks": "消して", "benar": false},
+    {"teks": "止めて", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>まどを 【 】 、部屋にきれいな空気を入れましょう。</jp>\nArtinya: \"Mari [ ] jendela dan masukkan udara segar ke dalam kamar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>開けて</jp>: Dibaca <jp>あけて</jp>, artinya membuka. Tepat untuk konteks membuka jendela agar udara segar (<jp>きれいな空気</jp>) bisa masuk. Kanji <jp>開</jp> (onyomi: <jp>カイ</jp> / kunyomi: <jp>あ.ける</jp>, artinya membuka, contoh: <jp>開店</jp> / buka toko).\n\nJawaban lain (sama-sama kata kerja tindakan bentuk <jp>〜て</jp>):\n• <jp>閉めて</jp>: Dibaca <jp>しめて</jp> (artinya menutup). Salah karena berlawanan makna jika ingin memasukkan udara.\n• <jp>消して</jp>: Dibaca <jp>けして</jp> (artinya mematikan/menghapus). Salah karena dipakai untuk lampu atau api, bukan jendela.\n• <jp>止めて</jp>: Dibaca <jp>とめて</jp> (artinya menghentikan). Salah karena tidak berpasangan dengan jendela (<jp>まど</jp>)."
+}

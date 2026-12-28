@@ -1,0 +1,13 @@
+{
+  "label": ["Pabrik makanan 2"],
+  "pertanyaan": {
+    "teks": "トラックに重いにもつを 【はこびます】 。\n【はこびます】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "運びます", "benar": true},
+    {"teks": "選びます", "benar": false},
+    {"teks": "遊びます", "benar": false},
+    {"teks": "並びます", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>トラックに重いにもつを 【はこびます】 。</jp>\nArtinya: \"(Saya) mengangkut barang berat ke dalam truk.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>運びます</jp>: Dibaca <jp>はこびます</jp>, artinya membawa atau mengangkut. Kanji <jp>運</jp> (onyomi: <jp>ウン</jp> / kunyomi: <jp>はこ.ぶ</jp>, artinya mengangkut/nasib, contoh: <jp>運転</jp> / mengemudi).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜びます</jp>):\n• <jp>選びます</jp>: Dibaca <jp>えらびます</jp> (kanji <jp>選</jp>, artinya memilih). Salah karena bukan <jp>はこびます</jp>.\n• <jp>遊びます</jp>: Dibaca <jp>あそびます</jp> (kanji <jp>遊</jp>, artinya bermain). Salah karena berbeda arti.\n• <jp>並びます</jp>: Dibaca <jp>ならびます</jp> (kanji <jp>並</jp>, artinya berbaris/mengantri). Salah karena tidak berarti mengangkut."
+}

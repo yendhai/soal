@@ -1,0 +1,13 @@
+{
+  "label": ["Konbini"],
+  "pertanyaan": {
+    "teks": "コンビニのコピーきを 【つかいます】 。\n【つかいます】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "使います", "benar": true},
+    {"teks": "買います", "benar": false},
+    {"teks": "洗います", "benar": false},
+    {"teks": "会います", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>コンビニのコピーきを 【つかいます】 。</jp>\nArtinya: \"(Saya) menggunakan mesin fotokopi di konbini.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>使います</jp>: Dibaca <jp>つかいます</jp>, artinya menggunakan. Kanji <jp>使</jp> (onyomi: <jp>シ</jp> / kunyomi: <jp>つか.う</jp>, artinya memakai/menggunakan, contoh: <jp>使い方</jp> / cara pemakaian).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜います</jp>):\n• <jp>買います</jp>: Dibaca <jp>かいます</jp> (kanji <jp>買</jp>, artinya membeli). Salah karena bukan <jp>つかいます</jp>.\n• <jp>洗います</jp>: Dibaca <jp>あらいます</jp> (kanji <jp>洗</jp>, artinya mencuci). Salah karena berbeda arti.\n• <jp>会います</jp>: Dibaca <jp>あいます</jp> (kanji <jp>会</jp>, artinya bertemu). Salah karena tidak berarti menggunakan."
+}

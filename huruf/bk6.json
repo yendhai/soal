@@ -1,0 +1,13 @@
+{
+  "label": ["Kantor pos"],
+  "pertanyaan": {
+    "teks": "このにもつはあした 【とどきます】 。\n【とどきます】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "届きます", "benar": true},
+    {"teks": "書きます", "benar": false},
+    {"teks": "聞きます", "benar": false},
+    {"teks": "歩きます", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>このにもつはあした 【とどきます】 。</jp>\nArtinya: \"Paket ini akan tiba (sampai) besok.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>届きます</jp>: Dibaca <jp>とどきます</jp>, artinya sampai atau tiba (untuk kiriman barang/surat). Kanji <jp>届</jp> (onyomi: <jp>カイ</jp> / kunyomi: <jp>とど.く</jp>, artinya sampai/mengirim laporan, contoh: <jp>届ける</jp> / mengantarkan).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜きます</jp>):\n• <jp>書きます</jp>: Dibaca <jp>かきます</jp> (kanji <jp>書</jp>, artinya menulis). Salah karena bukan <jp>とどきます</jp>.\n• <jp>聞きます</jp>: Dibaca <jp>ききます</jp> (kanji <jp>聞</jp>, artinya mendengar/bertanya). Salah karena berbeda arti.\n• <jp>歩きます</jp>: Dibaca <jp>あるきます</jp> (kanji <jp>歩</jp>, artinya berjalan kaki). Salah karena tidak berarti tiba."
+}

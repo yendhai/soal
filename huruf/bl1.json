@@ -1,0 +1,14 @@
+{
+  "label": ["Pabrik makanan 1"],
+  "gambar": "bl_cucitangan",
+  "pertanyaan": {
+    "teks": "絵を見て、正しい文を選びなさい。"
+  },
+  "pilihan": [
+    {"teks": "女の人は仕事の前に、せっけんで手をよく洗っています。", "benar": true},
+    {"teks": "女の人は仕事がおわって、コップに水を入れています。", "benar": false},
+    {"teks": "女の人はかがみの前で、はをみがいています。", "benar": false},
+    {"teks": "女の人はだいどころで、たくさんのさらを洗っています。", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>絵を見て、正しい文を選びなさい。</jp>\nArtinya: \"Lihatlah gambar, lalu pilihlah kalimat yang benar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>女の人は仕事の前に、せっけんで手をよく洗っています。</jp>: Artinya \"Wanita itu sedang mencuci tangannya dengan sabun dengan bersih sebelum bekerja.\" Sesuai dengan ilustrasi wanita bercelemek yang menggosok kedua tangannya dengan busa sabun di bawah air mengalir di wastafel. Kanji <jp>洗う</jp> dibaca <jp>あらう</jp> (kanji <jp>洗</jp> onyomi: <jp>セン</jp> / kunyomi: <jp>あら.う</jp>, artinya mencuci, contoh: <jp>手洗い</jp> / cuci tangan).\n\nJawaban lain:\n• <jp>女の人は仕事がおわって、コップに水を入れています。</jp>: Artinya \"Wanita itu selesai bekerja dan menuangkan air ke gelas.\" Salah karena tidak ada gelas (<jp>コップ</jp>) dan ia sedang mencuci tangan.\n• <jp>女の人はかがみの前で、はをみがいています。</jp>: Artinya \"Wanita itu sedang menggosok gigi di depan cermin.\" Salah karena ia mencuci tangan memakai sabun, bukan sikat gigi.\n• <jp>女の人はだいどころで、たくさんのさらを洗っています。</jp>: Artinya \"Wanita itu sedang mencuci banyak piring di dapur.\" Salah karena tidak ada piring (<jp>さら</jp>) di wastafel."
+}

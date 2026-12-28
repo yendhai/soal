@@ -1,0 +1,13 @@
+{
+  "label": ["Kantor pos"],
+  "pertanyaan": {
+    "teks": "このはこはとても 【重い】 ので、気をつけてください。\n【重い】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "おもい", "benar": true},
+    {"teks": "かるい", "benar": false},
+    {"teks": "ながい", "benar": false},
+    {"teks": "たかい", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>このはこはとても 【重い】 ので、気をつけてください。</jp>\nArtinya: \"Karena kotak ini sangat berat, harap berhati-hati.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>おもい</jp>: Merupakan cara baca kunyomi untuk <jp>重い</jp> yang artinya berat. Kanji <jp>重</jp> (onyomi: <jp>ジュウ・チョウ</jp> / kunyomi: <jp>おも.い</jp>, artinya berat, contoh: <jp>体重</jp> / berat badan).\n\nJawaban lain (sama-sama kata sifat berakhiran <jp>〜い</jp>):\n• <jp>かるい</jp>: Ringan, ditulis <jp>軽い</jp>. Salah karena berlawanan makna dengan <jp>重い</jp>.\n• <jp>ながい</jp>: Panjang, ditulis <jp>長い</jp>. Salah karena berbeda kanji dan arti.\n• <jp>たかい</jp>: Tinggi atau mahal, ditulis <jp>高い</jp>. Salah karena bukan cara baca <jp>重い</jp>."
+}

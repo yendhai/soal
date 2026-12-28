@@ -1,0 +1,13 @@
+{
+  "label": ["Pabrik makanan 1"],
+  "pertanyaan": {
+    "teks": "あぶないですから、きかいを使うときはよく 【 】 してください。"
+  },
+  "pilihan": [
+    {"teks": "注意", "benar": true},
+    {"teks": "中止", "benar": false},
+    {"teks": "中心", "benar": false},
+    {"teks": "注文", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>あぶないですから、きかいを使うときはよく 【 】 してください。</jp>\nArtinya: \"Karena berbahaya, harap [ ] baik-baik saat menggunakan mesin.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>注意</jp>: Dibaca <jp>ちゅうい</jp>, artinya berhati-hati atau memperhatikan. Sangat cocok dengan kata <jp>あぶない</jp> (berbahaya) di lingkungan pabrik. Kanji <jp>注</jp> (onyomi: <jp>チュウ</jp>, artinya memusatkan/menuang) dan <jp>意</jp> (onyomi: <jp>イ</jp>, artinya pikiran/perhatian, contoh: <jp>注意事項</jp> / poin peringatan).\n\nJawaban lain (sama-sama diawali bunyi <jp>ちゅう</jp>):\n• <jp>中止</jp>: Dibaca <jp>ちゅうし</jp> (artinya pembatalan/penghentian). Salah karena kalimat meminta kehati-hatian saat memakai mesin.\n• <jp>中心</jp>: Dibaca <jp>ちゅうしん</jp> (artinya pusat/tengah). Salah karena merujuk pada posisi atau inti.\n• <jp>注文</jp>: Dibaca <jp>ちゅうもん</jp> (artinya pesanan). Salah karena dipakai di restoran atau toko."
+}

@@ -1,0 +1,13 @@
+{
+  "label": ["Pabrik makanan 2"],
+  "pertanyaan": {
+    "teks": "きかいがこわれたので、あとで 【 】 します。"
+  },
+  "pilihan": [
+    {"teks": "修理", "benar": true},
+    {"teks": "掃除", "benar": false},
+    {"teks": "料理", "benar": false},
+    {"teks": "旅行", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>きかいがこわれたので、あとで 【 】 します。</jp>\nArtinya: \"Karena mesinnya rusak, nanti akan dilakukan [ ].\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>修理</jp>: Dibaca <jp>しゅうり</jp>, artinya perbaikan atau reparasi. Paling tepat berpasangan dengan <jp>きかいがこわれた</jp> (mesinnya rusak). Kanji <jp>修</jp> (onyomi: <jp>シュウ</jp>, artinya memperbaiki/mempelajari) dan <jp>理</jp> (onyomi: <jp>リ</jp>, artinya mengatur/prinsip, contoh: <jp>修理屋</jp> / tukang servis).\n\nJawaban lain (sama-sama kata benda aktivitas berakhiran <jp>する</jp>):\n• <jp>掃除</jp>: Dibaca <jp>そうじ</jp> (artinya bersih-bersih). Salah karena tidak memperbaiki mesin yang rusak.\n• <jp>料理</jp>: Dibaca <jp>りょうり</jp> (artinya memasak). Salah karena tidak cocok dengan kata <jp>こわれた</jp> (rusak).\n• <jp>旅行</jp>: Dibaca <jp>りょこう</jp> (artinya wisata/perjalanan). Salah karena tidak berhubungan dengan kerusakan mesin."
+}

@@ -1,0 +1,13 @@
+{
+  "label": ["Kehilangan barang"],
+  "pertanyaan": {
+    "teks": "かみにお客さんの 【なまえ】 とでんわばんごうを書いてください。\n【なまえ】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "名前", "benar": true},
+    {"teks": "明前", "benar": false},
+    {"teks": "名目", "benar": false},
+    {"teks": "名後", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>かみにお客さんの 【なまえ】 とでんわばんごうを書いてください。</jp>\nArtinya: \"Silakan tulis nama dan nomor telepon tamu di kertas.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>名前</jp>: Dibaca <jp>なまえ</jp>, artinya nama. Kanji <jp>名</jp> (onyomi: <jp>メイ</jp> / kunyomi: <jp>な</jp>, artinya nama) dan <jp>前</jp> (onyomi: <jp>ゼン</jp> / kunyomi: <jp>まえ</jp>, artinya depan, contoh: <jp>有名</jp> / terkenal).\n\nJawaban lain (jebakan bentuk dan bunyi):\n• <jp>明前</jp>: Bukan kosakata untuk nama. Terdiri dari <jp>明</jp> (terang) dan <jp>前</jp> (depan).\n• <jp>名目</jp>: Dibaca <jp>めいもく</jp> (artinya alasan/dalih). Salah karena tidak berarti nama.\n• <jp>名後</jp>: Bukan kosakata yang valid. Terdiri dari <jp>名</jp> (nama) dan <jp>後</jp> (belakang, lawan dari <jp>前</jp>)."
+}

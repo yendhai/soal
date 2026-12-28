@@ -1,0 +1,14 @@
+{
+  "label": ["Pekerjaan rumah"],
+  "gambar": "bj_mencuci",
+  "pertanyaan": {
+    "teks": "女の人はきかいに服を入れて、 【洗濯】 をしています。\n【洗濯】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "せんたく", "benar": true},
+    {"teks": "そうじ", "benar": false},
+    {"teks": "りょうり", "benar": false},
+    {"teks": "かいもの", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>女の人はきかいに服を入れて、 【洗濯】 をしています。</jp>\nArtinya: \"Wanita itu memasukkan pakaian ke dalam mesin dan sedang mencuci pakaian.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>せんたく</jp>: Merupakan cara baca onyomi untuk <jp>洗濯</jp> yang artinya mencuci pakaian, sesuai dengan gambar wanita berlutut di depan mesin cuci bersama keranjang pakaian. Kanji <jp>洗</jp> (onyomi: <jp>セン</jp> / kunyomi: <jp>あら.う</jp>, artinya mencuci) dan <jp>濯</jp> (onyomi: <jp>タク</jp>, artinya membilas, contoh: <jp>洗濯機</jp> / mesin cuci).\n\nJawaban lain (sama-sama pekerjaan rumah tangga):\n• <jp>そうじ</jp>: Bersih-bersih, ditulis <jp>掃除</jp>. Salah karena berbeda kanji dan aktivitas.\n• <jp>りょうり</jp>: Memasak, ditulis <jp>料理</jp>. Salah karena bukan mencuci baju.\n• <jp>かいもの</jp>: Berbelanja, ditulis <jp>買い物</jp>. Salah karena berbeda kanji dan arti."
+}

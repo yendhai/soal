@@ -1,0 +1,13 @@
+{
+  "label": ["Pekerjaan rumah"],
+  "pertanyaan": {
+    "teks": "週末に部屋の 【そうじ】 をします。\n【そうじ】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "掃除", "benar": true},
+    {"teks": "掃時", "benar": false},
+    {"teks": "早除", "benar": false},
+    {"teks": "走除", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>週末に部屋の 【そうじ】 をします。</jp>\nArtinya: \"Pada akhir pekan (saya) membersihkan kamar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>掃除</jp>: Dibaca <jp>そうじ</jp>, artinya bersih-bersih atau menyapu. Kanji <jp>掃</jp> (onyomi: <jp>ソウ</jp> / kunyomi: <jp>は.く</jp>, artinya menyapu) dan <jp>除</jp> (onyomi: <jp>ジョ・ジ</jp>, artinya menyingkirkan/membersihkan, contoh: <jp>掃除機</jp> / penyedot debu).\n\nJawaban lain (jebakan bunyi homofon <jp>ソウ</jp> dan <jp>ジ</jp>):\n• <jp>掃時</jp>: Bukan kosakata yang valid. Terdiri dari <jp>掃</jp> (menyapu) dan <jp>時</jp> (waktu, homofon <jp>ジ</jp>).\n• <jp>早除</jp>: Bukan kosakata yang valid. Terdiri dari <jp>早</jp> (cepat/awal, homofon <jp>ソウ</jp>) dan <jp>除</jp> (menyingkirkan).\n• <jp>走除</jp>: Bukan kosakata yang valid. Terdiri dari <jp>走</jp> (berlari, homofon <jp>ソウ</jp>) dan <jp>除</jp> (menyingkirkan)."
+}

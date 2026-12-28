@@ -1,0 +1,13 @@
+{
+  "label": ["Restoran"],
+  "pertanyaan": {
+    "teks": "まどの近くの 【席】 にすわりたいです。\n【席】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "せき", "benar": true},
+    {"teks": "えき", "benar": false},
+    {"teks": "いす", "benar": false},
+    {"teks": "へや", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>まどの近くの 【席】 にすわりたいです。</jp>\nArtinya: \"(Saya) ingin duduk di tempat duduk dekat jendela.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>せき</jp>: Merupakan cara baca onyomi untuk <jp>席</jp> yang artinya tempat duduk atau kursi tamu. Kanji <jp>席</jp> (onyomi: <jp>セキ</jp>, artinya tempat duduk, contoh: <jp>座席</jp> / nomor kursi).\n\nJawaban lain:\n• <jp>えき</jp>: Stasiun, ditulis <jp>駅</jp>. Pengecoh bunyi mirip dengan <jp>せき</jp>, namun berbeda kanji dan arti.\n• <jp>いす</jp>: Kursi (perabot), ditulis <jp>椅子</jp>. Salah karena bukan cara baca <jp>席</jp>.\n• <jp>へや</jp>: Ruangan atau kamar, ditulis <jp>部屋</jp>. Salah karena berbeda kanji dan arti."
+}

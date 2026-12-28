@@ -1,0 +1,13 @@
+{
+  "label": ["Kehilangan barang"],
+  "pertanyaan": {
+    "teks": "公園でかぎを 【落としました】 。\n【落としました】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "おとしました", "benar": true},
+    {"teks": "かえしました", "benar": false},
+    {"teks": "わたしました", "benar": false},
+    {"teks": "さがしました", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>公園でかぎを 【落としました】 。</jp>\nArtinya: \"(Saya) menjatuhkan kunci di taman.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>おとしました</jp>: Merupakan cara baca kunyomi untuk <jp>落としました</jp> yang artinya menjatuhkan. Kanji <jp>落</jp> (onyomi: <jp>ラク</jp> / kunyomi: <jp>お.とす・お.ちる</jp>, artinya jatuh/menjatuhkan, contoh: <jp>落とし物</jp> / barang yang hilang).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜しました</jp>):\n• <jp>かえしました</jp>: Mengembalikan, ditulis <jp>返しました</jp>. Salah karena berbeda kanji dan arti.\n• <jp>わたしました</jp>: Menyerahkan, ditulis <jp>渡しました</jp>. Salah karena bukan cara baca <jp>落としました</jp>.\n• <jp>さがしました</jp>: Mencari, ditulis <jp>探しました</jp>. Salah karena maknanya berbeda."
+}

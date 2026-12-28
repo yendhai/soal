@@ -1,0 +1,13 @@
+{
+  "label": ["Kantor pos"],
+  "pertanyaan": {
+    "teks": "きのう、 【ゆうびんきょく】 へ行ってきってを買いました。\n【ゆうびんきょく】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "郵便局", "benar": true},
+    {"teks": "郵便利", "benar": false},
+    {"teks": "有便局", "benar": false},
+    {"teks": "郵便居", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>きのう、 【ゆうびんきょく】 へ行ってきってを買いました。</jp>\nArtinya: \"Kemarin (saya) pergi ke kantor pos dan membeli perangko.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>郵便局</jp>: Dibaca <jp>ゆうびんきょく</jp>, artinya kantor pos. Kanji <jp>郵</jp> (onyomi: <jp>ユウ</jp>, artinya pos), <jp>便</jp> (onyomi: <jp>ビン・ベン</jp>, artinya surat/layanan pos), dan <jp>局</jp> (onyomi: <jp>キョク</jp>, artinya kantor/biro, contoh: <jp>郵便物</jp> / kiriman pos).\n\nJawaban lain (jebakan bentuk dan bunyi homofon):\n• <jp>郵便利</jp>: Bukan kosakata yang valid. Terdiri dari <jp>郵便</jp> (pos) dan <jp>利</jp> (manfaat, mirip kata <jp>便利</jp>).\n• <jp>有便局</jp>: Bukan kosakata yang valid. Terdiri dari <jp>有</jp> (ada, homofon <jp>ユウ</jp>), <jp>便</jp>, dan <jp>局</jp>.\n• <jp>郵便居</jp>: Bukan kosakata yang valid. Terdiri dari <jp>郵便</jp> (pos) dan <jp>居</jp> (tinggal, mirip komponen dalam <jp>局</jp>)."
+}

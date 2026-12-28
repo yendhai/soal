@@ -1,0 +1,13 @@
+{
+  "label": ["Kehilangan barang"],
+  "pertanyaan": {
+    "teks": "よかった！なくしたかばんが 【見つかりました】 。\n【見つかりました】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "みつかりました", "benar": true},
+    {"teks": "きこえました", "benar": false},
+    {"teks": "わかれました", "benar": false},
+    {"teks": "あつまりました", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>よかった！なくしたかばんが 【見つかりました】 。</jp>\nArtinya: \"Syukurlah! Tas yang hilang sudah ditemukan.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>みつかりました</jp>: Merupakan cara baca kunyomi untuk <jp>見つかりました</jp> yang artinya ditemukan. Kanji <jp>見</jp> (onyomi: <jp>ケン</jp> / kunyomi: <jp>み.る・み.つかる</jp>, artinya melihat/ditemukan, contoh: <jp>見つける</jp> / menemukan).\n\nJawaban lain:\n• <jp>きこえました</jp>: Terdengar, ditulis <jp>聞こえました</jp>. Salah karena berbeda kanji dan arti.\n• <jp>わかれました</jp>: Berpisah, ditulis <jp>別れました</jp>. Salah karena bukan cara baca <jp>見つかりました</jp>.\n• <jp>あつまりました</jp>: Berkumpul, ditulis <jp>集まりました</jp>. Salah karena maknanya berbeda."
+}

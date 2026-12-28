@@ -1,0 +1,13 @@
+{
+  "label": ["Pekerjaan rumah"],
+  "pertanyaan": {
+    "teks": "あさ8時までに、もえるごみを 【すてます】 。\n【すてます】 を漢字で書くと、どれですか。"
+  },
+  "pilihan": [
+    {"teks": "捨てます", "benar": true},
+    {"teks": "建てます", "benar": false},
+    {"teks": "育てます", "benar": false},
+    {"teks": "当てます", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>あさ8時までに、もえるごみを 【すてます】 。</jp>\nArtinya: \"(Saya) membuang sampah yang bisa dibakar sebelum pukul 8 pagi.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>捨てます</jp>: Dibaca <jp>すてます</jp>, artinya membuang. Kanji <jp>捨</jp> (onyomi: <jp>シャ</jp> / kunyomi: <jp>す.てる</jp>, artinya membuang, contoh: <jp>使い捨て</jp> / sekali pakai).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜てます</jp>):\n• <jp>建てます</jp>: Dibaca <jp>たてます</jp> (kanji <jp>建</jp>, artinya membangun). Salah karena bukan <jp>すてます</jp>.\n• <jp>育てます</jp>: Dibaca <jp>そだてます</jp> (kanji <jp>育</jp>, artinya membesarkan/merawat). Salah karena berbeda arti.\n• <jp>当てます</jp>: Dibaca <jp>あてます</jp> (kanji <jp>当</jp>, artinya menebak/mengenakan). Salah karena tidak berarti membuang."
+}

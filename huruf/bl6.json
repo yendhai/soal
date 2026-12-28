@@ -1,0 +1,13 @@
+{
+  "label": ["Pabrik makanan 1"],
+  "pertanyaan": {
+    "teks": "あねは駅の近くの 【工場】 で働いています。\n【工場】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "こうじょう", "benar": true},
+    {"teks": "こうえん", "benar": false},
+    {"teks": "こうこう", "benar": false},
+    {"teks": "こうつう", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>あねは駅の近くの 【工場】 で働いています。</jp>\nArtinya: \"Kakak perempuan saya bekerja di pabrik dekat stasiun.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>こうじょう</jp>: Merupakan cara baca onyomi untuk <jp>工場</jp> yang artinya pabrik. Kanji <jp>工</jp> (onyomi: <jp>コウ</jp>, artinya kerajinan/industri) dan <jp>場</jp> (onyomi: <jp>ジョウ</jp> / kunyomi: <jp>ば</jp>, artinya tempat, contoh: <jp>工業</jp> / industri).\n\nJawaban lain (sama-sama diawali bunyi <jp>こう</jp>):\n• <jp>こうえん</jp>: Taman, ditulis <jp>公園</jp>. Salah karena berbeda kanji dan tempat.\n• <jp>こうこう</jp>: SMA, ditulis <jp>高校</jp>. Salah karena bukan pabrik.\n• <jp>こうつう</jp>: Lalu lintas, ditulis <jp>交通</jp>. Salah karena bukan cara baca <jp>工場</jp>."
+}

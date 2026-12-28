@@ -1,0 +1,13 @@
+{
+  "label": ["Konbini"],
+  "pertanyaan": {
+    "teks": "コンビニでは、電気や水道の 【 】 をはらうこともできます。"
+  },
+  "pilihan": [
+    {"teks": "料金", "benar": true},
+    {"teks": "料理", "benar": false},
+    {"teks": "旅行", "benar": false},
+    {"teks": "利用", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>コンビニでは、電気や水道の 【 】 をはらうこともできます。</jp>\nArtinya: \"Di konbini, Anda juga bisa membayar [ ] listrik dan air.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>料金</jp>: Dibaca <jp>りょうきん</jp>, artinya biaya atau tagihan. Tepat berpasangan dengan <jp>電気や水道</jp> (listrik dan air) serta <jp>はらう</jp> (membayar). Kanji <jp>料</jp> (onyomi: <jp>リョウ</jp>, artinya biaya/bahan) dan <jp>金</jp> (onyomi: <jp>キン</jp>, artinya uang, contoh: <jp>電気料金</jp> / tagihan listrik).\n\nJawaban lain (sama-sama diawali bunyi <jp>りょ・り</jp>):\n• <jp>料理</jp>: Dibaca <jp>りょうり</jp> (artinya masakan). Salah karena tidak cocok dengan listrik dan air.\n• <jp>旅行</jp>: Dibaca <jp>りょこう</jp> (artinya wisata/perjalanan). Salah karena bukan tagihan utilitas.\n• <jp>利用</jp>: Dibaca <jp>りよう</jp> (artinya penggunaan/pemanfaatan). Salah karena tidak cocok sebagai objek kata kerja <jp>はらう</jp> (membayar)."
+}

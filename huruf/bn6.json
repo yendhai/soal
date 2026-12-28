@@ -1,0 +1,13 @@
+{
+  "label": ["Pabrik makanan 2"],
+  "pertanyaan": {
+    "teks": "あぶないですから、きかいが 【止まります】 。\n【止まります】 はどう読みますか。"
+  },
+  "pilihan": [
+    {"teks": "とまります", "benar": true},
+    {"teks": "はじまります", "benar": false},
+    {"teks": "きまります", "benar": false},
+    {"teks": "あつまります", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>あぶないですから、きかいが 【止まります】 。</jp>\nArtinya: \"Karena berbahaya, mesin akan berhenti.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>とまります</jp>: Merupakan cara baca kunyomi untuk <jp>止まります</jp> yang artinya berhenti. Kanji <jp>止</jp> (onyomi: <jp>シ</jp> / kunyomi: <jp>と.まる</jp>, artinya berhenti, contoh: <jp>中止</jp> / pembatalan).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜まります</jp>):\n• <jp>はじまります</jp>: Dimulai, ditulis <jp>始まります</jp>. Salah karena berlawanan makna.\n• <jp>きまります</jp>: Diputuskan, ditulis <jp>決まります</jp>. Salah karena berbeda kanji dan arti.\n• <jp>あつまります</jp>: Berkumpul, ditulis <jp>集まります</jp>. Salah karena bukan cara baca <jp>止まります</jp>."
+}

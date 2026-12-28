@@ -1,0 +1,13 @@
+{
+  "label": ["Restoran"],
+  "pertanyaan": {
+    "teks": "料理が来たら、みんなで「いただきます」と 【 】 。"
+  },
+  "pilihan": [
+    {"teks": "言います", "benar": true},
+    {"teks": "買います", "benar": false},
+    {"teks": "使います", "benar": false},
+    {"teks": "会います", "benar": false}
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>料理が来たら、みんなで「いただきます」と 【 】 。</jp>\nArtinya: \"Saat makanan datang, semuanya [ ] 'itadakimasu'.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>言います</jp>: Dibaca <jp>いいます</jp>, artinya mengatakan atau mengucapkan. Berpasangan langsung dengan partikel kutipan <jp>と</jp> untuk ucapan sebelum makan. Kanji <jp>言</jp> (onyomi: <jp>ゲン・ゴン</jp> / kunyomi: <jp>い.う</jp>, artinya berkata, contoh: <jp>言葉</jp> / kata-kata).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜います</jp>):\n• <jp>買います</jp>: Dibaca <jp>かいます</jp> (artinya membeli). Salah karena tidak cocok dengan kutipan ucapan.\n• <jp>使います</jp>: Dibaca <jp>つかいます</jp> (artinya menggunakan). Salah karena tidak berpasangan dengan <jp>「いただきます」と</jp>.\n• <jp>会います</jp>: Dibaca <jp>あいます</jp> (artinya bertemu). Salah karena berbeda makna."
+}
