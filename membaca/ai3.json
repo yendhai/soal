@@ -1,29 +1,21 @@
 {
-  "label": "Gunung 2",
+  "label": "Kantor Pos",
   "bacaan": {
-    "jenis": "surat",
-    "tanggal": "10月8日",
-    "kepada": "スミスさんへ",
-    "judul": "紅葉を見に行きませんか",
-    "isi": "こんにちは。最近、朝晩は涼しくなりましたね。\n今度の連休に、会社の山登りの会で、紅葉を見に行きます。スミスさんも、いっしょに行きませんか。\n日にちは、10月12日(日)で、朝7時に会社の前に集まります。\n山には、バスで行きます。バス代は会社が払いますが、ロープウェイ代は、自分で払ってください。\nお昼は、山の上で、お弁当を食べます。お弁当は、会社が用意するので、持ってこなくてもいいです。\nただし、飲み物と雨具は、自分で用意してください。\n雨が降ったら、前の日の夕方5時までに、メールでお知らせします。",
-    "dari": "木村より"
+    "jenis": "teks",
+    "judul": "不在連絡票が入っていたときの再配達の手続き",
+    "isi": "家にいないときに郵便局の荷物が届くと、郵便受けに「ご不在連絡票」が入っています。\nもう一度届けてもらう（再配達）ためには、まず紙に書かれている追跡番号と配達先の郵便局を確認します。\n申し込みは、スマートフォンで紙のQRコードを読み取るか、電話の自動受付サービスを使うと簡単です。\n申し込み画面では、希望する日付と「午前中」「19時〜21時」などの時間帯を選びます。\n当日のうちに再配達してほしい場合は、午後5時までに申し込む必要があります。\nまた、家で受け取るのが難しいときは、自分で郵便局の窓口へ取りに行くことも選べます。\n窓口へ取りに行く場合は、必ず「ご不在連絡票」と「本人確認書類（運転免許証や在留カードなど）」を持って行ってください。\nなお、郵便局で荷物を預かってくれる期間は7日間で、それを過ぎると差出人に返されてしまうので注意しましょう。"
   },
-  "pertanyaan": {
-    "teks": "雨が降りそうなとき、お知らせはいつまでにありますか。"
-  },
+  "pertanyaan": { "teks": "この文章によると、荷物を郵便局の窓口へ自分で取りに行く場合、持って行かなければならないものは何ですか。" },
   "pilihan": [
-    { "teks": "10月12日の朝7時まで", "benar": false },
-    { "teks": "10月11日の夕方5時まで", "benar": true },
-    { "teks": "10月12日の夕方5時まで", "benar": false },
-    { "teks": "10月10日の夕方5時まで", "benar": false }
+    { "teks": "差出人の住所を書いたメモと現金", "benar": false },
+    { "teks": "ご不在連絡票と本人確認書類", "benar": true },
+    { "teks": "スマートフォンと段ボール箱", "benar": false },
+    { "teks": "ご不在連絡票と切手", "benar": false }
   ],
   "terjemahan": {
-    "jenis": "surat",
-    "tanggal": "8 Oktober",
-    "kepada": "Untuk Smith",
-    "judul": "Maukah Pergi Melihat Daun Musim Gugur?",
-    "isi": "Halo. Akhir-akhir ini, pagi dan malam sudah menjadi sejuk, ya.\nPada liburan panjang kali ini, klub pendakian gunung perusahaan akan pergi melihat daun musim gugur. Maukah Smith juga ikut bersama?\nTanggalnya adalah 12 Oktober (Minggu), berkumpul di depan perusahaan jam 7 pagi.\nKita pergi ke gunung naik bus. Biaya bus dibayar oleh perusahaan, tetapi biaya kereta gantung harap dibayar sendiri.\nSiangnya, kita makan bekal di atas gunung. Karena bekal disiapkan oleh perusahaan, tidak perlu membawa sendiri.\nNamun, minuman dan perlengkapan hujan harap disiapkan sendiri.\nJika turun hujan, akan diumumkan melalui email paling lambat jam 5 sore sehari sebelumnya.",
-    "dari": "Dari Kimura"
+    "jenis": "teks",
+    "judul": "Prosedur Pengiriman Ulang Saat Ada Slip Ketidakhadiran",
+    "isi": "Ketika paket dari kantor pos datang saat Anda tidak ada di rumah, di kotak pos akan terdapat \"slip pemberitahuan ketidakhadiran\".\nAgar paket diantar kembali (pengiriman ulang), pertama-tama periksalah nomor pelacakan dan kantor pos pengantar yang tertulis di kertas tersebut.\nPengajuan dapat dilakukan dengan mudah dengan memindai kode QR di kertas menggunakan ponsel pintar, atau memakai layanan telepon otomatis.\nPada layar pengajuan, pilihlah tanggal serta rentang waktu yang diinginkan seperti \"pagi hari\" atau \"pukul 19.00–21.00\".\nJika ingin paket diantar ulang pada hari yang sama, Anda perlu mengajukan permohonan paling lambat pukul 17.00.\nSelain itu, bila sulit menerima paket di rumah, Anda juga bisa memilih untuk mengambilnya sendiri ke loket kantor pos.\nJika mengambil sendiri ke loket, pastikan membawa \"slip pemberitahuan ketidakhadiran\" dan \"dokumen identitas diri (SIM, kartu izin tinggal, dll.)\".\nSebagai catatan, masa penyimpanan paket di kantor pos adalah 7 hari; jika lewat dari itu paket akan dikembalikan kepada pengirim, jadi harap berhati-hati."
   },
-  "penjelasan": "Kalimat soal:\n<jp>雨が降りそうなとき、お知らせはいつまでにありますか。</jp>\nArtinya: \"Saat diperkirakan akan turun hujan, paling lambat kapan pemberitahuannya diberikan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>10月11日の夕方5時まで</jp>\nArtinya: \"Paling lambat jam 5 sore tanggal 11 Oktober.\"\nDi dalam surat tertulis <jp>日にちは、10月12日(日)で、朝7時に会社の前に集まります。</jp> (\"Tanggalnya adalah 12 Oktober (Minggu), berkumpul di depan perusahaan jam 7 pagi.\") dan <jp>雨が降ったら、前の日の夕方5時までに、メールでお知らせします。</jp> (\"Jika turun hujan, akan diumumkan melalui email paling lambat jam 5 sore sehari sebelumnya.\"). Karena acaranya tanggal 12 Oktober, sehari sebelumnya adalah tanggal 11 Oktober jam 5 sore.\n\nJawaban lain:\n• <jp>10月12日の朝7時まで</jp> : Artinya \"Paling lambat jam 7 pagi tanggal 12 Oktober.\"\n• <jp>10月12日の夕方5時まで</jp> : Artinya \"Paling lambat jam 5 sore tanggal 12 Oktober.\"\n• <jp>10月10日の夕方5時まで</jp> : Artinya \"Paling lambat jam 5 sore tanggal 10 Oktober.\""
+  "penjelasan": "Kalimat soal:\n<jp>この文章によると、荷物を郵便局の窓口へ自分で取りに行く場合、持って行かなければならないものは何ですか。</jp>\nArtinya: \"Menurut bacaan ini, jika mengambil sendiri paket ke loket kantor pos, apa saja yang wajib dibawa?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>ご不在連絡票と本人確認書類</jp>\nArtinya: \"Slip pemberitahuan ketidakhadiran dan dokumen identitas diri.\"\nDalam bacaan tertulis <jp>窓口へ取りに行く場合は、必ず「ご不在連絡票」と「本人確認書類（運転免許証や在留カードなど）」を持って行ってください。</jp>.\n\nJawaban lain:\n• <jp>差出人の住所を書いたメモと現金</jp> : Artinya \"Catatan berisi alamat pengirim dan uang tunai.\"\n• <jp>スマートフォンと段ボール箱</jp> : Artinya \"Ponsel pintar dan kotak kardus.\"\n• <jp>ご不在連絡票と切手</jp> : Artinya \"Slip pemberitahuan ketidakhadiran dan prangko.\""
 }

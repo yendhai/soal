@@ -1,0 +1,21 @@
+{
+  "label": "Gedung Olahraga",
+  "bacaan": {
+    "jenis": "teks",
+    "judul": "市民体育館のトレーニング室を初めて使う人へ",
+    "isi": "日本の多くの市や町には、安い料金で使える「市民体育館」があります。\nその中にあるトレーニング室は、1回200円から500円ほどで利用できるため、健康づくりのために通う人に人気です。\nただし、ほとんどの市民体育館では、初めて来た日にすぐ機械を使うことはできません。\n最初に、機械の安全な使い方や部屋のルールを学ぶ「初回講習会」を受ける必要があります。\n講習会は30分から1時間ほどで、専門のスタッフが分かりやすく説明してくれます。\n講習会が終わると「利用者カード」がもらえて、次回からは開いている時間ならいつでも自由に利用できるようになります。\n講習会は予約が必要な場所も多いので、行く前にホームページで確認したり電話したりしておくと安心です。\nまた、外ばきのくつでは入れないため、きれいな室内用の運動ぐつを忘れずに持って行きましょう。"
+  },
+  "pertanyaan": { "teks": "この文章によると、初めて市民体育館のトレーニング室を使うとき、多くの場所で最初に必要なことは何ですか。" },
+  "pilihan": [
+    { "teks": "1年分の利用料金をまとめて払うこと", "benar": false },
+    { "teks": "機械の使い方やルールを学ぶ講習会を受けること", "benar": true },
+    { "teks": "自分の家から運動用の機械を持って行くこと", "benar": false },
+    { "teks": "市の職員と一緒に1週間練習すること", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "teks",
+    "judul": "Untuk Pengguna Pertama Kali Ruang Latihan Gedung Olahraga Warga",
+    "isi": "Di banyak kota dan kecamatan di Jepang, terdapat \"Gedung Olahraga Warga\" yang dapat digunakan dengan biaya murah.\nRuang latihan (gym) di dalamnya dapat digunakan dengan biaya sekitar 200 hingga 500 yen per kedatangan, sehingga populer di kalangan orang yang rutin berolahraga demi kesehatan.\nNamun, di sebagian besar gedung olahraga warga, pengunjung tidak bisa langsung menggunakan alat-alat pada hari pertama datang.\nPertama-tama, Anda perlu mengikuti \"sesi orientasi pemula\" untuk mempelajari cara penggunaan alat yang aman serta aturan ruangan.\nSesi orientasi ini berlangsung sekitar 30 menit hingga 1 jam, dan staf ahli akan menjelaskannya dengan mudah dipahami.\nSetelah sesi orientasi selesai, Anda akan mendapatkan \"kartu pengguna\", dan mulai kunjungan berikutnya Anda dapat menggunakannya secara bebas kapan saja selama jam buka.\nKarena banyak tempat yang mewajibkan reservasi untuk sesi orientasi, sebaiknya periksa di situs web atau menelepon terlebih dahulu sebelum berangkat agar tenang.\nSelain itu, karena sepatu luar tidak diperbolehkan masuk, jangan lupa membawa sepatu olahraga dalam ruangan yang bersih."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>この文章によると、初めて市民体育館のトレーニング室を使うとき、多くの場所で最初に必要なことは何ですか。</jp>\nArtinya: \"Menurut bacaan ini, saat pertama kali menggunakan ruang latihan gedung olahraga warga, apa hal pertama yang diperlukan di banyak tempat?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>機械の使い方やルールを学ぶ講習会を受けること</jp>\nArtinya: \"Mengikuti sesi orientasi untuk mempelajari cara menggunakan alat dan aturannya.\"\nDi dalam teks dijelaskan <jp>最初に、機械の安全な使い方や部屋のルールを学ぶ「初回講習会」を受ける必要があります。</jp>.\n\nJawaban lain:\n• <jp>1年分の利用料金をまとめて払うこと</jp> : Artinya \"Membayar biaya penggunaan selama 1 tahun sekaligus.\"\n• <jp>自分の家から運動用の機械を持って行くこと</jp> : Artinya \"Membawa alat olahraga dari rumah sendiri.\"\n• <jp>市の職員と一緒に1週間練習すること</jp> : Artinya \"Berlatih bersama pegawai kota selama 1 minggu.\""
+}

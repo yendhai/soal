@@ -1,0 +1,27 @@
+{
+  "label": "Gedung Olahraga",
+  "bacaan": {
+    "jenis": "surat",
+    "tanggal": "2026年11月10日",
+    "kepada": "バドミントン部メンバーのみなさん",
+    "judul": "今週土曜日の練習会について",
+    "isi": "みなさん、お疲れさまです。佐藤です。\n今週土曜日（11月14日）の練習会について連絡します。\nいつもは午後2時からですが、今週の午後はみどり体育館で子どもの大会があるため、午前9時30分から12時までに変更になりました。\n場所はいつもの第2体育室です。\n参加費は1人400円ですので、おつりがないように持って来てください。\nシャトルはこちらで用意しますので、みなさんはラケットと室内用のくつ、飲み物を持って来てください。\n練習のあと、駅前のレストランで一緒に昼ごはんを食べる予定です。\n昼ごはんにも参加したい人は、予約の都合上、木曜日の夜までに私へ返信してください。",
+    "dari": "佐藤"
+  },
+  "pertanyaan": { "teks": "今週土曜日の練習会について、メールの内容と合っているものはどれですか。" },
+  "pilihan": [
+    { "teks": "いつもと時間が変わり、午前9時30分から始まる", "benar": true },
+    { "teks": "参加する人は、シャトルを自分で用意しなければならない", "benar": false },
+    { "teks": "午後の子どもの大会が終わってから練習を始める", "benar": false },
+    { "teks": "昼ごはんに参加したい人は、土曜日の朝までに連絡する", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "surat",
+    "tanggal": "10 November 2026",
+    "kepada": "Seluruh Anggota Klub Bulu Tangkis",
+    "judul": "Mengenai Latihan Hari Sabtu Minggu Ini",
+    "isi": "Halo semuanya, terima kasih atas kerja kerasnya. Ini Sato.\nSaya ingin memberi kabar mengenai latihan hari Sabtu minggu ini (14 November).\nBiasanya dimulai pukul 14.00, tetapi karena Sabtu siang ini ada turnamen anak-anak di Gedung Olahraga Midori, jadwalnya diubah menjadi pukul 09.30 hingga 12.00 pagi.\nTempatnya tetap di Ruang Olahraga 2 seperti biasa.\nBiaya partisipasi adalah 400 yen per orang, jadi harap bawa uang pas.\nKok (shuttlecock) akan saya siapkan, jadi kalian cukup membawa raket, sepatu dalam ruangan, dan minuman.\nSetelah latihan, rencananya kita akan makan siang bersama di restoran depan stasiun.\nBagi yang ingin ikut makan siang juga, demi keperluan reservasi, harap balas pesan saya paling lambat Kamis malam.",
+    "dari": "Sato"
+  },
+  "penjelasan": "Kalimat soal:\n<jp>今週土曜日の練習会について、メールの内容と合っているものはどれですか。</jp>\nArtinya: \"Mengenai latihan hari Sabtu minggu ini, manakah pernyataan yang sesuai dengan isi email?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>いつもと時間が変わり、午前9時30分から始まる</jp>\nArtinya: \"Waktunya berubah dari biasanya, dimulai dari pukul 09.30 pagi.\"\nDi dalam email tertulis <jp>いつもは午後2時からですが、今週の午後はみどり体育館で子どもの大会があるため、午前9時30分から12時までに変更になりました。</jp>.\n\nJawaban lain:\n• <jp>参加する人は、シャトルを自分で用意しなければならない</jp> : Artinya \"Peserta harus menyiapkan kok (shuttlecock) sendiri.\"\n• <jp>午後の子どもの大会が終わってから練習を始める</jp> : Artinya \"Latihan dimulai setelah turnamen anak-anak pada siang hari selesai.\"\n• <jp>昼ごはんに参加したい人は、土曜日の朝までに連絡する</jp> : Artinya \"Orang yang ingin ikut makan siang menghubungi paling lambat Sabtu pagi.\""
+}

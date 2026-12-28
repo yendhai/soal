@@ -1,0 +1,25 @@
+{
+  "label": "Gedung Olahraga",
+  "bacaan": {
+    "jenis": "pengumuman",
+    "judul": "市民体育館 施設点検のお知らせ",
+    "isi": "いつもさくら市民体育館をご利用いただき、ありがとうございます。\n来週の月曜日（10月19日）は、設備の安全点検を行います。\nそのため、トレーニング室は午前9時から午後1時まで利用できません（午後1時から通常通り利用できます）。\n第1体育室（バドミントン・卓球など）は、午前9時から午後9時まで通常通り利用できます。\nなお、水道工事を行うため、シャワー室は1日中利用できません。\n更衣室とロッカーはいつも通り使うことができます。\nご不便をおかけしますが、ご理解とご協力をお願いいたします。",
+    "dari": "さくら市民体育館 管理事務所",
+    "catatan": "※当日、トレーニング室や第1体育室を利用する方は、必ず室内用のくつとタオルを持って来てください。"
+  },
+  "pertanyaan": { "teks": "10月19日の午前10時にさくら市民体育館へ行った場合、利用できるのはどれですか。" },
+  "pilihan": [
+    { "teks": "トレーニング室", "benar": false },
+    { "teks": "第1体育室", "benar": true },
+    { "teks": "シャワー室", "benar": false },
+    { "teks": "すべての施設", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "pengumuman",
+    "judul": "Pemberitahuan Pemeriksaan Fasilitas Gedung Olahraga Warga",
+    "isi": "Terima kasih telah selalu menggunakan Gedung Olahraga Warga Sakura.\nPada hari Senin minggu depan (19 Oktober), akan dilakukan pemeriksaan keamanan peralatan.\nOleh karena itu, ruang latihan (gym) tidak dapat digunakan dari pukul 09.00 hingga 13.00 (dapat digunakan seperti biasa mulai pukul 13.00).\nRuang Olahraga 1 (bulu tangkis, tenis meja, dll.) dapat digunakan seperti biasa dari pukul 09.00 hingga 21.00.\nSelain itu, karena ada perbaikan saluran air, ruang mandi (shower) tidak dapat digunakan sepanjang hari.\nRuang ganti dan loker dapat digunakan seperti biasa.\nKami mohon maaf atas ketidaknyamanannya, serta terima kasih atas pengertian dan kerja samanya.",
+    "dari": "Kantor Pengelola Gedung Olahraga Warga Sakura",
+    "catatan": "※Pada hari tersebut, pengunjung yang menggunakan ruang latihan maupun Ruang Olahraga 1 wajib membawa sepatu khusus dalam ruangan dan handuk."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>10月19日の午前10時にさくら市民体育館へ行った場合、利用できるのはどれですか。</jp>\nArtinya: \"Jika pergi ke Gedung Olahraga Warga Sakura pada tanggal 19 Oktober pukul 10.00 pagi, manakah yang dapat digunakan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>第1体育室</jp>\nArtinya: \"Ruang Olahraga 1.\"\nDalam pengumuman tertulis <jp>第1体育室（バドミントン・卓球など）は、午前9時から午後9時まで通常通り利用できます。</jp>, sedangkan <jp>トレーニング室</jp> tutup sampai pukul 13.00 dan <jp>シャワー室</jp> tutup sepanjang hari.\n\nJawaban lain:\n• <jp>トレーニング室</jp> : Artinya \"Ruang latihan (gym).\"\n• <jp>シャワー室</jp> : Artinya \"Ruang mandi (shower).\"\n• <jp>すべての施設</jp> : Artinya \"Semua fasilitas.\""
+}

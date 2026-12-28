@@ -1,0 +1,41 @@
+{
+  "label": "Gedung Olahraga",
+  "bacaan": {
+    "jenis": "tabel",
+    "judul": "さくら市民体育館 個人利用料金表（2時間あたり）",
+    "tabel": {
+      "kepala": ["施設名", "大人（市内）", "大人（市外）", "備考"],
+      "baris": [
+        ["第1体育室（バドミントン・卓球）", "300円", "600円", "室内用くつ必須"],
+        ["トレーニング室", "400円", "800円", "中学生以下は利用不可"],
+        ["温水プール", "500円", "1,000円", "水泳帽が必要"],
+        ["屋外テニスコート", "350円", "700円", "雨天中止"]
+      ]
+    },
+    "catatan": "※さくら市内に住んでいる方だけでなく、市内の会社で働いている方・市内の学校に通っている方も「市内」料金になります（受付で証明書の提示が必要）。\n※ラケットやボールの貸し出しは、1回につき別途200円かかります。",
+    "isi": "予約なしで個人利用できる各施設の2時間あたりの料金案内です。"
+  },
+  "pertanyaan": { "teks": "さくら市の外に住んでいますが、さくら市内の会社で働いている人が、第1体育室を2時間利用してラケットを1回借りました。証明書を見せた場合、合計いくら払いますか。" },
+  "pilihan": [
+    { "teks": "300円", "benar": false },
+    { "teks": "500円", "benar": true },
+    { "teks": "600円", "benar": false },
+    { "teks": "800円", "benar": false }
+  ],
+  "terjemahan": {
+    "jenis": "tabel",
+    "judul": "Daftar Tarif Penggunaan Perorangan Gedung Olahraga Warga Sakura (per 2 Jam)",
+    "tabel": {
+      "kepala": ["Nama Fasilitas", "Dewasa (Dalam Kota)", "Dewasa (Luar Kota)", "Keterangan"],
+      "baris": [
+        ["Ruang Olahraga 1 (Bulu Tangkis / Tenis Meja)", "300 yen", "600 yen", "Wajib sepatu dalam ruangan"],
+        ["Ruang Latihan (Gym)", "400 yen", "800 yen", "Siswa SMP ke bawah tidak boleh masuk"],
+        ["Kolam Renang Air Hangat", "500 yen", "1.000 yen", "Wajib topi renang"],
+        ["Lapangan Tenis Luar Ruangan", "350 yen", "700 yen", "Dibatalkan jika hujan"]
+      ]
+    },
+    "catatan": "※Tidak hanya warga yang tinggal di Kota Sakura, orang yang bekerja di perusahaan dalam kota atau bersekolah di dalam kota juga mendapatkan tarif \"Dalam Kota\" (wajib menunjukkan kartu identitas/bukti di resepsionis).\n※Penyewaan raket atau bola dikenakan biaya tambahan 200 yen per pemakaian.",
+    "isi": "Ini adalah panduan tarif per 2 jam untuk masing-masing fasilitas yang dapat digunakan secara perorangan tanpa reservasi."
+  },
+  "penjelasan": "Kalimat soal:\n<jp>さくら市の外に住んでいますが、さくら市内の会社で働いている人が、第1体育室を2時間利用してラケットを1回借りました。証明書を見せた場合、合計いくら払いますか。</jp>\nArtinya: \"Seseorang yang tinggal di luar Kota Sakura tetapi bekerja di perusahaan dalam Kota Sakura menggunakan Ruang Olahraga 1 selama 2 jam dan meminjam raket 1 kali. Jika menunjukkan bukti identitas, berapa total yang harus dibayar?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>500円</jp>\nArtinya: \"500 yen.\"\nPada catatan tertulis <jp>市内の会社で働いている方</jp> juga mendapat tarif <jp>市内</jp> jika menunjukkan bukti. Jadi biaya <jp>第1体育室</jp> adalah <jp>300円</jp>, ditambah sewa raket <jp>200円</jp>, totalnya 500 yen.\n\nJawaban lain:\n• <jp>300円</jp> : Artinya \"300 yen.\"\n• <jp>600円</jp> : Artinya \"600 yen.\"\n• <jp>800円</jp> : Artinya \"800 yen.\""
+}

@@ -1,43 +1,27 @@
 {
-  "label": "Gunung 2",
+  "label": "Kantor Pos",
   "bacaan": {
-    "jenis": "tabel",
-    "judul": "山小屋のレンタル用品",
-    "tabel": {
-      "kepala": ["用品", "1日目", "2日目から", "保証金"],
-      "baris": [
-        ["くつ", "1500円", "500円", "3000円"],
-        ["ストック", "500円", "200円", "1000円"],
-        ["レインコート", "800円", "300円", "なし"],
-        ["ヘルメット", "300円", "100円", "1000円"]
-      ]
-    },
-    "catatan": "※2日目からの料金は、1日ごとの料金です。\n※くつは、25cm以下の小さいサイズだけ、借りることができます。",
-    "isi": "山小屋の受付で借りることができます。保証金は、用品を返すときにお返しします。"
+    "jenis": "surat",
+    "tanggal": "2026年11月18日",
+    "kepada": "林さん",
+    "judul": "海外への書類発送のお願い",
+    "isi": "林さん、お疲れさまです。高橋です。\n急なお願いで申し訳ありませんが、今日の午後3時までに会社の近くの郵便局へ行って、タイの支店へ契約書を送ってもらえませんか。\n急ぎの書類なので、EMS（国際スピード郵便）でお願いします。\n封筒は私の机の上のクリアファイルに入れてあります。\n今は海外へ送るときに手書きの送り状が使えないので、あらかじめネットで申し込んでQRコードを印刷し、封筒と一緒に入れておきました。\n郵便局に着いたら、まず専用の機械にそのQRコードをかざして送り状を印刷し、封筒に貼ってから窓口へ出してください。\n料金は会社の小口現金から払って、必ず領収書をもらって来てほしいです。\nよろしくお願いします。",
+    "dari": "高橋"
   },
-  "pertanyaan": {
-    "teks": "くつとストックを2日間借りると、料金は全部でいくらですか。"
-  },
+  "pertanyaan": { "teks": "林さんは郵便局に着いたら、まず何をしなければなりませんか。" },
   "pilihan": [
-    { "teks": "2700円", "benar": true },
-    { "teks": "4000円", "benar": false },
-    { "teks": "3700円", "benar": false },
-    { "teks": "2000円", "benar": false }
+    { "teks": "窓口で新しい送り状をもらって手で住所を書く", "benar": false },
+    { "teks": "QRコードを専用の機械にかざして送り状を印刷する", "benar": true },
+    { "teks": "契約書を封筒から出してコピーを取る", "benar": false },
+    { "teks": "自分の財布から料金を払って領収書をもらう", "benar": false }
   ],
   "terjemahan": {
-    "jenis": "tabel",
-    "judul": "Perlengkapan Sewa Pondok Gunung",
-    "tabel": {
-      "kepala": ["Perlengkapan", "Hari ke-1", "Mulai Hari ke-2", "Uang Jaminan"],
-      "baris": [
-        ["Sepatu", "1.500 yen", "500 yen", "3.000 yen"],
-        ["Tongkat pendakian", "500 yen", "200 yen", "1.000 yen"],
-        ["Jas hujan", "800 yen", "300 yen", "Tidak ada"],
-        ["Helm", "300 yen", "100 yen", "1.000 yen"]
-      ]
-    },
-    "catatan": "※Tarif mulai hari ke-2 adalah tarif per hari.\n※Sepatu hanya bisa disewa untuk ukuran kecil 25 cm ke bawah.",
-    "isi": "Dapat disewa di meja resepsionis pondok gunung. Uang jaminan akan dikembalikan saat perlengkapan dikembalikan."
+    "jenis": "surat",
+    "tanggal": "18 November 2026",
+    "kepada": "Saudara Hayashi",
+    "judul": "Permintaan Pengiriman Dokumen ke Luar Negeri",
+    "isi": "Halo Hayashi, terima kasih atas kerja kerasnya. Ini Takahashi.\nMaaf meminta secara mendadak, bisakah kamu pergi ke kantor pos dekat kantor sebelum pukul 15.00 hari ini untuk mengirim surat kontrak ke cabang Thailand?\nKarena ini dokumen mendesak, tolong kirim dengan EMS (Pos Kilat Internasional).\nAmplopnya sudah saya taruh di dalam map bening di atas meja saya.\nSekarang saat mengirim ke luar negeri tidak bisa memakai label pengiriman tulis tangan, jadi saya sudah mendaftar lewat internet sebelumnya, mencetak kode QR, dan memasukkannya bersama amplop.\nSetibanya di kantor pos, pertama-tama pindai kode QR itu pada mesin khusus untuk mencetak label pengiriman, tempelkan ke amplop, lalu serahkan ke loket.\nBiayanya bayar dari kas kecil perusahaan, dan pastikan kamu meminta kuitansinya.\nTerima kasih banyak.",
+    "dari": "Takahashi"
   },
-  "penjelasan": "Kalimat soal:\n<jp>くつとストックを2日間借りると、料金は全部でいくらですか。</jp>\nArtinya: \"Jika menyewa sepatu dan tongkat pendakian selama 2 hari, berapa total biayanya?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>2700円</jp>\nArtinya: \"2.700 yen.\"\nPada tabel, biaya sewa <jp>くつ</jp> (\"sepatu\") untuk 2 hari adalah 1.500 yen + 500 yen = 2.000 yen, dan biaya sewa <jp>ストック</jp> (\"tongkat pendakian\") untuk 2 hari adalah 500 yen + 200 yen = 700 yen, sehingga totalnya 2.700 yen. Uang jaminan (<jp>保証金</jp>) tidak dihitung sebagai biaya sewa karena tertulis <jp>保証金は、用品を返すときにお返しします。</jp> (\"Uang jaminan akan dikembalikan saat perlengkapan dikembalikan.\").\n\nJawaban lain:\n• <jp>4000円</jp> : Artinya \"4.000 yen.\"\n• <jp>3700円</jp> : Artinya \"3.700 yen.\"\n• <jp>2000円</jp> : Artinya \"2.000 yen.\""
+  "penjelasan": "Kalimat soal:\n<jp>林さんは郵便局に着いたら、まず何をしなければなりませんか。</jp>\nArtinya: \"Setibanya di kantor pos, apa yang pertama kali harus dilakukan Hayashi?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>QRコードを専用の機械にかざして送り状を印刷する</jp>\nArtinya: \"Memindai kode QR pada mesin khusus untuk mencetak label pengiriman.\"\nDalam email tertulis <jp>郵便局に着いたら、まず専用の機械にそのQRコードをかざして送り状を印刷し、封筒に貼ってから窓口へ出してください。</jp>.\n\nJawaban lain:\n• <jp>窓口で新しい送り状をもらって手で住所を書く</jp> : Artinya \"Mengambil label pengiriman baru di loket lalu menulis alamat dengan tangan.\"\n• <jp>契約書を封筒から出してコピーを取る</jp> : Artinya \"Mengeluarkan surat kontrak dari amplop lalu memfotokopinya.\"\n• <jp>自分の財布から料金を払って領収書をもらう</jp> : Artinya \"Membayar biaya dari dompet sendiri lalu meminta kuitansi.\""
 }

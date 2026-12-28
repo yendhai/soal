@@ -1,43 +1,25 @@
 {
-  "label": "Gunung 2",
+  "label": "Kantor Pos",
   "bacaan": {
-    "jenis": "tabel",
-    "judul": "登山口から駅へのバス",
-    "tabel": {
-      "kepala": ["バス", "登山口発", "駅着", "運行日"],
-      "baris": [
-        ["1番", "12:00", "12:30", "毎日"],
-        ["2番", "14:30", "15:00", "土・日・祝"],
-        ["3番", "16:00", "16:30", "毎日"],
-        ["4番", "17:30", "18:00", "毎日"]
-      ]
-    },
-    "catatan": "※11月から3月までは、4番のバスはありません。\n※バス代は、大人400円、子ども200円です。",
-    "isi": "登山口から駅まで帰るバスの時刻です。"
+    "jenis": "pengumuman",
+    "judul": "夏のギフト・ゆうパック割引キャンペーンのご案内",
+    "isi": "7月1日（水）から8月15日（土）まで、夏のギフト発送をお得にするキャンペーンを実施します！\n期間中、ゆうパックの荷物を郵便局の窓口へ直接お持ち込みいただくと、1個につき120円割引になります。\nさらに、郵便局の公式アプリを使って送り状を作る「スマホ割」をご利用いただくと、1個につき180円割引になります。\n大切なご家族やご友人への夏の贈り物に、ぜひお得にゆうパックをご活用ください。\n窓口では、季節の絵柄が入った涼しげな暑中見舞いはがきも販売しています。\nまた、荷物の箱をお持ちでない方には、サイズ別の丈夫な段ボール箱も窓口で販売しております。",
+    "dari": "あおば郵便局",
+    "catatan": "※「持ち込み割引（120円）」と「スマホ割（180円）」は一緒に使うことができます。\n※冷蔵・冷凍の「チルドゆうパック」は、通常料金に別途保冷料金がかかります。"
   },
-  "pertanyaan": {
-    "teks": "12月の火曜日に、登山口から駅へ帰る一番遅いバスは、何時に駅に着きますか。"
-  },
+  "pertanyaan": { "teks": "キャンペーン期間中に、「スマホ割」を使って郵便局の窓口へゆうパックを1個持ち込むと、合計でいくら割引になりますか。" },
   "pilihan": [
-    { "teks": "15:00", "benar": false },
-    { "teks": "16:30", "benar": true },
-    { "teks": "18:00", "benar": false },
-    { "teks": "12:30", "benar": false }
+    { "teks": "120円", "benar": false },
+    { "teks": "180円", "benar": false },
+    { "teks": "240円", "benar": false },
+    { "teks": "300円", "benar": true }
   ],
   "terjemahan": {
-    "jenis": "tabel",
-    "judul": "Bus dari Pintu Masuk Pendakian ke Stasiun",
-    "tabel": {
-      "kepala": ["Bus", "Berangkat dari Pintu Masuk Pendakian", "Tiba di Stasiun", "Hari Operasi"],
-      "baris": [
-        ["No. 1", "12.00", "12.30", "Setiap hari"],
-        ["No. 2", "14.30", "15.00", "Sabtu, Minggu, Hari Libur"],
-        ["No. 3", "16.00", "16.30", "Setiap hari"],
-        ["No. 4", "17.30", "18.00", "Setiap hari"]
-      ]
-    },
-    "catatan": "※Dari bulan November sampai Maret, bus No. 4 tidak beroperasi.\n※Tarif bus adalah 400 yen untuk dewasa dan 200 yen untuk anak-anak.",
-    "isi": "Ini adalah jadwal bus pulang dari pintu masuk pendakian ke stasiun."
+    "jenis": "pengumuman",
+    "judul": "Informasi Kampanye Diskon Hadiah Musim Panas Yu-Pack",
+    "isi": "Dari Rabu, 1 Juli hingga Sabtu, 15 Agustus, kami mengadakan kampanye hemat untuk pengiriman hadiah musim panas!\nSelama periode ini, jika Anda membawa langsung paket Yu-Pack ke loket kantor pos, akan mendapatkan diskon 120 yen per paket.\nSelain itu, jika Anda menggunakan \"Diskon Ponsel Pintar\" dengan membuat label pengiriman lewat aplikasi resmi kantor pos, akan mendapatkan diskon 180 yen per paket.\nUntuk hadiah musim panas bagi keluarga dan sahabat tercinta, silakan manfaatkan Yu-Pack dengan lebih hemat.\nDi loket juga dijual kartu pos salam musim panas bergambar musiman yang terasa sejuk.\nSelain itu, bagi Anda yang belum memiliki kotak paket, kami juga menjual kotak kardus kuat dalam berbagai ukuran di loket.",
+    "dari": "Kantor Pos Aoba",
+    "catatan": "※\"Diskon Bawa Sendiri (120 yen)\" dan \"Diskon Ponsel Pintar (180 yen)\" dapat digabungkan.\n※Untuk \"Chilled Yu-Pack\" (berpendingin/beku), dikenakan biaya pendingin tambahan di luar tarif biasa."
   },
-  "penjelasan": "Kalimat soal:\n<jp>12月の火曜日に、登山口から駅へ帰る一番遅いバスは、何時に駅に着きますか。</jp>\nArtinya: \"Pada hari Selasa bulan Desember, bus paling akhir untuk pulang dari pintu masuk pendakian ke stasiun tiba di stasiun jam berapa?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>16:30</jp>\nArtinya: \"Jam 16.30.\"\nDi bagian catatan tertulis <jp>11月から3月までは、4番のバスはありません。</jp> (\"Dari bulan November sampai Maret, bus No. 4 tidak beroperasi.\"), sehingga pada bulan Desember bus <jp>4番</jp> tidak ada. Selain itu, hari Selasa bukan akhir pekan atau hari libur sehingga bus <jp>2番</jp> juga tidak beroperasi. Maka bus paling akhir adalah bus <jp>3番</jp> yang berangkat pukul 16.00 dan tiba di stasiun (<jp>駅着</jp>) pukul 16.30.\n\nJawaban lain:\n• <jp>15:00</jp> : Artinya \"Jam 15.00.\"\n• <jp>18:00</jp> : Artinya \"Jam 18.00.\"\n• <jp>12:30</jp> : Artinya \"Jam 12.30.\""
+  "penjelasan": "Kalimat soal:\n<jp>キャンペーン期間中に、「スマホ割」を使って郵便局の窓口へゆうパックを1個持ち込むと、合計でいくら割引になりますか。</jp>\nArtinya: \"Selama periode kampanye, jika menggunakan 'Diskon Ponsel Pintar' dan membawa sendiri 1 paket Yu-Pack ke loket kantor pos, berapa total diskon yang didapatkan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>300円</jp>\nArtinya: \"300 yen.\"\nPada catatan tertulis <jp>「持ち込み割引（120円）」と「スマホ割（180円）」は一緒に使うことができます。</jp>. Jadi total diskonnya adalah 120 yen + 180 yen = 300 yen.\n\nJawaban lain:\n• <jp>120円</jp> : Artinya \"120 yen.\"\n• <jp>180円</jp> : Artinya \"180 yen.\"\n• <jp>240円</jp> : Artinya \"240 yen.\""
 }

@@ -1,27 +1,25 @@
 {
-  "label": "Gunung 2",
+  "label": "Kantor Pos",
   "bacaan": {
     "jenis": "pengumuman",
-    "judul": "ロープウェイ冬ダイヤのお知らせ",
-    "isi": "山頂行きのロープウェイは、11月1日から冬のダイヤになります。\n運転時間は、午前9時から午後4時30分までで、夏より1時間早く終わります。\n最後の下りは、午後4時15分に山頂駅を出ます。\nただし、風が強い日や雪の日は、運転をやめることがあります。そのときは、駅の電光掲示板でお知らせします。\n往復の料金は、大人2000円、子ども1000円です。片道だけ乗る場合は、大人1200円、子ども600円です。\n歩いて登って、下りだけ乗る場合も、片道の料金になります。\nふもとの駅の駐車場は、ロープウェイに乗る人は、4時間まで無料です。",
-    "dari": "さくら山ロープウェイ",
-    "catatan": ["※65歳以上の方は、往復料金が1割引きになります。", "※4歳以下の子どもは、無料です。"]
+    "judul": "ゴールデンウィーク期間中の営業時間のお知らせ",
+    "isi": "いつも南町郵便局をご利用いただき、ありがとうございます。\n通常、平日は郵便窓口が9時〜17時、貯金・保険窓口が9時〜16時、ATMが8時〜21時まで営業しています。\n5月3日（日）から5月5日（火）までの祝日期間中、郵便窓口と貯金・保険窓口はすべてお休みになります。\nATMのみ、9時から17時までご利用いただけます。\nただし、急ぎで手紙や荷物を送りたい場合や、不在荷物の受け取りをしたい場合は、駅前の中央郵便局をご利用ください。\n中央郵便局の「ゆうゆう窓口」は、祝日も9時から19時まで開いています。\nご不便をおかけしますが、よろしくお願いいたします。",
+    "dari": "南町郵便局",
+    "catatan": "※5月6日（水）の振替休日も、5月3日〜5日と同じ営業時間（ATMのみ9時〜17時）となります。"
   },
-  "pertanyaan": {
-    "teks": "夏のロープウェイは、何時まで運転しますか。"
-  },
+  "pertanyaan": { "teks": "5月4日に南町郵便局へ行った場合、利用できるものはどれですか。" },
   "pilihan": [
-    { "teks": "午後4時30分", "benar": false },
-    { "teks": "午後5時", "benar": false },
-    { "teks": "午後5時30分", "benar": true },
-    { "teks": "午後6時", "benar": false }
+    { "teks": "9時から17時までの郵便窓口", "benar": false },
+    { "teks": "9時から17時までのATM", "benar": true },
+    { "teks": "9時から16時までの貯金・保険窓口", "benar": false },
+    { "teks": "9時から19時までのゆうゆう窓口", "benar": false }
   ],
   "terjemahan": {
     "jenis": "pengumuman",
-    "judul": "Pemberitahuan Jadwal Musim Dingin Kereta Gantung",
-    "isi": "Kereta gantung menuju puncak gunung akan menggunakan jadwal musim dingin mulai 1 November.\nJam operasionalnya dari jam 9 pagi sampai jam 4.30 sore, selesai 1 jam lebih awal dibandingkan musim panas.\nPerjalanan turun terakhir berangkat dari stasiun puncak pada jam 4.15 sore.\nNamun, pada hari berangin kencang atau bersalju, operasional dapat dihentikan. Jika hal itu terjadi, akan diumumkan di papan informasi elektronik stasiun.\nTarif pulang-pergi adalah 2.000 yen untuk dewasa dan 1.000 yen untuk anak-anak. Jika naik sekali jalan saja, 1.200 yen untuk dewasa dan 600 yen untuk anak-anak.\nJika mendaki dengan berjalan kaki dan hanya naik saat turun, dikenakan tarif sekali jalan.\nTempat parkir di stasiun kaki gunung gratis hingga 4 jam bagi penumpang kereta gantung.",
-    "dari": "Kereta Gantung Gunung Sakura",
-    "catatan": ["※Bagi yang berusia 65 tahun ke atas, tarif pulang-pergi mendapat diskon 10%.", "※Anak usia 4 tahun ke bawah gratis."]
+    "judul": "Pemberitahuan Jam Operasional Selama Periode Golden Week",
+    "isi": "Terima kasih telah selalu menggunakan Kantor Pos Minamimachi.\nBiasanya pada hari kerja, loket pos buka pukul 09.00–17.00, loket tabungan dan asuransi buka pukul 09.00–16.00, serta ATM beroperasi pukul 08.00–21.00.\nSelama periode hari libur nasional dari Minggu, 3 Mei hingga Selasa, 5 Mei, loket pos serta loket tabungan dan asuransi semuanya tutup.\nHanya ATM yang dapat Anda gunakan dari pukul 09.00 hingga 17.00.\nNamun, jika ingin mengirim surat atau paket mendesak, atau mengambil paket yang gagal diantar saat tidak di rumah, silakan gunakan Kantor Pos Pusat di depan stasiun.\n\"Loket Yu-Yu\" di Kantor Pos Pusat tetap buka dari pukul 09.00 hingga 19.00 meskipun pada hari libur.\nKami mohon maaf atas ketidaknyamanannya, terima kasih.",
+    "dari": "Kantor Pos Minamimachi",
+    "catatan": "※Pada hari libur pengganti Rabu, 6 Mei, jam operasional juga sama seperti tanggal 3–5 Mei (hanya ATM pukul 09.00–17.00)."
   },
-  "penjelasan": "Kalimat soal:\n<jp>夏のロープウェイは、何時まで運転しますか。</jp>\nArtinya: \"Pada musim panas, kereta gantung beroperasi sampai jam berapa?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>午後5時30分</jp>\nArtinya: \"Jam 5.30 sore.\"\nDi dalam pengumuman tertulis <jp>運転時間は、午前9時から午後4時30分までで、夏より1時間早く終わります。</jp> (\"Jam operasionalnya dari jam 9 pagi sampai jam 4.30 sore, selesai 1 jam lebih awal dibandingkan musim panas.\"). Karena jadwal musim dingin selesai jam 4.30 sore dan 1 jam lebih awal daripada musim panas, berarti pada musim panas kereta gantung beroperasi sampai jam 5.30 sore.\n\nJawaban lain:\n• <jp>午後4時30分</jp> : Artinya \"Jam 4.30 sore.\"\n• <jp>午後5時</jp> : Artinya \"Jam 5 sore.\"\n• <jp>午後6時</jp> : Artinya \"Jam 6 sore.\""
+  "penjelasan": "Kalimat soal:\n<jp>5月4日に南町郵便局へ行った場合、利用できるものはどれですか。</jp>\nArtinya: \"Jika pergi ke Kantor Pos Minamimachi pada tanggal 4 Mei, manakah yang dapat digunakan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>9時から17時までのATM</jp>\nArtinya: \"ATM dari pukul 09.00 sampai 17.00.\"\nPada pengumuman tertulis selama 3–5 Mei semua loket di <jp>南町郵便局</jp> tutup dan <jp>ATMのみ、9時から17時までご利用いただけます。</jp>, sedangkan <jp>ゆうゆう窓口</jp> ada di <jp>中央郵便局</jp>, bukan di <jp>南町郵便局</jp>.\n\nJawaban lain:\n• <jp>9時から17時までの郵便窓口</jp> : Artinya \"Loket pos dari pukul 09.00 sampai 17.00.\"\n• <jp>9時から16時までの貯金・保険窓口</jp> : Artinya \"Loket tabungan dan asuransi dari pukul 09.00 sampai 16.00.\"\n• <jp>9時から19時までのゆうゆう窓口</jp> : Artinya \"Loket Yu-Yu dari pukul 09.00 sampai 19.00.\""
 }
