@@ -1,0 +1,11 @@
+{
+  "label": "Stasiun",
+  "pertanyaan": "朝はみんな会社へ行く時間（　　）、駅がとてもこんでいます。",
+  "pilihan": [
+    { "teks": "なのに", "gambar": "", "benar": false },
+    { "teks": "だけど", "gambar": "", "benar": false },
+    { "teks": "でも", "gambar": "", "benar": false },
+    { "teks": "なので", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>朝はみんな会社へ行く時間（　　）、駅がとてもこんでいます。</jp>\nArtinya: \"(...) pagi hari adalah jam semua orang berangkat ke kantor, stasiun sangat ramai.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>朝はみんな会社へ行く時間（なので）、駅がとてもこんでいます。</jp>\nArtinya: \"(Karena) pagi hari adalah jam semua orang berangkat ke kantor, stasiun sangat ramai.\"\nArti pilihan: <jp>なので</jp> berarti \"karena\". Pola [kata benda] + <jp>なので</jp> digunakan untuk menyampaikan alasan atau sebab yang wajar dari kondisi stasiun yang ramai.\n\nJawaban lain (sama-sama kata hubung setelah kata benda <jp>時間</jp>):\n• <jp>なのに</jp>: Artinya \"padahal\". Menyatakan pertentangan yang di luar dugaan, padahal ramainya stasiun pada jam berangkat kerja adalah hal wajar.\n• <jp>だけど</jp>: Artinya \"tetapi\". Menyatakan pertentangan, bukan hubungan sebab-akibat.\n• <jp>でも</jp>: Artinya \"meskipun\". Menyatakan syarat konsesif yang bertentangan dengan konteks sebab-akibat."
+}

@@ -1,0 +1,11 @@
+{
+  "label": "Perpustakaan",
+  "pertanyaan": "ここは図書館ですから、大きい声で（　　）。",
+  "pilihan": [
+    { "teks": "話してください", "gambar": "", "benar": false },
+    { "teks": "話してもいいです", "gambar": "", "benar": false },
+    { "teks": "話さなければなりません", "gambar": "", "benar": false },
+    { "teks": "話さないでください", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>ここは図書館ですから、大きい声で（　　）。</jp>\nArtinya: \"Karena di sini perpustakaan, (...) dengan suara keras.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>ここは図書館ですから、大きい声で（話さないでください）。</jp>\nArtinya: \"Karena di sini perpustakaan, (tolong jangan berbicara) dengan suara keras.\"\nArti pilihan: <jp>話さないでください</jp> berarti \"tolong jangan berbicara\". Pola [kata kerja bentuk <jp>ない</jp>] + <jp>でください</jp> digunakan untuk meminta lawan bicara dengan sopan agar tidak melakukan sesuatu.\n\nJawaban lain (sama-sama pola permintaan, izin, dan kewajiban dengan <jp>話す</jp>):\n• <jp>話してください</jp>: Artinya \"tolong berbicara\". Bertentangan dengan aturan ketenangan di perpustakaan.\n• <jp>話してもいいです</jp>: Artinya \"boleh berbicara\". Tidak sesuai dengan tata tertib perpustakaan.\n• <jp>話さなければなりません</jp>: Artinya \"harus berbicara\". Berlawanan dengan keharusan menjaga ketenangan."
+}

@@ -1,0 +1,11 @@
+{
+  "label": "Stasiun",
+  "pertanyaan": "駅のアナウンスによると、大雨で電車が十分（　　）。",
+  "pilihan": [
+    { "teks": "遅れるそうです", "gambar": "", "benar": true },
+    { "teks": "遅れそうです", "gambar": "", "benar": false },
+    { "teks": "遅れるつもりです", "gambar": "", "benar": false },
+    { "teks": "遅れることにしました", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>駅のアナウンスによると、大雨で電車が十分（　　）。</jp>\nArtinya: \"Menurut pengumuman stasiun, kereta (...) sepuluh menit karena hujan lebat.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>駅のアナウンスによると、大雨で電車が十分（遅れるそうです）。</jp>\nArtinya: \"Menurut pengumuman stasiun, (kabarnya) kereta (akan terlambat) sepuluh menit karena hujan lebat.\"\nArti pilihan: <jp>遅れるそうです</jp> berarti \"kabarnya/katanya akan terlambat\". Pola [bentuk biasa] + <jp>そうです</jp> digunakan untuk menyampaikan informasi yang didengar dari sumber lain, cocok dengan <jp>駅のアナウンスによると</jp>.\n\nJawaban lain (sama-sama pola kalimat dengan kata kerja <jp>遅れる</jp>):\n• <jp>遅れそうです</jp>: Artinya \"kelihatannya akan terlambat\". Pola [bentuk <jp>ます</jp> tanpa <jp>ます</jp>] + <jp>そうです</jp> adalah perkiraan dari pengamatan langsung, tidak cocok dipasangkan dengan <jp>アナウンスによると</jp>.\n• <jp>遅れるつもりです</jp>: Artinya \"bermaksud terlambat\". Pola <jp>つもりです</jp> hanya dipakai untuk niat manusia, bukan kereta.\n• <jp>遅れることにしました</jp>: Artinya \"memutuskan untuk terlambat\". Menyatakan keputusan pribadi, tidak logis untuk keterlambatan kereta."
+}

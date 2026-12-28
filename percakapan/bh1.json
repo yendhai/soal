@@ -1,0 +1,11 @@
+{
+  "label": "Stasiun",
+  "pertanyaan": "駅で切符を（　　）、ホームへ行きました。",
+  "pilihan": [
+    { "teks": "買うまえに", "gambar": "", "benar": false },
+    { "teks": "買ってから", "gambar": "", "benar": true },
+    { "teks": "買いながら", "gambar": "", "benar": false },
+    { "teks": "買ったのに", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>駅で切符を（　　）、ホームへ行きました。</jp>\nArtinya: \"(...) tiket di stasiun, saya pergi ke peron.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>駅で切符を（買ってから）、ホームへ行きました。</jp>\nArtinya: \"(Setelah membeli) tiket di stasiun, saya pergi ke peron.\"\nArti pilihan: <jp>買ってから</jp> berarti \"setelah membeli\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>から</jp> digunakan untuk menyatakan urutan dua tindakan yang dilakukan secara berurutan.\n\nJawaban lain (sama-sama kata kerja <jp>買う</jp> dengan kata hubung klausa):\n• <jp>買うまえに</jp>: Artinya \"sebelum membeli\". Urutannya salah karena penumpang harus membeli tiket terlebih dahulu sebelum masuk ke peron.\n• <jp>買いながら</jp>: Artinya \"sambil membeli\". Tidak masuk akal melakukan pembelian tiket bersamaan dengan berjalan menuju peron.\n• <jp>買ったのに</jp>: Artinya \"padahal sudah membeli\". Menyatakan pertentangan, padahal pergi ke peron adalah lanjutan wajar setelah membeli tiket."
+}

@@ -1,0 +1,11 @@
+{
+  "label": "Stasiun",
+  "pertanyaan": "この電車は新宿へ行きませんから、次の駅で（　　）。",
+  "pilihan": [
+    { "teks": "乗り換えなければなりません", "gambar": "", "benar": true },
+    { "teks": "乗り換えなくてもいいです", "gambar": "", "benar": false },
+    { "teks": "乗り換えてはいけません", "gambar": "", "benar": false },
+    { "teks": "乗り換えないでください", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>この電車は新宿へ行きませんから、次の駅で（　　）。</jp>\nArtinya: \"Karena kereta ini tidak pergi ke Shinjuku, di stasiun berikutnya (...).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>この電車は新宿へ行きませんから、次の駅で（乗り換えなければなりません）。</jp>\nArtinya: \"Karena kereta ini tidak pergi ke Shinjuku, di stasiun berikutnya Anda (harus pindah kereta).\"\nArti pilihan: <jp>乗り換えなければなりません</jp> berarti \"harus pindah kereta\". Pola [kata kerja bentuk <jp>ない</jp> tanpa <jp>い</jp>] + <jp>ければなりません</jp> menyatakan keharusan yang logis karena kereta saat ini tidak menuju tujuan.\n\nJawaban lain (sama-sama pola kewajiban, izin, dan larangan dengan <jp>乗り換える</jp>):\n• <jp>乗り換えなくてもいいです</jp>: Artinya \"tidak perlu pindah kereta\". Bertentangan dengan alasan kereta tidak pergi ke Shinjuku.\n• <jp>乗り換えてはいけません</jp>: Artinya \"tidak boleh pindah kereta\". Larangan ini berlawanan dengan kebutuhan menuju Shinjuku.\n• <jp>乗り換えないでください</jp>: Artinya \"tolong jangan pindah kereta\". Permintaan melarang yang tidak sesuai konteks."
+}

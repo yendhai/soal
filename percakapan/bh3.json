@@ -1,0 +1,11 @@
+{
+  "label": "Stasiun",
+  "pertanyaan": "この駅は案内がたくさんあって、道がとても（　　）。",
+  "pilihan": [
+    { "teks": "分かりにくいです", "gambar": "", "benar": false },
+    { "teks": "分かりたいです", "gambar": "", "benar": false },
+    { "teks": "分かりやすいです", "gambar": "", "benar": true },
+    { "teks": "分かりすぎます", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>この駅は案内がたくさんあって、道がとても（　　）。</jp>\nArtinya: \"Stasiun ini memiliki banyak petunjuk arah, dan jalannya sangat (...).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>この駅は案内がたくさんあって、道がとても（分かりやすいです）。</jp>\nArtinya: \"Stasiun ini memiliki banyak petunjuk arah sehingga jalannya sangat (mudah dimengerti).\"\nArti pilihan: <jp>分かりやすいです</jp> berarti \"mudah dimengerti\". Pola [kata kerja bentuk <jp>ます</jp> tanpa <jp>ます</jp>] + <jp>やすい</jp> menyatakan kemudahan, selaras dengan alasan banyaknya petunjuk arah.\n\nJawaban lain (sama-sama pola akhiran setelah bentuk <jp>ます</jp> dari <jp>分かる</jp>):\n• <jp>分かりにくいです</jp>: Artinya \"sulit dimengerti\". Pola + <jp>にくい</jp> bertentangan dengan adanya banyak petunjuk arah.\n• <jp>分かりたいです</jp>: Artinya \"ingin mengerti\". Pola + <jp>たい</jp> menyatakan keinginan manusia, tidak cocok dengan subjek <jp>道が</jp>.\n• <jp>分かりすぎます</jp>: Artinya \"terlalu mengerti\". Pola + <jp>すぎる</jp> tidak alami untuk menjelaskan kejelasan petunjuk jalan."
+}

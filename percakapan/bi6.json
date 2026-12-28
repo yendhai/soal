@@ -1,0 +1,12 @@
+{
+  "label": "Perpustakaan",
+  "situasi": "図書館で調べものをしています。この本の地図のページをコピーしたいです。図書館の人に何と言いますか。",
+  "pertanyaan": "何と言いますか。",
+  "pilihan": [
+    { "teks": "すみません、この本をコピーしてもいいですか。", "gambar": "", "benar": true },
+    { "teks": "すみません、この本をコピーしなくてもいいですか。", "gambar": "", "benar": false },
+    { "teks": "すみません、この本をコピーしてあげましょうか。", "gambar": "", "benar": false },
+    { "teks": "すみません、この本をコピーしないでください。", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>図書館で調べものをしています。この本の地図のページをコピーしたいです。図書館の人に何と言いますか。</jp>\nArtinya: \"Anda sedang mencari referensi di perpustakaan. Anda ingin memfotokopi halaman peta pada buku ini. Apa yang akan Anda katakan kepada petugas perpustakaan?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>すみません、この本をコピーしてもいいですか。</jp>\nArtinya: \"Permisi, (bolehkah saya memfotokopi) buku ini?\"\nArti pilihan: <jp>すみません、この本をコピーしてもいいですか。</jp> berarti \"Permisi, bolehkah saya memfotokopi buku ini?\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>もいいですか</jp> adalah ungkapan sopan yang tepat untuk meminta izin kepada petugas.\n\nJawaban lain (sama-sama kalimat sopan dengan kata kerja <jp>コピーする</jp>):\n• <jp>すみません、この本をコピーしなくてもいいですか。</jp>: Artinya \"Permisi, bolehkah saya tidak memfotokopi buku ini?\". Pola <jp>なくてもいいですか</jp> meminta izin untuk tidak melakukan sesuatu, berlawanan dengan keinginan.\n• <jp>すみません、この本をコピーしてあげましょうか。</jp>: Artinya \"Permisi, maukah saya fotokopikan buku ini untuk Anda?\". Pola + <jp>あげましょうか</jp> menawarkan bantuan kepada petugas, terbalik perannya.\n• <jp>すみません、この本をコピーしないでください。</jp>: Artinya \"Permisi, tolong jangan memfotokopi buku ini.\". Kalimat larangan yang tidak sesuai konteks."
+}

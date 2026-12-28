@@ -1,0 +1,11 @@
+{
+  "label": "Stasiun",
+  "pertanyaan": "駅のホームは危ないですから、絶対に（　　）。",
+  "pilihan": [
+    { "teks": "走らなくてもいいです", "gambar": "", "benar": false },
+    { "teks": "走ってはいけません", "gambar": "", "benar": true },
+    { "teks": "走ってもいいです", "gambar": "", "benar": false },
+    { "teks": "走らなければなりません", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>駅のホームは危ないですから、絶対に（　　）。</jp>\nArtinya: \"Karena peron stasiun berbahaya, sama sekali (...).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>駅のホームは危ないですから、絶対に（走ってはいけません）。</jp>\nArtinya: \"Karena peron stasiun berbahaya, sama sekali (tidak boleh berlari).\"\nArti pilihan: <jp>走ってはいけません</jp> berarti \"tidak boleh berlari\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>はいけません</jp> digunakan untuk menyatakan larangan tegas, sangat cocok dengan kata penegas <jp>絶対に</jp> dan alasan <jp>危ないですから</jp>.\n\nJawaban lain (sama-sama pola aturan dan izin dengan kata kerja <jp>走る</jp>):\n• <jp>走らなくてもいいです</jp>: Artinya \"tidak perlu berlari\". Maknanya terlalu ringan dan tidak cocok dipasangkan dengan larangan tegas <jp>絶対に</jp>.\n• <jp>走ってもいいです</jp>: Artinya \"boleh berlari\". Menyatakan izin, bertentangan dengan alasan bahaya.\n• <jp>走らなければなりません</jp>: Artinya \"harus berlari\". Menyatakan kewajiban, berlawanan dengan keselamatan di peron."
+}

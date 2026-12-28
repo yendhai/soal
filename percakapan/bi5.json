@@ -1,0 +1,11 @@
+{
+  "label": "Perpustakaan",
+  "pertanyaan": "きのう図書館で借りた小説がおもしろくて、一晩でぜんぶ（　　）。",
+  "pilihan": [
+    { "teks": "読んでおきました", "gambar": "", "benar": false },
+    { "teks": "読んでありました", "gambar": "", "benar": false },
+    { "teks": "読んでいきました", "gambar": "", "benar": false },
+    { "teks": "読んでしまいました", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>きのう図書館で借りた小説がおもしろくて、一晩でぜんぶ（　　）。</jp>\nArtinya: \"Novel yang kupinjam kemarin di perpustakaan menarik sekali, sehingga dalam semalam semuanya (...).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>きのう図書館で借りた小説がおもしろくて、一晩でぜんぶ（読んでしまいました）。</jp>\nArtinya: \"Novel yang kupinjam kemarin di perpustakaan menarik sekali, sehingga dalam semalam semuanya (selesai kubaca tuntas).\"\nArti pilihan: <jp>読んでしまいました</jp> berarti \"selesai membaca sepenuhnya\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>しまう</jp> juga digunakan untuk menyatakan penyelesaian suatu kegiatan hingga tuntas, sangat cocok dengan kata <jp>ぜんぶ</jp>.\n\nJawaban lain (sama-sama kata kerja bantu setelah <jp>読んで</jp>):\n• <jp>読んでおきました</jp>: Artinya \"membaca terlebih dahulu sebagai persiapan\". Tidak cocok dengan nuansa membaca habis karena ceritanya menarik.\n• <jp>読んでありました</jp>: Artinya \"dalam keadaan sudah dibaca\". Pola + <jp>ある</jp> umumnya dipakai dengan partikel <jp>が</jp> untuk kondisi benda, bukan tindakan membaca habis.\n• <jp>読んでいきました</jp>: Artinya \"terus membaca ke depan\". Tidak cocok dengan keterangan selesai total dalam semalam <jp>一晩でぜんぶ</jp>."
+}

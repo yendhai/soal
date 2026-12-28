@@ -1,0 +1,11 @@
+{
+  "label": "Perpustakaan",
+  "pertanyaan": "探している本がすぐ見つかる（　　）、図書館のパソコンで調べました。",
+  "pilihan": [
+    { "teks": "ために", "gambar": "", "benar": false },
+    { "teks": "のに", "gambar": "", "benar": false },
+    { "teks": "ように", "gambar": "", "benar": true },
+    { "teks": "ので", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>探している本がすぐ見つかる（　　）、図書館のパソコンで調べました。</jp>\nArtinya: \"(...) buku yang sedang dicari segera ditemukan, saya memeriksanya di komputer perpustakaan.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>探している本がすぐ見つかる（ように）、図書館のパソコンで調べました。</jp>\nArtinya: \"(Agar) buku yang sedang dicari segera ditemukan, saya memeriksanya di komputer perpustakaan.\"\nArti pilihan: <jp>ように</jp> berarti \"agar/supaya\". Pola [kata kerja non-volisional/potensial] + <jp>ように</jp> dipakai untuk menyatakan tujuan dari suatu usaha; karena <jp>見つかる</jp> adalah kata kerja non-volisional, kata hubung yang tepat adalah <jp>ように</jp>.\n\nJawaban lain (sama-sama kata hubung antarklausa):\n• <jp>ために</jp>: Artinya \"demi/untuk\". Pola + <jp>ために</jp> dipakai setelah kata kerja volisional (kesengajaan), sehingga tidak cocok dipasangkan dengan <jp>見つかる</jp>.\n• <jp>のに</jp>: Artinya \"padahal\". Menyatakan pertentangan, tidak cocok dengan upaya mencari buku di komputer.\n• <jp>ので</jp>: Artinya \"karena\". Menyatakan sebab-akibat, tidak logis jika buku sudah langsung ketemu baru dicari di komputer."
+}

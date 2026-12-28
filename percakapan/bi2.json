@@ -1,0 +1,11 @@
+{
+  "label": "Perpustakaan",
+  "pertanyaan": "図書館で借りた本は、来週の日曜日（　　）返さなければなりません。",
+  "pilihan": [
+    { "teks": "までに", "gambar": "", "benar": true },
+    { "teks": "まで", "gambar": "", "benar": false },
+    { "teks": "から", "gambar": "", "benar": false },
+    { "teks": "より", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>図書館で借りた本は、来週の日曜日（　　）返さなければなりません。</jp>\nArtinya: \"Buku yang dipinjam di perpustakaan harus dikembalikan (...) hari Minggu minggu depan.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>図書館で借りた本は、来週の日曜日（までに）返さなければなりません。</jp>\nArtinya: \"Buku yang dipinjam di perpustakaan harus dikembalikan (paling lambat) hari Minggu minggu depan.\"\nArti pilihan: <jp>までに</jp> berarti \"paling lambat sebelum\". Partikel <jp>までに</jp> digunakan untuk menunjukkan batas waktu akhir bagi tindakan yang selesai pada satu titik waktu seperti mengembalikan buku (<jp>返す</jp>).\n\nJawaban lain (sama-sama partikel penanda waktu atau perbandingan):\n• <jp>まで</jp>: Artinya \"sampai (terus-menerus)\". Partikel <jp>まで</jp> tanpa <jp>に</jp> dipakai untuk tindakan yang berlangsung terus-menerus hingga batas waktu, bukan tenggat pengembalian.\n• <jp>から</jp>: Artinya \"mulai dari\". Menunjukkan titik awal waktu, bukan batas akhir.\n• <jp>より</jp>: Artinya \"daripada\". Digunakan dalam kalimat perbandingan, bukan batas waktu."
+}

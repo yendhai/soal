@@ -1,0 +1,11 @@
+{
+  "label": "Perpustakaan",
+  "pertanyaan": "この図書館では、一人五冊まで本を（　　）。",
+  "pilihan": [
+    { "teks": "借りるつもりです", "gambar": "", "benar": false },
+    { "teks": "借りることができます", "gambar": "", "benar": true },
+    { "teks": "借りたことがあります", "gambar": "", "benar": false },
+    { "teks": "借りたばかりです", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>この図書館では、一人五冊まで本を（　　）。</jp>\nArtinya: \"Di perpustakaan ini, satu orang (...) buku sampai lima jilid.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>この図書館では、一人五冊まで本を（借りることができます）。</jp>\nArtinya: \"Di perpustakaan ini, satu orang (bisa meminjam) hingga lima buku.\"\nArti pilihan: <jp>借りることができます</jp> berarti \"bisa/diperbolehkan meminjam\". Pola [kata kerja bentuk kamus] + <jp>ことができます</jp> tepat digunakan untuk menjelaskan aturan layanan atau batas peminjaman fasilitas umum.\n\nJawaban lain (sama-sama pola kalimat dengan kata kerja <jp>借りる</jp>):\n• <jp>借りるつもりです</jp>: Artinya \"bermaksud meminjam\". Menyatakan niat pribadi, tidak cocok untuk kalimat aturan umum <jp>一人五冊まで</jp>.\n• <jp>借りたことがあります</jp>: Artinya \"pernah meminjam\". Menyatakan pengalaman pribadi, bukan aturan perpustakaan.\n• <jp>借りたばかりです</jp>: Artinya \"baru saja meminjam\". Tidak sesuai dengan konteks penjelasan batas maksimal per orang."
+}

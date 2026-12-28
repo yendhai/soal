@@ -1,0 +1,12 @@
+{
+  "label": "Stasiun",
+  "situasi": "大きい駅で道に迷ってしまいました。西口へ行きたいです。駅員に何と言いますか。",
+  "pertanyaan": "何と言いますか。",
+  "pilihan": [
+    { "teks": "すみません、西口へ行ってもいいですか。", "gambar": "", "benar": false },
+    { "teks": "すみません、西口へ行かないでください。", "gambar": "", "benar": false },
+    { "teks": "すみません、西口はどちらですか。", "gambar": "", "benar": true },
+    { "teks": "すみません、西口へ行かなければなりませんか。", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>大きい駅で道に迷ってしまいました。西口へ行きたいです。駅員に何と言いますか。</jp>\nArtinya: \"Anda tersesat di stasiun besar. Anda ingin pergi ke pintu keluar barat. Apa yang akan Anda katakan kepada petugas stasiun?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>すみません、西口はどちらですか。</jp>\nArtinya: \"Permisi, pintu keluar barat (di sebelah mana)?\"\nArti pilihan: <jp>すみません、西口はどちらですか。</jp> berarti \"Permisi, pintu keluar barat di arah mana?\". Kata tanya <jp>どちら</jp> adalah bentuk sopan dari <jp>どこ</jp> yang tepat untuk menanyakan lokasi atau arah kepada petugas.\n\nJawaban lain (sama-sama kalimat sopan tentang pintu keluar barat):\n• <jp>すみません、西口へ行ってもいいですか。</jp>: Artinya \"Permisi, bolehkah saya pergi ke pintu keluar barat?\". Pola <jp>てもいいですか</jp> adalah meminta izin, bukan menanyakan arah.\n• <jp>すみません、西口へ行かないでください。</jp>: Artinya \"Permisi, tolong jangan pergi ke pintu keluar barat.\". Kalimat larangan yang tidak sesuai konteks.\n• <jp>すみません、西口へ行かなければなりませんか。</jp>: Artinya \"Permisi, apakah saya harus pergi ke pintu keluar barat?\". Menanyakan kewajiban, tidak menjawab kebutuhan mencari arah."
+}
