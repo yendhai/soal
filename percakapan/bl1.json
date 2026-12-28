@@ -1,0 +1,11 @@
+{
+  "label": "Pabrik 1",
+  "pertanyaan": "機械を掃除する（　　）、必ず電源を切ってください。",
+  "pilihan": [
+    { "teks": "まえに", "gambar": "", "benar": true },
+    { "teks": "あとで", "gambar": "", "benar": false },
+    { "teks": "ながら", "gambar": "", "benar": false },
+    { "teks": "ばかり", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>機械を掃除する（　　）、必ず電源を切ってください。</jp>\nArtinya: \"(...) membersihkan mesin, pastikan selalu mematikan sumber listrik.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>機械を掃除する（まえに）、必ず電源を切ってください。</jp>\nArtinya: \"(Sebelum) membersihkan mesin, pastikan selalu mematikan sumber listrik.\"\nArti pilihan: <jp>まえに</jp> berarti \"sebelum\". Pola [kata kerja bentuk kamus] + <jp>まえに</jp> digunakan untuk menyatakan tindakan yang wajib dilakukan terlebih dahulu demi keselamatan kerja.\n\nJawaban lain (sama-sama kata penanda urutan atau waktu):\n• <jp>あとで</jp>: Artinya \"setelah\". Selain berbahaya jika listrik dimatikan sesudah membersihkan, pola <jp>あとで</jp> wajib disambung setelah bentuk <jp>た</jp>, bukan bentuk kamus.\n• <jp>ながら</jp>: Artinya \"sambil\". Secara tata bahasa salah karena <jp>ながら</jp> disambung ke bentuk <jp>ます</jp> tanpa <jp>ます</jp>, bukan bentuk kamus.\n• <jp>ばかり</jp>: Artinya \"baru saja\". Pola ini disambung setelah bentuk <jp>た</jp>, bukan bentuk kamus."
+}

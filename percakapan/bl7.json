@@ -1,0 +1,12 @@
+{
+  "label": "Pabrik 1",
+  "situasi": "工場で働いています。機械から変な音がしています。すぐ先輩に報告したいです。先輩に何と言いますか。",
+  "pertanyaan": "何と言いますか。",
+  "pilihan": [
+    { "teks": "先輩、機械から変な音がしているんですが、見てもいいですか。", "gambar": "", "benar": false },
+    { "teks": "先輩、機械から変な音がしているんですが、見せてあげましょうか。", "gambar": "", "benar": false },
+    { "teks": "先輩、機械から変な音がしているんですが、見てもらえませんか。", "gambar": "", "benar": true },
+    { "teks": "先輩、機械から変な音がしているんですが、見ないでください。", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>工場で働いています。機械から変な音がしています。すぐ先輩に報告したいです。先輩に何と言いますか。</jp>\nArtinya: \"Anda sedang bekerja di pabrik. Mesin mengeluarkan suara aneh. Anda ingin segera melapor kepada senior. Apa yang akan Anda katakan kepada senior?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>先輩、機械から変な音がしているんですが、見てもらえませんか。</jp>\nArtinya: \"Senior, mesin mengeluarkan suara aneh, (bisakah tolong Anda periksa)?\"\nArti pilihan: <jp>先輩、機械から変な音がしているんですが、見てもらえませんか。</jp> berarti \"Senior, dari mesin terdengar suara aneh, bisakah saya meminta bantuan Anda untuk melihatnya?\". Pola [penjelasan situasi] + <jp>んですが</jp> diikuti permintaan sopan <jp>見てもらえませんか</jp> sangat tepat saat melapor dan meminta pemeriksaan senior.\n\nJawaban lain (sama-sama kalimat laporan dengan akhiran berbeda):\n• <jp>先輩、機械から変な音がしているんですが、見てもいいですか。</jp>: Artinya \"...bolehkah saya melihatnya?\". Pola <jp>てもいいですか</jp> adalah meminta izin melihat sendiri, bukan meminta bantuan senior.\n• <jp>先輩、機械から変な音がしているんですが、見せてあげましょうか。</jp>: Artinya \"...maukah saya perlihatkan untuk Anda?\". Pola + <jp>あげましょうか</jp> terdengar merendahkan jika dipakai ke atasan/senior dan tidak sesuai tujuan meminta bantuan.\n• <jp>先輩、機械から変な音がしているんですが、見ないでください。</jp>: Artinya \"...tolong jangan dilihat.\". Kalimat larangan yang berlawanan dengan maksud melapor."
+}

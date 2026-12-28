@@ -1,0 +1,11 @@
+{
+  "label": "Pabrik 1",
+  "pertanyaan": "工場の中は危ないですから、ヘルメットをかぶらないで（　　）。",
+  "pilihan": [
+    { "teks": "入らなくてもいいです", "gambar": "", "benar": false },
+    { "teks": "入ってはいけません", "gambar": "", "benar": true },
+    { "teks": "入ってもいいです", "gambar": "", "benar": false },
+    { "teks": "入らなければなりません", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>工場の中は危ないですから、ヘルメットをかぶらないで（　　）。</jp>\nArtinya: \"Karena di dalam pabrik berbahaya, (...) tanpa memakai helm.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>工場の中は危ないですから、ヘルメットをかぶらないで（入ってはいけません）。</jp>\nArtinya: \"Karena di dalam pabrik berbahaya, Anda (tidak boleh masuk) tanpa memakai helm.\"\nArti pilihan: <jp>入ってはいけません</jp> berarti \"tidak boleh masuk\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>はいけません</jp> digunakan untuk menyatakan larangan tegas sesuai aturan keselamatan pabrik.\n\nJawaban lain (sama-sama pola aturan dan izin dengan kata kerja <jp>入る</jp>):\n• <jp>入らなくてもいいです</jp>: Artinya \"tidak perlu masuk\". Maknanya hanya menyatakan tidak wajib, bukan larangan masuk tanpa helm.\n• <jp>入ってもいいです</jp>: Artinya \"boleh masuk\". Bertentangan dengan alasan keselamatan <jp>危ないですから</jp>.\n• <jp>入らなければなりません</jp>: Artinya \"harus masuk\". Berlawanan dengan aturan wajib memakai helm."
+}

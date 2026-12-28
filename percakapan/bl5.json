@@ -1,0 +1,11 @@
+{
+  "label": "Pabrik 1",
+  "pertanyaan": "あしたの朝すぐ使えるように、道具を元の場所に（　　）。",
+  "pilihan": [
+    { "teks": "片づけておきます", "gambar": "", "benar": true },
+    { "teks": "片づけてみます", "gambar": "", "benar": false },
+    { "teks": "片づけてしまいます", "gambar": "", "benar": false },
+    { "teks": "片づけてあります", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>あしたの朝すぐ使えるように、道具を元の場所に（　　）。</jp>\nArtinya: \"Agar besok pagi bisa langsung dipakai, saya (...) peralatan ke tempat semula.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>あしたの朝すぐ使えるように、道具を元の場所に（片づけておきます）。</jp>\nArtinya: \"Agar besok pagi bisa langsung dipakai, saya akan (membereskan terlebih dahulu) peralatan ke tempat semula.\"\nArti pilihan: <jp>片づけておきます</jp> berarti \"membereskan terlebih dahulu sebagai persiapan\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>おく</jp> tepat digunakan untuk tindakan persiapan demi kemudahan penggunaan besok.\n\nJawaban lain (sama-sama kata kerja bantu setelah <jp>片づけて</jp>):\n• <jp>片づけてみます</jp>: Artinya \"mencoba membereskan\". Tidak cocok karena mengembalikan alat adalah rutinitas persiapan, bukan percobaan.\n• <jp>片づけてしまいます</jp>: Artinya \"terlanjur/selesai membereskan\". Tidak menonjolkan makna persiapan untuk besok pagi.\n• <jp>片づけてあります</jp>: Artinya \"dalam keadaan sudah dibereskan\". Pola + <jp>ある</jp> umumnya memakai partikel <jp>が</jp> untuk kondisi benda, tidak cocok dengan partikel <jp>を</jp> pada <jp>道具を</jp>."
+}

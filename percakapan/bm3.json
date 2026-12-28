@@ -1,0 +1,11 @@
+{
+  "label": "Pabrik 2",
+  "pertanyaan": "新しい機械はとても便利で、仕事が前より（　　）。",
+  "pilihan": [
+    { "teks": "しにくくなりました", "gambar": "", "benar": false },
+    { "teks": "しやすくなりました", "gambar": "", "benar": true },
+    { "teks": "したくなりました", "gambar": "", "benar": false },
+    { "teks": "しすぎてしまいました", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>新しい機械はとても便利で、仕事が前より（　　）。</jp>\nArtinya: \"Mesin baru itu sangat praktis, dan pekerjaan (...) daripada sebelumnya.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>新しい機械はとても便利で、仕事が前より（しやすくなりました）。</jp>\nArtinya: \"Mesin baru itu sangat praktis sehingga pekerjaan (menjadi lebih mudah dilakukan) daripada sebelumnya.\"\nArti pilihan: <jp>しやすくなりました</jp> berarti \"menjadi mudah dilakukan\". Pola [bentuk <jp>ます</jp> tanpa <jp>ます</jp>] + <jp>やすい</jp> yang diubah menjadi <jp>やすくなりました</jp> menyatakan perubahan menuju kemudahan, selaras dengan <jp>とても便利で</jp>.\n\nJawaban lain (sama-sama pola perubahan setelah bentuk <jp>ます</jp> dari <jp>する</jp>):\n• <jp>しにくくなりました</jp>: Artinya \"menjadi sulit dilakukan\". Bertentangan dengan sifat mesin yang sangat praktis.\n• <jp>したくなりました</jp>: Artinya \"menjadi ingin melakukan\". Tidak cocok dengan topik <jp>仕事が前より</jp> yang membandingkan kemudahan kerja.\n• <jp>しすぎてしまいました</jp>: Artinya \"terlanjur melakukan terlalu banyak\". Bernuansa negatif, bertentangan dengan pujian <jp>とても便利で</jp>."
+}

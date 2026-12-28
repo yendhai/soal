@@ -1,0 +1,12 @@
+{
+  "label": "Pabrik 2",
+  "situasi": "先輩にたのまれた仕事が終わりました。終わったことを伝えて、次の仕事を聞きたいです。先輩に何と言いますか。",
+  "pertanyaan": "何と言いますか。",
+  "pilihan": [
+    { "teks": "先輩、さっきの仕事が終わりました。次は何をしましょうか。", "gambar": "", "benar": true },
+    { "teks": "先輩、さっきの仕事が終わりました。次は何もしないでください。", "gambar": "", "benar": false },
+    { "teks": "先輩、さっきの仕事が終わりました。次は何もしなくてもいいですか。", "gambar": "", "benar": false },
+    { "teks": "先輩、さっきの仕事が終わりました。次は何をしてもらえますか。", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>先輩にたのまれた仕事が終わりました。終わったことを伝えて、次の仕事を聞きたいです。先輩に何と言いますか。</jp>\nArtinya: \"Pekerjaan yang diminta senior sudah selesai. Anda ingin memberi tahu bahwa pekerjaan sudah selesai dan menanyakan tugas berikutnya. Apa yang akan Anda katakan kepada senior?\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>先輩、さっきの仕事が終わりました。次は何をしましょうか。</jp>\nArtinya: \"Senior, pekerjaan tadi sudah selesai. Selanjutnya (apa yang sebaiknya saya kerjakan)?\"\nArti pilihan: <jp>先輩、さっきの仕事が終わりました。次は何をしましょうか。</jp> berarti \"Senior, pekerjaan tadi sudah selesai. Selanjutnya mari saya lakukan apa?\". Pola [kata tanya] + <jp>ましょうか</jp> tepat digunakan untuk menawarkan diri atau menanyakan instruksi tugas berikutnya kepada senior.\n\nJawaban lain (sama-sama kalimat laporan dengan pertanyaan lanjutan berbeda):\n• <jp>先輩、さっきの仕事が終わりました。次は何もしないでください。</jp>: Artinya \"...Selanjutnya tolong jangan lakukan apa-apa.\". Menyuruh senior berhenti bekerja, tidak sopan dan salah konteks.\n• <jp>先輩、さっきの仕事が終わりました。次は何もしなくてもいいですか。</jp>: Artinya \"...Selanjutnya bolehkah saya tidak melakukan apa-apa?\". Bertentangan dengan niat menanyakan tugas berikutnya.\n• <jp>先輩、さっきの仕事が終わりました。次は何をしてもらえますか。</jp>: Artinya \"...Selanjutnya apa yang bisa Anda kerjakan untuk saya?\". Arah permintaannya terbalik kepada senior."
+}

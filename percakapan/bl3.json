@@ -1,0 +1,11 @@
+{
+  "label": "Pabrik 1",
+  "pertanyaan": "けがを（　　）、仕事中は必ず手袋をしてください。",
+  "pilihan": [
+    { "teks": "するように", "gambar": "", "benar": false },
+    { "teks": "したので", "gambar": "", "benar": false },
+    { "teks": "しないように", "gambar": "", "benar": true },
+    { "teks": "したのに", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>けがを（　　）、仕事中は必ず手袋をしてください。</jp>\nArtinya: \"(...) cedera, saat bekerja pastikan selalu memakai sarung tangan.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>けがを（しないように）、仕事中は必ず手袋をしてください。</jp>\nArtinya: \"(Agar tidak mengalami) cedera, saat bekerja pastikan selalu memakai sarung tangan.\"\nArti pilihan: <jp>しないように</jp> berarti \"agar tidak melakukan/mengalami\". Pola [kata kerja bentuk <jp>ない</jp>] + <jp>ように</jp> digunakan untuk menyatakan tujuan pencegahan kecelakaan kerja.\n\nJawaban lain (sama-sama kata kerja <jp>する</jp> dengan kata hubung klausa):\n• <jp>するように</jp>: Artinya \"agar mengalami\". Bentuk positif ini bertentangan dengan tujuan keselamatan kerja.\n• <jp>したので</jp>: Artinya \"karena sudah mengalami\". Tidak cocok dengan imbauan pencegahan rutin <jp>仕事中は必ず</jp>.\n• <jp>したのに</jp>: Artinya \"padahal sudah mengalami\". Menyatakan pertentangan, tidak sesuai dengan konteks pencegahan."
+}

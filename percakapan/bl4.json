@@ -1,0 +1,11 @@
+{
+  "label": "Pabrik 1",
+  "pertanyaan": "この赤いボタンを（　　）、機械がすぐに止まります。",
+  "pilihan": [
+    { "teks": "押すのに", "gambar": "", "benar": false },
+    { "teks": "押すまえに", "gambar": "", "benar": false },
+    { "teks": "押したばかりで", "gambar": "", "benar": false },
+    { "teks": "押すと", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>この赤いボタンを（　　）、機械がすぐに止まります。</jp>\nArtinya: \"(...) tombol merah ini, mesin langsung berhenti.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>この赤いボタンを（押すと）、機械がすぐに止まります。</jp>\nArtinya: \"(Kalau menekan) tombol merah ini, mesin akan langsung berhenti.\"\nArti pilihan: <jp>押すと</jp> berarti \"kalau/ketika menekan\". Pola [kata kerja bentuk kamus] + <jp>と</jp> digunakan untuk menjelaskan cara kerja mesin atau hasil otomatis yang selalu terjadi.\n\nJawaban lain (sama-sama kata kerja <jp>押す</jp> dengan kata hubung klausa):\n• <jp>押すのに</jp>: Artinya \"padahal menekan\". Menyatakan pertentangan, padahal tombol merah memang berfungsi menghentikan mesin.\n• <jp>押すまえに</jp>: Artinya \"sebelum menekan\". Tidak logis jika mesin berhenti sebelum tombolnya ditekan.\n• <jp>押したばかりで</jp>: Artinya \"karena baru saja menekan\". Tidak cocok untuk menjelaskan fungsi umum tombol mesin."
+}

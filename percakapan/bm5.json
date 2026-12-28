@@ -1,0 +1,11 @@
+{
+  "label": "Pabrik 2",
+  "pertanyaan": "あしたは注文がとても多いですから、少し残業に（　　）。",
+  "pilihan": [
+    { "teks": "なったかもしれません", "gambar": "", "benar": false },
+    { "teks": "なるつもりです", "gambar": "", "benar": false },
+    { "teks": "なったことがあります", "gambar": "", "benar": false },
+    { "teks": "なるかもしれません", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>あしたは注文がとても多いですから、少し残業に（　　）。</jp>\nArtinya: \"Karena besok pesanan sangat banyak, (...) sedikit lembur.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>あしたは注文がとても多いですから、少し残業に（なるかもしれません）。</jp>\nArtinya: \"Karena besok pesanan sangat banyak, (mungkin akan ada) sedikit lembur.\"\nArti pilihan: <jp>なるかもしれません</jp> berarti \"mungkin akan menjadi\". Pola [bentuk biasa non-lampau] + <jp>かもしれません</jp> tepat digunakan untuk memperkirakan kemungkinan lembur pada hari esok (<jp>あした</jp>).\n\nJawaban lain (sama-sama pola kalimat dengan kata kerja <jp>なる</jp>):\n• <jp>なったかもしれません</jp>: Artinya \"mungkin sudah menjadi\". Bentuk lampau ini bertentangan dengan keterangan waktu <jp>あした</jp>.\n• <jp>なるつもりです</jp>: Artinya \"bermaksud menjadi\". Pola <jp>つもりです</jp> menyatakan niat pribadi yang disengaja, tidak cocok dengan <jp>残業になる</jp> yang bersifat kondisi pekerjaan.\n• <jp>なったことがあります</jp>: Artinya \"pernah menjadi\". Menyatakan pengalaman masa lalu, bertentangan dengan <jp>あした</jp>."
+}

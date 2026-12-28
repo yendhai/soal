@@ -1,0 +1,11 @@
+{
+  "label": "Pabrik 2",
+  "pertanyaan": "この箱の上に、商品の数が（　　）。",
+  "pilihan": [
+    { "teks": "書いておきます", "gambar": "", "benar": false },
+    { "teks": "書いてみます", "gambar": "", "benar": false },
+    { "teks": "書いてしまいます", "gambar": "", "benar": false },
+    { "teks": "書いてあります", "gambar": "", "benar": true }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>この箱の上に、商品の数が（　　）。</jp>\nArtinya: \"Di atas kotak ini, jumlah barang (...).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>この箱の上に、商品の数が（書いてあります）。</jp>\nArtinya: \"Di atas kotak ini, jumlah barang (sudah tertulis).\"\nArti pilihan: <jp>書いてあります</jp> berarti \"dalam keadaan sudah tertulis\". Pola [kata benda] + <jp>が</jp> + [kata kerja transitif bentuk <jp>て</jp>] + <jp>あります</jp> digunakan untuk menyatakan keadaan benda hasil tindakan yang sengaja dilakukan sebelumnya.\n\nJawaban lain (sama-sama kata kerja bantu setelah <jp>書いて</jp>):\n• <jp>書いておきます</jp>: Artinya \"akan menulis sebagai persiapan\". Tidak cocok secara tata bahasa dengan partikel <jp>が</jp> pada objek <jp>数が</jp>.\n• <jp>書いてみます</jp>: Artinya \"mencoba menulis\". Tidak cocok dengan partikel <jp>が</jp> maupun konteks keterangan kondisi kotak.\n• <jp>書いてしまいます</jp>: Artinya \"terlanjur/selesai menulis\". Tidak cocok dengan partikel <jp>が</jp> pada <jp>数が</jp>."
+}

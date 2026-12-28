@@ -1,0 +1,11 @@
+{
+  "label": "Pabrik 2",
+  "pertanyaan": "みんなでいっしょにがんばったので、今日の仕事は五時まえにぜんぶ（　　）。",
+  "pilihan": [
+    { "teks": "終わっておきました", "gambar": "", "benar": false },
+    { "teks": "終わってみました", "gambar": "", "benar": false },
+    { "teks": "終わってしまいました", "gambar": "", "benar": true },
+    { "teks": "終わってありました", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>みんなでいっしょにがんばったので、今日の仕事は五時まえにぜんぶ（　　）。</jp>\nArtinya: \"Karena semua orang berusaha keras bersama-sama, pekerjaan hari ini semuanya (...) sebelum jam lima.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>みんなでいっしょにがんばったので、今日の仕事は五時まえにぜんぶ（終わってしまいました）。</jp>\nArtinya: \"Karena semua orang berusaha keras bersama-sama, pekerjaan hari ini semuanya (selesai tuntas) sebelum jam lima.\"\nArti pilihan: <jp>終わってしまいました</jp> berarti \"selesai sepenuhnya\". Pola [kata kerja bentuk <jp>て</jp>] + <jp>しまう</jp> juga digunakan untuk menyatakan penyelesaian tuntas, sangat cocok dengan kata <jp>ぜんぶ</jp>.\n\nJawaban lain (sama-sama kata kerja bantu setelah <jp>終わって</jp>):\n• <jp>終わっておきました</jp>: Artinya \"selesai sebagai persiapan\". Pola + <jp>おく</jp> dipakai dengan kata kerja tindakan disengaja, bukan kata kerja intransitif <jp>終わる</jp>.\n• <jp>終わってみました</jp>: Artinya \"mencoba selesai\". Tidak alami dipakai bersama kata kerja intransitif <jp>終わる</jp>.\n• <jp>終わってありました</jp>: Artinya \"dalam keadaan sudah selesai\". Pola + <jp>ある</jp> hanya digunakan bersama kata kerja transitif, bukan <jp>終わる</jp>."
+}

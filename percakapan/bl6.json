@@ -1,0 +1,11 @@
+{
+  "label": "Pabrik 1",
+  "pertanyaan": "機械の調子が悪く（　　）、すぐに先輩に知らせてください。",
+  "pilihan": [
+    { "teks": "なるのに", "gambar": "", "benar": false },
+    { "teks": "なったら", "gambar": "", "benar": true },
+    { "teks": "なるために", "gambar": "", "benar": false },
+    { "teks": "なりながら", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>機械の調子が悪く（　　）、すぐに先輩に知らせてください。</jp>\nArtinya: \"(...) kondisi mesin memburuk, tolong segera beri tahu senior.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>機械の調子が悪く（なったら）、すぐに先輩に知らせてください。</jp>\nArtinya: \"(Kalau) kondisi mesin (menjadi) buruk, tolong segera beri tahu senior.\"\nArti pilihan: <jp>なったら</jp> berarti \"kalau/jika menjadi\". Pola syarat [bentuk <jp>た</jp>] + <jp>ら</jp> adalah bentuk pengandaian yang tepat diikuti kalimat permintaan <jp>知らせてください</jp>.\n\nJawaban lain (sama-sama kata kerja <jp>なる</jp> dengan kata hubung klausa):\n• <jp>なるのに</jp>: Artinya \"padahal menjadi\". Menyatakan pertentangan, bukan syarat untuk melapor.\n• <jp>なるために</jp>: Artinya \"demi menjadi\". Menyatakan tujuan, tidak masuk akal jika tujuannya membuat mesin rusak.\n• <jp>なりながら</jp>: Artinya \"sambil menjadi\". Selain berbeda subjek antara mesin dan pekerja, maknanya tidak sesuai konteks."
+}

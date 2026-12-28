@@ -1,0 +1,11 @@
+{
+  "label": "Pabrik 2",
+  "pertanyaan": "ミスをしないように、荷物を送るまえにもう一度数を（　　）。",
+  "pilihan": [
+    { "teks": "確認しなければなりません", "gambar": "", "benar": true },
+    { "teks": "確認しなくてもいいです", "gambar": "", "benar": false },
+    { "teks": "確認してはいけません", "gambar": "", "benar": false },
+    { "teks": "確認しないでください", "gambar": "", "benar": false }
+  ],
+  "penjelasan": "Kalimat soal:\n<jp>ミスをしないように、荷物を送るまえにもう一度数を（　　）。</jp>\nArtinya: \"Agar tidak membuat kesalahan, sebelum mengirim barang (...) jumlahnya sekali lagi.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>ミスをしないように、荷物を送るまえにもう一度数を（確認しなければなりません）。</jp>\nArtinya: \"Agar tidak membuat kesalahan, sebelum mengirim barang kita (harus memeriksa ulang) jumlahnya sekali lagi.\"\nArti pilihan: <jp>確認しなければなりません</jp> berarti \"harus memeriksa/memastikan\". Pola [kata kerja bentuk <jp>ない</jp> tanpa <jp>い</jp>] + <jp>ければなりません</jp> menyatakan keharusan prosedur kerja agar tidak terjadi kesalahan.\n\nJawaban lain (sama-sama pola aturan dan larangan dengan <jp>確認する</jp>):\n• <jp>確認しなくてもいいです</jp>: Artinya \"tidak perlu memeriksa\". Bertentangan dengan tujuan pencegahan kesalahan <jp>ミスをしないように</jp>.\n• <jp>確認してはいけません</jp>: Artinya \"tidak boleh memeriksa\". Berlawanan dengan standar ketelitian kerja.\n• <jp>確認しないでください</jp>: Artinya \"tolong jangan memeriksa\". Larangan yang bertentangan dengan konteks."
+}
