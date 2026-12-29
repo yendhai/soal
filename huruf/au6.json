@@ -5,9 +5,9 @@
   },
   "pilihan": [
     {"teks": "番号", "benar": true},
-    {"teks": "番合", "benar": false},
-    {"teks": "半号", "benar": false},
-    {"teks": "万号", "benar": false}
+    {"teks": "番組", "benar": false},
+    {"teks": "番地", "benar": false},
+    {"teks": "番人", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>ATMであんしょう 【ばんごう】 を入れてください。</jp>\nArtinya: \"Silakan masukkan nomor PIN di ATM.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>番号</jp>: Dibaca <jp>ばんごう</jp>, artinya nomor. Dalam gabungan <jp>暗証番号</jp> berarti nomor PIN. Kanji <jp>番</jp> (onyomi: <jp>バン</jp>, artinya giliran/nomor) dan <jp>号</jp> (onyomi: <jp>ゴウ</jp>, artinya tanda/nomor, contoh: <jp>電話番号</jp> / nomor telepon).\n\nJawaban lain (jebakan bunyi homofon <jp>バン</jp> dan <jp>ゴウ</jp>):\n• <jp>番合</jp>: Bukan kosakata yang tepat. Terdiri dari <jp>番</jp> (nomor) dan <jp>合</jp> (cocok/gabung, homofon <jp>ゴウ</jp>).\n• <jp>半号</jp>: Bukan kosakata yang valid. Terdiri dari <jp>半</jp> (setengah, mirip bunyi <jp>ハン</jp>) dan <jp>号</jp> (nomor).\n• <jp>万号</jp>: Bukan kosakata yang umum/tepat. Terdiri dari <jp>万</jp> (sepuluh ribu, dibaca <jp>マン</jp>) dan <jp>号</jp> (nomor)."
+  "penjelasan": "Kalimat soal:\n<jp>ATMであんしょう 【ばんごう】 を入れてください。</jp>\nArtinya: \"Silakan masukkan nomor PIN di ATM.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>番号</jp>: Dibaca <jp>ばんごう</jp>, artinya nomor. Dalam gabungan <jp>暗証番号</jp> berarti nomor PIN. Kanji <jp>番</jp> (onyomi: <jp>バン</jp>, artinya giliran/nomor) dan <jp>号</jp> (onyomi: <jp>ゴウ</jp>, artinya tanda/nomor).\n\nJawaban lain (sama-sama diawali kanji <jp>番</jp> di kiri):\n• <jp>番組</jp>: Dibaca <jp>ばんぐみ</jp>, artinya acara atau program (TV/radio). Kanji <jp>番</jp> (nomor/giliran) dan <jp>組</jp> (onyomi: <jp>ソ</jp> / kunyomi: <jp>くみ</jp>, artinya susunan/grup). Salah karena bukan <jp>ばんごう</jp>.\n• <jp>番地</jp>: Dibaca <jp>ばんち</jp>, artinya nomor alamat tanah/rumah. Kanji <jp>番</jp> (nomor) dan <jp>地</jp> (onyomi: <jp>チ</jp>, <jp>ジ</jp>, artinya tanah/tempat). Salah karena berbeda cara baca dan arti.\n• <jp>番人</jp>: Dibaca <jp>ばんにん</jp>, artinya penjaga. Kanji <jp>番</jp> (giliran jaga) dan <jp>人</jp> (onyomi: <jp>ジン</jp>, <jp>ニン</jp> / kunyomi: <jp>ひと</jp>, artinya orang). Salah karena berbeda cara baca dan arti."
 }
