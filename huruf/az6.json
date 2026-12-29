@@ -5,9 +5,9 @@
   },
   "pilihan": [
     {"teks": "渡ります", "benar": true},
-    {"teks": "走ります", "benar": false},
-    {"teks": "作ります", "benar": false},
-    {"teks": "売ります", "benar": false}
+    {"teks": "減ります", "benar": false},
+    {"teks": "滑ります", "benar": false},
+    {"teks": "測ります", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>大きな船で広い海を 【わたります】 。</jp>\nArtinya: \"Menyeberangi laut yang luas dengan kapal besar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>渡ります</jp>: Dibaca <jp>わたります</jp>, artinya menyeberang. Kanji <jp>渡</jp> (onyomi: <jp>ト</jp> / kunyomi: <jp>わた.る</jp>, artinya menyeberang, contoh: <jp>渡航</jp> / pelayaran ke luar negeri).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜ります</jp>):\n• <jp>走ります</jp>: Dibaca <jp>はしります</jp> (kanji <jp>走</jp>, artinya berlari). Salah karena bukan <jp>わたります</jp>.\n• <jp>作ります</jp>: Dibaca <jp>つくります</jp> (kanji <jp>作</jp>, artinya membuat). Salah karena berbeda arti.\n• <jp>売ります</jp>: Dibaca <jp>うります</jp> (kanji <jp>売</jp>, artinya menjual). Salah karena tidak berarti menyeberang."
+  "penjelasan": "Kalimat soal:\n<jp>大きな船で広い海を 【わたります】 。</jp>\nArtinya: \"Menyeberangi laut yang luas dengan kapal besar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>渡ります</jp>: Dibaca <jp>わたります</jp>, artinya menyeberang. Kanji <jp>渡</jp> (onyomi: <jp>ト</jp> / kunyomi: <jp>わた(る)</jp>, artinya menyeberang, contoh: <jp>渡航</jp> / pelayaran ke luar negeri).\n\nJawaban lain (kata kerja valid berakhiran <jp>ります</jp> yang sama-sama memiliki radikal air <jp>氵</jp> di kiri):\n• <jp>減ります</jp>: Dibaca <jp>へります</jp>, artinya berkurang. Kanji <jp>減</jp> (onyomi: <jp>ゲン</jp> / kunyomi: <jp>へ(る)</jp>, artinya berkurang). Salah karena bukan <jp>わたります</jp>.\n• <jp>滑ります</jp>: Dibaca <jp>すべります</jp>, artinya terpeleset atau meluncur. Kanji <jp>滑</jp> (onyomi: <jp>カツ</jp> / kunyomi: <jp>すべ(る)</jp>, artinya licin/meluncur). Salah karena berbeda cara baca dan arti.\n• <jp>測ります</jp>: Dibaca <jp>はかります</jp>, artinya mengukur. Kanji <jp>測</jp> (onyomi: <jp>ソク</jp> / kunyomi: <jp>はか(る)</jp>, artinya mengukur). Salah karena berbeda cara baca dan arti."
 }
