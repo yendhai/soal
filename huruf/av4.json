@@ -1,13 +1,13 @@
 {
   "label": ["Fuyu.冬"],
   "pertanyaan": {
-    "teks": "今日はとても 【寒い】 ので、コートを着ます。\n【寒い】 はどう読みますか。"
+    "teks": "今日はさむいのに、コートがないので 【悲しい】 です。\n【悲しい】 はどう読みますか。"
   },
   "pilihan": [
-    {"teks": "さむい", "benar": true},
-    {"teks": "あつい", "benar": false},
-    {"teks": "すずしい", "benar": false},
-    {"teks": "あたたかい", "benar": false}
+    {"teks": "かなしい", "benar": true},
+    {"teks": "さびしい", "benar": false},
+    {"teks": "たのしい", "benar": false},
+    {"teks": "うれしい", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>今日はとても 【寒い】 ので、コートを着ます。</jp>\nArtinya: \"Karena hari ini sangat dingin, (saya) memakai mantel.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>さむい</jp>: Merupakan cara baca kunyomi untuk <jp>寒い</jp> yang artinya dingin (untuk cuaca atau udara). Kanji <jp>寒</jp> (onyomi: <jp>カン</jp> / kunyomi: <jp>さむ.い</jp>, artinya dingin, contoh: <jp>寒気</jp> / hawa dingin).\n\nJawaban lain (sama-sama kata sifat suhu):\n• <jp>あつい</jp>: Berarti panas, ditulis dengan kanji <jp>暑い</jp> atau <jp>熱い</jp>. Salah karena berlawanan makna dengan <jp>寒い</jp>.\n• <jp>すずしい</jp>: Berarti sejuk, ditulis dengan kanji <jp>涼しい</jp>. Salah karena berbeda kanji dan tingkat suhu.\n• <jp>あたたかい</jp>: Berarti hangat, ditulis dengan kanji <jp>暖かい</jp> atau <jp>温かい</jp>. Salah karena bukan cara baca <jp>寒い</jp>."
+  "penjelasan": "Kalimat soal:\n<jp>今日はさむいのに、コートがないので 【悲しい】 です。</jp>\nArtinya: \"Meskipun hari ini dingin, karena tidak punya mantel, (saya) sedih.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>かなしい</jp> (<jp>悲しい</jp>): Artinya sedih. Merupakan cara baca kunyomi untuk kanji <jp>悲</jp> (onyomi: <jp>ヒ</jp> / kunyomi: <jp>かな(しい)</jp>, artinya sedih).\n\nJawaban lain (sama-sama kata sifat-i perasaan berakhiran <jp>しい</jp>):\n• <jp>さびしい</jp> (<jp>寂しい</jp>): Artinya sepi atau kesepian. Kanji <jp>寂</jp> (onyomi: <jp>ジャク</jp>, <jp>セキ</jp> / kunyomi: <jp>さび(しい)</jp>, artinya sepi). Salah karena berbeda kanji dan arti.\n• <jp>たのしい</jp> (<jp>楽しい</jp>): Artinya menyenangkan. Kanji <jp>楽</jp> (onyomi: <jp>ラク</jp>, <jp>ガク</jp> / kunyomi: <jp>たの(しい)</jp>, artinya senang/nyaman). Salah karena bukan cara baca <jp>悲しい</jp>.\n• <jp>うれしい</jp> (<jp>嬉しい</jp>): Artinya gembira atau senang. Kanji <jp>嬉</jp> (onyomi: <jp>キ</jp> / kunyomi: <jp>うれ(しい)</jp>, artinya gembira). Salah karena berbeda kanji dan arti."
 }
