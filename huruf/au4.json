@@ -5,9 +5,9 @@
   },
   "pilihan": [
     {"teks": "銀行", "benar": true},
-    {"teks": "金行", "benar": false},
-    {"teks": "銀校", "benar": false},
-    {"teks": "銀口", "benar": false}
+    {"teks": "旅行", "benar": false},
+    {"teks": "急行", "benar": false},
+    {"teks": "進行", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>あした 【ぎんこう】 へ行って、お金をおろします。</jp>\nArtinya: \"Besok (saya) pergi ke bank untuk menarik uang.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>銀行</jp>: Dibaca <jp>ぎんこう</jp>, artinya bank. Kanji <jp>銀</jp> (onyomi: <jp>ギン</jp>, artinya perak) dan <jp>行</jp> (onyomi: <jp>コウ・ギョウ</jp> / kunyomi: <jp>い.く</jp>, artinya pergi atau baris, contoh: <jp>銀行員</jp> / pegawai bank).\n\nJawaban lain (jebakan bentuk dan bunyi <jp>コウ</jp>):\n• <jp>金行</jp>: Bukan kosakata yang tepat untuk bank. Terdiri dari <jp>金</jp> (emas/uang) dan <jp>行</jp> (pergi/baris).\n• <jp>銀校</jp>: Bukan kosakata bahasa Jepang yang valid. Terdiri dari <jp>銀</jp> (perak) dan <jp>校</jp> (sekolah, homofon <jp>コウ</jp>).\n• <jp>銀口</jp>: Bukan kosakata bahasa Jepang yang valid. Terdiri dari <jp>銀</jp> (perak) dan <jp>口</jp> (mulut, homofon <jp>コウ</jp>)."
+  "penjelasan": "Kalimat soal:\n<jp>あした 【ぎんこう】 へ行って、お金をおろします。</jp>\nArtinya: \"Besok (saya) pergi ke bank untuk menarik uang.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>銀行</jp>: Dibaca <jp>ぎんこう</jp>, artinya bank. Kanji <jp>銀</jp> (onyomi: <jp>ギン</jp>, artinya perak) dan <jp>行</jp> (onyomi: <jp>コウ</jp>, <jp>ギョウ</jp> / kunyomi: <jp>い(く)</jp>, artinya pergi/baris/lembaga).\n\nJawaban lain (sama-sama menggunakan kanji <jp>行</jp> dibaca <jp>こう</jp>):\n• <jp>旅行</jp>: Dibaca <jp>りょこう</jp>, artinya perjalanan atau wisata. Kanji <jp>旅</jp> (onyomi: <jp>リョ</jp> / kunyomi: <jp>たび</jp>, artinya perjalanan) dan <jp>行</jp> (pergi). Salah karena bukan <jp>ぎんこう</jp>.\n• <jp>急行</jp>: Dibaca <jp>きゅうこう</jp>, artinya ekspres (kereta). Kanji <jp>急</jp> (onyomi: <jp>キュウ</jp> / kunyomi: <jp>いそ(ぐ)</jp>, artinya cepat/terburu-buru) dan <jp>行</jp> (pergi/jalan). Salah karena berbeda cara baca dan arti.\n• <jp>進行</jp>: Dibaca <jp>しんこう</jp>, artinya kemajuan atau berlangsungnya suatu acara. Kanji <jp>進</jp> (onyomi: <jp>シン</jp> / kunyomi: <jp>すす(む)</jp>, artinya maju) dan <jp>行</jp> (berjalan). Salah karena berbeda cara baca dan arti."
 }
