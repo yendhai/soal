@@ -4,9 +4,9 @@
   "pertanyaan": { "teks": "絵の男の人は 【ふね】 をうんてんしています。\n【ふね】 を漢字で書くと、どれですか。" },
   "pilihan": [
     { "teks": "船", "benar": true },
-    { "teks": "車", "benar": false },
-    { "teks": "駅", "benar": false },
-    { "teks": "橋", "benar": false }
+    { "teks": "航", "benar": false },
+    { "teks": "艦", "benar": false },
+    { "teks": "般", "benar": false }
   ],
-  "penjelasan": "Kalimat soal:\n<jp>絵の男の人は 【ふね】 をうんてんしています。</jp>\nArtinya: \"Pria dalam gambar sedang mengemudikan kapal.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>船</jp>: Dibaca <jp>ふね</jp>, artinya kapal atau perahu, sesuai dengan gambar kapten yang memegang roda kemudi kapal di laut. Kanji <jp>船</jp> (onyomi: <jp>セン</jp> / kunyomi: <jp>ふね・ふな</jp>, artinya kapal, contoh: <jp>船長</jp> / kapten kapal).\n\nJawaban lain (sama-sama kanji transportasi dan prasarana):\n• <jp>車</jp>: Dibaca <jp>くるま</jp> (onyomi: <jp>シャ</jp>, artinya mobil/kendaraan). Salah karena bukan kapal.\n• <jp>駅</jp>: Dibaca <jp>えき</jp> (onyomi: <jp>エキ</jp>, artinya stasiun). Salah karena berbeda kanji dan arti.\n• <jp>橋</jp>: Dibaca <jp>はし</jp> (onyomi: <jp>キョウ</jp>, artinya jembatan). Salah karena bukan <jp>ふね</jp>."
+  "penjelasan": "Kalimat soal:\n<jp>絵の男の人は 【ふね】 をうんてんしています。</jp>\nArtinya: \"Pria dalam gambar sedang mengemudikan kapal.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>船</jp>: Dibaca <jp>ふね</jp>, artinya kapal atau perahu, sesuai dengan gambar kapten yang memegang roda kemudi kapal di laut. Kanji <jp>船</jp> (onyomi: <jp>セン</jp> / kunyomi: <jp>ふね</jp>, <jp>ふな</jp>, artinya kapal, contoh: <jp>船長</jp> / kapten kapal).\n\nJawaban lain (sama-sama menggunakan radikal perahu <jp>舟</jp> di kiri):\n• <jp>航</jp>: Dibaca onyomi <jp>コウ</jp>, artinya berlayar atau navigasi (contoh: <jp>航海</jp> / pelayaran, <jp>航空</jp> / penerbangan). Salah karena tidak dibaca <jp>ふね</jp>.\n• <jp>艦</jp>: Dibaca onyomi <jp>カン</jp>, artinya kapal perang (contoh: <jp>軍艦</jp> / kapal perang). Salah karena bukan kanji untuk <jp>ふね</jp>.\n• <jp>般</jp>: Dibaca onyomi <jp>ハン</jp>, artinya umum atau jenis (contoh: <jp>一般</jp> / umum). Salah karena berbeda cara baca dan arti."
 }
