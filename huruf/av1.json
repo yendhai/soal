@@ -1,12 +1,12 @@
 {
   "label": ["Fuyu.冬"],
   "situasi": { "gambar": "av_salju" },
-  "pertanyaan": { "teks": "【雪】 が降る日、二人は公園のベンチにすわっています。\n【雪】 はどう読みますか。" },
+  "pertanyaan": { "teks": "【雲】はすくないですが、雪がまだふっています。\n【雲】はどう読みますか。" },
   "pilihan": [
-    { "teks": "ゆき", "benar": true },
+    { "teks": "くも", "benar": true },
     { "teks": "あめ", "benar": false },
-    { "teks": "かぜ", "benar": false },
-    { "teks": "くも", "benar": false }
+    { "teks": "きり", "benar": false },
+    { "teks": "しも", "benar": false }
   ],
-  "penjelasan": "Kalimat soal:\n<jp>【雪】 が降る日、二人は公園のベンチにすわっています。</jp>\nArtinya: \"Pada hari turun salju, mereka berdua sedang duduk di bangku taman.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>ゆき</jp>: Merupakan cara baca kunyomi untuk <jp>雪</jp> yang artinya salju, sesuai dengan pemandangan taman bersalju di gambar. Kanji <jp>雪</jp> (onyomi: <jp>セツ</jp> / kunyomi: <jp>ゆき</jp>, artinya salju, contoh: <jp>大雪</jp> / salju lebat).\n\nJawaban lain (sama-sama kosakata cuaca dan alam):\n• <jp>あめ</jp>: Berarti hujan, ditulis dengan kanji <jp>雨</jp> (onyomi: <jp>ウ</jp> / kunyomi: <jp>あめ</jp>). Salah karena yang turun di gambar adalah salju, bukan hujan.\n• <jp>かぜ</jp>: Berarti angin, ditulis dengan kanji <jp>風</jp> (onyomi: <jp>フウ</jp> / kunyomi: <jp>かぜ</jp>). Salah karena tidak berpasangan dengan kata kerja <jp>降る</jp> (turun).\n• <jp>くも</jp>: Berarti awan, ditulis dengan kanji <jp>雲</jp> (onyomi: <jp>ウン</jp> / kunyomi: <jp>くも</jp>). Salah karena berbeda kanji dan arti."
+  "penjelasan": "Kalimat soal:\n<jp>【雲】はすくないですが、雪がまだふっています。</jp>\nArtinya: \"Meskipun awannya sedikit, salju masih turun.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>くも</jp> (<jp>雲</jp>): Artinya awan. Merupakan cara baca kunyomi untuk kanji <jp>雲</jp> (onyomi: <jp>ウン</jp> / kunyomi: <jp>くも</jp>, artinya awan).\n\nJawaban lain (sama-sama kosakata cuaca 2 mora dengan radikal <jp>雨</jp>):\n• <jp>あめ</jp> (<jp>雨</jp>): Artinya hujan. Kanji <jp>雨</jp> (onyomi: <jp>ウ</jp> / kunyomi: <jp>あめ</jp>, artinya hujan). Salah karena berbeda kanji.\n• <jp>きり</jp> (<jp>霧</jp>): Artinya kabut. Kanji <jp>霧</jp> (onyomi: <jp>ム</jp> / kunyomi: <jp>きり</jp>, artinya kabut). Salah karena bukan cara baca <jp>雲</jp>.\n• <jp>しも</jp> (<jp>霜</jp>): Artinya embun beku. Kanji <jp>霜</jp> (onyomi: <jp>ソウ</jp> / kunyomi: <jp>しも</jp>, artinya embun beku). Salah karena berbeda kanji dan arti."
 }
