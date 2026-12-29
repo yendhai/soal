@@ -1,6 +1,13 @@
 {
   "label": "Pekerjaan rumah",
-  "pertanyaan": "急に雨が降って、外にほした洗濯物がぬれてしまいました。もっと早く中に（　　）。",
+  "situasi": {
+    "teks": "急に雨が降って、外にほした洗濯物がぬれてしまいました。もっと早く中に（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "入れなければよかったです", "gambar": "", "benar": false },
     { "teks": "入れればよかったです", "gambar": "", "benar": true },

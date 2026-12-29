@@ -1,7 +1,13 @@
 {
   "label": "Salon",
-  "situasi": "美容院で髪を切ります。長さは三センチだけ切ってほしいです。美容師に何と言いますか。",
-  "pertanyaan": "何と言いますか。",
+  "situasi": {
+    "teks": "美容院で髪を切ります。長さは三センチだけ切ってほしいです。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "美容師に何と言いますか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "三センチだけ切ってください。", "gambar": "", "benar": true },
     { "teks": "三センチだけ切らないでください。", "gambar": "", "benar": false },

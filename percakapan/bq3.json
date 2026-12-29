@@ -1,6 +1,13 @@
 {
   "label": "Rumah sakit",
-  "pertanyaan": "熱が高いですから、早く病院へ（　　）。",
+  "situasi": {
+    "teks": "熱が高いですから、早く病院へ（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "行ったほうがいいですよ", "gambar": "", "benar": true },
     { "teks": "行かないほうがいいですよ", "gambar": "", "benar": false },

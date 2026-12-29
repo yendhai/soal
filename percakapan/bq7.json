@@ -1,7 +1,13 @@
 {
   "label": "Rumah sakit",
-  "situasi": "初めてこの病院に来ました。受付で診察をお願いしたいです。受付の人に何と言いますか。",
-  "pertanyaan": "何と言いますか。",
+  "situasi": {
+    "teks": "初めてこの病院に来ました。受付で診察をお願いしたいです。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "受付の人に何と言いますか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "すみません、初めてなんですが、診察をお願いします。", "gambar": "", "benar": true },
     { "teks": "すみません、初めてなんですが、診察をどうぞ。", "gambar": "", "benar": false },

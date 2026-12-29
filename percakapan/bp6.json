@@ -1,7 +1,13 @@
 {
   "label": "Bioskop",
-  "situasi": "映画館の窓口でチケットを買います。午後三時の映画のチケットを二枚買いたいです。係の人に何と言いますか。",
-  "pertanyaan": "何と言いますか。",
+  "situasi": {
+    "teks": "映画館の窓口でチケットを買います。午後三時の映画のチケットを二枚買いたいです。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "係の人に何と言いますか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "午後三時の映画を二枚どうぞ。", "gambar": "", "benar": false },
     { "teks": "午後三時の映画を二枚お願いします。", "gambar": "", "benar": true },

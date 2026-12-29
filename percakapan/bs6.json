@@ -1,6 +1,13 @@
 {
   "label": "Salon",
-  "pertanyaan": "予約しないで美容院へ行ったら、二時間も待ちました。まえもって（　　）。",
+  "situasi": {
+    "teks": "予約しないで美容院へ行ったら、二時間も待ちました。まえもって（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "予約しなければよかったです", "gambar": "", "benar": false },
     { "teks": "予約してもいいです", "gambar": "", "benar": false },

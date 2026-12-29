@@ -1,6 +1,13 @@
 {
   "label": "Rumah sakit",
-  "pertanyaan": "まだ熱がありますから、今日はお風呂に（　　）。",
+  "situasi": {
+    "teks": "まだ熱がありますから、今日はお風呂に（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "入ってください", "gambar": "", "benar": false },
     { "teks": "入らないでください", "gambar": "", "benar": true },

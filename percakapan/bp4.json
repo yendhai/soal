@@ -1,6 +1,13 @@
 {
   "label": "Bioskop",
-  "pertanyaan": "映画館でポップコーンを（　　）映画を見るのが好きです。",
+  "situasi": {
+    "teks": "映画館でポップコーンを（　　）映画を見るのが好きです。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "食べるまえに", "gambar": "", "benar": false },
     { "teks": "食べたのに", "gambar": "", "benar": false },

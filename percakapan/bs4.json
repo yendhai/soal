@@ -1,6 +1,13 @@
 {
   "label": "Salon",
-  "pertanyaan": "美容院で「この写真の（　　）切ってください」と頼みました。",
+  "situasi": {
+    "teks": "美容院で「この写真の（　　）切ってください」と頼みました。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "ために", "gambar": "", "benar": false },
     { "teks": "ように", "gambar": "", "benar": true },

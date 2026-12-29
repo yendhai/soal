@@ -1,6 +1,13 @@
 {
   "label": "Salon",
-  "pertanyaan": "週末の美容院はこむので、まえもって電話で（　　）。",
+  "situasi": {
+    "teks": "週末の美容院はこむので、まえもって電話で（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "予約してみます", "gambar": "", "benar": false },
     { "teks": "予約してしまいます", "gambar": "", "benar": false },

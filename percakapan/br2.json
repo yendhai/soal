@@ -1,6 +1,13 @@
 {
   "label": "Valentine",
-  "pertanyaan": "バレンタインデーに、友達が私にチョコレートを（　　）。",
+  "situasi": {
+    "teks": "バレンタインデーに、友達が私にチョコレートを（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "くれました", "gambar": "", "benar": true },
     { "teks": "あげました", "gambar": "", "benar": false },

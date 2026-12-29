@@ -1,6 +1,13 @@
 {
   "label": "Salon",
-  "pertanyaan": "きのう美容院で、髪を少し短く（　　）。",
+  "situasi": {
+    "teks": "きのう美容院で、髪を少し短く（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "切ってあげました", "gambar": "", "benar": false },
     { "teks": "切っておきました", "gambar": "", "benar": false },

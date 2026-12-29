@@ -1,6 +1,13 @@
 {
   "label": "Bioskop",
-  "pertanyaan": "この映画はとても人気があるので、インターネットでチケットを（　　）。",
+  "situasi": {
+    "teks": "この映画はとても人気があるので、インターネットでチケットを（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "予約してみます", "gambar": "", "benar": false },
     { "teks": "予約してしまいます", "gambar": "", "benar": false },

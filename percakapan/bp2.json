@@ -1,6 +1,13 @@
 {
   "label": "Bioskop",
-  "pertanyaan": "映画館の中で、映画をスマホで（　　）。",
+  "situasi": {
+    "teks": "映画館の中で、映画をスマホで（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "撮ってはいけません", "gambar": "", "benar": true },
     { "teks": "撮らなくてもいいです", "gambar": "", "benar": false },

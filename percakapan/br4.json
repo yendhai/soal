@@ -1,6 +1,13 @@
 {
   "label": "Valentine",
-  "pertanyaan": "この箱のチョコレートは、見た目がきれいでとても（　　）。",
+  "situasi": {
+    "teks": "この箱のチョコレートは、見た目がきれいでとても（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "おいしすぎます", "gambar": "", "benar": false },
     { "teks": "おいしくないです", "gambar": "", "benar": false },

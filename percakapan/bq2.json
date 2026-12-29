@@ -1,6 +1,13 @@
 {
   "label": "Rumah sakit",
-  "pertanyaan": "この薬は、ごはんを（　　）飲んでください。",
+  "situasi": {
+    "teks": "この薬は、ごはんを（　　）飲んでください。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "食べながら", "gambar": "", "benar": false },
     { "teks": "食べたのに", "gambar": "", "benar": false },

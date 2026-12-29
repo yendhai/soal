@@ -1,6 +1,13 @@
 {
   "label": "Salon",
-  "pertanyaan": "髪を短く切ったので、毎日（　　）。",
+  "situasi": {
+    "teks": "髪を短く切ったので、毎日（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "洗いやすくなりました", "gambar": "", "benar": true },
     { "teks": "洗いにくくなりました", "gambar": "", "benar": false },

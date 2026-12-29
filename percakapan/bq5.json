@@ -1,6 +1,13 @@
 {
   "label": "Rumah sakit",
-  "pertanyaan": "病院の薬を飲んだら、夜よく（　　）。",
+  "situasi": {
+    "teks": "病院の薬を飲んだら、夜よく（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "眠ることにしました", "gambar": "", "benar": false },
     { "teks": "眠らなければなりません", "gambar": "", "benar": false },

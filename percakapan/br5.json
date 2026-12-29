@@ -1,6 +1,13 @@
 {
   "label": "Valentine",
-  "pertanyaan": "バレンタインにチョコをたくさんもらいましたが、おなかが痛くなるので（　　）。",
+  "situasi": {
+    "teks": "バレンタインにチョコをたくさんもらいましたが、おなかが痛くなるので（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "食べすぎないようにしています", "gambar": "", "benar": true },
     { "teks": "食べすぎるようにしています", "gambar": "", "benar": false },

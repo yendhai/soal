@@ -1,6 +1,13 @@
 {
   "label": "Bioskop",
-  "pertanyaan": "映画が始まる（　　）、携帯電話の電源を切ってください。",
+  "situasi": {
+    "teks": "映画が始まる（　　）、携帯電話の電源を切ってください。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "あとで", "gambar": "", "benar": false },
     { "teks": "まえに", "gambar": "", "benar": true },

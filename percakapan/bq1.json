@@ -1,6 +1,13 @@
 {
   "label": "Rumah sakit",
-  "pertanyaan": "病院へ行くときは、必ず保険証を（　　）。",
+  "situasi": {
+    "teks": "病院へ行くときは、必ず保険証を（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "持って行かなくてもいいです", "gambar": "", "benar": false },
     { "teks": "持って行ってはいけません", "gambar": "", "benar": false },

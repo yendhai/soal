@@ -1,6 +1,13 @@
 {
   "label": "Bioskop",
-  "pertanyaan": "きのう映画館で見た映画は（　　）、泣いてしまいました。",
+  "situasi": {
+    "teks": "きのう映画館で見た映画は（　　）、泣いてしまいました。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "悲しすぎて", "gambar": "", "benar": true },
     { "teks": "悲しくなくて", "gambar": "", "benar": false },
