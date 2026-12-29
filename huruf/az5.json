@@ -5,9 +5,9 @@
   },
   "pilihan": [
     {"teks": "旅行", "benar": true},
-    {"teks": "旅校", "benar": false},
-    {"teks": "力行", "benar": false},
-    {"teks": "料行", "benar": false}
+    {"teks": "銀行", "benar": false},
+    {"teks": "急行", "benar": false},
+    {"teks": "飛行", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>夏休みに船で島へ 【りょこう】 します。</jp>\nArtinya: \"Pada liburan musim panas (saya) berwisata ke pulau dengan kapal.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>旅行</jp>: Dibaca <jp>りょこう</jp>, artinya wisata atau perjalanan. Kanji <jp>旅</jp> (onyomi: <jp>リョ</jp> / kunyomi: <jp>たび</jp>, artinya perjalanan) dan <jp>行</jp> (onyomi: <jp>コウ</jp> / kunyomi: <jp>い.く</jp>, artinya pergi, contoh: <jp>旅行会社</jp> / agen perjalanan).\n\nJawaban lain (jebakan bunyi homofon <jp>リョ</jp> dan <jp>コウ</jp>):\n• <jp>旅校</jp>: Bukan kosakata yang valid. Terdiri dari <jp>旅</jp> (perjalanan) dan <jp>校</jp> (sekolah, homofon <jp>コウ</jp>).\n• <jp>力行</jp>: Bukan kosakata untuk wisata. Terdiri dari <jp>力</jp> (tenaga, dibaca <jp>リョク</jp>) dan <jp>行</jp> (pergi).\n• <jp>料行</jp>: Bukan kosakata yang valid. Terdiri dari <jp>料</jp> (biaya/bahan, dibaca <jp>リョウ</jp>) dan <jp>行</jp> (pergi)."
+  "penjelasan": "Kalimat soal:\n<jp>夏休みに船で島へ 【りょこう】 します。</jp>\nArtinya: \"Pada liburan musim panas (saya) berwisata ke pulau dengan kapal.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>旅行</jp>: Dibaca <jp>りょこう</jp>, artinya wisata atau perjalanan. Kanji <jp>旅</jp> (onyomi: <jp>リョ</jp> / kunyomi: <jp>たび</jp>, artinya perjalanan) dan <jp>行</jp> (onyomi: <jp>コウ</jp>, <jp>ギョウ</jp> / kunyomi: <jp>い(く)</jp>, artinya pergi).\n\nJawaban lain (sama-sama diakhiri kanji <jp>行</jp> di kanan dibaca <jp>こう</jp>):\n• <jp>銀行</jp>: Dibaca <jp>ぎんこう</jp>, artinya bank. Kanji <jp>銀</jp> (onyomi: <jp>ギン</jp>, artinya perak) dan <jp>行</jp> (lembaga/baris). Salah karena bukan <jp>りょこう</jp>.\n• <jp>急行</jp>: Dibaca <jp>きゅうこう</jp>, artinya ekspres (kereta). Kanji <jp>急</jp> (onyomi: <jp>キュウ</jp> / kunyomi: <jp>いそ(ぐ)</jp>, artinya cepat/terburu-buru) dan <jp>行</jp> (pergi/jalan). Salah karena berbeda cara baca dan arti.\n• <jp>飛行</jp>: Dibaca <jp>ひこう</jp>, artinya penerbangan. Kanji <jp>飛</jp> (onyomi: <jp>ヒ</jp> / kunyomi: <jp>と(ぶ)</jp>, artinya terbang) dan <jp>行</jp> (pergi/jalan). Salah karena berbeda cara baca dan arti."
 }
