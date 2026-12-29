@@ -5,9 +5,8 @@
   },
   "pilihan": [
     {"teks": "届きます", "benar": true},
-    {"teks": "書きます", "benar": false},
-    {"teks": "聞きます", "benar": false},
-    {"teks": "歩きます", "benar": false}
+    {"teks": "履きます", "benar": false},
+    {"teks": "尽きます", "benar": false},
+    {"teks": "磨きます", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>このにもつはあした 【とどきます】 。</jp>\nArtinya: \"Paket ini akan tiba (sampai) besok.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>届きます</jp>: Dibaca <jp>とどきます</jp>, artinya sampai atau tiba (untuk kiriman barang/surat). Kanji <jp>届</jp> (onyomi: <jp>カイ</jp> / kunyomi: <jp>とど.く</jp>, artinya sampai/mengirim laporan, contoh: <jp>届ける</jp> / mengantarkan).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜きます</jp>):\n• <jp>書きます</jp>: Dibaca <jp>かきます</jp> (kanji <jp>書</jp>, artinya menulis). Salah karena bukan <jp>とどきます</jp>.\n• <jp>聞きます</jp>: Dibaca <jp>ききます</jp> (kanji <jp>聞</jp>, artinya mendengar/bertanya). Salah karena berbeda arti.\n• <jp>歩きます</jp>: Dibaca <jp>あるきます</jp> (kanji <jp>歩</jp>, artinya berjalan kaki). Salah karena tidak berarti tiba."
-}
+  "penjelasan": "Kalimat soal:\n<jp>このにもつはあした 【とどきます】 。</jp>\nArtinya: \"Paket ini akan tiba (sampai) besok.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>届きます</jp>: Dibaca <jp>とどきます</jp>, artinya sampai atau tiba (untuk kiriman barang/surat). Kanji <jp>届</jp> (onyomi: <jp>カイ</jp> / kunyomi: <jp>とど(く)</jp>, artinya sampai/menyampaikan, contoh: <jp>届ける</jp> / mengantarkan).\n\nJawaban lain (kata kerja valid berakhiran <jp>きます</jp> dengan bentuk kanji mirip berstruktur atap/radikal <jp>尸</jp> dan <jp>广</jp>):\n• <jp>履きます</jp>: Dibaca <jp>はきます</jp>, artinya memakai (sepatu, celana, kaus kaki). Kanji <jp>履</jp> (onyomi: <jp>リ</jp> / kunyomi: <jp>は(く)</jp>, artinya mengenakan di kaki/bawah). Salah karena berbeda arti.\n• <jp>尽きます</jp>: Dibaca <jp>つきます</jp>, artinya habis atau berakhir (bentuk kamus <jp>尽きる</jp>). Kanji <jp>尽</jp> (onyomi: <jp>ジン</jp> / kunyomi: <jp>つ(きる)</jp>, artinya habis/selesai). Salah karena bukan <jp>とどきます</jp>.\n• <jp>磨きます</jp>: Dibaca <jp>みがきます</jp>, artinya menggosok atau menyikat. Kanji <jp>磨</jp> (onyomi: <jp>マ</jp> / kunyomi: <jp>みが(く)</jp>, artinya memoles/menggosok). Salah karena berbeda kanji dan arti."
