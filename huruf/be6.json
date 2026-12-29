@@ -5,9 +5,9 @@
   },
   "pilihan": [
     {"teks": "すずしい", "benar": true},
-    {"teks": "あたたかい", "benar": false},
-    {"teks": "さむい", "benar": false},
-    {"teks": "あつい", "benar": false}
+    {"teks": "はげしい", "benar": false},
+    {"teks": "やさしい", "benar": false},
+    {"teks": "さびしい", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>九月になって、ようやく 【涼しい】 風がふいてきました。</jp>\nArtinya: \"Memasuki bulan September, akhirnya angin sejuk mulai bertiup.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>すずしい</jp>: Merupakan cara baca kunyomi untuk <jp>涼しい</jp> yang artinya sejuk. Kanji <jp>涼</jp> (onyomi: <jp>リョウ</jp> / kunyomi: <jp>すず.しい</jp>, artinya sejuk, contoh: <jp>清涼</jp> / segar dan sejuk).\n\nJawaban lain (sama-sama kata sifat suhu):\n• <jp>あたたかい</jp>: Berarti hangat, ditulis <jp>暖かい</jp>. Salah karena berbeda kanji dan suhu.\n• <jp>さむい</jp>: Berarti dingin, ditulis <jp>寒い</jp>. Salah karena bukan cara baca <jp>涼しい</jp>.\n• <jp>あつい</jp>: Berarti panas, ditulis <jp>暑い</jp>. Salah karena berlawanan dengan suasana sejuk musim gugur."
+  "penjelasan": "Kalimat soal:\n<jp>九月になって、ようやく 【涼しい】 風がふいてきました。</jp>\nArtinya: \"Memasuki bulan September, akhirnya angin sejuk mulai bertiup.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>すずしい</jp> (<jp>涼しい</jp>): Artinya sejuk. Merupakan cara baca kunyomi untuk kanji <jp>涼</jp> (onyomi: <jp>リョウ</jp> / kunyomi: <jp>すず(しい)</jp>, artinya sejuk). Cocok dengan konteks angin sejuk di awal musim gugur.\n\nJawaban lain (sama-sama kata sifat berakhiran <jp>しい</jp>):\n• <jp>はげしい</jp> (<jp>激しい</jp>): Artinya kencang, deras, atau hebat. Kanji <jp>激</jp> (onyomi: <jp>ゲキ</jp> / kunyomi: <jp>はげ(しい)</jp>, artinya keras/deras). Salah karena berbeda kanji.\n• <jp>やさしい</jp> (<jp>優しい</jp>): Artinya lembut atau baik hati. Kanji <jp>優</jp> (onyomi: <jp>ユウ</jp> / kunyomi: <jp>やさ(しい)</jp>, artinya lembut/unggul). Salah karena berbeda kanji.\n• <jp>さびしい</jp> (<jp>寂しい</jp>): Artinya sepi atau kesepian. Kanji <jp>寂</jp> (onyomi: <jp>ジャク</jp>, <jp>セキ</jp> / kunyomi: <jp>さび(しい)</jp>, artinya sepi). Salah karena berbeda kanji."
 }
