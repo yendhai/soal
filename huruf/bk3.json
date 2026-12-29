@@ -5,9 +5,9 @@
   },
   "pilihan": [
     {"teks": "郵便局", "benar": true},
-    {"teks": "郵便利", "benar": false},
-    {"teks": "有便局", "benar": false},
-    {"teks": "郵便居", "benar": false}
+    {"teks": "放送局", "benar": false},
+    {"teks": "水道局", "benar": false},
+    {"teks": "事務局", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>きのう、 【ゆうびんきょく】 へ行ってきってを買いました。</jp>\nArtinya: \"Kemarin (saya) pergi ke kantor pos dan membeli perangko.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>郵便局</jp>: Dibaca <jp>ゆうびんきょく</jp>, artinya kantor pos. Kanji <jp>郵</jp> (onyomi: <jp>ユウ</jp>, artinya pos), <jp>便</jp> (onyomi: <jp>ビン・ベン</jp>, artinya surat/layanan pos), dan <jp>局</jp> (onyomi: <jp>キョク</jp>, artinya kantor/biro, contoh: <jp>郵便物</jp> / kiriman pos).\n\nJawaban lain (jebakan bentuk dan bunyi homofon):\n• <jp>郵便利</jp>: Bukan kosakata yang valid. Terdiri dari <jp>郵便</jp> (pos) dan <jp>利</jp> (manfaat, mirip kata <jp>便利</jp>).\n• <jp>有便局</jp>: Bukan kosakata yang valid. Terdiri dari <jp>有</jp> (ada, homofon <jp>ユウ</jp>), <jp>便</jp>, dan <jp>局</jp>.\n• <jp>郵便居</jp>: Bukan kosakata yang valid. Terdiri dari <jp>郵便</jp> (pos) dan <jp>居</jp> (tinggal, mirip komponen dalam <jp>局</jp>)."
+  "penjelasan": "Kalimat soal:\n<jp>きのう、 【ゆうびんきょく】 へ行ってきってを買いました。</jp>\nArtinya: \"Kemarin (saya) pergi ke kantor pos dan membeli perangko.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>郵便局</jp>: Dibaca <jp>ゆうびんきょく</jp>, artinya kantor pos. Kanji <jp>郵</jp> (onyomi: <jp>ユウ</jp>, artinya pos), <jp>便</jp> (onyomi: <jp>ビン</jp>, <jp>ベン</jp> / kunyomi: <jp>たよ(り)</jp>, artinya surat/layanan), dan <jp>局</jp> (onyomi: <jp>キョク</jp>, artinya kantor/biro).\n\nJawaban lain (sama-sama berakhiran kanji <jp>局</jp>):\n• <jp>放送局</jp>: Dibaca <jp>ほうそうきょく</jp>, artinya stasiun penyiaran. Kanji <jp>放</jp> (onyomi: <jp>ホウ</jp> / kunyomi: <jp>はな(す)</jp>, artinya melepaskan/menyiarkan), <jp>送</jp> (onyomi: <jp>ソウ</jp> / kunyomi: <jp>おく(る)</jp>, artinya mengirim), dan <jp>局</jp> (kantor/biro). Salah karena bukan <jp>ゆうびんきょく</jp>.\n• <jp>水道局</jp>: Dibaca <jp>すいどうきょく</jp>, artinya dinas/biro air minum. Kanji <jp>水</jp> (onyomi: <jp>スイ</jp> / kunyomi: <jp>みず</jp>, artinya air), <jp>道</jp> (onyomi: <jp>ドウ</jp> / kunyomi: <jp>みち</jp>, artinya jalan/saluran), dan <jp>局</jp> (kantor/biro). Salah karena berbeda cara baca dan arti.\n• <jp>事務局</jp>: Dibaca <jp>じむきょく</jp>, artinya sekretariat atau kantor administrasi. Kanji <jp>事</jp> (onyomi: <jp>ジ</jp> / kunyomi: <jp>こと</jp>, artinya urusan), <jp>務</jp> (onyomi: <jp>ム</jp> / kunyomi: <jp>つと(める)</jp>, artinya tugas), dan <jp>局</jp> (kantor/biro). Salah karena berbeda cara baca dan arti."
 }
