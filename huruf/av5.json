@@ -5,9 +5,9 @@
   },
   "pilihan": [
     {"teks": "天気", "benar": true},
-    {"teks": "天木", "benar": false},
-    {"teks": "店気", "benar": false},
-    {"teks": "電気", "benar": false}
+    {"teks": "空気", "benar": false},
+    {"teks": "病気", "benar": false},
+    {"teks": "本気", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>あしたの 【てんき】 は雪だそうです。</jp>\nArtinya: \"Katanya cuaca besok bersalju.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>天気</jp>: Dibaca <jp>てんき</jp>, artinya cuaca. Kanji <jp>天</jp> (onyomi: <jp>テン</jp>, artinya langit/surga) dan <jp>気</jp> (onyomi: <jp>キ</jp>, artinya udara/semangat, contoh: <jp>天気予報</jp> / prakiraan cuaca).\n\nJawaban lain (jebakan bunyi homofon <jp>テン</jp> dan <jp>キ</jp>):\n• <jp>天木</jp>: Bukan kosakata untuk cuaca. Terdiri dari <jp>天</jp> (langit) dan <jp>木</jp> (pohon, dibaca <jp>き</jp>).\n• <jp>店気</jp>: Bukan kosakata yang valid. Terdiri dari <jp>店</jp> (toko, homofon <jp>テン</jp>) dan <jp>気</jp> (udara).\n• <jp>電気</jp>: Berarti listrik, bukan cuaca. Terdiri dari <jp>電</jp> (listrik, dibaca <jp>デン</jp>) dan <jp>気</jp> (udara)."
+  "penjelasan": "Kalimat soal:\n<jp>あしたの 【てんき】 は雪だそうです。</jp>\nArtinya: \"Katanya cuaca besok bersalju.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>天気</jp>: Dibaca <jp>てんき</jp>, artinya cuaca. Kanji <jp>天</jp> (onyomi: <jp>テン</jp> / kunyomi: <jp>あめ</jp>, artinya langit) dan <jp>気</jp> (onyomi: <jp>キ</jp>, <jp>ケ</jp>, artinya udara/energi/semangat).\n\nJawaban lain (sama-sama diakhiri kanji <jp>気</jp> di kanan):\n• <jp>空気</jp>: Dibaca <jp>くうき</jp>, artinya udara atau suasana. Kanji <jp>空</jp> (onyomi: <jp>クウ</jp> / kunyomi: <jp>そら</jp>, artinya langit/kosong) dan <jp>気</jp> (udara). Salah karena bukan <jp>てんき</jp>.\n• <jp>病気</jp>: Dibaca <jp>びょうき</jp>, artinya sakit atau penyakit. Kanji <jp>病</jp> (onyomi: <jp>ビョウ</jp> / kunyomi: <jp>や(む)</jp>, artinya sakit) dan <jp>気</jp> (kondisi/energi). Salah karena berbeda cara baca dan arti.\n• <jp>本気</jp>: Dibaca <jp>ほんき</jp>, artinya serius atau sungguh-sungguh. Kanji <jp>本</jp> (onyomi: <jp>ホン</jp> / kunyomi: <jp>もと</jp>, artinya asal/sungguh) dan <jp>気</jp> (niat/semangat). Salah karena berbeda cara baca dan arti."
 }
