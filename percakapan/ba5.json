@@ -1,6 +1,13 @@
 {
   "label": "Haru.春",
-  "pertanyaan": "空が暗くなってきましたね。午後から雨が（　　）。",
+  "situasi": {
+    "teks": "空が暗くなってきましたね。午後から雨が（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "降るかもしれません", "gambar": "", "benar": true },
     { "teks": "降ったかもしれません", "gambar": "", "benar": false },

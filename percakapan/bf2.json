@@ -1,6 +1,13 @@
 {
   "label": "Halte",
-  "pertanyaan": "バス停で二十分（　　）、バスがまだ来ません。",
+  "situasi": {
+    "teks": "バス停で二十分（　　）、バスがまだ来ません。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "待っても", "gambar": "", "benar": true },
     { "teks": "待つので", "gambar": "", "benar": false },

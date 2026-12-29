@@ -1,6 +1,13 @@
 {
   "label": "Bandara",
-  "pertanyaan": "飛行機に（　　）、二時間まえに空港へ着きました。",
+  "situasi": {
+    "teks": "飛行機に（　　）、二時間まえに空港へ着きました。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "遅れないように", "gambar": "", "benar": true },
     { "teks": "遅れるように", "gambar": "", "benar": false },

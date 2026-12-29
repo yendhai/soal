@@ -1,6 +1,13 @@
 {
   "label": "Pabrik 1",
-  "pertanyaan": "工場の中は危ないですから、ヘルメットをかぶらないで（　　）。",
+  "situasi": {
+    "teks": "工場の中は危ないですから、ヘルメットをかぶらないで（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "入らなくてもいいです", "gambar": "", "benar": false },
     { "teks": "入ってはいけません", "gambar": "", "benar": true },

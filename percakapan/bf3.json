@@ -1,6 +1,13 @@
 {
   "label": "Halte",
-  "pertanyaan": "このバスが駅へ（　　）、バス停の時刻表を見て調べました。",
+  "situasi": {
+    "teks": "このバスが駅へ（　　）、バス停の時刻表を見て調べました。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "行くために", "gambar": "", "benar": false },
     { "teks": "行くのに", "gambar": "", "benar": false },

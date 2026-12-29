@@ -1,6 +1,13 @@
 {
   "label": "Halte",
-  "pertanyaan": "バスを待つときは、みんなと一緒に列に（　　）。",
+  "situasi": {
+    "teks": "バスを待つときは、みんなと一緒に列に（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "並ばなければなりません", "gambar": "", "benar": true },
     { "teks": "並ばなくてもいいです", "gambar": "", "benar": false },

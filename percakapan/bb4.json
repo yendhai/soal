@@ -1,6 +1,13 @@
 {
   "label": "Natsu.夏",
-  "pertanyaan": "今年の夏休みに海へ（　　）、新しい水着を買いました。",
+  "situasi": {
+    "teks": "今年の夏休みに海へ（　　）、新しい水着を買いました。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "行くのに", "gambar": "", "benar": false },
     { "teks": "行くと", "gambar": "", "benar": false },

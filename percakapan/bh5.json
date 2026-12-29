@@ -1,6 +1,13 @@
 {
   "label": "Stasiun",
-  "pertanyaan": "駅のアナウンスによると、大雨で電車が十分（　　）。",
+  "situasi": {
+    "teks": "駅のアナウンスによると、大雨で電車が十分（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "遅れるそうです", "gambar": "", "benar": true },
     { "teks": "遅れそうです", "gambar": "", "benar": false },

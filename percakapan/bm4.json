@@ -1,6 +1,13 @@
 {
   "label": "Pabrik 2",
-  "pertanyaan": "みんなでいっしょにがんばったので、今日の仕事は五時まえにぜんぶ（　　）。",
+  "situasi": {
+    "teks": "みんなでいっしょにがんばったので、今日の仕事は五時まえにぜんぶ（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "終わっておきました", "gambar": "", "benar": false },
     { "teks": "終わってみました", "gambar": "", "benar": false },

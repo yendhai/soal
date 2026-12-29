@@ -1,6 +1,13 @@
 {
   "label": "Fuyu.冬",
-  "pertanyaan": "外はとても寒いから、かぜをひかないように温かいコートを着た（　　）。",
+  "situasi": {
+    "teks": "外はとても寒いから、かぜをひかないように温かいコートを着た（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "ことがありますよ", "gambar": "", "benar": false },
     { "teks": "つもりですよ", "gambar": "", "benar": false },

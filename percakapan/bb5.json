@@ -1,6 +1,13 @@
 {
   "label": "Natsu.夏",
-  "pertanyaan": "私はまだ一度も日本の花火大会を（　　）ことがありません。",
+  "situasi": {
+    "teks": "私はまだ一度も日本の花火大会を（　　）ことがありません。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "見た", "gambar": "", "benar": true },
     { "teks": "見る", "gambar": "", "benar": false },

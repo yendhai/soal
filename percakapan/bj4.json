@@ -1,6 +1,13 @@
 {
   "label": "Taman",
-  "pertanyaan": "この公園には、きれいな花がたくさん（　　）。",
+  "situasi": {
+    "teks": "この公園には、きれいな花がたくさん（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "植えてみます", "gambar": "", "benar": false },
     { "teks": "植えておきます", "gambar": "", "benar": false },

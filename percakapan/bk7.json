@@ -1,7 +1,13 @@
 {
   "label": "Sekolah",
-  "situasi": "学校の授業中におなかが痛くなりました。少し休みたいです。先生に何と言いますか。",
-  "pertanyaan": "何と言いますか。",
+  "situasi": {
+    "teks": "学校の授業中におなかが痛くなりました。少し休みたいです。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "先生に何と言いますか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "先生、おなかが痛いので、少し休まなくてもいいですか。", "gambar": "", "benar": false },
     { "teks": "先生、おなかが痛いので、少し休んでもいいですか。", "gambar": "", "benar": true },

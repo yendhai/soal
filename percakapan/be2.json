@@ -1,6 +1,13 @@
 {
   "label": "Gunung",
-  "pertanyaan": "天気がいい日に山の上へ（　　）、きれいな海が見えます。",
+  "situasi": {
+    "teks": "天気がいい日に山の上へ（　　）、きれいな海が見えます。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "登ると", "gambar": "", "benar": true },
     { "teks": "登るのに", "gambar": "", "benar": false },

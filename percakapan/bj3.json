@@ -1,6 +1,13 @@
 {
   "label": "Taman",
-  "pertanyaan": "毎朝、公園で音楽を（　　）ジョギングをしています。",
+  "situasi": {
+    "teks": "毎朝、公園で音楽を（　　）ジョギングをしています。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "聞きながら", "gambar": "", "benar": true },
     { "teks": "聞くまえに", "gambar": "", "benar": false },

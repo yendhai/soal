@@ -1,6 +1,13 @@
 {
   "label": "Perpustakaan",
-  "pertanyaan": "きのう図書館で借りた小説がおもしろくて、一晩でぜんぶ（　　）。",
+  "situasi": {
+    "teks": "きのう図書館で借りた小説がおもしろくて、一晩でぜんぶ（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "読んでおきました", "gambar": "", "benar": false },
     { "teks": "読んでありました", "gambar": "", "benar": false },

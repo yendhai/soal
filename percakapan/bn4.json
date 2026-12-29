@@ -1,6 +1,13 @@
 {
   "label": "Galeri seni",
-  "pertanyaan": "今日は強い雨が降っている（　　）、美術館の前には長い列ができています。",
+  "situasi": {
+    "teks": "今日は強い雨が降っている（　　）、美術館の前には長い列ができています。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "ので", "gambar": "", "benar": false },
     { "teks": "ために", "gambar": "", "benar": false },

@@ -1,6 +1,13 @@
 {
   "label": "Taman",
-  "pertanyaan": "休みの日は公園で犬と（　　）、ベンチで本を読んだりします。",
+  "situasi": {
+    "teks": "休みの日は公園で犬と（　　）、ベンチで本を読んだりします。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "散歩して", "gambar": "", "benar": false },
     { "teks": "散歩したり", "gambar": "", "benar": true },

@@ -1,6 +1,13 @@
 {
   "label": "Pabrik 1",
-  "pertanyaan": "機械を掃除する（　　）、必ず電源を切ってください。",
+  "situasi": {
+    "teks": "機械を掃除する（　　）、必ず電源を切ってください。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "まえに", "gambar": "", "benar": true },
     { "teks": "あとで", "gambar": "", "benar": false },

@@ -1,6 +1,13 @@
 {
   "label": "Stasiun",
-  "pertanyaan": "駅で切符を（　　）、ホームへ行きました。",
+  "situasi": {
+    "teks": "駅で切符を（　　）、ホームへ行きました。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "買うまえに", "gambar": "", "benar": false },
     { "teks": "買ってから", "gambar": "", "benar": true },

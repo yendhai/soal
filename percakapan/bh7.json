@@ -1,7 +1,13 @@
 {
   "label": "Stasiun",
-  "situasi": "大きい駅で道に迷ってしまいました。西口へ行きたいです。駅員に何と言いますか。",
-  "pertanyaan": "何と言いますか。",
+  "situasi": {
+    "teks": "大きい駅で道に迷ってしまいました。西口へ行きたいです。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "駅員に何と言いますか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "すみません、西口へ行ってもいいですか。", "gambar": "", "benar": false },
     { "teks": "すみません、西口へ行かないでください。", "gambar": "", "benar": false },

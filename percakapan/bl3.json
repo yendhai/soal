@@ -1,6 +1,13 @@
 {
   "label": "Pabrik 1",
-  "pertanyaan": "けがを（　　）、仕事中は必ず手袋をしてください。",
+  "situasi": {
+    "teks": "けがを（　　）、仕事中は必ず手袋をしてください。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "するように", "gambar": "", "benar": false },
     { "teks": "したので", "gambar": "", "benar": false },

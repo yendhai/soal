@@ -1,6 +1,13 @@
 {
   "label": "Taman",
-  "pertanyaan": "鳥の体に悪いので、この公園の鳥に食べ物を（　　）。",
+  "situasi": {
+    "teks": "鳥の体に悪いので、この公園の鳥に食べ物を（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "あげなくてもいいです", "gambar": "", "benar": false },
     { "teks": "あげてもいいです", "gambar": "", "benar": false },

@@ -1,6 +1,13 @@
 {
   "label": "Fuyu.冬",
-  "pertanyaan": "さっきまで雪が降っていましたが、今（　　）。",
+  "situasi": {
+    "teks": "さっきまで雪が降っていましたが、今（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "やむつもりです", "gambar": "", "benar": false },
     { "teks": "やむことがあります", "gambar": "", "benar": false },

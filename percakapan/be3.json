@@ -1,6 +1,13 @@
 {
   "label": "Gunung",
-  "pertanyaan": "あした山へ登るので、今のうちに地図や水を（　　）。",
+  "situasi": {
+    "teks": "あした山へ登るので、今のうちに地図や水を（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "用意してしまいます", "gambar": "", "benar": false },
     { "teks": "用意してみます", "gambar": "", "benar": false },

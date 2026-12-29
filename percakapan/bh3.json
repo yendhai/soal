@@ -1,6 +1,13 @@
 {
   "label": "Stasiun",
-  "pertanyaan": "この駅は案内がたくさんあって、道がとても（　　）。",
+  "situasi": {
+    "teks": "この駅は案内がたくさんあって、道がとても（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "分かりにくいです", "gambar": "", "benar": false },
     { "teks": "分かりたいです", "gambar": "", "benar": false },

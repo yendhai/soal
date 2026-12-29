@@ -1,6 +1,13 @@
 {
   "label": "Stasiun",
-  "pertanyaan": "駅のホームは危ないですから、絶対に（　　）。",
+  "situasi": {
+    "teks": "駅のホームは危ないですから、絶対に（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "走らなくてもいいです", "gambar": "", "benar": false },
     { "teks": "走ってはいけません", "gambar": "", "benar": true },

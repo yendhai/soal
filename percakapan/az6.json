@@ -1,6 +1,13 @@
 {
   "label": "Aki.秋",
-  "pertanyaan": "秋の休日は、本を（　　）、散歩をしたりして過ごします。",
+  "situasi": {
+    "teks": "秋の休日は、本を（　　）、散歩をしたりして過ごします。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "読んで", "gambar": "", "benar": false },
     { "teks": "読んだり", "gambar": "", "benar": true },

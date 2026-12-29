@@ -1,6 +1,13 @@
 {
   "label": "Perpustakaan",
-  "pertanyaan": "図書館で借りた本は、来週の日曜日（　　）返さなければなりません。",
+  "situasi": {
+    "teks": "図書館で借りた本は、来週の日曜日（　　）返さなければなりません。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "までに", "gambar": "", "benar": true },
     { "teks": "まで", "gambar": "", "benar": false },

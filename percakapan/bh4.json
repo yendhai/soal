@@ -1,6 +1,13 @@
 {
   "label": "Stasiun",
-  "pertanyaan": "朝はみんな会社へ行く時間（　　）、駅がとてもこんでいます。",
+  "situasi": {
+    "teks": "朝はみんな会社へ行く時間（　　）、駅がとてもこんでいます。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "なのに", "gambar": "", "benar": false },
     { "teks": "だけど", "gambar": "", "benar": false },

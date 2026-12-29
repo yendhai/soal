@@ -1,6 +1,13 @@
 {
   "label": "Barang kelupaan",
-  "pertanyaan": "駅の近くで、大事な財布を（　　）。",
+  "situasi": {
+    "teks": "駅の近くで、大事な財布を（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "落としておきました", "gambar": "", "benar": false },
     { "teks": "落としてしまいました", "gambar": "", "benar": true },

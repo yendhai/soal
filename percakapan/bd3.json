@@ -1,6 +1,13 @@
 {
   "label": "Barang kelupaan",
-  "pertanyaan": "部屋の中をぜんぶ探した（　　）、車の鍵が見つかりません。",
+  "situasi": {
+    "teks": "部屋の中をぜんぶ探した（　　）、車の鍵が見つかりません。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "ので", "gambar": "", "benar": false },
     { "teks": "ために", "gambar": "", "benar": false },

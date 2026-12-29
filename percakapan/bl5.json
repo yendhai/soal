@@ -1,6 +1,13 @@
 {
   "label": "Pabrik 1",
-  "pertanyaan": "あしたの朝すぐ使えるように、道具を元の場所に（　　）。",
+  "situasi": {
+    "teks": "あしたの朝すぐ使えるように、道具を元の場所に（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "片づけておきます", "gambar": "", "benar": true },
     { "teks": "片づけてみます", "gambar": "", "benar": false },

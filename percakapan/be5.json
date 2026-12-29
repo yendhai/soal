@@ -1,6 +1,13 @@
 {
   "label": "Gunung",
-  "pertanyaan": "山登りは少し（　　）、山の上の景色を見ると元気になります。",
+  "situasi": {
+    "teks": "山登りは少し（　　）、山の上の景色を見ると元気になります。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "疲れるので", "gambar": "", "benar": false },
     { "teks": "疲れるために", "gambar": "", "benar": false },

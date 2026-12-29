@@ -1,6 +1,13 @@
 {
   "label": "Pabrik 2",
-  "pertanyaan": "新しい機械はとても便利で、仕事が前より（　　）。",
+  "situasi": {
+    "teks": "新しい機械はとても便利で、仕事が前より（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "しにくくなりました", "gambar": "", "benar": false },
     { "teks": "しやすくなりました", "gambar": "", "benar": true },

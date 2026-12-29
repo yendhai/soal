@@ -1,6 +1,13 @@
 {
   "label": "Taman",
-  "pertanyaan": "この公園は広い（　　）、緑も多いので、よく散歩に来ます。",
+  "situasi": {
+    "teks": "この公園は広い（　　）、緑も多いので、よく散歩に来ます。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "のに", "gambar": "", "benar": false },
     { "teks": "し", "gambar": "", "benar": true },

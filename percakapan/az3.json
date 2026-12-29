@@ -1,6 +1,13 @@
 {
   "label": "Aki.秋",
-  "pertanyaan": "山の紅葉を見に行きましたが、思ったより寒かったです。厚いコートを着て（　　）。",
+  "situasi": {
+    "teks": "山の紅葉を見に行きましたが、思ったより寒かったです。厚いコートを着て（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "いかなければよかったです", "gambar": "", "benar": false },
     { "teks": "いってもいいです", "gambar": "", "benar": false },

@@ -1,6 +1,13 @@
 {
   "label": "Natsu.夏",
-  "pertanyaan": "今年の夏は（　　）、昼間は外を歩けません。",
+  "situasi": {
+    "teks": "今年の夏は（　　）、昼間は外を歩けません。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "暑すぎて", "gambar": "", "benar": true },
     { "teks": "暑くなくて", "gambar": "", "benar": false },

@@ -1,6 +1,13 @@
 {
   "label": "Pabrik 1",
-  "pertanyaan": "機械の調子が悪く（　　）、すぐに先輩に知らせてください。",
+  "situasi": {
+    "teks": "機械の調子が悪く（　　）、すぐに先輩に知らせてください。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "なるのに", "gambar": "", "benar": false },
     { "teks": "なったら", "gambar": "", "benar": true },

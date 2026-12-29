@@ -1,6 +1,13 @@
 {
   "label": "Pabrik 1",
-  "pertanyaan": "この赤いボタンを（　　）、機械がすぐに止まります。",
+  "situasi": {
+    "teks": "この赤いボタンを（　　）、機械がすぐに止まります。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "押すのに", "gambar": "", "benar": false },
     { "teks": "押すまえに", "gambar": "", "benar": false },

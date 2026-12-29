@@ -1,6 +1,13 @@
 {
   "label": "Halte",
-  "pertanyaan": "道がとてもこんでいますね。バスは少し（　　）。",
+  "situasi": {
+    "teks": "道がとてもこんでいますね。バスは少し（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "遅れたそうです", "gambar": "", "benar": false },
     { "teks": "遅れすぎました", "gambar": "", "benar": false },

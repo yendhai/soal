@@ -1,6 +1,13 @@
 {
   "label": "Halte",
-  "pertanyaan": "あっ、駅行きのバスは今（　　）。次のバスを待ちましょう。",
+  "situasi": {
+    "teks": "あっ、駅行きのバスは今（　　）。次のバスを待ちましょう。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "出るつもりです", "gambar": "", "benar": false },
     { "teks": "出たばかりです", "gambar": "", "benar": true },

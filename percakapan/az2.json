@@ -1,6 +1,13 @@
 {
   "label": "Aki.秋",
-  "pertanyaan": "秋は涼しい（　　）、おいしい食べ物も多いので、一番好きな季節です。",
+  "situasi": {
+    "teks": "秋は涼しい（　　）、おいしい食べ物も多いので、一番好きな季節です。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "し", "gambar": "", "benar": true },
     { "teks": "のに", "gambar": "", "benar": false },

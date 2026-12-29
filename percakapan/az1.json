@@ -1,6 +1,13 @@
 {
   "label": "Aki.秋",
-  "pertanyaan": "十月になって、毎日だんだん涼しくなって（　　）。",
+  "situasi": {
+    "teks": "十月になって、毎日だんだん涼しくなって（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "おきました", "gambar": "", "benar": false },
     { "teks": "きました", "gambar": "", "benar": true },

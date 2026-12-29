@@ -1,6 +1,13 @@
 {
   "label": "Fuyu.冬",
-  "pertanyaan": "今日は雪が降ってとても寒いので、厚いセーターを（　　）。",
+  "situasi": {
+    "teks": "今日は雪が降ってとても寒いので、厚いセーターを（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "着なくてもいいです", "gambar": "", "benar": false },
     { "teks": "着てはいけません", "gambar": "", "benar": false },

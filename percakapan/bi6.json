@@ -1,7 +1,13 @@
 {
   "label": "Perpustakaan",
-  "situasi": "図書館で調べものをしています。この本の地図のページをコピーしたいです。図書館の人に何と言いますか。",
-  "pertanyaan": "何と言いますか。",
+  "situasi": {
+    "teks": "図書館で調べものをしています。この本の地図のページをコピーしたいです。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "図書館の人に何と言いますか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "すみません、この本をコピーしてもいいですか。", "gambar": "", "benar": true },
     { "teks": "すみません、この本をコピーしなくてもいいですか。", "gambar": "", "benar": false },

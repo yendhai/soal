@@ -1,6 +1,13 @@
 {
   "label": "Barang kelupaan",
-  "pertanyaan": "電車に荷物を忘れてしまいました。降りるまえに、もっとよく（　　）。",
+  "situasi": {
+    "teks": "電車に荷物を忘れてしまいました。降りるまえに、もっとよく（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "見なければよかったです", "gambar": "", "benar": false },
     { "teks": "見てもいいです", "gambar": "", "benar": false },

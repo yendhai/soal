@@ -1,6 +1,13 @@
 {
   "label": "Haru.春",
-  "pertanyaan": "暖かくなって、公園の桜が少しずつ（　　）。",
+  "situasi": {
+    "teks": "暖かくなって、公園の桜が少しずつ（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "咲き終わりました", "gambar": "", "benar": false },
     { "teks": "咲きすぎました", "gambar": "", "benar": false },

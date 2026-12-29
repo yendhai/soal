@@ -1,6 +1,13 @@
 {
   "label": "Gunung",
-  "pertanyaan": "この靴はとても軽くて、山道でも（　　）。",
+  "situasi": {
+    "teks": "この靴はとても軽くて、山道でも（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "歩きにくいです", "gambar": "", "benar": false },
     { "teks": "歩きすぎます", "gambar": "", "benar": false },

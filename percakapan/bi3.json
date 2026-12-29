@@ -1,6 +1,13 @@
 {
   "label": "Perpustakaan",
-  "pertanyaan": "この図書館では、一人五冊まで本を（　　）。",
+  "situasi": {
+    "teks": "この図書館では、一人五冊まで本を（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "借りるつもりです", "gambar": "", "benar": false },
     { "teks": "借りることができます", "gambar": "", "benar": true },

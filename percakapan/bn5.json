@@ -1,6 +1,13 @@
 {
   "label": "Galeri seni",
-  "pertanyaan": "友達の話によると、駅の近くの新しい美術館はとても（　　）。",
+  "situasi": {
+    "teks": "友達の話によると、駅の近くの新しい美術館はとても（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "おもしろいそうです", "gambar": "", "benar": true },
     { "teks": "おもしろそうです", "gambar": "", "benar": false },

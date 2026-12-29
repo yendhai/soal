@@ -1,6 +1,13 @@
 {
   "label": "Natsu.夏",
-  "pertanyaan": "夏はすごくあついので、体に気をつけて水をたくさん飲む（　　）。",
+  "situasi": {
+    "teks": "夏はすごくあついので、体に気をつけて水をたくさん飲む（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "ようにしました", "gambar": "", "benar": false },
     { "teks": "ようにしてください", "gambar": "", "benar": true },

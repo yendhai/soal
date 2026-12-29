@@ -1,7 +1,13 @@
 {
   "label": "Bandara",
-  "situasi": "空港のカウンターでチェックインしています。飛行機の窓側の席に座りたいです。係の人に何と言いますか。",
-  "pertanyaan": "何と言いますか。",
+  "situasi": {
+    "teks": "空港のカウンターでチェックインしています。飛行機の窓側の席に座りたいです。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "係の人に何と言いますか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "すみません、窓側の席をお願いします。", "gambar": "", "benar": true },
     { "teks": "すみません、窓側の席にお座りください。", "gambar": "", "benar": false },

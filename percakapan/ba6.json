@@ -1,6 +1,13 @@
 {
   "label": "Haru.春",
-  "pertanyaan": "日本に来て一年たちました。今年の春は、日本語が前より上手に（　　）。",
+  "situasi": {
+    "teks": "日本に来て一年たちました。今年の春は、日本語が前より上手に（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "話すことにしました", "gambar": "", "benar": false },
     { "teks": "話さなければなりません", "gambar": "", "benar": false },

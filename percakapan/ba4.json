@@ -1,6 +1,13 @@
 {
   "label": "Haru.春",
-  "pertanyaan": "明日はお花見なので、今日の夜のうちにお弁当を作って（　　）。",
+  "situasi": {
+    "teks": "明日はお花見なので、今日の夜のうちにお弁当を作って（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "みます", "gambar": "", "benar": false },
     { "teks": "おきます", "gambar": "", "benar": true },

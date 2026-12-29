@@ -1,6 +1,13 @@
 {
   "label": "Stasiun",
-  "pertanyaan": "この電車は新宿へ行きませんから、次の駅で（　　）。",
+  "situasi": {
+    "teks": "この電車は新宿へ行きませんから、次の駅で（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "乗り換えなければなりません", "gambar": "", "benar": true },
     { "teks": "乗り換えなくてもいいです", "gambar": "", "benar": false },

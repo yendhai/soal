@@ -1,6 +1,13 @@
 {
   "label": "Bandara",
-  "pertanyaan": "おみやげをたくさん買ったので、スーツケースが（　　）、一人では持てません。",
+  "situasi": {
+    "teks": "おみやげをたくさん買ったので、スーツケースが（　　）、一人では持てません。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "重くなくて", "gambar": "", "benar": false },
     { "teks": "重くても", "gambar": "", "benar": false },

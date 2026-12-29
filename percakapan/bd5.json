@@ -1,6 +1,13 @@
 {
   "label": "Barang kelupaan",
-  "pertanyaan": "パスポートを（　　）、かばんの中のポケットに入れました。",
+  "situasi": {
+    "teks": "パスポートを（　　）、かばんの中のポケットに入れました。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "なくさないように", "gambar": "", "benar": true },
     { "teks": "なくすように", "gambar": "", "benar": false },

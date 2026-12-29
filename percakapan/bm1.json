@@ -1,6 +1,13 @@
 {
   "label": "Pabrik 2",
-  "pertanyaan": "この箱の上に、商品の数が（　　）。",
+  "situasi": {
+    "teks": "この箱の上に、商品の数が（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "書いておきます", "gambar": "", "benar": false },
     { "teks": "書いてみます", "gambar": "", "benar": false },

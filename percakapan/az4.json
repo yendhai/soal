@@ -1,6 +1,13 @@
 {
   "label": "Aki.秋",
-  "pertanyaan": "天気予報によると、明日は秋らしいいい天気に（　　）。",
+  "situasi": {
+    "teks": "天気予報によると、明日は秋らしいいい天気に（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "なりそうです", "gambar": "", "benar": false },
     { "teks": "なったそうです", "gambar": "", "benar": false },

@@ -1,7 +1,13 @@
 {
   "label": "Gunung",
-  "situasi": "友達と一緒に山を登っています。少し疲れたので、ここで少し休みたいです。友達に何と言いますか。",
-  "pertanyaan": "何と言いますか。",
+  "situasi": {
+    "teks": "友達と一緒に山を登っています。少し疲れたので、ここで少し休みたいです。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "友達に何と言いますか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "ちょっと疲れたから、ここで少し休まない？", "gambar": "", "benar": true },
     { "teks": "ちょっと疲れたから、ここで少し休まないで。", "gambar": "", "benar": false },

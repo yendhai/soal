@@ -1,6 +1,13 @@
 {
   "label": "Haru.春",
-  "pertanyaan": "春に（　　）、あちこちで桜の花が咲きます。",
+  "situasi": {
+    "teks": "春に（　　）、あちこちで桜の花が咲きます。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "なると", "gambar": "", "benar": true },
     { "teks": "なるまえに", "gambar": "", "benar": false },

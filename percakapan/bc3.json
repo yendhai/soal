@@ -1,6 +1,13 @@
 {
   "label": "Fuyu.冬",
-  "pertanyaan": "部屋でヒーターをつけている（　　）、まだ少し寒いです。",
+  "situasi": {
+    "teks": "部屋でヒーターをつけている（　　）、まだ少し寒いです。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "ので", "gambar": "", "benar": false },
     { "teks": "のに", "gambar": "", "benar": true },

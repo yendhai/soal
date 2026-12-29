@@ -1,6 +1,13 @@
 {
   "label": "Sekolah",
-  "pertanyaan": "この宿題は、今週の金曜日（　　）先生に出してください。",
+  "situasi": {
+    "teks": "この宿題は、今週の金曜日（　　）先生に出してください。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "まで", "gambar": "", "benar": false },
     { "teks": "から", "gambar": "", "benar": false },

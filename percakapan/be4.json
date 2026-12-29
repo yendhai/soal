@@ -1,6 +1,13 @@
 {
   "label": "Gunung",
-  "pertanyaan": "山の上は、天気が急に（　　）ことがありますから、レインコートを持って行ってください。",
+  "situasi": {
+    "teks": "山の上は、天気が急に（　　）ことがありますから、レインコートを持って行ってください。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "変わって", "gambar": "", "benar": false },
     { "teks": "変わる", "gambar": "", "benar": true },

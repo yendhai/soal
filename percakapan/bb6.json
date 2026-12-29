@@ -1,6 +1,13 @@
 {
   "label": "Natsu.夏",
-  "pertanyaan": "冷蔵庫に冷たいスイカが（　　）。みんなで食べましょう。",
+  "situasi": {
+    "teks": "冷蔵庫に冷たいスイカが（　　）。みんなで食べましょう。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "入れてみます", "gambar": "", "benar": false },
     { "teks": "入れてあります", "gambar": "", "benar": true },

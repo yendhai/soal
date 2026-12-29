@@ -1,6 +1,13 @@
 {
   "label": "Perpustakaan",
-  "pertanyaan": "ここは図書館ですから、大きい声で（　　）。",
+  "situasi": {
+    "teks": "ここは図書館ですから、大きい声で（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "話してください", "gambar": "", "benar": false },
     { "teks": "話してもいいです", "gambar": "", "benar": false },

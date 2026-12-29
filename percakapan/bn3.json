@@ -1,6 +1,13 @@
 {
   "label": "Galeri seni",
-  "pertanyaan": "学生証を見せれば、安く美術館に（　　）。",
+  "situasi": {
+    "teks": "学生証を見せれば、安く美術館に（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "入るつもりです", "gambar": "", "benar": false },
     { "teks": "入ったことがあります", "gambar": "", "benar": false },

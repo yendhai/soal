@@ -1,6 +1,13 @@
 {
   "label": "Natsu.夏",
-  "pertanyaan": "日本の夏祭りで、初めて浴衣を着て（　　）。",
+  "situasi": {
+    "teks": "日本の夏祭りで、初めて浴衣を着て（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "ありました", "gambar": "", "benar": false },
     { "teks": "おきました", "gambar": "", "benar": false },

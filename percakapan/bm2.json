@@ -1,6 +1,13 @@
 {
   "label": "Pabrik 2",
-  "pertanyaan": "ミスをしないように、荷物を送るまえにもう一度数を（　　）。",
+  "situasi": {
+    "teks": "ミスをしないように、荷物を送るまえにもう一度数を（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "確認しなければなりません", "gambar": "", "benar": true },
     { "teks": "確認しなくてもいいです", "gambar": "", "benar": false },

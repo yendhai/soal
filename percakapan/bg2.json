@@ -1,6 +1,13 @@
 {
   "label": "Bandara",
-  "pertanyaan": "飛行機の中に危ないものを（　　）。",
+  "situasi": {
+    "teks": "飛行機の中に危ないものを（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "持って入らなくてもいいです", "gambar": "", "benar": false },
     { "teks": "持って入ってもいいです", "gambar": "", "benar": false },

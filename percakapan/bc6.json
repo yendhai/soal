@@ -1,6 +1,13 @@
 {
   "label": "Fuyu.冬",
-  "pertanyaan": "空に暗い雲がたくさん出ています。今夜は雪が（　　）。",
+  "situasi": {
+    "teks": "空に暗い雲がたくさん出ています。今夜は雪が（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "降りそうです", "gambar": "", "benar": true },
     { "teks": "降ったそうです", "gambar": "", "benar": false },

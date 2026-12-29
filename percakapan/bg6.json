@@ -1,6 +1,13 @@
 {
   "label": "Bandara",
-  "pertanyaan": "空港で道に迷いましたが、スタッフにゲートまで（　　）。",
+  "situasi": {
+    "teks": "空港で道に迷いましたが、スタッフにゲートまで（　　）。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "案内してあげました", "gambar": "", "benar": false },
     { "teks": "案内してくれました", "gambar": "", "benar": false },

@@ -1,6 +1,13 @@
 {
   "label": "Haru.春",
-  "pertanyaan": "春は風が（　　）、ピクニックのときは帽子が飛ばないように気をつけてください。",
+  "situasi": {
+    "teks": "春は風が（　　）、ピクニックのときは帽子が飛ばないように気をつけてください。",
+    "gambar": ""
+  },
+  "pertanyaan": {
+    "teks": "（　　）に入る言葉はどれですか。",
+    "gambar": ""
+  },
   "pilihan": [
     { "teks": "強いのに", "gambar": "", "benar": false },
     { "teks": "強くても", "gambar": "", "benar": false },
