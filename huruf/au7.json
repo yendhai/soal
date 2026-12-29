@@ -5,9 +5,9 @@
   },
   "pilihan": [
     {"teks": "閉まります", "benar": true},
+    {"teks": "閉めます", "benar": false},
     {"teks": "開きます", "benar": false},
-    {"teks": "入ります", "benar": false},
-    {"teks": "出ます", "benar": false}
+    {"teks": "開けます", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>この銀行は午後3時に 【 】 。</jp>\nArtinya: \"Bank ini [ ] pada pukul 3 sore.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>閉まります</jp>: Dibaca <jp>しまります</jp>, artinya tutup. Umumnya loket bank di Jepang tutup pada pukul 3 sore (<jp>午後3時</jp>). Kanji <jp>閉</jp> (onyomi: <jp>ヘイ</jp> / kunyomi: <jp>し.まる</jp>, artinya menutup, contoh: <jp>閉店</jp> / tutup toko).\n\nJawaban lain (sama-sama kata kerja aktivitas dan operasional):\n• <jp>開きます</jp>: Dibaca <jp>あきます</jp> atau <jp>ひらきます</jp> (kanji <jp>開</jp>, artinya buka). Kurang tepat untuk jadwal jam 3 sore bank.\n• <jp>入ります</jp>: Dibaca <jp>はいります</jp> (kanji <jp>入</jp>, artinya masuk). Salah karena subjek kalimatnya adalah bank (<jp>銀行は</jp>), bukan orang.\n• <jp>出ます</jp>: Dibaca <jp>でます</jp> (kanji <jp>出</jp>, artinya keluar). Salah karena tidak menyatakan tutupnya operasional bank."
+  "penjelasan": "Kalimat soal:\n<jp>この銀行は午後3時に 【 】 。</jp>\nArtinya: \"Bank ini [ ] pada pukul 3 sore.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>閉まります</jp>: Dibaca <jp>しまります</jp>, artinya tutup (kata kerja intransitif). Cocok dengan partikel <jp>は</jp> pada <jp>この銀行は</jp>, dan umumnya loket bank di Jepang tutup pada pukul 3 sore (<jp>午後3時</jp>). Kanji <jp>閉</jp> (onyomi: <jp>ヘイ</jp> / kunyomi: <jp>し(まる)</jp>, <jp>し(める)</jp>, artinya tutup/menutup).\n\nJawaban lain (jebakan kanji <jp>閉</jp> dan <jp>開</jp> serta bentuk transitif/intransitif):\n• <jp>閉めます</jp>: Dibaca <jp>しめます</jp>, artinya menutup (kata kerja transitif). Salah karena kata kerja transitif memerlukan objek dengan partikel <jp>を</jp>, bukan <jp>この銀行は</jp>.\n• <jp>開きます</jp>: Dibaca <jp>あきます</jp> atau <jp>ひらきます</jp>, artinya buka (kata kerja intransitif). Kanji <jp>開</jp> (onyomi: <jp>カイ</jp> / kunyomi: <jp>あ(く)</jp>, <jp>あ(ける)</jp>, artinya buka/membuka). Salah karena operasional loket bank tutup pukul 3 sore, bukan buka.\n• <jp>開けます</jp>: Dibaca <jp>あけます</jp>, artinya membuka (kata kerja transitif). Salah baik dari segi tata bahasa (butuh partikel <jp>を</jp>) maupun konteks jam tutup bank."
 }
