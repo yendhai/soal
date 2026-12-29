@@ -6,8 +6,8 @@
   "pilihan": [
     {"teks": "あんぜん", "benar": true},
     {"teks": "あんしん", "benar": false},
-    {"teks": "べんり", "benar": false},
-    {"teks": "しんせつ", "benar": false}
+    {"teks": "あんてい", "benar": false},
+    {"teks": "あんせい", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>船に乗るときは、 【安全】 に気をつけてください。</jp>\nArtinya: \"Saat naik kapal, harap berhati-hati demi keselamatan.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>あんぜん</jp>: Merupakan cara baca onyomi untuk <jp>安全</jp> yang artinya aman atau keselamatan. Kanji <jp>安</jp> (onyomi: <jp>アン</jp>, artinya aman/tenang) dan <jp>全</jp> (onyomi: <jp>ゼン</jp>, artinya seluruh/utuh, contoh: <jp>安全第一</jp> / utamakan keselamatan).\n\nJawaban lain (sama-sama kata sifat-na N4):\n• <jp>あんしん</jp>: Berarti lega atau tenang, ditulis <jp>安心</jp>. Pengecoh kuat karena sama-sama berawalan <jp>安</jp>, namun kanji keduanya <jp>心</jp>, bukan <jp>全</jp>.\n• <jp>べんり</jp>: Berarti praktis, ditulis <jp>便利</jp>. Salah karena berbeda kanji dan arti.\n• <jp>しんせつ</jp>: Berarti ramah, ditulis <jp>親切</jp>. Salah karena bukan cara baca <jp>安全</jp>."
+  "penjelasan": "Kalimat soal:\n<jp>船に乗るときは、 【安全】 に気をつけてください。</jp>\nArtinya: \"Saat naik kapal, harap berhati-hati demi keselamatan.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>あんぜん</jp> (<jp>安全</jp>): Artinya aman atau keselamatan. Merupakan cara baca onyomi dari kanji <jp>安</jp> (onyomi: <jp>アン</jp> / kunyomi: <jp>やす(い)</jp>, artinya aman/tenang/murah) dan <jp>全</jp> (onyomi: <jp>ゼン</jp> / kunyomi: <jp>まった(く)</jp>, artinya seluruh/utuh).\n\nJawaban lain (sama-sama diawali <jp>あん</jp> dari kanji <jp>安</jp> di kiri):\n• <jp>あんしん</jp> (<jp>安心</jp>): Artinya lega atau tenang. Kanji <jp>安</jp> (aman/tenang) dan <jp>心</jp> (onyomi: <jp>シン</jp> / kunyomi: <jp>こころ</jp>, artinya hati). Salah karena berbeda kanji kedua.\n• <jp>あんてい</jp> (<jp>安定</jp>): Artinya stabil atau kestabilan. Kanji <jp>安</jp> (aman/tenang) dan <jp>定</jp> (onyomi: <jp>テイ</jp>, <jp>ジョウ</jp> / kunyomi: <jp>さだ(める)</jp>, artinya tetap/menentukan). Salah karena bukan cara baca <jp>安全</jp>.\n• <jp>あんせい</jp> (<jp>安静</jp>): Artinya istirahat dengan tenang (biasanya saat sakit). Kanji <jp>安</jp> (aman/tenang) dan <jp>静</jp> (onyomi: <jp>セイ</jp>, <jp>ジョウ</jp> / kunyomi: <jp>しず(か)</jp>, artinya tenang/hening). Salah karena berbeda kanji kedua dan arti."
 }
