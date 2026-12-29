@@ -4,9 +4,9 @@
   "pertanyaan": { "teks": "冬になると、このみずうみは 【こおる】 ので、その上でさかなをつります。\n【こおる】 を漢字で書くと、どれですか。" },
   "pilihan": [
     { "teks": "凍る", "benar": true },
-    { "teks": "降る", "benar": false },
-    { "teks": "乗る", "benar": false },
-    { "teks": "切る", "benar": false }
+    { "teks": "凝る", "benar": false },
+    { "teks": "練る", "benar": false },
+    { "teks": "減る", "benar": false }
   ],
-  "penjelasan": "Kalimat soal:\n<jp>冬になると、このみずうみは 【こおる】 ので、その上でさかなをつります。</jp>\nArtinya: \"Saat musim dingin tiba, danau ini membeku, sehingga (orang) memancing ikan di atasnya.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>凍る</jp>: Dibaca <jp>こおる</jp>, artinya membeku, sesuai dengan gambar pria yang memancing melalui lubang es di danau beku. Kanji <jp>凍</jp> (onyomi: <jp>トウ</jp> / kunyomi: <jp>こお.る</jp>, artinya membeku, contoh: <jp>冷凍</jp> / pembekuan).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜る</jp>):\n• <jp>降る</jp>: Dibaca <jp>ふる</jp> (kanji <jp>降</jp>, onyomi: <jp>コウ</jp> / kunyomi: <jp>ふ.る</jp>, artinya turun untuk hujan atau salju). Salah karena tidak berarti membeku.\n• <jp>乗る</jp>: Dibaca <jp>のる</jp> (kanji <jp>乗</jp>, onyomi: <jp>ジョウ</jp> / kunyomi: <jp>の.る</jp>, artinya naik kendaraan). Salah karena berbeda kanji dan arti.\n• <jp>切る</jp>: Dibaca <jp>きる</jp> (kanji <jp>切</jp>, onyomi: <jp>セツ</jp> / kunyomi: <jp>き.る</jp>, artinya memotong). Salah karena maknanya berbeda."
+  "penjelasan": "Kalimat soal:\n<jp>冬になると、このみずうみは 【こおる】 ので、その上でさかなをつります。</jp>\nArtinya: \"Saat musim dingin tiba, danau ini membeku, sehingga (orang) memancing ikan di atasnya.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>凍る</jp>: Dibaca <jp>こおる</jp>, artinya membeku, sesuai dengan gambar pria yang memancing melalui lubang es di danau beku. Kanji <jp>凍</jp> (onyomi: <jp>トウ</jp> / kunyomi: <jp>こお(る)</jp>, artinya membeku, contoh: <jp>冷凍</jp> / pembekuan).\n\nJawaban lain (kata kerja valid berakhiran <jp>る</jp> dengan bentuk kanji mirip):\n• <jp>凝る</jp>: Dibaca <jp>こる</jp>, artinya menjadi kaku/tegang (misalnya bahu) atau sangat tekun. Kanji <jp>凝</jp> (onyomi: <jp>ギョウ</jp> / kunyomi: <jp>こ(る)</jp>, artinya mengental/kaku/tekun). Sama-sama memakai radikal es <jp>冫</jp> di kiri, namun bukan <jp>こおる</jp>.\n• <jp>練る</jp>: Dibaca <jp>ねる</jp>, artinya menguleni atau mematangkan rencana. Kanji <jp>練</jp> (onyomi: <jp>レン</jp> / kunyomi: <jp>ね(る)</jp>, artinya melatih/menguleni). Bagian kanannya (<jp>柬</jp>) terlihat sangat mirip dengan komponen <jp>東</jp> pada <jp>凍</jp>.\n• <jp>減る</jp>: Dibaca <jp>へる</jp>, artinya berkurang. Kanji <jp>減</jp> (onyomi: <jp>ゲン</jp> / kunyomi: <jp>へ(る)</jp>, artinya berkurang). Radikal air <jp>氵</jp> di kirinya mirip dengan radikal es <jp>冫</jp> pada <jp>凍</jp>, tetapi berbeda kanji dan arti."
 }
