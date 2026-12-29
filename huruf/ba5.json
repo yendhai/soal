@@ -5,9 +5,9 @@
   },
   "pilihan": [
     {"teks": "逃げます", "benar": true},
-    {"teks": "上げます", "benar": false},
-    {"teks": "下げます", "benar": false},
-    {"teks": "投げます", "benar": false}
+    {"teks": "遂げます", "benar": false},
+    {"teks": "曲げます", "benar": false},
+    {"teks": "告げます", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>つなみが来るので、高いところへ 【にげます】 。</jp>\nArtinya: \"Karena tsunami akan datang, (kita) mengungsi/melarikan diri ke tempat yang tinggi.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>逃げます</jp>: Dibaca <jp>にげます</jp>, artinya melarikan diri atau menyelamatkan diri. Kanji <jp>逃</jp> (onyomi: <jp>トウ</jp> / kunyomi: <jp>に.げる</jp>, artinya melarikan diri, contoh: <jp>逃走</jp> / pelarian).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜げます</jp>):\n• <jp>上げます</jp>: Dibaca <jp>あげます</jp> (kanji <jp>上</jp>, artinya menaikkan atau memberi). Salah karena bukan <jp>にげます</jp>.\n• <jp>下げます</jp>: Dibaca <jp>さげます</jp> (kanji <jp>下</jp>, artinya menurunkan). Salah karena berbeda arti.\n• <jp>投げます</jp>: Dibaca <jp>なげます</jp> (kanji <jp>投</jp>, artinya melempar). Salah karena tidak berarti melarikan diri."
+  "penjelasan": "Kalimat soal:\n<jp>つなみが来るので、高いところへ 【にげます】 。</jp>\nArtinya: \"Karena tsunami akan datang, (kita) mengungsi/melarikan diri ke tempat yang tinggi.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>逃げます</jp>: Dibaca <jp>にげます</jp>, artinya melarikan diri atau menyelamatkan diri. Kanji <jp>逃</jp> (onyomi: <jp>トウ</jp> / kunyomi: <jp>に(げる)</jp>, artinya melarikan diri).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>げます</jp>):\n• <jp>遂げます</jp>: Dibaca <jp>とげます</jp>, artinya mencapai atau menyelesaikan. Kanji <jp>遂</jp> (onyomi: <jp>スイ</jp> / kunyomi: <jp>と(げる)</jp>, artinya menyelesaikan/mencapai). Salah meskipun bentuk radikalnya mirip dengan <jp>逃</jp>.\n• <jp>曲げます</jp>: Dibaca <jp>まげます</jp>, artinya membengkokkan atau menekuk. Kanji <jp>曲</jp> (onyomi: <jp>キョク</jp> / kunyomi: <jp>ま(げる)</jp>, artinya melengkung/lagu). Salah karena bukan <jp>にげます</jp>.\n• <jp>告げます</jp>: Dibaca <jp>つげます</jp>, artinya memberitahu atau mengumumkan. Kanji <jp>告</jp> (onyomi: <jp>コク</jp> / kunyomi: <jp>つ(げる)</jp>, artinya memberitahu). Salah karena berbeda cara baca dan arti."
 }
