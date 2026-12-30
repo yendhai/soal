@@ -5,9 +5,9 @@
   },
   "pilihan": [
     {"teks": "確認", "benar": true},
-    {"teks": "確人", "benar": false},
-    {"teks": "各認", "benar": false},
-    {"teks": "角認", "benar": false}
+    {"teks": "確信", "benar": false},
+    {"teks": "確定", "benar": false},
+    {"teks": "確実", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>仕事がおわったあと、かならず 【かくにん】 してください。</jp>\nArtinya: \"Setelah pekerjaan selesai, pastikan untuk melakukan pengecekan (konfirmasi).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>確認</jp>: Dibaca <jp>かくにん</jp>, artinya konfirmasi atau pengecekan ulang. Kanji <jp>確</jp> (onyomi: <jp>カク</jp>, artinya pasti/tegas) dan <jp>認</jp> (onyomi: <jp>ニン</jp>, artinya mengakui/memastikan, contoh: <jp>安全確認</jp> / pengecekan keselamatan).\n\nJawaban lain (jebakan bunyi homofon <jp>カク</jp> dan <jp>ニン</jp>):\n• <jp>確人</jp>: Bukan kosakata yang valid. Terdiri dari <jp>確</jp> (pasti) dan <jp>人</jp> (orang, dibaca <jp>ニン</jp>).\n• <jp>各認</jp>: Bukan kosakata yang valid. Terdiri dari <jp>各</jp> (masing-masing, homofon <jp>カク</jp>) dan <jp>認</jp> (mengakui).\n• <jp>角認</jp>: Bukan kosakata yang valid. Terdiri dari <jp>角</jp> (sudut, homofon <jp>カク</jp>) dan <jp>認</jp> (mengakui)."
+  "penjelasan": "Kalimat soal:\n<jp>仕事がおわったあと、かならず 【かくにん】 してください。</jp>\nArtinya: \"Setelah pekerjaan selesai, pastikan untuk melakukan pengecekan (konfirmasi).\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>確認</jp>: Dibaca <jp>かくにん</jp>, artinya konfirmasi atau pengecekan ulang. Kanji <jp>確</jp> (onyomi: <jp>カク</jp> / kunyomi: <jp>たし(か)</jp>, artinya pasti/jelas) dan <jp>認</jp> (onyomi: <jp>ニン</jp> / kunyomi: <jp>みと(める)</jp>, artinya mengakui/memastikan).\n\nJawaban lain (sama-sama diawali kanji <jp>確</jp> di kiri):\n• <jp>確信</jp>: Dibaca <jp>かくしん</jp>, artinya keyakinan kuat. Kanji <jp>確</jp> (pasti) dan <jp>信</jp> (onyomi: <jp>シン</jp>, artinya percaya). Salah karena bukan <jp>かくにん</jp>.\n• <jp>確定</jp>: Dibaca <jp>かくてい</jp>, artinya penetapan atau keputusan pasti. Kanji <jp>確</jp> (pasti) dan <jp>定</jp> (onyomi: <jp>テイ</jp>, <jp>ジョウ</jp> / kunyomi: <jp>さだ(める)</jp>, artinya menentukan/tetap). Salah karena berbeda cara baca dan arti.\n• <jp>確実</jp>: Dibaca <jp>かくじつ</jp>, artinya pasti atau terjamin. Kanji <jp>確</jp> (pasti) dan <jp>実</jp> (onyomi: <jp>ジツ</jp> / kunyomi: <jp>み</jp>, artinya nyata/buah). Salah karena berbeda cara baca dan arti."
 }
