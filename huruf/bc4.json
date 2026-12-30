@@ -5,9 +5,9 @@
   },
   "pilihan": [
     {"teks": "図書館", "benar": true},
-    {"teks": "図書官", "benar": false},
-    {"teks": "図所館", "benar": false},
-    {"teks": "都書館", "benar": false}
+    {"teks": "図書室", "benar": false},
+    {"teks": "図書券", "benar": false},
+    {"teks": "図書費", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>毎日、学校の 【としょかん】 で本を読みます。</jp>\nArtinya: \"Setiap hari (saya) membaca buku di perpustakaan sekolah.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>図書館</jp>: Dibaca <jp>としょかん</jp>, artinya perpustakaan. Kanji <jp>図</jp> (onyomi: <jp>ト・ズ</jp>, artinya gambar/peta), <jp>書</jp> (onyomi: <jp>ショ</jp>, artinya tulisan/buku), dan <jp>館</jp> (onyomi: <jp>カン</jp>, artinya gedung, contoh: <jp>映画館</jp> / bioskop).\n\nJawaban lain (jebakan bunyi homofon <jp>ト・ショ・カン</jp>):\n• <jp>図書官</jp>: Bukan penulisan untuk perpustakaan. Terdiri dari <jp>図書</jp> (buku) dan <jp>官</jp> (pejabat, homofon <jp>カン</jp>).\n• <jp>図所館</jp>: Bukan kosakata yang valid. Terdiri dari <jp>図</jp>, <jp>所</jp> (tempat, homofon <jp>ショ</jp>), dan <jp>館</jp> (gedung).\n• <jp>都書館</jp>: Bukan kosakata yang valid. Terdiri dari <jp>都</jp> (ibu kota, homofon <jp>ト</jp>), <jp>書</jp> (buku), dan <jp>館</jp> (gedung)."
+  "penjelasan": "Kalimat soal:\n<jp>毎日、学校の 【としょかん】 で本を読みます。</jp>\nArtinya: \"Setiap hari (saya) membaca buku di perpustakaan sekolah.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>図書館</jp>: Dibaca <jp>としょかん</jp>, artinya perpustakaan. Kanji <jp>図</jp> (onyomi: <jp>ト</jp>, <jp>ズ</jp>, artinya gambar/peta), <jp>書</jp> (onyomi: <jp>ショ</jp> / kunyomi: <jp>か(く)</jp>, artinya tulisan/buku), dan <jp>館</jp> (onyomi: <jp>カン</jp>, artinya gedung).\n\nJawaban lain (sama-sama kosakata valid 3 kanji berawalan <jp>図書</jp>):\n• <jp>図書室</jp>: Dibaca <jp>としょしつ</jp>, artinya ruang perpustakaan. Kanji <jp>図書</jp> (buku) dan <jp>室</jp> (onyomi: <jp>シツ</jp> / kunyomi: <jp>むろ</jp>, artinya ruangan). Salah karena cara bacanya bukan <jp>としょかん</jp>.\n• <jp>図書券</jp>: Dibaca <jp>としょけん</jp>, artinya voucher buku. Kanji <jp>図書</jp> (buku) dan <jp>券</jp> (onyomi: <jp>ケン</jp>, artinya kupon/tiket). Salah karena berbeda cara baca dan arti.\n• <jp>図書費</jp>: Dibaca <jp>としょひ</jp>, artinya biaya atau anggaran buku. Kanji <jp>図書</jp> (buku) dan <jp>費</jp> (onyomi: <jp>ヒ</jp> / kunyomi: <jp>つい(やす)</jp>, artinya biaya). Salah karena berbeda cara baca dan arti."
 }
