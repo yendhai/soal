@@ -5,9 +5,9 @@
   },
   "pilihan": [
     {"teks": "手紙", "benar": true},
-    {"teks": "手神", "benar": false},
-    {"teks": "出紙", "benar": false},
-    {"teks": "手見", "benar": false}
+    {"teks": "手帳", "benar": false},
+    {"teks": "手袋", "benar": false},
+    {"teks": "手本", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>チョコレートといっしょに 【てがみ】 をわたしました。</jp>\nArtinya: \"(Saya) menyerahkan surat bersama cokelat.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>手紙</jp>: Dibaca <jp>てがみ</jp>, artinya surat. Kanji <jp>手</jp> (onyomi: <jp>シュ</jp> / kunyomi: <jp>て</jp>, artinya tangan) dan <jp>紙</jp> (onyomi: <jp>シ</jp> / kunyomi: <jp>かみ</jp>, artinya kertas, contoh: <jp>折紙</jp> / origami).\n\nJawaban lain (jebakan bunyi homofon <jp>かみ</jp> dan <jp>て</jp>):\n• <jp>手神</jp>: Bukan kosakata yang valid. Terdiri dari <jp>手</jp> (tangan) dan <jp>神</jp> (dewa/Tuhan, homofon <jp>かみ</jp>).\n• <jp>出紙</jp>: Bukan kosakata yang valid. Terdiri dari <jp>出</jp> (keluar, mirip bunyi <jp>で</jp>) dan <jp>紙</jp> (kertas).\n• <jp>手見</jp>: Bukan kosakata untuk surat. Terdiri dari <jp>手</jp> (tangan) dan <jp>見</jp> (melihat)."
+  "penjelasan": "Kalimat soal:\n<jp>チョコレートといっしょに 【てがみ】 をわたしました。</jp>\nArtinya: \"(Saya) menyerahkan surat bersama cokelat.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>手紙</jp>: Dibaca <jp>てがみ</jp>, artinya surat. Kanji <jp>手</jp> (onyomi: <jp>シュ</jp> / kunyomi: <jp>て</jp>, artinya tangan) dan <jp>紙</jp> (onyomi: <jp>シ</jp> / kunyomi: <jp>かみ</jp>, artinya kertas).\n\nJawaban lain (sama-sama diawali kanji <jp>手</jp> di kiri dibaca <jp>て</jp>):\n• <jp>手帳</jp>: Dibaca <jp>てちょう</jp>, artinya buku catatan saku atau agenda. Kanji <jp>手</jp> (tangan) dan <jp>帳</jp> (onyomi: <jp>チョウ</jp>, artinya buku catatan). Salah karena bukan <jp>てがみ</jp>.\n• <jp>手袋</jp>: Dibaca <jp>てぶくろ</jp>, artinya sarung tangan. Kanji <jp>手</jp> (tangan) dan <jp>袋</jp> (onyomi: <jp>タイ</jp> / kunyomi: <jp>ふくろ</jp>, artinya kantong/sarung). Salah karena berbeda cara baca dan arti.\n• <jp>手本</jp>: Dibaca <jp>てほん</jp>, artinya contoh atau teladan. Kanji <jp>手</jp> (tangan) dan <jp>本</jp> (onyomi: <jp>ホン</jp>, artinya dasar/buku). Salah karena berbeda cara baca dan arti."
 }
