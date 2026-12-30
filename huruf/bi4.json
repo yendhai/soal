@@ -5,9 +5,9 @@
   },
   "pilihan": [
     {"teks": "せき", "benar": true},
-    {"teks": "えき", "benar": false},
     {"teks": "いす", "benar": false},
-    {"teks": "へや", "benar": false}
+    {"teks": "みせ", "benar": false},
+    {"teks": "さら", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>まどの近くの 【席】 にすわりたいです。</jp>\nArtinya: \"(Saya) ingin duduk di tempat duduk dekat jendela.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>せき</jp>: Merupakan cara baca onyomi untuk <jp>席</jp> yang artinya tempat duduk atau kursi tamu. Kanji <jp>席</jp> (onyomi: <jp>セキ</jp>, artinya tempat duduk, contoh: <jp>座席</jp> / nomor kursi).\n\nJawaban lain:\n• <jp>えき</jp>: Stasiun, ditulis <jp>駅</jp>. Pengecoh bunyi mirip dengan <jp>せき</jp>, namun berbeda kanji dan arti.\n• <jp>いす</jp>: Kursi (perabot), ditulis <jp>椅子</jp>. Salah karena bukan cara baca <jp>席</jp>.\n• <jp>へや</jp>: Ruangan atau kamar, ditulis <jp>部屋</jp>. Salah karena berbeda kanji dan arti."
+  "penjelasan": "Kalimat soal:\n<jp>まどの近くの 【席】 にすわりたいです。</jp>\nArtinya: \"(Saya) ingin duduk di tempat duduk dekat jendela.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>せき</jp> (<jp>席</jp>): Artinya tempat duduk atau kursi tamu. Merupakan cara baca onyomi untuk kanji <jp>席</jp> (onyomi: <jp>セキ</jp>, artinya tempat duduk, contoh: <jp>座席</jp> / nomor kursi).\n\nJawaban lain (kosakata yang ada di restoran):\n• <jp>いす</jp> (<jp>椅子</jp>): Artinya kursi (perabot). Salah karena bukan cara baca <jp>席</jp>.\n• <jp>みせ</jp> (<jp>店</jp>): Artinya toko, kedai, atau restoran. Kanji <jp>店</jp> (onyomi: <jp>テン</jp> / kunyomi: <jp>みせ</jp>, artinya toko). Sama-sama memakai radikal <jp>广</jp> seperti <jp>席</jp>, tetapi berbeda kanji dan arti.\n• <jp>さら</jp> (<jp>皿</jp>): Artinya piring. Kanji <jp>皿</jp> (kunyomi: <jp>さら</jp>, artinya piring). Salah karena berbeda kanji dan arti."
 }
