@@ -1,13 +1,13 @@
 {
   "label": ["Valentine"],
   "pertanyaan": {
-    "teks": "バレンタインデーは 【二月】 じゅうよっかです。\n【二月】 はどう読みますか。"
+    "teks": "バレンタインデーは、わたしにとって【特別】な日です。\n【特別】はどう読みますか。"
   },
   "pilihan": [
-    {"teks": "にがつ", "benar": true},
-    {"teks": "いちがつ", "benar": false},
-    {"teks": "さんがつ", "benar": false},
-    {"teks": "しがつ", "benar": false}
+    {"teks": "とくべつ", "benar": true},
+    {"teks": "とくせい", "benar": false},
+    {"teks": "とくしゅ", "benar": false},
+    {"teks": "とくゆう", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>バレンタインデーは 【二月】 じゅうよっかです。</jp>\nArtinya: \"Hari Valentine adalah tanggal 14 Februari.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>にがつ</jp>: Merupakan cara baca onyomi untuk <jp>二月</jp> yang artinya bulan Februari. Kanji <jp>二</jp> (onyomi: <jp>ニ</jp>, artinya dua) dan <jp>月</jp> (onyomi: <jp>ガツ・ゲツ</jp> / kunyomi: <jp>つき</jp>, artinya bulan, contoh: <jp>来月</jp> / bulan depan).\n\nJawaban lain (sama-sama nama bulan):\n• <jp>いちがつ</jp>: Bulan Januari, ditulis <jp>一月</jp>. Salah karena berbeda angka bulan.\n• <jp>さんがつ</jp>: Bulan Maret, ditulis <jp>三月</jp>. Salah karena berbeda angka bulan.\n• <jp>しがつ</jp>: Bulan April, ditulis <jp>四月</jp>. Salah karena bukan <jp>二月</jp>."
+  "penjelasan": "Kalimat soal:\n<jp>バレンタインデーは、わたしにとって【特別】な日です。</jp>\nArtinya: \"Hari Valentine adalah hari yang istimewa bagi saya.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>とくべつ</jp> (<jp>特別</jp>): Artinya istimewa atau spesial. Merupakan cara baca onyomi dari kanji <jp>特</jp> (onyomi: <jp>トク</jp>, artinya khusus) dan <jp>別</jp> (onyomi: <jp>ベツ</jp> / kunyomi: <jp>わか(れる)</jp>, artinya berbeda/terpisah).\n\nJawaban lain (sama-sama diawali <jp>とく</jp> dari kanji <jp>特</jp> di kiri):\n• <jp>とくせい</jp> (<jp>特製</jp>): Artinya buatan khusus. Kanji <jp>特</jp> (khusus) dan <jp>製</jp> (onyomi: <jp>セイ</jp>, artinya buatan/memproduksi). Salah karena berbeda kanji kedua.\n• <jp>とくしゅ</jp> (<jp>特殊</jp>): Artinya khusus atau tidak biasa. Kanji <jp>特</jp> (khusus) dan <jp>殊</jp> (onyomi: <jp>シュ</jp>, artinya berbeda/khusus). Salah karena bukan cara baca <jp>特別</jp>.\n• <jp>とくゆう</jp> (<jp>特有</jp>): Artinya khas atau unik dimiliki sesuatu. Kanji <jp>特</jp> (khusus) dan <jp>有</jp> (onyomi: <jp>ユウ</jp> / kunyomi: <jp>あ(る)</jp>, artinya memiliki). Salah karena berbeda kanji kedua dan arti."
 }
