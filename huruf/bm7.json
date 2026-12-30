@@ -1,13 +1,13 @@
 {
   "label": ["Kehilangan barang"],
   "pertanyaan": {
-    "teks": "よかった！なくしたかばんが 【見つかりました】 。\n【見つかりました】 はどう読みますか。"
+    "teks": "よかった！なくしたかばんが【見。？】。\n【？】に入る正しいおくりがなはどれですか。"
   },
   "pilihan": [
-    {"teks": "みつかりました", "benar": true},
-    {"teks": "きこえました", "benar": false},
-    {"teks": "わかれました", "benar": false},
-    {"teks": "あつまりました", "benar": false}
+    {"teks": "つかりました", "benar": true},
+    {"teks": "つけました", "benar": false},
+    {"teks": "えます", "benar": false},
+    {"teks": "ます", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>よかった！なくしたかばんが 【見つかりました】 。</jp>\nArtinya: \"Syukurlah! Tas yang hilang sudah ditemukan.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>みつかりました</jp>: Merupakan cara baca kunyomi untuk <jp>見つかりました</jp> yang artinya ditemukan. Kanji <jp>見</jp> (onyomi: <jp>ケン</jp> / kunyomi: <jp>み.る・み.つかる</jp>, artinya melihat/ditemukan, contoh: <jp>見つける</jp> / menemukan).\n\nJawaban lain:\n• <jp>きこえました</jp>: Terdengar, ditulis <jp>聞こえました</jp>. Salah karena berbeda kanji dan arti.\n• <jp>わかれました</jp>: Berpisah, ditulis <jp>別れました</jp>. Salah karena bukan cara baca <jp>見つかりました</jp>.\n• <jp>あつまりました</jp>: Berkumpul, ditulis <jp>集まりました</jp>. Salah karena maknanya berbeda."
+  "penjelasan": "Kalimat soal:\n<jp>よかった！なくしたかばんが【見つかりました】。</jp>\nArtinya: \"Syukurlah! Tas yang hilang sudah ditemukan.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>つかりました</jp>: Melengkapi kanji <jp>見</jp> menjadi <jp>見つかりました</jp> (dibaca <jp>みつかりました</jp>, dari kata kerja intransitif <jp>見つかる</jp>, artinya ditemukan). Sesuai dengan partikel <jp>が</jp> (<jp>かばんが</jp>) dan ungkapan lega <jp>よかった！</jp>. Kanji <jp>見</jp> (onyomi: <jp>ケン</jp> / kunyomi: <jp>み(る)</jp>, <jp>み(つかる)</jp>, artinya melihat/ditemukan).\n\nJawaban lain:\n• <jp>つけました</jp>: Menjadi <jp>見つけました</jp> (dibaca <jp>みつけました</jp>, dari kata kerja transitif <jp>見つける</jp>, artinya menemukan). Salah karena bentuk transitif memerlukan partikel <jp>を</jp>, bukan <jp>かばんが</jp>.\n• <jp>えます</jp>: Menjadi <jp>見えます</jp> (dibaca <jp>みえます</jp>, dari <jp>見える</jp>, artinya terlihat). Salah karena artinya sekadar tampak oleh mata (bentuk sekarang), bukan sudah ditemukan.\n• <jp>ます</jp>: Menjadi <jp>見ます</jp> (dibaca <jp>みます</jp>, dari kata kerja transitif <jp>見る</jp>, artinya melihat). Salah karena membutuhkan partikel <jp>を</jp> dan tidak sesuai konteks barang hilang yang ditemukan."
 }
