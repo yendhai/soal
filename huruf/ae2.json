@@ -4,9 +4,9 @@
   "pertanyaan": { "teks": "絵の人はゆかたを着て【はなび】をしています。\n【はなび】を漢字で書くと、どれですか。" },
   "pilihan": [
     { "teks": "花火", "benar": true },
-    { "teks": "化火", "benar": false },
-    { "teks": "花灰", "benar": false },
-    { "teks": "草火", "benar": false }
+    { "teks": "弱火", "benar": false },
+    { "teks": "強火", "benar": false },
+    { "teks": "炭火", "benar": false }
   ],
-  "penjelasan": "Kalimat soal:\n<jp>絵の人はゆかたを着て【はなび】をしています。</jp>\nArtinya: \"Orang di gambar memakai yukata (pakaian musim panas tradisional Jepang) dan sedang bermain kembang api.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>花火</jp>: Penulisan kanji yang tepat untuk <jp>はなび</jp>, artinya kembang api. Terdiri dari kanji <jp>花</jp> (onyomi: <jp>カ</jp> / kunyomi: <jp>はな</jp>, artinya bunga) dan <jp>火</jp> (onyomi: <jp>カ</jp> / kunyomi: <jp>ひ</jp>, <jp>び</jp>, artinya api).\n\nJawaban lain:\n• <jp>化火</jp>: Kata tidak valid. Kanji <jp>化</jp> (onyomi: <jp>カ</jp>/<jp>ケ</jp> / kunyomi: <jp>ば-ける</jp>, artinya berubah atau menjelma, contoh: <jp>文化</jp> / budaya).\n• <jp>花灰</jp>: Kata tidak valid. Kanji <jp>灰</jp> (onyomi: <jp>カイ</jp> / kunyomi: <jp>はい</jp>, artinya abu, contoh: <jp>灰色</jp> / warna abu-abu).\n• <jp>草火</jp>: Kata tidak valid. Kanji <jp>草</jp> (onyomi: <jp>ソウ</jp> / kunyomi: <jp>くさ</jp>, artinya rumput)."
+  "penjelasan": "Kalimat soal:\n<jp>絵の人はゆかたを着て【はなび】をしています。</jp>\nArtinya: \"Orang di gambar memakai yukata (pakaian musim panas tradisional Jepang) dan sedang bermain kembang api.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>花火</jp>: Dibaca <jp>はなび</jp>, artinya kembang api. Terdiri dari kanji <jp>花</jp> (onyomi: <jp>カ</jp> / kunyomi: <jp>はな</jp>, artinya bunga) dan <jp>火</jp> (onyomi: <jp>カ</jp> / kunyomi: <jp>ひ</jp>, <jp>び</jp>, artinya api).\n\nJawaban lain (sama-sama diakhiri kanji <jp>火</jp> di kanan dibaca <jp>び</jp>):\n• <jp>弱火</jp>: Dibaca <jp>よわび</jp>, artinya api kecil (saat memasak). Kanji <jp>弱</jp> (onyomi: <jp>ジャク</jp> / kunyomi: <jp>よわ(い)</jp>, artinya lemah) dan <jp>火</jp> (api). Salah karena bukan <jp>はなび</jp>.\n• <jp>強火</jp>: Dibaca <jp>つよび</jp>, artinya api besar (saat memasak). Kanji <jp>強</jp> (onyomi: <jp>キョウ</jp>, <jp>ゴウ</jp> / kunyomi: <jp>つよ(い)</jp>, artinya kuat) dan <jp>火</jp> (api). Salah karena berbeda cara baca dan arti.\n• <jp>炭火</jp>: Dibaca <jp>すみび</jp>, artinya api arang. Kanji <jp>炭</jp> (onyomi: <jp>タン</jp> / kunyomi: <jp>すみ</jp>, artinya arang) dan <jp>火</jp> (api). Salah karena berbeda cara baca dan arti."
 }
