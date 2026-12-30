@@ -5,9 +5,9 @@
   },
   "pilihan": [
     {"teks": "料理", "benar": true},
-    {"teks": "料利", "benar": false},
-    {"teks": "旅理", "benar": false},
-    {"teks": "量理", "benar": false}
+    {"teks": "修理", "benar": false},
+    {"teks": "整理", "benar": false},
+    {"teks": "管理", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>このレストランの 【りょうり】 はとてもおいしいです。</jp>\nArtinya: \"Masakan di restoran ini sangat enak.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>料理</jp>: Dibaca <jp>りょうり</jp>, artinya masakan atau hidangan. Kanji <jp>料</jp> (onyomi: <jp>リョウ</jp>, artinya bahan/biaya) dan <jp>理</jp> (onyomi: <jp>リ</jp>, artinya mengatur/prinsip, contoh: <jp>日本料理</jp> / masakan Jepang).\n\nJawaban lain (jebakan bunyi homofon <jp>リョウ</jp> dan <jp>リ</jp>):\n• <jp>料利</jp>: Bukan kosakata yang valid. Terdiri dari <jp>料</jp> (bahan) dan <jp>利</jp> (manfaat, homofon <jp>リ</jp>).\n• <jp>旅理</jp>: Bukan kosakata yang valid. Terdiri dari <jp>旅</jp> (perjalanan, dibaca <jp>リョ</jp>) dan <jp>理</jp> (mengatur).\n• <jp>量理</jp>: Bukan kosakata yang valid. Terdiri dari <jp>量</jp> (jumlah/volume, homofon <jp>リョウ</jp>) dan <jp>理</jp> (mengatur)."
+  "penjelasan": "Kalimat soal:\n<jp>このレストランの 【りょうり】 はとてもおいしいです。</jp>\nArtinya: \"Masakan di restoran ini sangat enak.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>料理</jp>: Dibaca <jp>りょうり</jp>, artinya masakan atau hidangan. Kanji <jp>料</jp> (onyomi: <jp>リョウ</jp>, artinya bahan/biaya) dan <jp>理</jp> (onyomi: <jp>リ</jp>, artinya mengatur/prinsip).\n\nJawaban lain (sama-sama diakhiri kanji <jp>理</jp> di kanan dibaca <jp>り</jp>):\n• <jp>修理</jp>: Dibaca <jp>しゅうり</jp>, artinya perbaikan. Kanji <jp>修</jp> (onyomi: <jp>シュウ</jp>, artinya memperbaiki) dan <jp>理</jp> (mengatur). Salah karena bukan <jp>りょうり</jp>.\n• <jp>整理</jp>: Dibaca <jp>せいり</jp>, artinya merapikan atau mengatur. Kanji <jp>整</jp> (onyomi: <jp>セイ</jp> / kunyomi: <jp>ととの(える)</jp>, artinya merapikan) dan <jp>理</jp> (mengatur). Salah karena berbeda cara baca dan arti.\n• <jp>管理</jp>: Dibaca <jp>かんり</jp>, artinya pengelolaan atau manajemen. Kanji <jp>管</jp> (onyomi: <jp>カン</jp>, artinya mengelola/pipa) dan <jp>理</jp> (mengatur). Salah karena berbeda cara baca dan arti."
 }
