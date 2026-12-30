@@ -3,10 +3,10 @@
   "situasi": { "gambar": "bn_melapor" },
   "pertanyaan": { "teks": "絵を見て、正しい文を選びなさい。" },
   "pilihan": [
-    { "teks": "きかいが止まったので、社員がリーダーに報告しています。", "benar": true },
-    { "teks": "きかいがよく動いているので、社員は休んでいます。", "benar": false },
-    { "teks": "リーダーは一人で、大きなはこをそうこに運んでいます。", "benar": false },
-    { "teks": "二人は工場の外で、いっしょにひるごはんを食べています。", "benar": false }
+    { "teks": "機械が止まったので、社員がリーダーに報告しています。", "benar": true },
+    { "teks": "機械が止まったので、社員が自分で修理しています。", "benar": false },
+    { "teks": "機械が止まったので、社員が機械を掃除しています。", "benar": false },
+    { "teks": "機械が止まったので、社員がそこで休憩しています。", "benar": false }
   ],
-  "penjelasan": "Kalimat soal:\n<jp>絵を見て、正しい文を選びなさい。</jp>\nArtinya: \"Lihatlah gambar, lalu pilihlah kalimat yang benar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>きかいが止まったので、社員がリーダーに報告しています。</jp>: Artinya \"Karena mesin berhenti, karyawan sedang melapor kepada leader (atasan).\" Sesuai dengan ilustrasi pekerja pabrik menunjuk layar mesin yang menampilkan tanda peringatan (<jp>!</jp>) kepada atasan bertanda <jp>LEADER</jp>. Kanji <jp>報告</jp> dibaca <jp>ほうこく</jp> (kanji <jp>報</jp> onyomi: <jp>ホウ</jp> artinya berita/laporan; kanji <jp>告</jp> onyomi: <jp>コク</jp> artinya memberitahu, contoh: <jp>報告書</jp> / dokumen laporan).\n\nJawaban lain:\n• <jp>きかいがよく動いているので、社員は休んでいます。</jp>: Artinya \"Karena mesin berjalan baik, karyawan sedang beristirahat.\" Salah karena layar mesin menunjukkan tanda bahaya dan pekerja sedang melapor.\n• <jp>リーダーは一人で、大きなはこをそうこに運んでいます。</jp>: Artinya \"Leader sendirian mengangkut kotak besar ke gudang.\" Salah karena ia sedang berdiri memegang papan jalan mendengarkan laporan.\n• <jp>二人は工場の外で、いっしょにひるごはんを食べています。</jp>: Artinya \"Mereka berdua makan siang bersama di luar pabrik.\" Salah karena mereka berada di dalam ruang produksi memakai seragam putih."
+  "penjelasan": "Kalimat soal:\n<jp>絵を見て、正しい文を選びなさい。</jp>\nArtinya: \"Lihatlah gambar, lalu pilihlah kalimat yang benar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>機械が止まったので、社員がリーダーに報告しています。</jp>: Artinya \"Karena mesin berhenti, karyawan sedang melapor kepada leader (atasan).\" Sesuai dengan ilustrasi pekerja pabrik menunjuk layar mesin yang menampilkan tanda peringatan (<jp>!</jp>) kepada atasan bertanda <jp>LEADER</jp>. Kata kunci: <jp>機械</jp> (<jp>きかい</jp>, mesin), <jp>社員</jp> (<jp>しゃいん</jp>, karyawan), dan <jp>報告</jp> (dibaca <jp>ほうこく</jp>; <jp>報</jp> onyomi: <jp>ホウ</jp> artinya laporan, <jp>告</jp> onyomi: <jp>コク</jp> artinya memberitahu).\n\nJawaban lain:\n• <jp>機械が止まったので、社員が自分で修理しています。</jp>: Artinya \"Karena mesin berhenti, karyawan sedang memperbaikinya sendiri.\" Salah karena ia melapor kepada leader, bukan memperbaiki sendiri (<jp>修理</jp>, dibaca <jp>しゅうり</jp>, artinya perbaikan).\n• <jp>機械が止まったので、社員が機械を掃除しています。</jp>: Artinya \"Karena mesin berhenti, karyawan sedang membersihkan mesin.\" Salah karena ia tidak sedang membersihkan mesin (<jp>掃除</jp>, dibaca <jp>そうじ</jp>, artinya bersih-bersih).\n• <jp>機械が止まったので、社員がそこで休憩しています。</jp>: Artinya \"Karena mesin berhenti, karyawan sedang beristirahat di sana.\" Salah karena ia sedang melapor dengan serius, bukan beristirahat (<jp>休憩</jp>, dibaca <jp>きゅうけい</jp>, artinya istirahat)."
 }
