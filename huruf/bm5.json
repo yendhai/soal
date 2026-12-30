@@ -1,13 +1,13 @@
 {
   "label": ["Kehilangan barang"],
   "pertanyaan": {
-    "teks": "公園でかぎを 【落としました】 。\n【落としました】 はどう読みますか。"
+    "teks": "公園でかぎを【落。？】。\n【？】に入る正しいおくりがなはどれですか。"
   },
   "pilihan": [
-    {"teks": "おとしました", "benar": true},
-    {"teks": "かえしました", "benar": false},
-    {"teks": "わたしました", "benar": false},
-    {"teks": "さがしました", "benar": false}
+    {"teks": "としました", "benar": true},
+    {"teks": "ちました", "benar": false},
+    {"teks": "しました", "benar": false},
+    {"teks": "こしました", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>公園でかぎを 【落としました】 。</jp>\nArtinya: \"(Saya) menjatuhkan kunci di taman.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>おとしました</jp>: Merupakan cara baca kunyomi untuk <jp>落としました</jp> yang artinya menjatuhkan. Kanji <jp>落</jp> (onyomi: <jp>ラク</jp> / kunyomi: <jp>お.とす・お.ちる</jp>, artinya jatuh/menjatuhkan, contoh: <jp>落とし物</jp> / barang yang hilang).\n\nJawaban lain (sama-sama kata kerja berakhiran <jp>〜しました</jp>):\n• <jp>かえしました</jp>: Mengembalikan, ditulis <jp>返しました</jp>. Salah karena berbeda kanji dan arti.\n• <jp>わたしました</jp>: Menyerahkan, ditulis <jp>渡しました</jp>. Salah karena bukan cara baca <jp>落としました</jp>.\n• <jp>さがしました</jp>: Mencari, ditulis <jp>探しました</jp>. Salah karena maknanya berbeda."
+  "penjelasan": "Kalimat soal:\n<jp>公園でかぎを【落としました】。</jp>\nArtinya: \"(Saya) menjatuhkan kunci di taman.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>としました</jp>: Melengkapi kanji <jp>落</jp> menjadi <jp>落としました</jp> (dibaca <jp>おとしました</jp>, dari kata kerja transitif <jp>落とす</jp>, artinya menjatuhkan). Sesuai karena kalimat memakai objek <jp>かぎを</jp>. Kanji <jp>落</jp> (onyomi: <jp>ラク</jp> / kunyomi: <jp>お(とす)</jp>, <jp>お(ちる)</jp>, artinya jatuh/menjatuhkan, contoh: <jp>落とし物</jp> / barang yang hilang).\n\nJawaban lain:\n• <jp>ちました</jp>: Menjadi <jp>落ちました</jp> (dibaca <jp>おちました</jp>, dari kata kerja intransitif <jp>落ちる</jp>, artinya jatuh). Salah karena kata kerja intransitif tidak memakai partikel <jp>を</jp> (<jp>かぎを</jp>).\n• <jp>しました</jp>: Menjadi <jp>落しました</jp>, bentuk okurigana yang salah karena menghilangkan huruf <jp>と</jp> yang wajib ditulis di luar kanji <jp>落</jp>.\n• <jp>こしました</jp>: Menjadi <jp>落こしました</jp>, bentuk okurigana fiktif yang tidak ada dalam bahasa Jepang."
 }
