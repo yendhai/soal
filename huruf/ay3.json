@@ -5,9 +5,9 @@
   },
   "pilihan": [
     {"teks": "電車", "benar": true},
-    {"teks": "天車", "benar": false},
-    {"teks": "店車", "benar": false},
-    {"teks": "電社", "benar": false}
+    {"teks": "列車", "benar": false},
+    {"teks": "乗車", "benar": false},
+    {"teks": "駐車", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>次の 【でんしゃ】 は1番線から出ます。</jp>\nArtinya: \"Kereta berikutnya berangkat dari peron 1.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>電車</jp>: Dibaca <jp>でんしゃ</jp>, artinya kereta listrik. Kanji <jp>電</jp> (onyomi: <jp>デン</jp>, artinya listrik) dan <jp>車</jp> (onyomi: <jp>シャ</jp> / kunyomi: <jp>くるま</jp>, artinya kendaraan, contoh: <jp>地下鉄</jp> / kereta bawah tanah).\n\nJawaban lain (jebakan bunyi dan homofon <jp>シャ</jp>):\n• <jp>天車</jp>: Bukan kosakata yang tepat untuk kereta. Terdiri dari <jp>天</jp> (langit, dibaca <jp>テン</jp>) dan <jp>車</jp> (kendaraan).\n• <jp>店車</jp>: Bukan kosakata yang valid. Terdiri dari <jp>店</jp> (toko, dibaca <jp>テン</jp>) dan <jp>車</jp> (kendaraan).\n• <jp>電社</jp>: Bukan kosakata yang valid. Terdiri dari <jp>電</jp> (listrik) dan <jp>社</jp> (perusahaan/kuil, homofon <jp>シャ</jp>)."
+  "penjelasan": "Kalimat soal:\n<jp>次の 【でんしゃ】 は1番線から出ます。</jp>\nArtinya: \"Kereta berikutnya berangkat dari peron 1.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>電車</jp>: Dibaca <jp>でんしゃ</jp>, artinya kereta listrik. Kanji <jp>電</jp> (onyomi: <jp>デン</jp>, artinya listrik) dan <jp>車</jp> (onyomi: <jp>シャ</jp> / kunyomi: <jp>くるま</jp>, artinya kendaraan).\n\nJawaban lain (sama-sama diakhiri kanji <jp>車</jp> di kanan dibaca <jp>しゃ</jp>):\n• <jp>列車</jp>: Dibaca <jp>れっしゃ</jp>, artinya rangkaian kereta api. Kanji <jp>列</jp> (onyomi: <jp>レツ</jp>, artinya barisan/deretan) dan <jp>車</jp> (kendaraan). Salah karena bukan <jp>でんしゃ</jp>.\n• <jp>乗車</jp>: Dibaca <jp>じょうしゃ</jp>, artinya naik kendaraan atau kereta. Kanji <jp>乗</jp> (onyomi: <jp>ジョウ</jp> / kunyomi: <jp>の(る)</jp>, artinya naik) dan <jp>車</jp> (kendaraan). Salah karena berbeda cara baca dan arti.\n• <jp>駐車</jp>: Dibaca <jp>ちゅうしゃ</jp>, artinya parkir kendaraan. Kanji <jp>駐</jp> (onyomi: <jp>チュウ</jp>, artinya berhenti/tinggal sementara) dan <jp>車</jp> (kendaraan). Salah karena berbeda cara baca dan arti."
 }
