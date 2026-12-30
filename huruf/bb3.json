@@ -3,10 +3,10 @@
   "situasi": { "gambar": "bb_pacar" },
   "pertanyaan": { "teks": "絵を見て、正しい文を選びなさい。" },
   "pilihan": [
-    { "teks": "女の人は公園で、恋人にプレゼントをわたしています。", "benar": true },
-    { "teks": "男の人は女の人に、大きな花たばをわたしています。", "benar": false },
-    { "teks": "二人はレストランの中で、いっしょにケーキを食べています。", "benar": false },
-    { "teks": "女の人は一人でベンチにすわって、本を読んでいます。", "benar": false }
+    { "teks": "二人は夜のレストランで、楽しく食事をしています。", "benar": true },
+    { "teks": "二人は夜のレストランで、プレゼントを開けています。", "benar": false },
+    { "teks": "二人は夜のレストランで、メニューを見て注文しています。", "benar": false },
+    { "teks": "二人は夜のレストランで、食事を終えて帰るところです。", "benar": false }
   ],
-  "penjelasan": "Kalimat soal:\n<jp>絵を見て、正しい文を選びなさい。</jp>\nArtinya: \"Lihatlah gambar, lalu pilihlah kalimat yang benar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>女の人は公園で、恋人にプレゼントをわたしています。</jp>: Artinya \"Wanita itu sedang menyerahkan hadiah kepada pacarnya di taman.\" Sesuai dengan ilustrasi wanita tersenyum memberikan kotak kado berpita kepada pria di taman. Kanji <jp>恋人</jp> dibaca <jp>こいびと</jp> (kanji <jp>恋</jp> artinya cinta; kanji <jp>人</jp> artinya orang, contoh: <jp>恋人同士</jp> / pasangan kekasih).\n\nJawaban lain:\n• <jp>男の人は女の人に、大きな花たばをわたしています。</jp>: Artinya \"Pria itu menyerahkan buket bunga besar kepada wanita.\" Salah karena yang memberikan hadiah adalah wanita, dan yang diberikan adalah kotak kado, bukan bunga (<jp>花たば</jp>).\n• <jp>二人はレストランの中で、いっしょにケーキを食べています。</jp>: Artinya \"Mereka berdua makan kue bersama di dalam restoran.\" Salah karena mereka berada di luar ruangan memakai mantel dan syal.\n• <jp>女の人は一人でベンチにすわって、本を読んでいます。</jp>: Artinya \"Wanita itu duduk sendirian di bangku sambil membaca buku.\" Salah karena mereka berdua berdiri berhadapan."
+  "penjelasan": "Kalimat soal:\n<jp>絵を見て、正しい文を選びなさい。</jp>\nArtinya: \"Lihatlah gambar, lalu pilihlah kalimat yang benar.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>二人は夜のレストランで、楽しく食事をしています。</jp>: Artinya \"Mereka berdua sedang makan bersama dengan gembira di restoran pada malam hari.\" Sesuai ilustrasi pasangan yang tersenyum sambil memegang garpu menikmati hidangan di restoran saat malam hari. Kata kunci: <jp>夜</jp> (<jp>よる</jp>, malam), <jp>楽しい</jp> (<jp>たのしい</jp>, menyenangkan), dan <jp>食事</jp> (dibaca <jp>しょくじ</jp>; <jp>食</jp> makan, <jp>事</jp> urusan/kegiatan, artinya makan).\n\nJawaban lain:\n• <jp>二人は夜のレストランで、プレゼントを開けています。</jp>: Artinya \"Mereka berdua sedang membuka hadiah di restoran pada malam hari.\" Salah karena kotak hadiah (<jp>プレゼント</jp>) di atas meja masih terbungkus pita rapi dan tidak sedang dibuka (<jp>開ける</jp>, dibaca <jp>あける</jp>).\n• <jp>二人は夜のレストランで、メニューを見て注文しています。</jp>: Artinya \"Mereka berdua sedang melihat menu dan memesan di restoran pada malam hari.\" Salah karena makanan sudah tersaji di meja dan tidak ada buku menu maupun pelayan (<jp>注文</jp>, dibaca <jp>ちゅうもん</jp>, memesan).\n• <jp>二人は夜のレストランで、食事を終えて帰るところです。</jp>: Artinya \"Mereka berdua sudah selesai makan dan hendak pulang di restoran pada malam hari.\" Salah karena keduanya masih duduk memegang garpu di depan piring makanan yang masih utuh (<jp>終える</jp> selesai; <jp>帰る</jp> pulang)."
 }
