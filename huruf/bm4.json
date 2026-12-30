@@ -5,9 +5,9 @@
   },
   "pilihan": [
     {"teks": "財布", "benar": true},
-    {"teks": "財部", "benar": false},
-    {"teks": "材布", "benar": false},
-    {"teks": "在布", "benar": false}
+    {"teks": "配布", "benar": false},
+    {"teks": "毛布", "benar": false},
+    {"teks": "湿布", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>駅の中で 【さいふ】 をなくしてしまいました。</jp>\nArtinya: \"(Saya) tanpa sengaja kehilangan dompet di dalam stasiun.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>財布</jp>: Dibaca <jp>さいふ</jp>, artinya dompet. Kanji <jp>財</jp> (onyomi: <jp>ザイ</jp>, artinya harta/uang) dan <jp>布</jp> (onyomi: <jp>フ</jp> / kunyomi: <jp>ぬの</jp>, artinya kain, contoh: <jp>財産</jp> / kekayaan).\n\nJawaban lain (jebakan bunyi homofon <jp>ザイ</jp> dan <jp>フ・ブ</jp>):\n• <jp>財部</jp>: Bukan kosakata untuk dompet. Terdiri dari <jp>財</jp> (harta) dan <jp>部</jp> (bagian, dibaca <jp>ブ</jp>).\n• <jp>材布</jp>: Bukan kosakata yang valid. Terdiri dari <jp>材</jp> (bahan, homofon <jp>ザイ</jp>) dan <jp>布</jp> (kain).\n• <jp>在布</jp>: Bukan kosakata yang valid. Terdiri dari <jp>在</jp> (berada, homofon <jp>ザイ</jp>) dan <jp>布</jp> (kain)."
+  "penjelasan": "Kalimat soal:\n<jp>駅の中で 【さいふ】 をなくしてしまいました。</jp>\nArtinya: \"(Saya) tanpa sengaja kehilangan dompet di dalam stasiun.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>財布</jp>: Dibaca <jp>さいふ</jp>, artinya dompet. Kanji <jp>財</jp> (onyomi: <jp>ザイ</jp>, <jp>サイ</jp>, artinya harta/uang) dan <jp>布</jp> (onyomi: <jp>フ</jp> / kunyomi: <jp>ぬの</jp>, artinya kain).\n\nJawaban lain (sama-sama diakhiri kanji <jp>布</jp> di kanan):\n• <jp>配布</jp>: Dibaca <jp>はいふ</jp>, artinya pembagian atau distribusi. Kanji <jp>配</jp> (onyomi: <jp>ハイ</jp> / kunyomi: <jp>くば(る)</jp>, artinya membagikan) dan <jp>布</jp> (menyebarkan/kain). Salah karena bukan <jp>さいふ</jp>.\n• <jp>毛布</jp>: Dibaca <jp>もうふ</jp>, artinya selimut. Kanji <jp>毛</jp> (onyomi: <jp>モウ</jp> / kunyomi: <jp>け</jp>, artinya bulu/rambut) dan <jp>布</jp> (kain). Salah karena berbeda cara baca dan arti.\n• <jp>湿布</jp>: Dibaca <jp>しっぷ</jp>, artinya koyo atau kompres. Kanji <jp>湿</jp> (onyomi: <jp>シツ</jp> / kunyomi: <jp>しめ(る)</jp>, artinya lembap) dan <jp>布</jp> (kain). Salah karena berbeda cara baca dan arti."
 }
