@@ -4,9 +4,9 @@
   "pertanyaan": { "teks": "絵の女の人は、駅でたくさんの 【荷物】 を持っています。\n【荷物】 はどう読みますか。" },
   "pilihan": [
     { "teks": "にもつ", "benar": true },
-    { "teks": "たべもの", "benar": false },
-    { "teks": "のみもの", "benar": false },
-    { "teks": "かいもの", "benar": false }
+    { "teks": "しなもの", "benar": false },
+    { "teks": "もちもの", "benar": false },
+    { "teks": "しょくもつ", "benar": false }
   ],
-  "penjelasan": "Kalimat soal:\n<jp>絵の女の人は、駅でたくさんの 【荷物】 を持っています。</jp>\nArtinya: \"Wanita dalam gambar membawa banyak barang bawaan di stasiun.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>にもつ</jp>: Merupakan cara baca untuk <jp>荷物</jp> yang artinya barang bawaan atau bagasi, sesuai dengan gambar wanita yang membawa koper, tas jinjing, tas selempang, dan ransel. Kanji <jp>荷</jp> (onyomi: <jp>カ</jp> / kunyomi: <jp>に</jp>, artinya muatan/beban) dan <jp>物</jp> (onyomi: <jp>ブツ・モツ</jp> / kunyomi: <jp>もの</jp>, artinya barang, contoh: <jp>手荷物</jp> / bagasi tangan).\n\nJawaban lain (sama-sama kosakata yang memakai kanji <jp>物</jp>):\n• <jp>たべもの</jp>: Berarti makanan, ditulis <jp>食べ物</jp>. Salah karena berbeda kanji pertama dan arti.\n• <jp>のみもの</jp>: Berarti minuman, ditulis <jp>飲み物</jp>. Salah karena bukan barang bawaan.\n• <jp>かいもの</jp>: Berarti berbelanja, ditulis <jp>買い物</jp>. Salah karena berbeda kanji dan makna."
+  "penjelasan": "Kalimat soal:\n<jp>絵の女の人は、駅でたくさんの 【荷物】 を持っています。</jp>\nArtinya: \"Wanita dalam gambar membawa banyak barang bawaan di stasiun.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>にもつ</jp> (<jp>荷物</jp>): Artinya barang bawaan atau bagasi, sesuai dengan gambar wanita yang membawa koper dan tas di stasiun. Kanji <jp>荷</jp> (onyomi: <jp>カ</jp> / kunyomi: <jp>に</jp>, artinya muatan/beban) dan <jp>物</jp> (onyomi: <jp>ブツ</jp>, <jp>モツ</jp> / kunyomi: <jp>もの</jp>, artinya barang).\n\nJawaban lain (sama-sama menggunakan kanji <jp>物</jp> dibaca <jp>もの</jp> atau <jp>もつ</jp>):\n• <jp>しなもの</jp> (<jp>品物</jp>): Artinya barang atau barang dagangan. Kanji <jp>品</jp> (onyomi: <jp>ヒン</jp> / kunyomi: <jp>しな</jp>, artinya barang/kualitas) dan <jp>物</jp> (barang). Salah karena berbeda kanji pertama.\n• <jp>もちもの</jp> (<jp>持ち物</jp>): Artinya barang bawaan pribadi atau perlengkapan. Kanji <jp>持</jp> (onyomi: <jp>ジ</jp> / kunyomi: <jp>も(つ)</jp>, artinya membawa) dan <jp>物</jp> (barang). Salah karena bukan cara baca <jp>荷物</jp>.\n• <jp>しょくもつ</jp> (<jp>食物</jp>): Artinya makanan atau bahan pangan. Kanji <jp>食</jp> (onyomi: <jp>ショク</jp> / kunyomi: <jp>た(べる)</jp>, artinya makan) dan <jp>物</jp> (barang). Salah karena berbeda kanji pertama dan arti."
 }
