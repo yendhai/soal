@@ -1,13 +1,13 @@
 {
   "label": ["Pantai"],
   "pertanyaan": {
-    "teks": "きれいな海の 【しゃしん】 をとりました。\n【しゃしん】 を漢字で書くと、どれですか。"
+    "teks": "海のうつくしさを 【し】 に書きました。\n【し】 を漢字で書くと、どれですか。"
   },
   "pilihan": [
-    {"teks": "写真", "benar": true},
-    {"teks": "写新", "benar": false},
-    {"teks": "社真", "benar": false},
-    {"teks": "車真", "benar": false}
+    {"teks": "詩", "benar": true},
+    {"teks": "論", "benar": false},
+    {"teks": "説", "benar": false},
+    {"teks": "訳", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>きれいな海の 【しゃしん】 をとりました。</jp>\nArtinya: \"(Saya) memotret foto laut yang indah.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>写真</jp>: Dibaca <jp>しゃしん</jp>, artinya foto. Kanji <jp>写</jp> (onyomi: <jp>シャ</jp> / kunyomi: <jp>うつ.す</jp>, artinya menyalin/memotret) dan <jp>真</jp> (onyomi: <jp>シン</jp> / kunyomi: <jp>ま</jp>, artinya asli/benar, contoh: <jp>写真館</jp> / studio foto).\n\nJawaban lain (jebakan bunyi homofon <jp>シャ</jp> dan <jp>シン</jp>):\n• <jp>写新</jp>: Bukan kosakata yang valid. Terdiri dari <jp>写</jp> (menyalin) dan <jp>新</jp> (baru, homofon <jp>シン</jp>).\n• <jp>社真</jp>: Bukan kosakata yang valid. Terdiri dari <jp>社</jp> (perusahaan/kuil, homofon <jp>シャ</jp>) dan <jp>真</jp> (asli).\n• <jp>車真</jp>: Bukan kosakata yang valid. Terdiri dari <jp>車</jp> (mobil/kendaraan, homofon <jp>シャ</jp>) dan <jp>真</jp> (asli)."
+  "penjelasan": "Kalimat soal:\n<jp>海のうつくしさを 【し】 に書きました。</jp>\nArtinya: \"(Saya) menuliskan keindahan laut ke dalam sebuah puisi.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>詩</jp>: Dibaca <jp>し</jp>, artinya puisi. Kanji <jp>詩</jp> (onyomi: <jp>シ</jp>, artinya puisi, contoh: <jp>詩人</jp> / penyair).\n\nJawaban lain (sama-sama menggunakan radikal kata <jp>言</jp> di kiri):\n• <jp>論</jp>: Dibaca <jp>ろん</jp>, artinya argumen, pendapat, atau esai (onyomi: <jp>ロン</jp>, contoh: <jp>論文</jp> / karya tulis ilmiah). Salah karena bukan <jp>し</jp>.\n• <jp>説</jp>: Dibaca <jp>せつ</jp>, artinya teori atau penjelasan (onyomi: <jp>セツ</jp> / kunyomi: <jp>と(く)</jp>, contoh: <jp>小説</jp> / novel). Salah karena berbeda cara baca dan arti.\n• <jp>訳</jp>: Dibaca <jp>やく</jp> atau <jp>わけ</jp>, artinya terjemahan atau alasan (onyomi: <jp>ヤク</jp> / kunyomi: <jp>わけ</jp>, contoh: <jp>翻訳</jp> / penerjemahan). Salah karena berbeda cara baca dan arti."
 }
