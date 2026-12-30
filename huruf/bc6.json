@@ -1,13 +1,13 @@
 {
   "label": ["Perpustakaan"],
   "pertanyaan": {
-    "teks": "としょかんの中はとても 【静か】 です。\n【静か】 はどう読みますか。"
+    "teks": "としょかんの中はとても【静。？】です。\n【？】に入る正しいおくりがなはどれですか。"
   },
   "pilihan": [
-    {"teks": "しずか", "benar": true},
-    {"teks": "にぎやか", "benar": false},
-    {"teks": "べんり", "benar": false},
-    {"teks": "しんせつ", "benar": false}
+    {"teks": "か", "benar": true},
+    {"teks": "い", "benar": false},
+    {"teks": "ずか", "benar": false},
+    {"teks": "やか", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>としょかんの中はとても 【静か】 です。</jp>\nArtinya: \"Di dalam perpustakaan sangat tenang.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>しずか</jp>: Merupakan cara baca kunyomi untuk <jp>静か</jp> yang artinya tenang atau sunyi. Kanji <jp>静</jp> (onyomi: <jp>セイ・ジョウ</jp> / kunyomi: <jp>しず.か</jp>, artinya tenang, contoh: <jp>静止</jp> / diam tak bergerak).\n\nJawaban lain (sama-sama kata sifat-na):\n• <jp>にぎやか</jp>: Berarti ramai, ditulis <jp>賑やか</jp>. Salah karena berlawanan makna dengan <jp>静か</jp>.\n• <jp>べんり</jp>: Berarti praktis, ditulis <jp>便利</jp>. Salah karena berbeda kanji dan arti.\n• <jp>しんせつ</jp>: Berarti ramah, ditulis <jp>親切</jp>. Salah karena bukan cara baca <jp>静か</jp>."
+  "penjelasan": "Kalimat soal:\n<jp>としょかんの中はとても【静か】です。</jp>\nArtinya: \"Di dalam perpustakaan sangat tenang.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>か</jp>: Melengkapi kanji <jp>静</jp> menjadi <jp>静か</jp> (dibaca <jp>しずか</jp>, artinya tenang/sunyi). Kata ini merupakan kata sifat-na yang okurigananya hanya huruf <jp>か</jp>. Kanji <jp>静</jp> (onyomi: <jp>セイ</jp>, <jp>ジョウ</jp> / kunyomi: <jp>しず(か)</jp>, artinya tenang).\n\nJawaban lain:\n• <jp>い</jp>: Menjadi <jp>静い</jp>, bentuk yang salah karena <jp>静か</jp> adalah kata sifat-na, bukan kata sifat-i.\n• <jp>ずか</jp>: Menjadi <jp>静ずか</jp>, salah batas okurigana karena suku kata <jp>ず</jp> sudah termasuk dalam cara baca kanji <jp>静</jp> (<jp>しず</jp>).\n• <jp>やか</jp>: Menjadi <jp>静やか</jp>, bentuk okurigana yang tidak tepat (terkecoh pola akhiran seperti <jp>賑やか</jp> / ramai atau <jp>穏やか</jp> / tenang)."
 }
