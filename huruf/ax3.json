@@ -5,9 +5,9 @@
   },
   "pilihan": [
     {"teks": "洋服", "benar": true},
-    {"teks": "洋復", "benar": false},
-    {"teks": "様服", "benar": false},
-    {"teks": "用服", "benar": false}
+    {"teks": "礼服", "benar": false},
+    {"teks": "平服", "benar": false},
+    {"teks": "喪服", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>デパートで新しい 【ようふく】 を買いました。</jp>\nArtinya: \"(Saya) membeli pakaian (bergaya Barat) baru di toserba.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>洋服</jp>: Dibaca <jp>ようふく</jp>, artinya pakaian bergaya Barat (baju sehari-hari). Kanji <jp>洋</jp> (onyomi: <jp>ヨウ</jp>, artinya Barat/samudra) dan <jp>服</jp> (onyomi: <jp>フク</jp>, artinya pakaian, contoh: <jp>制服</jp> / seragam).\n\nJawaban lain (jebakan bunyi homofon <jp>ヨウ</jp> dan <jp>フク</jp>):\n• <jp>洋復</jp>: Bukan kosakata yang valid. Terdiri dari <jp>洋</jp> (Barat) dan <jp>復</jp> (kembali/mengulang, homofon <jp>フク</jp>).\n• <jp>様服</jp>: Bukan kosakata yang valid. Terdiri dari <jp>様</jp> (keadaan/sapaan hormat, homofon <jp>ヨウ</jp>) dan <jp>服</jp> (pakaian).\n• <jp>用服</jp>: Bukan kosakata yang valid. Terdiri dari <jp>用</jp> (keperluan/pakai, homofon <jp>ヨウ</jp>) dan <jp>服</jp> (pakaian)."
+  "penjelasan": "Kalimat soal:\n<jp>デパートで新しい 【ようふく】 を買いました。</jp>\nArtinya: \"(Saya) membeli pakaian (bergaya Barat) baru di toserba.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>洋服</jp>: Dibaca <jp>ようふく</jp>, artinya pakaian bergaya Barat (baju sehari-hari). Kanji <jp>洋</jp> (onyomi: <jp>ヨウ</jp>, artinya Barat/samudra) dan <jp>服</jp> (onyomi: <jp>フク</jp>, artinya pakaian).\n\nJawaban lain (sama-sama diakhiri kanji <jp>服</jp> di kanan dibaca <jp>ふく</jp>):\n• <jp>礼服</jp>: Dibaca <jp>れいふく</jp>, artinya pakaian resmi atau formal. Kanji <jp>礼</jp> (onyomi: <jp>レイ</jp>, artinya sopan santun/upacara) dan <jp>服</jp> (pakaian). Salah karena bukan <jp>ようふく</jp>.\n• <jp>平服</jp>: Dibaca <jp>へいふく</jp>, artinya pakaian biasa/kasual (tidak terlalu formal). Kanji <jp>平</jp> (onyomi: <jp>ヘイ</jp> / kunyomi: <jp>たい(ら)</jp>, artinya biasa/datar) dan <jp>服</jp> (pakaian). Salah karena berbeda cara baca dan arti.\n• <jp>喪服</jp>: Dibaca <jp>もふく</jp>, artinya pakaian duka (untuk pemakaman). Kanji <jp>喪</jp> (onyomi: <jp>ソウ</jp> / kunyomi: <jp>も</jp>, artinya berkabung) dan <jp>服</jp> (pakaian). Salah karena berbeda cara baca dan arti."
 }
