@@ -5,9 +5,9 @@
   },
   "pilihan": [
     {"teks": "名前", "benar": true},
-    {"teks": "明前", "benar": false},
-    {"teks": "名目", "benar": false},
-    {"teks": "名後", "benar": false}
+    {"teks": "名刺", "benar": false},
+    {"teks": "名勝", "benar": false},
+    {"teks": "名利", "benar": false}
   ],
-  "penjelasan": "Kalimat soal:\n<jp>かみにお客さんの 【なまえ】 とでんわばんごうを書いてください。</jp>\nArtinya: \"Silakan tulis nama dan nomor telepon tamu di kertas.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>名前</jp>: Dibaca <jp>なまえ</jp>, artinya nama. Kanji <jp>名</jp> (onyomi: <jp>メイ</jp> / kunyomi: <jp>な</jp>, artinya nama) dan <jp>前</jp> (onyomi: <jp>ゼン</jp> / kunyomi: <jp>まえ</jp>, artinya depan, contoh: <jp>有名</jp> / terkenal).\n\nJawaban lain (jebakan bentuk dan bunyi):\n• <jp>明前</jp>: Bukan kosakata untuk nama. Terdiri dari <jp>明</jp> (terang) dan <jp>前</jp> (depan).\n• <jp>名目</jp>: Dibaca <jp>めいもく</jp> (artinya alasan/dalih). Salah karena tidak berarti nama.\n• <jp>名後</jp>: Bukan kosakata yang valid. Terdiri dari <jp>名</jp> (nama) dan <jp>後</jp> (belakang, lawan dari <jp>前</jp>)."
+  "penjelasan": "Kalimat soal:\n<jp>かみにお客さんの 【なまえ】 とでんわばんごうを書いてください。</jp>\nArtinya: \"Silakan tulis nama dan nomor telepon tamu di kertas.\"\n\nPenjelasan pilihan:\nJawaban benar:\n• <jp>名前</jp>: Dibaca <jp>なまえ</jp>, artinya nama. Kanji <jp>名</jp> (onyomi: <jp>メイ</jp>, <jp>ミョウ</jp> / kunyomi: <jp>な</jp>, artinya nama) dan <jp>前</jp> (onyomi: <jp>ゼン</jp> / kunyomi: <jp>まえ</jp>, artinya depan).\n\nJawaban lain (sama-sama diawali kanji <jp>名</jp> di kiri dengan komponen kanji kanan mirip <jp>前</jp>):\n• <jp>名刺</jp>: Dibaca <jp>めいし</jp>, artinya kartu nama. Kanji <jp>名</jp> (nama) dan <jp>刺</jp> (onyomi: <jp>シ</jp> / kunyomi: <jp>さ(す)</jp>, artinya menusuk/kartu nama; sama-sama berunsur <jp>刂</jp> seperti <jp>前</jp>). Salah karena bukan <jp>なまえ</jp>.\n• <jp>名勝</jp>: Dibaca <jp>めいしょう</jp>, artinya tempat pemandangan indah yang terkenal. Kanji <jp>名</jp> (nama/terkenal) dan <jp>勝</jp> (onyomi: <jp>ショウ</jp> / kunyomi: <jp>か(つ)</jp>, artinya menang/unggul; sama-sama berunsur <jp>月</jp> seperti <jp>前</jp>). Salah karena berbeda cara baca dan arti.\n• <jp>名利</jp>: Dibaca <jp>めいり</jp>, artinya ketenaran dan keuntungan. Kanji <jp>名</jp> (nama/ketenaran) dan <jp>利</jp> (onyomi: <jp>リ</jp> / kunyomi: <jp>き(く)</jp>, artinya keuntungan; sama-sama berunsur <jp>刂</jp> seperti <jp>前</jp>). Salah karena berbeda cara baca dan arti."
 }
